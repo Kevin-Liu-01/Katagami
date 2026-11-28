@@ -308,8 +308,9 @@ def lower_xheight(fonts, k: float) -> None:
         f.info.xHeight = round(xh * k)
 
 
-# Katagami Serif's g has two bowls, as Geist Serif's does. Every part is drawn from the master's
-# own o, so the masters stay compatible and the strokes keep the member's weight and contrast.
+# Katagami Serif's two-bowl g, as Geist Serif's, is an alternate behind a stylistic set; its default g
+# keeps one bowl. Every part is drawn from the master's own o, so the masters stay compatible and the
+# strokes keep the member's weight and contrast.
 G_BOWL = (0.72, 0.64)  # the upper bowl's outer width and height, as shares of o's
 G_TILT = 7.0  # degrees the upper bowl leans back, its top to the left, as Geist Serif's eye does
 G_LOOP = (0.88, 0.17)  # the lower loop's outer width, a share of o's, and its top, a share of the x-height
@@ -320,7 +321,8 @@ G_LINK = 0.62  # the link from the upper bowl down to the band, in stems
 G_EAR = (0.7, 0.5, 0.08)
 G_EAR_ROOT = 4  # points along the bowl's edge where the ear is rooted
 KEEP_Y_KEY = "com.kerf.keepHeights"  # a glyph's contours, by index, that add_contrast leaves as drawn (the g's ear)
-G_FORMS = ("gcursive", "ghook", "gbar")  # built on g, drawn with one bowl: drawn out of g first so they keep it
+G_SET = "ss09"  # the stylistic set that turns on the two-bowl g and the accented g's set on it
+G_SET_NAME = "Two-bowl g"
 
 
 def _flat(contour, steps: int = 24) -> list[tuple[float, float]]:
@@ -376,7 +378,10 @@ def _placed(contours, fn) -> list:
 
 
 def two_storey_g(fonts) -> None:
-    """Redraw g with two bowls, from each master's own o (SPEC.md, Katagami Serif).
+    """Draw a two-bowl g from each master's own o as the alternate g.ss09, with the
+    accented g's set on it, behind the stylistic set G_SET (SPEC.md, Katagami Serif).
+    The default g keeps the member's one bowl, and so do its accented forms, its
+    small capital, superior and circled forms, and the letters set from it.
 
     The upper bowl is o scaled to G_BOWL, emboldened back to o's side stroke
     and top hairline, and leaned back G_TILT degrees about its centre; its top
@@ -388,12 +393,36 @@ def two_storey_g(fonts) -> None:
     left, out to the left and into the band, and an ear leaves the bowl's top
     right in a flag whose foot runs level G_EAR[2] of the x-height below the
     bowl's top; the contrast leaves the ear as drawn (KEEP_Y_KEY). The parts overlap and the glyph takes
-    the TrueType overlap flag. The letters of G_FORMS are drawn out of g first."""
+    the TrueType overlap flag. Each composite whose first component is g (ĝ ğ ġ ģ ǧ ǵ ḡ)
+    and that decomposes to g and its marks takes a twin set on g.ss09, its accents moved as the
+    alternate's outline moved (ǥ, ɠ and ɡ are letters of their own and keep one bowl), and
+    every alternate joins its default's kerning groups. The serifs, contrast and
+    terminals are cut into the alternates as into the letters they stand for."""
+    alt = lambda name: f"{name}.{G_SET}"  # noqa: E731
+    ref = fonts["Regular"]
+    # an accented g decomposes to g and its marks; ǥ, ɠ and ɡ are letters of their own, set on g with one bowl
+    code = lambda name: (ref[name.split(".")[0]].unicodes or [0])[0] if name.split(".")[0] in ref else 0  # noqa: E731  (ġ's ss07 form: ġ's)
+    accented = [g.name for g in ref if g.components and not g.contours and g.components[0].baseGlyph == "g"
+                and unicodedata.decomposition(chr(code(g.name))).split()[:1] == ["0067"]]
     for f in fonts.values():
-        decompose(f, [n for n in G_FORMS if n in f and any(c.baseGlyph == "g" for c in f[n].components)])
+        src, g = f["g"], f.newGlyph(alt("g"))
+        g.width = src.width
+        for c in src.contours:
+            g.appendContour(copy.deepcopy(c))
+        for a in src.anchors:
+            g.appendAnchor({"name": a.name, "x": a.x, "y": a.y})
+        for name in accented:
+            d, t = f[name], f.newGlyph(alt(name))
+            t.width = d.width
+            for i, c in enumerate(d.components):
+                t.components.append(Component(alt("g") if i == 0 else c.baseGlyph, c.transformation))
+            for a in d.anchors:
+                t.appendAnchor({"name": a.name, "x": a.x, "y": a.y})
+        for members in f.groups.values():
+            members += [alt(name) for name in ["g", *accented] if name in members]
     sw_ref = stem(fonts["Regular"])
     for f in fonts.values():
-        g = f["g"]
+        g = f[alt("g")]
         sw = stem(f)
         outer, inner, (ox0, oy0, ox1, oy1), side, hair = _o_parts(f)
         ocx, ocy = (ox0 + ox1) / 2, (oy0 + oy1) / 2
@@ -506,7 +535,21 @@ def two_storey_g(fonts) -> None:
         for a in g.anchors:
             a.x = (lx0 + lx1) / 2 + shift if a.name == "bottom" else a.x + shift
         g.width = round(g.getBounds(f).xMax + rsb)
-        reflow_composites(f, {"g": XMap(0, shift, 1)}, before)
+        reflow_composites(f, {alt("g"): XMap(0, shift, 1)}, before)
+    subs = "\n".join(f"sub {name} by {alt(name)};" for name in ["g", *accented])
+    for f in fonts.values():
+        assert f.features.text.count("\n\n} aalt;") == 1
+        f.features.text = f.features.text.replace("\n\n} aalt;", f"\nfeature {G_SET};\n\n}} aalt;")
+        f.features.text += f"""
+
+# The two-bowl g, generated by tools/build_sans.py (two_storey_g)
+feature {G_SET} {{
+featureNames {{
+  name "{G_SET_NAME}";
+}};
+{subs}
+}} {G_SET};
+"""
 
 
 def slant_t(fonts, share: float) -> None:

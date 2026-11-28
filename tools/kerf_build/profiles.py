@@ -31,7 +31,7 @@ class Profile:
     serif_head: float = 0.0  # stems the tip of a lowercase head serif drops below its line
     serif_beak: float = 0.0  # stems an arm's vertical serif reaches past the arm
     serif_contrast: tuple[tuple[str, float], ...] = ()  # per master, the share of the way each point's y moves toward the next lighter master's
-    two_storey_g: bool = False  # g redrawn with two bowls from the member's own o
+    two_storey_g: bool = False  # a two-bowl g drawn from the member's own o, behind a stylistic set (ss09)
     xheight_scale: float = 1.0  # the lowercase from baseline to x-height scaled; ascenders move down with it
     promote: tuple[str, ...] = ()  # Inter feature files whose alternates become the default
     widths: dict[str, float] = field(default_factory=dict)  # horizontal ink scale per glyph
@@ -143,7 +143,7 @@ SERIF = replace(
     serif_head=0.7,  # stems the head serif's tip drops
     serif_beak=1.2,  # stems an arm's pointed beak runs past the bar
     serif_contrast=(("Regular", 0.75), ("Black", 0.45)),  # of the way to the next lighter master's y
-    two_storey_g=True,  # a g with two bowls, as Geist Serif's
+    two_storey_g=True,  # a two-bowl g, as Geist Serif's, behind ss09; the default g keeps one bowl
 )
 
 PROFILES = {p.key: p for p in (SANS, ROUND, TEXT, SERIF)}
