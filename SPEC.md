@@ -176,11 +176,11 @@ U+2500 to U+259F are drawn by `tools/kerf_build/boxdraw.py`, not taken from Inte
 
 `tools/kerf_build/terminal.py` draws all 256 Braille patterns (U+2800 to U+28FF) as square dots the size of the period on a 2 by 4 grid spread evenly over the full line height, and the status symbols coding agents print in the terminal (⏺ ⎿ ✔ ✘ ✕ ◉ ▸ ⏵ ⏸ ⏹ ✢ ✳ ✶ ✻ ✽), each sized and weighted from its neighbours in every master.
 
-## Coverage in v1.7
+## Coverage in v1.8
 
 | | Katagami Sans, Round, Text, Serif | Their Italics | Katagami Mono and Mono Italic |
 |---|---|---|---|
-| Glyphs | 15,211 in each proportional member, of which about 3,725 are drawn by Katagami | 15,212 each | 4,123 each, all fitted to the cell |
+| Glyphs | 15,211 in Sans, Round and Text and 15,220 in Serif, of which about 3,725 are drawn by Katagami | 15,212 in Sans, Round and Text and 15,221 in Serif | 4,123 each, all fitted to the cell |
 | Characters | 8,346 | 8,346 | 3,378 each |
 | Scripts | Latin, Greek and Cyrillic drawn; 28 more merged from Noto; Chinese, Japanese and Korean through Katagami CJK | the same, with the Katagami CJK Italics | Latin, Greek, Cyrillic |
 | Features | Inter's full set plus small capitals | the same | Inter's set without capital spacing or n:1 ligatures, plus small capitals and code ligatures |
@@ -284,7 +284,7 @@ The circle has o's anchors, moved across with the ring, so Latin, Greek and Cyri
 
 `tools/finish.py` runs last on every built file. Fontbakery 1.1.0's Google Fonts profile (`fontbakery check-googlefonts`) was run on v0.1's romans and on v0.2's romans and Italics, each member's two files together.
 
-Version 1.2 changed the small capitals of Katagami Serif, versions 1.4, 1.5 and 1.6 redrew it after Geist Serif, and version 1.7 set Katagami Text and Serif at Inter's size. No fontbakery run on the files of those versions is recorded here. The latest run recorded on the members is the one on the 18 files of version 1.1, and none of them has a FAIL or an ERROR. The latest on the companions is the run on the files built from Plex and Frex Sans GB in version 1.3. The table and the paragraphs below are a history in the order the rounds happened. A later paragraph can supersede a figure in an earlier one, such as the 60 built characters that became 93, the 601 small capitals that became 620 and the vendor ID KERF that became KATA.
+Version 1.2 changed the small capitals of Katagami Serif, versions 1.4, 1.5 and 1.6 redrew it after Geist Serif, version 1.7 set Katagami Text and Serif at Inter's size, and version 1.8 moved Serif's two-bowl g to a stylistic set. No fontbakery run on the files of those versions is recorded here. The latest run recorded on the members is the one on the 18 files of version 1.1, and none of them has a FAIL or an ERROR. The latest on the companions is the run on the files built from Plex and Frex Sans GB in version 1.3. The table and the paragraphs below are a history in the order the rounds happened. A later paragraph can supersede a figure in an earlier one, such as the 60 built characters that became 93, the 601 small capitals that became 620 and the vendor ID KERF that became KATA.
 
 | Check | v0.1 | v0.2 |
 |---|---|---|
