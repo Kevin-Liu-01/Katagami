@@ -45,7 +45,6 @@ import unicodedata
 import zipfile
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
-from dataclasses import replace
 from pathlib import Path
 
 import sys
@@ -61,11 +60,9 @@ from fontTools.ttLib import TTFont, newTable
 from fontTools.unicodedata import script as script_code
 
 sys.path.insert(0, str(Path(__file__).parent))
-import build_sans  # noqa: E402
 from build_world import SCRIPTS  # noqa: E402
 from kerf_build.cjk import latin_chars  # noqa: E402
-from kerf_build.fontops import VERSION as _VERSION, erase_open_corners  # noqa: E402
-from kerf_build.profiles import PROFILES  # noqa: E402
+from kerf_build.fontops import VERSION as _VERSION  # noqa: E402
 from kerf_build.sitepath import PUBLIC, SITE, require_site  # noqa: E402
 from kerf_build.timing import stage  # noqa: E402
 
@@ -259,19 +256,8 @@ def expand(contours: list, plan: list) -> list:
     return out
 
 
-def one_bowl_serif():
-    """Katagami Serif's Regular master as tools/build_sans.py saves it, with Text's g in place of
-    the two-bowl g the font draws anew (two_storey_g), which cannot morph from Text's point for
-    point. With two_storey_g off the Serif build cuts its serifs, contrast and terminals into Text's
-    one-bowl g as it does into K, a, t, m and i, so the hero's Serif stop draws that g."""
-    fonts, _ = build_sans.transform(replace(PROFILES["serif"], two_storey_g=False))
-    erase_open_corners(fonts)  # as build_sans.build() does before it saves the roman masters
-    return fonts["Regular"]
-
-
 def outlines() -> dict:
-    kerf, mono, rnd, text = (ufoLib2.Font.open(p) for p in (KERF_UFO, MONO_UFO, ROUND_UFO, TEXT_UFO))
-    serif = one_bowl_serif()
+    kerf, mono, rnd, text, serif = (ufoLib2.Font.open(p) for p in (KERF_UFO, MONO_UFO, ROUND_UFO, TEXT_UFO, SERIF_UFO))
     shape = lambda o: [len(c) for c in o["contours"]]  # noqa: E731
     out = {}
     for ch, gname in OUTLINE_CHARS.items():
