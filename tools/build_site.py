@@ -45,6 +45,7 @@ import unicodedata
 import zipfile
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+from dataclasses import replace
 from pathlib import Path
 
 import sys
@@ -60,9 +61,11 @@ from fontTools.ttLib import TTFont, newTable
 from fontTools.unicodedata import script as script_code
 
 sys.path.insert(0, str(Path(__file__).parent))
+import build_sans  # noqa: E402
 from build_world import SCRIPTS  # noqa: E402
 from kerf_build.cjk import latin_chars  # noqa: E402
-from kerf_build.fontops import VERSION as _VERSION  # noqa: E402
+from kerf_build.fontops import VERSION as _VERSION, erase_open_corners  # noqa: E402
+from kerf_build.profiles import PROFILES  # noqa: E402
 from kerf_build.sitepath import PUBLIC, SITE, require_site  # noqa: E402
 from kerf_build.timing import stage  # noqa: E402
 
@@ -111,7 +114,6 @@ CJK = {
 FONT_URL = "https://katagami.kevinliu.studio/fonts/"
 JOBS = int(os.environ.get("KATAGAMI_JOBS", "4"))  # slices cut side by side; each worker holds one font of 7 to 9 MB
 HERO = "Katagami"  # morphs Mono, Round, Sans, Text and Serif; all five share Inter's point structure
-SERIF_REDRAWN = ("g",)  # letters Katagami Serif draws anew, which its hero state grows in and Text's shrinks away
 PAGES = {"page.html": "index.html", "about-page.html": "about.html", "map-page.html": "map.html", "convert-page.html": "convert.html",
          "glyphs-page.html": "glyphs.html", "features-page.html": "features.html", "faq-page.html": "faq.html",
          "download-page.html": "download.html"}  # hand-written fragment -> served page
@@ -257,8 +259,19 @@ def expand(contours: list, plan: list) -> list:
     return out
 
 
+def one_bowl_serif():
+    """Katagami Serif's Regular master as tools/build_sans.py saves it, with Text's g in place of
+    the two-bowl g the font draws anew (two_storey_g), which cannot morph from Text's point for
+    point. With two_storey_g off the Serif build cuts its serifs, contrast and terminals into Text's
+    one-bowl g as it does into K, a, t, m and i, so the hero's Serif stop draws that g."""
+    fonts, _ = build_sans.transform(replace(PROFILES["serif"], two_storey_g=False))
+    erase_open_corners(fonts)  # as build_sans.build() does before it saves the roman masters
+    return fonts["Regular"]
+
+
 def outlines() -> dict:
-    kerf, mono, rnd, text, serif = (ufoLib2.Font.open(p) for p in (KERF_UFO, MONO_UFO, ROUND_UFO, TEXT_UFO, SERIF_UFO))
+    kerf, mono, rnd, text = (ufoLib2.Font.open(p) for p in (KERF_UFO, MONO_UFO, ROUND_UFO, TEXT_UFO))
+    serif = one_bowl_serif()
     shape = lambda o: [len(c) for c in o["contours"]]  # noqa: E731
     out = {}
     for ch, gname in OUTLINE_CHARS.items():
@@ -287,17 +300,8 @@ def outlines() -> dict:
             for ci, k, _ in sorted(feet, reverse=True):
                 serif_base[ci].pop(k)
             text_flat = flatten(text, gname)
-            if gname in SERIF_REDRAWN:
-                # Katagami Serif draws this letter anew (its g has two bowls), so it cannot morph from Text
-                # point for point: toward Serif, Text's contours shrink to the letter's centre and Serif's
-                # own grow from zero height on their edges, as its slabs do
-                xs, ys = [p[0] for c in text_flat for p in c], [p[1] for c in text_flat for p in c]
-                centre = ((min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2)
-                marked = [(c, False) for c in text_flat] + [(c, True) for c in flatten(serif, gname)]
-                serif_base = [[[*centre, t] for _, _, t in c] for c in text_flat]
-                feet = []
             assert [len(c) for c in serif_base] == [len(c) for c in text_flat], f"{ch}: Serif and Text outlines differ"
-            dx = 0 if gname in SERIF_REDRAWN else serif_base[0][0][0] - text_flat[0][0][0]
+            dx = serif_base[0][0][0] - text_flat[0][0][0]
             ys = [p[1] for c in serif_base for p in c]
             mid = (min(ys) + max(ys)) / 2
             slabs = [c for c, slab in marked if slab]
