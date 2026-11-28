@@ -28,8 +28,8 @@ WIDE, MONO, CJK = (100, 400, 900), (100, 400, 700), (100, 100, 900)  # the weigh
 EXPECT = {
     "sans/KatagamiSans[wght].ttf": (15211, 8346, WIDE, 9), "sans/KatagamiSans-Italic[wght].ttf": (15212, 8346, WIDE, 9),
     "round/KatagamiRound[wght].ttf": (15211, 8346, WIDE, 9), "round/KatagamiRound-Italic[wght].ttf": (15212, 8346, WIDE, 9),
-    "text/KatagamiText[wght].ttf": (15212, 8346, WIDE, 9), "text/KatagamiText-Italic[wght].ttf": (15212, 8346, WIDE, 9),
-    "serif/KatagamiSerif[wght].ttf": (15212, 8346, WIDE, 9), "serif/KatagamiSerif-Italic[wght].ttf": (15212, 8346, WIDE, 9),
+    "text/KatagamiText[wght].ttf": (15211, 8346, WIDE, 9), "text/KatagamiText-Italic[wght].ttf": (15212, 8346, WIDE, 9),
+    "serif/KatagamiSerif[wght].ttf": (15211, 8346, WIDE, 9), "serif/KatagamiSerif-Italic[wght].ttf": (15212, 8346, WIDE, 9),
     "mono/KatagamiMono[wght].ttf": (4123, 3378, MONO, 7), "mono/KatagamiMono-Italic[wght].ttf": (4123, 3378, MONO, 7),
     "cjk/KatagamiCJKSC[wght].ttf": (8488, 7949, CJK, 9), "cjk/KatagamiCJKSC-Italic[wght].ttf": (8489, 7949, CJK, 9),
     "cjk/KatagamiCJKTC[wght].ttf": (15053, 14325, CJK, 9), "cjk/KatagamiCJKTC-Italic[wght].ttf": (15054, 14325, CJK, 9),
@@ -84,8 +84,11 @@ def documents() -> list[str]:
     check("README.md, characters of a proportional member", r"Each proportional member maps ([\d,]+) characters", readme, (EXPECT[roman("sans")][1],))
     check("README.md, characters of the CJK companions", r"Katagami CJK SC \(([\d,]+) characters\), TC \(([\d,]+)\), JP \(([\d,]+)\) and KR \(([\d,]+)\)",
           readme, tuple(EXPECT[f"cjk/KatagamiCJK{c}[wght].ttf"][1] for c in ("SC", "TC", "JP", "KR")))
-    check("SPEC.md Coverage, Glyphs", r"\| Glyphs \| ([\d,]+) in Sans and Round and ([\d,]+) in Text and Serif[^|]*\| ([\d,]+) each \| ([\d,]+) each",
-          spec, (EXPECT[roman("sans")][0], EXPECT[roman("text")][0], EXPECT[italic("sans")][0], EXPECT[roman("mono")][0]))
+    romans = {EXPECT[roman(key)][0] for key in MEMBERS if key != "mono"}
+    if len(romans) > 1:
+        bad.append(f"SPEC.md Coverage, Glyphs: the proportional romans have {sorted(romans)} glyphs, where the table gives one count")
+    check("SPEC.md Coverage, Glyphs", r"\| Glyphs \| ([\d,]+) in each proportional member[^|]*\| ([\d,]+) each \| ([\d,]+) each",
+          spec, (EXPECT[roman("sans")][0], EXPECT[italic("sans")][0], EXPECT[roman("mono")][0]))
     check("SPEC.md Coverage, Characters", r"\| Characters \| ([\d,]+) \| ([\d,]+) \| ([\d,]+) each \|",
           spec, (EXPECT[roman("sans")][1], EXPECT[italic("sans")][1], EXPECT[roman("mono")][1]))
     return bad
