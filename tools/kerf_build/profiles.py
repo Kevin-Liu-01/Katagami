@@ -33,7 +33,6 @@ class Profile:
     serif_contrast: tuple[tuple[str, float], ...] = ()  # per master, the share of the way each point's y moves toward the next lighter master's
     two_storey_g: bool = False  # g redrawn with two bowls from the member's own o
     xheight_scale: float = 1.0  # the lowercase from baseline to x-height scaled; ascenders move down with it
-    scale: float = 1.0  # every glyph scaled about the origin; the line height stays
     promote: tuple[str, ...] = ()  # Inter feature files whose alternates become the default
     widths: dict[str, float] = field(default_factory=dict)  # horizontal ink scale per glyph
     spacing: int = 0  # units added to each sidebearing; negative tightens
@@ -93,7 +92,7 @@ ROUND = Profile(
 )
 
 # Inter moved toward PP Mori and away from Inter's own tells: a lower
-# x-height, smaller overall, tighter, wider capitals and round letters, a
+# x-height, tighter, wider capitals and round letters, a
 # compact f, an l with a tail, a t cut at a slant, no squaring. SPEC.md,
 # Katagami Text.
 TEXT = Profile(
@@ -121,10 +120,9 @@ TEXT = Profile(
         "H": 1.04, "N": 1.03, "U": 1.03, "A": 1.03, "B": 1.03, "K": 1.03, "P": 1.03, "R": 1.03,
         "T": 1.03, "V": 1.03, "X": 1.03, "Y": 1.03, "Z": 1.03,
     },
-    spacing=-14,  # o sidebearing about 42 per 1000 after scaling (Inter 51, Mori 41)
-    space_width=512,  # 240 per 1000 after scaling (Inter 281, Mori 225)
+    spacing=-14,  # o sidebearing about 44 per 1000 (Inter 51, Mori 41)
+    space_width=512,  # 250 per 1000 (Inter 281, Mori 225)
     terminal_angle=0.0,  # level cuts, as Mori cuts them
-    scale=0.96,  # caps 0.699 em (Mori 0.70, Inter 0.728); x-height 0.498 em after the lower x-height
     # a lighter bold than Inter's, as Mori's is
     weight_map=((100, 100), (200, 200), (300, 300), (400, 400), (500, 480),
                 (600, 560), (700, 640), (800, 760), (900, 900)),

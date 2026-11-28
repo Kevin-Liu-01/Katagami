@@ -114,7 +114,6 @@ def build(part, text, variant="moved", consts=None):
                 terminals = M.block_terminals(fonts, terminals)
             M.cut_terminals(fonts, terminals)
         respace(fonts, P.spacing)
-        B.scale_outlines(fonts, P.scale)
         if part in ("italic", "slanted"):
             shear(fonts, math.tan(math.radians(9.4)), fonts["Regular"].info.xHeight / 2)
         for f in fonts.values():

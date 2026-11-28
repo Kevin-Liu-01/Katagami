@@ -200,12 +200,12 @@ class DottedCircle(unittest.TestCase):
             for x, y in ((x0, 0), (x1, 0), (x1, 1020), (x0, 1020)):
                 c.points.append(self.ufoLib2.objects.Point(x, y, "line"))
             g.appendContour(c)
-        f.lib[self.build_sans.SERIF_STEM_KEY] = kept_stem  # what cut_serifs keeps, before scale_outlines
+        f.lib[self.build_sans.SERIF_STEM_KEY] = kept_stem  # what cut_serifs keeps
         return f
 
     def test_dots_follow_the_stem_before_the_serifs(self):
-        fonts = {"Thin": self.master(239, 44 / 0.96), "Regular": self.master(467, 173 / 0.96), "Black": self.master(680, 386 / 0.96)}
-        self.build_sans.dotted_circle(fonts, 0.96)
+        fonts = {"Thin": self.master(239, 44), "Regular": self.master(467, 173), "Black": self.master(680, 386)}
+        self.build_sans.dotted_circle(fonts)
         for style, dot in (("Thin", 61), ("Regular", 121), ("Black", 181)):
             g = fonts[style]["uni25CC"]
             xs = [p.x for p in g.contours[0].points]

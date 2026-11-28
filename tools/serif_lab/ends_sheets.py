@@ -91,7 +91,7 @@ def overlay(built, plans, text):
                     mids.append(((p.x + q.x) / 2, (p.y + q.y) / 2))
                 ref = samples(fa, name, 2.0)
                 for pt in samples(fo, name, 6.0):
-                    if any(math.dist(pt, m) < 1.6 * max(sw, 180 * 0.96) for m in mids):
+                    if any(math.dist(pt, m) < 1.6 * max(sw, 180) for m in mids):
                         continue
                     d = min(math.dist(pt, r) for r in ref)
                     if d > worst[0]:

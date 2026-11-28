@@ -1037,32 +1037,6 @@ feature c2sc {{
 """ + turkic
 
 
-def scale_outlines(fonts, k: float) -> None:
-    """Scale every glyph, advance, anchor, offset and kerning value by k about the origin.
-
-    The vertical metrics that set the line height stay, so the letters get
-    smaller on the same line spacing.
-    """
-    if k == 1:
-        return
-    for f in fonts.values():
-        for g in f:
-            for c in g.contours:
-                for pt in c.points:
-                    pt.x, pt.y = pt.x * k, pt.y * k
-            for a in g.anchors:
-                a.x, a.y = a.x * k, a.y * k
-            for comp in g.components:
-                t = list(comp.transformation)
-                t[4], t[5] = t[4] * k, t[5] * k
-                comp.transformation = tuple(t)
-            g.width = round(g.width * k)
-        for pair, value in list(f.kerning.items()):
-            f.kerning[pair] = round(value * k)
-        f.info.xHeight = round(f.info.xHeight * k)
-        f.info.capHeight = round(f.info.capHeight * k)
-
-
 def find_valleys(glyph, xheight: float) -> list[tuple[int, int, int]]:
     """Dips between two arches below the x-height: m's, where its second arch leaves the middle stem.
 
@@ -2879,16 +2853,14 @@ def adjust_widths(fonts, widths: dict[str, float], condense: float = 1.0) -> Non
         reflow_composites(f, maps, old)
 
 
-def dotted_circle(fonts, scale: float = 1.0) -> None:
+def dotted_circle(fonts) -> None:
     """U+25CC DOTTED CIRCLE, drawn after every transform so none reshapes its
     dots: a ring as tall as the x-height, spaced as o is, its dots sized from
     each master's stem (fontops.draw_dotted_circle). In Katagami Serif the
     stem is the one cut_serifs kept from before the serifs (SERIF_STEM_KEY),
-    which stem() would measure with them. cut_serifs runs before
-    scale_outlines, so the kept stem is brought to the outlines' size by
-    `scale`, the profile's scale."""
+    which stem() would measure with them."""
     def plain_stem(f) -> float:
-        return f.lib[SERIF_STEM_KEY] * scale if SERIF_STEM_KEY in f.lib else stem(f)
+        return f.lib[SERIF_STEM_KEY] if SERIF_STEM_KEY in f.lib else stem(f)
     sw_ref = plain_stem(fonts["Regular"])
     anchors = dotted_circle_anchors(fonts["Regular"])
     for f in fonts.values():
@@ -2979,10 +2951,9 @@ def transform(p: Profile, italic: bool = False) -> tuple[dict, dict]:
         cut_terminals(fonts, terminals | small_cap_terminals(fonts, terminals))
     respace(fonts, p.spacing)
     set_space(fonts, p.space_width)
-    scale_outlines(fonts, p.scale)
     if not italic:
         # the Italic takes both from the roman (romanize), so they are the roman's slanted
-        dotted_circle(fonts, p.scale)
+        dotted_circle(fonts)
         for f in fonts.values():
             combining_double_acute(f)
     return fonts, soften_vertices(fonts, p.corner_radius)
