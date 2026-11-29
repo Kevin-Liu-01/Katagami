@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 INTER_UFO = ROOT / "build" / "ufo"
 INTER_ITALIC_UFO = ROOT / "build" / "ufo-italic"
 MASTERS = {"Thin": 100, "Regular": 400, "Black": 900}
-VERSION = (1, 800)  # major, minor: "Version 1.800"
+VERSION = (1, 900)  # major, minor: "Version 1.900"
 VENDOR = "KATA"  # OS/2 achVendID and the vendor in each unique ID (name 3)
 # The style name of each master in an Italic. The masters keep the roman keys
 # (Thin, Regular, Black) inside the build, so every transform reads them alike.
@@ -80,6 +80,20 @@ def stem(font: ufoLib2.Font) -> float:
     which is a plain stem in every member (Katagami Text's l has a tail)."""
     b = font["idotless" if "idotless" in font else "l"].getBounds(font)
     return b.xMax - b.xMin
+
+
+def cap_stem(font: ufoLib2.Font) -> float:
+    """Capital vertical stem thickness: the width of I's ink halfway up its height, so
+    neither the serifs of the serif I (cv08) nor Katagami Serif's wedges count."""
+    y = font.info.capHeight / 2
+    xs = []
+    for c in font["I"].contours:
+        on = [(q.x, q.y) for q in c.points if q.type]
+        for (x0, y0), (x1, y1) in zip(on, on[1:] + on[:1]):
+            if (y0 - y) * (y1 - y) < 0:
+                xs.append(x0 + (y - y0) * (x1 - x0) / (y1 - y0))
+    assert len(xs) >= 2, "I has no stem halfway up"
+    return max(xs) - min(xs)
 
 
 def resize_glyph(font, name: str, scale: float, stem_w: float) -> XMap:
@@ -197,6 +211,13 @@ def reflow_composites(font, maps: dict[str, XMap], before: dict[str, tuple[float
             visit(g.name)
 
 
+# Letters Inter builds from a promoted glyph as a part of a different letter, which keep Inter's
+# drawing of it: Ы (Ь and I), Ю (I and O) and Ꙗ (I and A) take the plain I; ȴ, ɭ and Ʝ, whose curl,
+# hook and crossed tail end the l's stem where a tail would, take the plain l; З and Ɛ take the
+# round-top 3 they are drawn from.
+BORROWED_PARTS = {"afii10045", "afii10048", "uniA656", "lcurl", "lrthook", "uniA7B2", "afii10025", "Epsilon1"}
+
+
 def promote_alternates(fonts: dict, fea_files, features_dir: Path) -> None:
     """Make the alternates named in Inter's feature files the default glyphs.
 
@@ -214,6 +235,8 @@ def promote_alternates(fonts: dict, fea_files, features_dir: Path) -> None:
     # A swapped composite (aacute and aacute.2) points at a swapped base (a and a.2),
     # so its components follow the swap too: the default aacute is built on the new a.
     swap = {a: b for a, b in pairs} | {b: a for a, b in pairs}
+    to_default = {b: a for a, b in pairs}
+    to_alternate = {a: b for a, b in pairs}
     for f in fonts.values():
         for a, b in pairs:
             swap_glyph_outlines(f, a, b)
@@ -221,6 +244,41 @@ def promote_alternates(fonts: dict, fea_files, features_dir: Path) -> None:
             for comp in f[name].components:
                 if comp.baseGlyph in swap:
                     comp.baseGlyph = swap[comp.baseGlyph]
+        # Any other glyph built from a swapped pair follows the default it is built on (Ⓘ, Ι, Ⅱ
+        # and Ĳ take the serif I), with two exceptions. A letter Inter builds from an alternate
+        # (Ɩ from the tailed l, Ɪ from the serif I, Ӡ and ʒ from the flat-top 3) keeps that
+        # drawing, which now has the default's name. A letter Inter builds from a default as a
+        # part of a different letter (BORROWED_PARTS) keeps that drawing, which now has the
+        # alternate's name.
+        for g in f:
+            if g.name in swap:
+                continue
+            for comp in g.components:
+                if g.unicodes and comp.baseGlyph in to_default:
+                    comp.baseGlyph = to_default[comp.baseGlyph]
+                elif g.name in BORROWED_PARTS and comp.baseGlyph in to_alternate:
+                    comp.baseGlyph = to_alternate[comp.baseGlyph]
+
+
+DISAMBIGUATION_FEA = ("ss02-disambiguation.fea", "ss04-disambiguation.fea")
+
+
+def patch_disambiguation(features_dir: Path, fea_files) -> None:
+    """Keep Inter's Disambiguation sets (ss02, ss04) from undoing a promotion.
+
+    They substitute l by l.ss02 and I by I.1, as cv05 and cv08 do. Once those
+    pairs are swapped, the sets would turn the default tailed l and serif I
+    back into Inter's plain ones, so every substitution of a promoted pair
+    is dropped from them. The rest (the slashed zero, ß) stays."""
+    import re
+
+    rule = re.compile(r"^sub\s+(\S+)\s+by\s+(\S+)\s*;", re.M)
+    promoted = {pair for fea in fea_files for pair in rule.findall((features_dir / fea).read_text())}
+    for fea in DISAMBIGUATION_FEA:
+        path = features_dir / fea
+        text = path.read_text()
+        path.write_text("".join(line for line in text.splitlines(keepends=True)
+                                if not ((m := rule.match(line)) and m.groups() in promoted)))
 
 
 def respace(fonts: dict, delta) -> None:

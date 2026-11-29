@@ -18,7 +18,7 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from kerf_build.fontops import VERSION  # noqa: E402
+from kerf_build.fontops import VERSION, cap_stem, patch_disambiguation  # noqa: E402
 from kerf_build.outline import inside_out, polygon_area, sound  # noqa: E402
 from kerf_build.timing import _TOTALS, stage  # noqa: E402
 
@@ -31,10 +31,10 @@ EXPECT = {
     "text/KatagamiText[wght].ttf": (15211, 8346, WIDE, 9), "text/KatagamiText-Italic[wght].ttf": (15212, 8346, WIDE, 9),
     "serif/KatagamiSerif[wght].ttf": (15220, 8346, WIDE, 9), "serif/KatagamiSerif-Italic[wght].ttf": (15221, 8346, WIDE, 9),
     "mono/KatagamiMono[wght].ttf": (4123, 3378, MONO, 7), "mono/KatagamiMono-Italic[wght].ttf": (4123, 3378, MONO, 7),
-    "cjk/KatagamiCJKSC[wght].ttf": (8488, 7949, CJK, 9), "cjk/KatagamiCJKSC-Italic[wght].ttf": (8489, 7949, CJK, 9),
-    "cjk/KatagamiCJKTC[wght].ttf": (15053, 14325, CJK, 9), "cjk/KatagamiCJKTC-Italic[wght].ttf": (15054, 14325, CJK, 9),
-    "cjk/KatagamiCJKJP[wght].ttf": (12583, 7540, CJK, 9), "cjk/KatagamiCJKJP-Italic[wght].ttf": (12584, 7540, CJK, 9),
-    "cjk/KatagamiCJKKR[wght].ttf": (12579, 12245, CJK, 9), "cjk/KatagamiCJKKR-Italic[wght].ttf": (12580, 12245, CJK, 9),
+    "cjk/KatagamiCJKSC[wght].ttf": (8487, 7949, CJK, 9), "cjk/KatagamiCJKSC-Italic[wght].ttf": (8488, 7949, CJK, 9),
+    "cjk/KatagamiCJKTC[wght].ttf": (15052, 14325, CJK, 9), "cjk/KatagamiCJKTC-Italic[wght].ttf": (15053, 14325, CJK, 9),
+    "cjk/KatagamiCJKJP[wght].ttf": (12582, 7540, CJK, 9), "cjk/KatagamiCJKJP-Italic[wght].ttf": (12583, 7540, CJK, 9),
+    "cjk/KatagamiCJKKR[wght].ttf": (12578, 12245, CJK, 9), "cjk/KatagamiCJKKR-Italic[wght].ttf": (12579, 12245, CJK, 9),
 }
 
 
@@ -127,6 +127,39 @@ class Outline(unittest.TestCase):
         self.assertFalse(sound(SQUARE, [(60, 60), (140, 60), (140, 140), (60, 140)]))  # moved outside itself
         self.assertFalse(sound(SQUARE, INNER, floor=7000))  # under the floor
         self.assertFalse(sound(SQUARE, [(10, 10), (90, 10), (90, 90), (120, 120), (120, 90), (90, 120), (90, 90), (10, 90)]))  # a new lobe
+
+
+class Promotions(unittest.TestCase):
+    """kerf_build/fontops.py: the Disambiguation sets keep a promoted pair, and the capital stem leaves out the serif I's slabs."""
+
+    def test_disambiguation_keeps_the_promoted_forms(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            (d / "cv05-l-tail.fea").write_text("# note\nsub l by l.ss02;\nsub lslash by lslash.ss02;\n")
+            for fea in ("ss02-disambiguation.fea", "ss04-disambiguation.fea"):
+                (d / fea).write_text('featureNames { name "Disambiguation"; };\n# l\nsub l by l.ss02;\n'
+                                     "sub lslash by lslash.ss02;\nsub germandbls by germandbls.1;\nsub zero by zero.slash;\n")
+            patch_disambiguation(d, ["cv05-l-tail.fea"])
+            for fea in ("ss02-disambiguation.fea", "ss04-disambiguation.fea"):
+                text = (d / fea).read_text()
+                self.assertNotIn("sub l by", text)
+                self.assertNotIn("sub lslash by", text)
+                for kept in ("featureNames", "sub germandbls by germandbls.1;", "sub zero by zero.slash;"):
+                    self.assertIn(kept, text)
+
+    def test_cap_stem_is_the_stem_halfway_up(self):
+        import ufoLib2
+        f = ufoLib2.Font()
+        f.info.capHeight = 1490
+        g = f.newGlyph("I")
+        c = ufoLib2.objects.Contour()
+        # Inter's serif I at Regular (I.1): slabs 719 units wide on a stem 190 wide
+        for x, y in ((92, 0), (811, 0), (811, 168), (547, 168), (547, 1322), (811, 1322), (811, 1490),
+                     (92, 1490), (92, 1322), (357, 1322), (357, 168), (92, 168)):
+            c.points.append(ufoLib2.objects.Point(x, y, "line"))
+        g.appendContour(c)
+        self.assertEqual(cap_stem(f), 190)
 
 
 class Timing(unittest.TestCase):

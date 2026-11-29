@@ -37,9 +37,9 @@ from fontTools.pens.transformPen import TransformPen
 
 sys.path.insert(0, str(Path(__file__).parent))
 from kerf_build.fontops import (  # noqa: E402
-    ITALIC_MATCH, MASTERS, ROOT, assign_categories, combining_double_acute, decompose, decompose_transformed, design_distances,
-    dot_size, dotted_circle_anchors, draw_dotted_circle, erase_open_corners, italic_style, load_inter_masters, promote_alternates, reflow_composites,
-    resize_glyph, respace, romanize, set_names, shear, slant_tangent, snapshot, stem, swap_glyph_outlines,
+    ITALIC_MATCH, MASTERS, ROOT, assign_categories, cap_stem, combining_double_acute, decompose, decompose_transformed, design_distances,
+    dot_size, dotted_circle_anchors, draw_dotted_circle, erase_open_corners, italic_style, load_inter_masters, patch_disambiguation, promote_alternates,
+    reflow_composites, resize_glyph, respace, romanize, set_names, shear, slant_tangent, snapshot, stem, swap_glyph_outlines,
 )
 from kerf_build.outline import (  # noqa: E402
     XMap,
@@ -92,10 +92,9 @@ INSTANCES = ["Thin", "ExtraLight", "Light", "Regular", "Medium", "SemiBold", "Bo
 
 
 def is_upper(font, name: str) -> bool:
-    g = font[name]
-    if g.unicodes:
-        return unicodedata.category(chr(g.unicodes[0])) == "Lu"
-    return name[:1].isupper()
+    """A capital, or an alternate of one (G.1 squares as G does)."""
+    category = drawn_category(font, font[name])
+    return category == "Lu" if category else name[:1].isupper()
 
 
 def keeps_round(font, name: str) -> bool:
@@ -259,10 +258,48 @@ def redraw_tails(fonts, p: Profile) -> None:
             _thirds(pts, (e + 1) % n, (e + 2) % n, (e + 3) % n, (e + 4) % n)
 
 
+POSITIONAL = {"numr", "dnom", "sups", "subs", "sinf"}  # suffixes of the superior, inferior and fraction forms
+
+
+def own_code(g) -> int | None:
+    """The character a glyph is mapped to, unless it is one of Inter's private-use code points,
+    which its alternates carry (l.ss02, six.ss01): those draw their base letter, as an
+    unencoded alternate does."""
+    return g.unicodes[0] if g.unicodes and unicodedata.category(chr(g.unicodes[0])) != "Co" else None
+
+
+def serif_base(g) -> str:
+    """The glyph whose character `g` draws: itself if it has a code of its own, otherwise its
+    name's base (l.ss02 draws l)."""
+    return g.name if own_code(g) is not None else g.name.split(".")[0]
+
+
+def drawn_category(font, g) -> str:
+    """The Unicode category of the character a glyph draws: its own, or for a drawn alternate
+    (a.1, six.ss01) its base letter's, so the alternate takes the letter's transforms."""
+    if own_code(g) is not None:
+        return unicodedata.category(chr(own_code(g)))
+    base = serif_base(g)
+    if drawn_alternate(g) and base in font and own_code(font[base]) is not None:
+        return unicodedata.category(chr(own_code(font[base])))
+    return ""
+
+
+def drawn_alternate(g) -> bool:
+    """An alternate of a letter or figure that takes the member's serifs and terminals as the
+    letter does: no code of its own, and not a superior, inferior or fraction form."""
+    return own_code(g) is None and not POSITIONAL & set(g.name.split(".")[1:])
+
+
 def lowercase_names(font) -> set[str]:
-    """Lowercase letters and the unencoded parts only lowercase letters are built from."""
+    """Lowercase letters, their alternates (a.1, l.ss02, k.base: Inter gives these private-use
+    code points) other than the superior and fraction forms, and the unencoded parts only
+    lowercase letters are built from."""
     cat = lambda g: unicodedata.category(chr(g.unicodes[0])) if g.unicodes else ""  # noqa: E731
-    lower = {g.name for g in font if g.contours and cat(g) == "Ll"}
+    def alternate(g) -> bool:
+        base, *suffixes = g.name.split(".")
+        return cat(g) == "Co" and base in font and cat(font[base]) == "Ll" and not POSITIONAL & set(suffixes)
+    lower = {g.name for g in font if g.contours and (cat(g) == "Ll" or alternate(g))}
     used_by = {}
     for g in font:
         for c in g.components:
@@ -281,6 +318,14 @@ def lower_xheight(fonts, k: float) -> None:
     if k == 1:
         return
     ref = fonts["Regular"]
+    # A capital Inter builds from a lowercase glyph that stands at the cap height (Ɩ and Ʝ from l
+    # or its tailed alternate) keeps the cap height: it is drawn in first, so the drop does not
+    # reach it, and the glyph it was built from is lowered with the lowercase it belongs to.
+    tall = {name for name in lowercase_names(ref) if ref[name].getBounds(ref).yMax >= ref.info.capHeight - 1}
+    caps = [g.name for g in ref if g.components and g.unicodes and unicodedata.category(chr(g.unicodes[0])) == "Lu"
+            and any(c.baseGlyph in tall for c in g.components)]
+    for f in fonts.values():
+        decompose(f, caps)
     lower = lowercase_names(ref)
     for f in fonts.values():
         xh = f.info.xHeight
@@ -893,11 +938,10 @@ def small_caps(fonts) -> None:
     opened = {cmap[u]: v for u, v in SMALL_CAP_OPEN.items() if u in cmap}
     for style, f in fonts.items():
         upm, xh, cap = f.info.unitsPerEm, f.info.xHeight, f.info.capHeight
-        # Katagami Serif's stems as they stood before its serifs: the bounds of ı and I take in the
+        # Katagami Serif's stems as they stood before its serifs: the bounds of ı take in the
         # serifs, which would embolden its small capitals by three times as much
-        b = f["I"].getBounds(f)
         lc_stem = f.lib.get(SERIF_STEM_KEY, stem(f))
-        uc_stem = f.lib.get(SERIF_CAP_STEM_KEY, b.xMax - b.xMin)
+        uc_stem = f.lib.get(SERIF_CAP_STEM_KEY, cap_stem(f))
         dx = lc_stem - uc_stem * xh / cap
         dy = 0.4 * dx  # less on horizontals, or Black's bars close the counters of E and S
         k = (xh - dy) / cap
@@ -1111,7 +1155,7 @@ def fill_valleys(fonts, amount: float) -> None:
         return
     ref = fonts["Regular"]
     plans = {g.name: find_valleys(g, ref.info.xHeight) for g in ref
-             if g.contours and g.unicodes and unicodedata.category(chr(g.unicodes[0])) == "Ll"}
+             if g.contours and drawn_category(ref, g) == "Ll"}
     plans = {k: v for k, v in plans.items() if v}
     for style, f in fonts.items():
         xh = f.info.xHeight
@@ -1183,7 +1227,7 @@ def fill_notches(fonts, amount: float) -> None:
     """
     ref = fonts["Regular"]
     plans = {g.name: find_notches(g, ref.info.xHeight) for g in ref
-             if g.contours and g.unicodes and unicodedata.category(chr(g.unicodes[0])) == "Ll"}
+             if g.contours and drawn_category(ref, g) == "Ll"}
     for style, f in fonts.items():
         for name, notches in plans.items():
             g = f[name]
@@ -1273,8 +1317,8 @@ def level_terminals(fonts, angle: float) -> None:
     """
     ref = fonts["Regular"]
     sw = stem(ref)
-    plans = {g.name: find_terminals(g, sw, hi=40 if g.name == "g" else 30) for g in ref
-             if g.contours and g.width and g.unicodes and unicodedata.category(chr(g.unicodes[0]))[0] in "LN"}
+    plans = {g.name: find_terminals(g, sw, hi=40 if serif_base(g) == "g" else 30) for g in ref
+             if g.contours and g.width and drawn_category(ref, g)[:1] in ("L", "N")}
     plans = {k: v for k, v in plans.items() if v}
     for f in fonts.values():
         for name, terms in plans.items():
@@ -1333,7 +1377,7 @@ def find_stem_ends(font, g, sw: float, letters: set[str]) -> list[tuple]:
         return []
     xh = font["x"].getBounds(font).yMax if "x" in font else font.info.xHeight
     cap = font["H"].getBounds(font).yMax if "H" in font else font.info.capHeight
-    lower = unicodedata.category(chr(g.unicodes[0])) == "Ll" if g.unicodes else g.name.split(".")[0] in letters and g.name[:1].islower()
+    lower = unicodedata.category(chr(own_code(g))) == "Ll" if own_code(g) is not None else serif_base(g) in letters and g.name[:1].islower()
     tops = [h for h in (xh, cap, b.yMax) if h is not None]
     bottoms = [0, b.yMin]
     out = []
@@ -1435,10 +1479,10 @@ def plan_serifs(fonts) -> dict:
         decompose(f, [n for n in OWN_SERIFS if n in f and f[n].components])
     ref = fonts["Regular"]
     sw = stem(ref)
-    letters = {g.name for g in ref if g.unicodes and unicodedata.category(chr(g.unicodes[0]))[0] == "L"}
-    base = lambda g: g.name if g.unicodes else g.name.split(".")[0]  # noqa: E731
-    char = {g.name: chr(g.unicodes[0]) for g in ref if g.unicodes}
-    names = [g.name for g in ref if g.contours and g.width and (g.name in letters or (not g.unicodes and base(g) in letters))]
+    letters = {g.name for g in ref if own_code(g) is not None and unicodedata.category(chr(own_code(g)))[0] == "L"}
+    base = serif_base
+    char = {g.name: chr(own_code(g)) for g in ref if own_code(g) is not None}
+    names = [g.name for g in ref if g.contours and g.width and (g.name in letters or (drawn_alternate(g) and base(g) in letters))]
     names += sorted(serif_parts(ref) - set(names))
     plan = {}
     for name in names:
@@ -1574,9 +1618,9 @@ def plan_thin_strokes(fonts) -> dict:
     from fontTools.pens.pointInsidePen import PointInsidePen
     ref = fonts["Regular"]
     sw = stem(ref)
-    letters = {g.name for g in ref if g.unicodes and unicodedata.category(chr(g.unicodes[0]))[0] == "L"}
-    base = lambda g: g.name if g.unicodes else g.name.split(".")[0]  # noqa: E731
-    char = {g.name: chr(g.unicodes[0]) for g in ref if g.unicodes}
+    letters = {g.name for g in ref if own_code(g) is not None and unicodedata.category(chr(own_code(g)))[0] == "L"}
+    base = serif_base
+    char = {g.name: chr(own_code(g)) for g in ref if own_code(g) is not None}
     out = {}
     for g in ref:
         if not g.contours or not g.width or base(g) not in letters:
@@ -2024,8 +2068,7 @@ def cut_serifs(fonts, plan: dict, reach: float, depth: float, head_drop: float, 
     legs = _leg_feet(fonts, plan, reach, depth * crossbar(black) * SERIF_DEPTH_SCALE[-1], gap)
     for style, f in fonts.items():
         sw = stem(f)
-        cap_ink = f["I"].getBounds(f)
-        f.lib[SERIF_STEM_KEY], f.lib[SERIF_CAP_STEM_KEY] = sw, cap_ink.xMax - cap_ink.xMin  # the small capitals' stems
+        f.lib[SERIF_STEM_KEY], f.lib[SERIF_CAP_STEM_KEY] = sw, cap_stem(f)  # the small capitals' stems
         k = (sw / sw_ref) ** SERIF_REACH_POWER[sw > sw_ref]
         t = depth * crossbar(f) * dict(zip(("Thin", "Regular", "Black"), SERIF_DEPTH_SCALE)).get(style, 1.0)
         fine = dict(zip(("Thin", "Regular", "Black"), WEDGE_TIP)).get(style, WEDGE_TIP[1])
@@ -2139,10 +2182,10 @@ def _leg_feet(fonts, plan: dict, reach: float, t: float, gap: float) -> dict:
     f = fonts.get("Black", ref)
     sw_ref, sw = stem(ref), stem(f)
     k = (sw / sw_ref) ** SERIF_REACH_POWER[sw > sw_ref]
-    char = {g.name: chr(g.unicodes[0]) for g in ref if g.unicodes}
+    char = {g.name: chr(own_code(g)) for g in ref if own_code(g) is not None}
     out = {}
     for name, (ends, _) in plan.items():
-        if char.get(name if name in char else name.split(".")[0], "") not in LEG_FEET:
+        if char.get(serif_base(ref[name]), "") not in LEG_FEET:
             continue
         feet = {}
         for e, end in enumerate(ends):
@@ -2399,18 +2442,18 @@ def plan_terminals(fonts, plan: dict) -> dict:
     """
     ref = fonts["Regular"]
     sw = stem(ref)
-    cat = lambda g: unicodedata.category(chr(g.unicodes[0])) if g.unicodes else ""  # noqa: E731
-    drawn = {g.name for g in ref if g.unicodes and (cat(g)[0] in "LN" or chr(g.unicodes[0]) in TERMINAL_SYMBOLS)}
-    names = [g.name for g in ref if g.contours and g.width and (g.name in drawn or (not g.unicodes and g.name.split(".")[0] in drawn))]
+    cat = lambda g: unicodedata.category(chr(own_code(g))) if own_code(g) is not None else ""  # noqa: E731
+    drawn = {g.name for g in ref if own_code(g) is not None and (cat(g)[0] in "LN" or chr(own_code(g)) in TERMINAL_SYMBOLS)}
+    names = [g.name for g in ref if g.contours and g.width and (g.name in drawn or (drawn_alternate(g) and serif_base(g) in drawn))]
     names += sorted(serif_parts(ref) - set(names))
     metrics = (ref["x"].getBounds(ref).yMax, ref["H"].getBounds(ref).yMax)
     def plain(name):
         base = name.split(".")[0]
-        if ref[name].unicodes:
-            return chr(ref[name].unicodes[0]) in PLAIN_ENDS
-        if base not in ref or not ref[base].unicodes:
+        if own_code(ref[name]) is not None:
+            return chr(own_code(ref[name])) in PLAIN_ENDS
+        if base not in ref or own_code(ref[base]) is None:
             return False
-        ch = chr(ref[base].unicodes[0])
+        ch = chr(own_code(ref[base]))
         return (ch.upper() if name.endswith(".smcp") else ch) in PLAIN_ENDS
     out = {}
     for name in names:
@@ -2634,9 +2677,9 @@ BLOCK_HANDLE = 0.9  # each edge's upright handle, at least this share of the cut
 
 def _base_letter(font, name: str) -> str:
     """The character a glyph draws, or its base glyph's (a.sups is a)."""
-    base = name.split(".")[0]
-    codes = font[name].unicodes or (font[base].unicodes if base in font else [])
-    return chr(codes[0]) if codes else ""
+    base = serif_base(font[name])
+    code = own_code(font[base]) if base in font else None
+    return chr(code) if code is not None else ""
 
 
 def block_terminals(fonts, plan: dict) -> dict:
@@ -2695,9 +2738,9 @@ def cut_terminals(fonts, plan: dict) -> None:
     terminals are cut first, so the earlier numbers stay valid."""
     ref = fonts["Regular"]
     def beak(name):
-        base = name.split(".")[0]
-        codes = ref[name].unicodes or (ref[base].unicodes if base in ref else [])
-        ch = chr(codes[0]) if codes else ""
+        base = serif_base(ref[name])
+        code = own_code(ref[base]) if base in ref else None
+        ch = chr(code) if code is not None else ""
         return 0.0 if (ch.upper() if name.endswith(".smcp") else ch) in BEAKLESS or ch in BEAKLESS else BEAK
     # a beak is at most BEAK of the Regular stem long, so Black's wide cuts do not run theirs into the bowls
     cap = ref.lib.get(SERIF_STEM_KEY) or stem(ref)
@@ -2861,9 +2904,22 @@ def soften_vertices(fonts, radius: float) -> dict:
     return {k: [[ci, idx] for ci, idx in v] for k, v in plans.items()}
 
 
+def stylistic_alternates(font, bases) -> dict[str, str]:
+    """{alternate: base} for the drawn alternates of `bases` (G.1, six.ss01, l.ss02): named
+    after their base, unencoded or with Inter's private-use code point, and not a superior,
+    inferior or fraction form."""
+    out = {}
+    for g in font:
+        base, *suffixes = g.name.split(".")
+        if suffixes and base in bases and g.contours and g.width and not POSITIONAL & set(suffixes) \
+                and (not g.unicodes or unicodedata.category(chr(g.unicodes[0])) == "Co"):
+            out[g.name] = base
+    return out
+
+
 def letters_and_figures(font) -> set[str]:
-    """Drawn letters and figures, their unencoded alternates (a.1, g.cv10)
-    and the unencoded parts only they are built from."""
+    """Drawn letters and figures, their alternates (a.1, g.cv10, six.ss01) and the
+    unencoded parts only they are built from."""
     # Lm, modifier letters, are left out: marks such as commasuprevcomb are built from them
     cat = lambda g: unicodedata.category(chr(g.unicodes[0])) if g.unicodes else ""  # noqa: E731
     letter = lambda c: c[:1] in ("L", "N") and c != "Lm"  # noqa: E731
@@ -2873,6 +2929,8 @@ def letters_and_figures(font) -> set[str]:
         if g.components:
             used_by.setdefault(g.components[0].baseGlyph, set()).add(cat(g))
     alternates = {g.name for g in font if g.contours and g.width and not g.unicodes and g.name.split(".")[0] in encoded}
+    # the private-use ones, which Inter's alternates mostly are; a base may be a composite (Text's 9 is a turned 6)
+    alternates |= set(stylistic_alternates(font, {g.name for g in font if g.width and letter(cat(g))}))
     parts = {name for name, cats in used_by.items()
              if cats - {""} and all(letter(c) for c in cats - {""})
              and not font[name].unicodes and font[name].contours and font[name].width}
@@ -2880,9 +2938,12 @@ def letters_and_figures(font) -> set[str]:
 
 
 def adjust_widths(fonts, widths: dict[str, float], condense: float = 1.0) -> None:
-    """Scale glyphs' ink horizontally, stems kept: each glyph in `widths` by
-    its factor, and every letter and figure by `condense` as well."""
+    """Scale glyphs' ink horizontally, stems kept: each glyph in `widths` and its
+    stylistic alternates by its factor (Sans's G and the spurless G of cv10 alike),
+    and every letter and figure by `condense` as well."""
     scales = dict(widths)
+    for alt, base in stylistic_alternates(fonts["Regular"], set(widths)).items():
+        scales.setdefault(alt, widths[base])
     if condense != 1:
         for name in letters_and_figures(fonts["Regular"]):
             scales[name] = scales.get(name, 1.0) * condense
@@ -3034,6 +3095,7 @@ def build(p: Profile, italic: bool = False) -> Path:
     out.mkdir(parents=True)
     shutil.copytree(FEATURES, out / "features")
     patch_ccmp(out / "features")
+    patch_disambiguation(out / "features", p.promote)
     paths = {}
     with stage("build_sans: save masters"):
         for style, f in fonts.items():

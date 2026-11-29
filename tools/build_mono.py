@@ -51,10 +51,10 @@ from kerf_build.boxdraw import draw_box_glyphs  # noqa: E402
 from kerf_build.terminal import draw_terminal_glyphs  # noqa: E402
 from kerf_build.fontops import (  # noqa: E402
     FILTERS_KEY, ITALIC_MATCH, ROOT, assign_categories, combining_double_acute, composites_to_flatten, decompose, design_distances, dot_size,
-    dotted_circle_anchors, draw_dotted_circle, italic_style, promote_alternates, reflow_composites, romanize, set_names, shear, slant_tangent, snapshot,
+    dotted_circle_anchors, draw_dotted_circle, italic_style, patch_disambiguation, reflow_composites, romanize, set_names, shear, slant_tangent, snapshot,
 )
 from kerf_build.outline import XMap, embolden_x, polygon_area, straighten_runs  # noqa: E402
-from build_sans import relabel_features  # noqa: E402
+from kerf_build.profiles import SANS as SANS_PROFILE  # noqa: E402
 from kerf_build.missing import complete_anchors, patch_ccmp, unseat_marks  # noqa: E402
 from fontTools.pens.recordingPen import DecomposingRecordingPen  # noqa: E402
 
@@ -111,7 +111,6 @@ ARMS = {"f": (0.70, 0.3, 0.18), "t": (0.68, 0.3), "r": (0.58, 0.3), "ȷ": (0.54,
 # is how a monospace m finds room for its counters.
 COMP_FLOOR = 0.45
 
-PROMOTE = ["cv05-l-tail.fea", "cv08-i-serif.fea"]  # the long-flag 1 already comes from Katagami Sans
 MASTER_STYLES = {"Thin": (100, 100), "Regular": (400, 400), "Bold": (700, 740)}
 INSTANCES = ["Thin", "ExtraLight", "Light", "Regular", "Medium", "SemiBold", "Bold"]
 WEIGHT_MAP = [(100, 100), (200, 200), (300, 300), (400, 400), (500, 500), (600, 620), (700, 740)]
@@ -533,8 +532,8 @@ def fit(italic: bool, work: Path) -> tuple[dict, dict]:
     if italic:
         # stand the Italic upright about half its x-height, as build_sans.py slanted it
         shear(fonts, -slant_tangent(fonts["Regular"]), fonts["Regular"].info.xHeight / 2)
-    promote_alternates(fonts, PROMOTE, FEATURES)  # Í and the other accented forms follow I to the serif form
-    complete_anchors(fonts)  # the serif I has no cedilla anchor until it is planned again
+    # the serif I, the tailed l and the long-flag 1 come promoted from Katagami Sans
+    complete_anchors(fonts)
     features = mono_features(fonts["Regular"].features.text, set(fonts["Regular"].keys()))
     flatten = composites_to_flatten(fonts["Regular"])
     carons = caron_splits(fonts["Regular"], flatten)
@@ -615,9 +614,9 @@ def main(italic: bool = False) -> None:
         assign_categories(f)
     unseat_marks(fonts["Regular"])
 
-    relabel_features(fonts, PROMOTE)
     shutil.copytree(FEATURES, out / "features")
     patch_ccmp(out / "features")
+    patch_disambiguation(out / "features", SANS_PROFILE.promote)  # Sans's swaps, which Mono's glyphs carry
     paths = {}
     for style, f in fonts.items():
         p = out / f"KatagamiMono-{(italic_style(style) if italic else style).replace(' ', '')}.ufo"

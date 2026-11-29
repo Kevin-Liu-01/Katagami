@@ -46,6 +46,8 @@ class Profile:
 
 
 DIGITS = ("cv01-one.fea", "cv02-four.fea", "cv03-six.fea", "cv04-nine.fea", "cv09-three.fea")
+# a capital I with serifs and an l with a tail, so I, l, 1 and | read apart (SPEC.md, Letters that read apart)
+DISAMBIGUATION = ("cv05-l-tail.fea", "cv08-i-serif.fea")
 
 SANS = Profile(
     key="sans",
@@ -54,8 +56,9 @@ SANS = Profile(
     square_upper=0.36,
     square_lower=0.32,
     square_punctuation=True,
-    # flat-top 3, open 4, straight-stem 6 and 9, long-flag 1, compact f
-    promote=DIGITS + ("cv12-compact-f.fea",),
+    # flat-top 3, open 4, straight-stem 6 and 9, long-flag 1, serif I, tailed l,
+    # G with spur (it reads apart from C), compact f
+    promote=DIGITS + DISAMBIGUATION + ("cv10-g-spur.fea", "cv12-compact-f.fea"),
     terminal_angle=0.0,  # Camber cuts c, e, s, a and g level
     f_overhang=0.8,
     two_square=0.35,  # Camber's 2 turns as square as its O
@@ -81,8 +84,8 @@ ROUND = Profile(
     square_upper=0.24,
     square_lower=0.22,
     notch_fill=0.35,
-    # Katagami's figures and compact f, and G with spur (Mori, Geist, DM Sans, Nacelle)
-    promote=DIGITS + ("cv10-g-spur.fea", "cv12-compact-f.fea"),
+    # Katagami's figures, serif I, tailed l and compact f, and G with spur (Mori, Geist, DM Sans, Nacelle)
+    promote=DIGITS + DISAMBIGUATION + ("cv10-g-spur.fea", "cv12-compact-f.fea"),
     spacing=-3,
     space_width=552,  # 270 per 1000 (Inter 281)
     terminal_angle=0.0,  # c, e, s, a and g cut level, as in Katagami Sans
@@ -93,8 +96,7 @@ ROUND = Profile(
 
 # Inter moved toward PP Mori and away from Inter's own tells: a lower
 # x-height, tighter, wider capitals and round letters, a
-# compact f, an l with a tail, a t cut at a slant, no squaring. SPEC.md,
-# Katagami Text.
+# compact f, a t cut at a slant, no squaring. SPEC.md, Katagami Text.
 TEXT = Profile(
     key="text",
     family="Katagami Text",
@@ -104,8 +106,9 @@ TEXT = Profile(
     square_lower=-0.02,
     counter_boost=1.0,
     notch_fill=0.35,
-    # Katagami's long-flag 1, G with a spur, compact f; the l stays straight
-    promote=("cv01-one.fea", "cv10-g-spur.fea", "cv12-compact-f.fea"),
+    # Katagami's figures (the 6 and 9 read apart from b, q and g, the 3 from 8),
+    # serif I, tailed l, G with a spur, compact f
+    promote=DIGITS + DISAMBIGUATION + ("cv10-g-spur.fea", "cv12-compact-f.fea"),
     t_slant=0.45,  # the top of t's stem cut at about 20 degrees, as Mori's is
     f_overhang=0.8,
     c_close=0.25,  # c's terminals closer together, a rounder c
@@ -144,6 +147,8 @@ SERIF = replace(
     serif_beak=1.2,  # stems an arm's pointed beak runs past the bar
     serif_contrast=(("Regular", 0.75), ("Black", 0.45)),  # of the way to the next lighter master's y
     two_storey_g=True,  # a two-bowl g, as Geist Serif's, behind ss09; the default g keeps one bowl
+    # Text's, but Inter's I: the serifs are cut into it, as into every stem
+    promote=DIGITS + ("cv05-l-tail.fea", "cv10-g-spur.fea", "cv12-compact-f.fea"),
 )
 
 PROFILES = {p.key: p for p in (SANS, ROUND, TEXT, SERIF)}
