@@ -18,7 +18,7 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from kerf_build.fontops import VERSION, cap_stem, patch_disambiguation  # noqa: E402
+from kerf_build.fontops import VERSION, cap_stem, even_tabular, patch_disambiguation  # noqa: E402
 from kerf_build.outline import inside_out, polygon_area, sound  # noqa: E402
 from kerf_build.timing import _TOTALS, stage  # noqa: E402
 
@@ -51,7 +51,7 @@ def fonts() -> list[str]:
     bad = []
     on_disk = {p.relative_to(ROOT / "fonts").as_posix() for p in (ROOT / "fonts").glob("*/*.ttf")}
     bad += [f"fonts/{name}: it is in fonts/ or in EXPECT, and not in both" for name in sorted(on_disk ^ set(EXPECT))]
-    version = {"name 5": f"Version {VERSION[0]}.{VERSION[1]:03d}", "head.fontRevision": VERSION[0] + VERSION[1] / 1000}
+    version = {"name 5": f"Version {VERSION[0]}.{VERSION[1]:03d}", "head.fontRevision": round(VERSION[0] + VERSION[1] / 1000, 3)}
     for name in sorted(on_disk & set(EXPECT)):
         glyphs, characters, axis, instances = EXPECT[name]
         with TTFont(ROOT / "fonts" / name, lazy=True) as font:
@@ -61,6 +61,30 @@ def fonts() -> list[str]:
                    "name 5": font["name"].getDebugName(5), "head.fontRevision": round(font["head"].fontRevision, 3)}
         want = {"glyphs": glyphs, "characters": characters, "axes": ["wght"], "weight axis": axis, "named instances": instances, **version}
         bad += [f"fonts/{name}: {k} is {got[k]!r}, expected {want[k]!r}" for k in want if got[k] != want[k]]
+    return bad
+
+
+FIGURES = {"zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"}
+
+
+def tabular() -> list[str]:
+    """Every member's tabular glyphs (a `tf` part in the name) at the lowest, default and highest
+    weight: the figures share one advance, and the tabular glyphs together take at most Inter's
+    three widths (figures and the signs that line up with them, brackets, punctuation)."""
+    bad = []
+    for key in MEMBERS:
+        for name in (roman(key), italic(key)):
+            with TTFont(ROOT / "fonts" / name, lazy=True) as font:
+                names = [n for n in font.getGlyphOrder() if "tf" in n.split(".")[1:]]
+                axis = font["fvar"].axes[0]
+                for w in (axis.minValue, axis.defaultValue, axis.maxValue):
+                    glyphs = font.getGlyphSet(location={"wght": w})
+                    widths = {n: glyphs[n].width for n in names}
+                    figures = {widths[n] for n in names if n.split(".")[0] in FIGURES}
+                    if len(figures) > 1:
+                        bad.append(f"fonts/{name}: the tabular figures take {len(figures)} advances at {w:g}, {min(figures)} to {max(figures)}")
+                    if len(set(widths.values())) > 3:
+                        bad.append(f"fonts/{name}: the tabular glyphs take {len(set(widths.values()))} advances at {w:g}, where Inter has three")
     return bad
 
 
@@ -148,6 +172,25 @@ class Promotions(unittest.TestCase):
                 for kept in ("featureNames", "sub germandbls by germandbls.1;", "sub zero by zero.slash;"):
                     self.assertIn(kept, text)
 
+    def test_even_tabular_centres_each_glyph_in_its_class(self):
+        import ufoLib2
+        from ufoLib2.objects import Component, Contour, Point
+        font = ufoLib2.Font()
+        for name, width in (("zero.tf", 1300), ("plus.tf", 1300), ("nine.tf", 1276), ("colon.tf", 522)):
+            g = font.newGlyph(name)
+            g.width = width
+            g.contours.append(Contour(points=[Point(100, 0, "line"), Point(width - 100, 0, "line"), Point(width - 100, 700, "line")]))
+        font.newGlyph("nine.tf.ss01").components.append(Component("nine.tf"))  # a tabular composite moves with its part
+        font["nine.tf.ss01"].width = 1276
+        font.newGlyph("nine.circled").components.append(Component("nine.tf", (1, 0, 0, 1, 50, 0)))  # a glyph built from it keeps its drawing
+        shifts = even_tabular({"Regular": font}, [{"zero.tf", "plus.tf", "nine.tf", "nine.tf.ss01"}, {"colon.tf"}])["Regular"]
+        self.assertEqual({font[n].width for n in ("zero.tf", "plus.tf", "nine.tf", "nine.tf.ss01")}, {1300})
+        self.assertEqual(font["colon.tf"].width, 522)
+        self.assertEqual(shifts, {"nine.tf": 12, "nine.tf.ss01": 12})
+        self.assertEqual(font["nine.tf"].contours[0].points[0].x, 112)
+        self.assertEqual(font["nine.tf.ss01"].components[0].transformation[4], 0)  # its part already moved 12
+        self.assertEqual(font["nine.circled"].components[0].transformation[4], 38)
+
     def test_cap_stem_is_the_stem_halfway_up(self):
         import ufoLib2
         f = ufoLib2.Font()
@@ -160,6 +203,77 @@ class Promotions(unittest.TestCase):
             c.points.append(ufoLib2.objects.Point(x, y, "line"))
         g.appendContour(c)
         self.assertEqual(cap_stem(f), 190)
+
+
+class MonoG(unittest.TestCase):
+    """Katagami Mono keeps the G it had through 1.8, without a spur, and cv10 sets the spur: 1.9
+    gave Sans the spurred G, and Mono, fitted from Sans's masters, took it by mistake. The G,
+    its accented, circled and squared forms and its small capitals are 1.8's point for point.
+    cv10's spurred forms are Sans's, whose squaring 1.9 corrected, so they are checked for the
+    spur only."""
+
+    @classmethod
+    def setUpClass(cls):
+        import subprocess
+        import tempfile
+        cls.tmp = tempfile.TemporaryDirectory()
+        cls.old = {}
+        for name in (roman("mono"), italic("mono")):
+            got = subprocess.run(["git", "-C", str(ROOT), "show", f"v1.8:fonts/{name}"], capture_output=True)
+            if got.returncode:
+                raise unittest.SkipTest("the tag v1.8 is not in this checkout")
+            path = Path(cls.tmp.name) / Path(name).name
+            path.write_bytes(got.stdout)
+            cls.old[name] = path
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.tmp.cleanup()
+
+    @staticmethod
+    def cv10(font) -> tuple:
+        gsub, label, pairs = font["GSUB"].table, None, {}
+        for rec in gsub.FeatureList.FeatureRecord:
+            if rec.FeatureTag == "cv10":
+                label = font["name"].getDebugName(rec.Feature.FeatureParams.FeatUILabelNameID)
+                for i in rec.Feature.LookupListIndex:
+                    for st in gsub.LookupList.Lookup[i].SubTable:
+                        pairs.update(getattr(getattr(st, "ExtSubTable", st), "mapping", {}) or {})
+        return label, pairs
+
+    def test_G_and_cv10_are_18s(self):
+        from fontTools.pens.recordingPen import DecomposingRecordingPen
+        for name, old_path in self.old.items():
+            with TTFont(old_path) as old, TTFont(ROOT / "fonts" / name) as new:
+                self.assertEqual(self.cv10(new), self.cv10(old), name)
+                label, pairs = self.cv10(old)
+                glyf = old["glyf"]
+                gs = set(pairs)
+                # in the roman also every glyph built on them (Ⓖ, ₲, Ģ's alternates) and G's small capitals.
+                # The Italic's small capitals all moved by a unit in 1.9, when the capital stem began to be
+                # measured halfway up, and 1.8's Italic set the G of Ģ.ss03 10 units off Ģ's
+                if "Italic" not in name:
+                    gs |= {g for g in old.getGlyphOrder() if glyf[g].isComposite() and not g.endswith(".smcp")
+                           and any(c.glyphName in gs for c in glyf[g].components)}
+                    gs |= {g + ".smcp" for g in ("g", "gacute", "gbar", "gbreve", "gcaron", "gcircumflex", "gcommaaccent", "gdotaccent", "ghook", "gmacron")}
+                spurred = new.getGlyphSet(location={"wght": 400})
+                for a, b in pairs.items():
+                    pa, pb = DecomposingRecordingPen(spurred), DecomposingRecordingPen(spurred)
+                    spurred[a].draw(pa)
+                    spurred[b].draw(pb)
+                    self.assertGreater(sum(op == "closePath" for op, _ in pb.value), sum(op == "closePath" for op, _ in pa.value), f"{name}: {b} has a spur")
+                for w in (100, 400, 700):
+                    a, b = old.getGlyphSet(location={"wght": w}), new.getGlyphSet(location={"wght": w})
+                    for g in sorted(gs):
+                        pa, pb = DecomposingRecordingPen(a), DecomposingRecordingPen(b)
+                        a[g].draw(pa)
+                        b[g].draw(pb)
+                        self.assertEqual(a[g].width, b[g].width, f"{name} {g} at {w}")
+                        self.assertEqual([op for op, _ in pa.value], [op for op, _ in pb.value], f"{name} {g} at {w}")
+                        for (_, pts_a), (_, pts_b) in zip(pa.value, pb.value):
+                            for (xa, ya), (xb, yb) in zip(pts_a, pts_b):
+                                # a small capital Mono builds on its interpolated Bold is a unit off the one interpolated from Sans's masters
+                                self.assertLessEqual(max(abs(xa - xb), abs(ya - yb)), 1 if g.endswith(".smcp") else 0.5, f"{name} {g} at {w}")
 
 
 class Timing(unittest.TestCase):
@@ -274,7 +388,7 @@ class Clipping(unittest.TestCase):
                     self.assertLessEqual(-bottom, os2.usWinDescent, name)
 
 def main() -> int:
-    bad = fonts() + documents()
+    bad = fonts() + documents() + tabular()
     for line in bad:
         print("FAIL", line, flush=True)
     print(f"fonts and documents: {len(EXPECT)} files checked, {len(bad)} mismatches", flush=True)

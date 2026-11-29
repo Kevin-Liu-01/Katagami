@@ -39,7 +39,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from kerf_build.fontops import (  # noqa: E402
     ITALIC_MATCH, MASTERS, ROOT, assign_categories, cap_stem, combining_double_acute, decompose, decompose_transformed, design_distances,
     dot_size, dotted_circle_anchors, draw_dotted_circle, erase_open_corners, italic_style, load_inter_masters, patch_disambiguation, promote_alternates,
-    reflow_composites, resize_glyph, respace, romanize, set_names, shear, slant_tangent, snapshot, stem, swap_glyph_outlines,
+    even_tabular, reflow_composites, resize_glyph, respace, romanize, set_names, shear, slant_tangent, snapshot, stem, swap_glyph_outlines,
+    tabular_classes,
 )
 from kerf_build.outline import (  # noqa: E402
     XMap,
@@ -286,9 +287,16 @@ def drawn_category(font, g) -> str:
 
 
 def drawn_alternate(g) -> bool:
-    """An alternate of a letter or figure that takes the member's serifs and terminals as the
-    letter does: no code of its own, and not a superior, inferior or fraction form."""
+    """An alternate of a letter or figure that takes the letter's transforms (its category, widths
+    and terminals): no code of its own, and not a superior, inferior or fraction form."""
     return own_code(g) is None and not POSITIONAL & set(g.name.split(".")[1:])
+
+
+def serif_alternate(g) -> bool:
+    """A glyph that takes Katagami Serif's serifs, thin strokes and beaks as its base letter does:
+    any unencoded glyph (the dotless superior i.sups.ccmp as well as l.ss02), and the drawn
+    alternates that carry Inter's private-use code points (u.1, six.ss01)."""
+    return not g.unicodes or drawn_alternate(g)
 
 
 def lowercase_names(font) -> set[str]:
@@ -834,8 +842,13 @@ def clear_horns(f, letters: dict[str, tuple[str, str]]) -> None:
             c.transformation = tuple(t)
 
 
-def small_caps(fonts) -> None:
+def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
     """Small capitals for every lowercase letter with a capital, as smcp and c2sc.
+
+    With `capitals`, only the small capitals of those capitals are built, in
+    place of the ones the masters have, and the features are left alone:
+    Katagami Mono builds G's again after it swaps Sans's spurred G back.
+    Returns the names of the small capitals built.
 
     Inter has none (its 13 .sc glyphs are phonetic letters). Each small cap is
     its capital scaled to the x-height, emboldened back to the lowercase stem
@@ -934,6 +947,15 @@ def small_caps(fonts) -> None:
         small.setdefault(pairs[lc], lc)
     compound = [lc for lc in redrawn if parts(pairs[lc]) and all(n in small and small[n] != lc for n in parts(pairs[lc]))]
     redrawn = [lc for lc in redrawn if lc not in compound]
+    if capitals is not None:
+        keep = lambda lc: capital.get(lc) in capitals  # noqa: E731
+        drawn, redrawn, compound, built = ([lc for lc in names if keep(lc)] for names in (drawn, redrawn, compound, built))
+        parted = {lc: rule for lc, rule in parted.items() if keep(lc)}
+        lowered = {lc: src for lc, src in lowered.items() if keep(lc)}
+        for f in fonts.values():
+            for lc in [*drawn, *redrawn, *compound, *built, *parted, *lowered]:
+                if f"{lc}.smcp" in f:
+                    del f[f"{lc}.smcp"]
     flat = {cmap[u] for u in SMALL_CAP_FLAT if u in cmap}
     opened = {cmap[u]: v for u, v in SMALL_CAP_OPEN.items() if u in cmap}
     for style, f in fonts.items():
@@ -1075,6 +1097,8 @@ def small_caps(fonts) -> None:
                 g.appendAnchor({"name": a.name, "x": a.x + round(track / 2), "y": a.y})
     settle_facing_serifs(fonts, [f"{lc}.smcp" for lc in drawn + redrawn])
     made = drawn + redrawn + compound + built + list(parted) + list(lowered)
+    if capitals is not None:
+        return [f"{lc}.smcp" for lc in made]
     lc_names = " ".join(made)
     sc_names = " ".join(f"{lc}.smcp" for lc in made)
     # one small cap per capital: dotless i, long s and final sigma share theirs with i, s and sigma
@@ -1122,6 +1146,7 @@ feature c2sc {{
   sub @kerfUpperSC by @kerfUpperSmallCaps;
 }} c2sc;
 """ + turkic
+    return [f"{lc}.smcp" for lc in made]
 
 
 def find_valleys(glyph, xheight: float) -> list[tuple[int, int, int]]:
@@ -1482,7 +1507,7 @@ def plan_serifs(fonts) -> dict:
     letters = {g.name for g in ref if own_code(g) is not None and unicodedata.category(chr(own_code(g)))[0] == "L"}
     base = serif_base
     char = {g.name: chr(own_code(g)) for g in ref if own_code(g) is not None}
-    names = [g.name for g in ref if g.contours and g.width and (g.name in letters or (drawn_alternate(g) and base(g) in letters))]
+    names = [g.name for g in ref if g.contours and g.width and (g.name in letters or (serif_alternate(g) and base(g) in letters))]
     names += sorted(serif_parts(ref) - set(names))
     plan = {}
     for name in names:
@@ -2444,7 +2469,7 @@ def plan_terminals(fonts, plan: dict) -> dict:
     sw = stem(ref)
     cat = lambda g: unicodedata.category(chr(own_code(g))) if own_code(g) is not None else ""  # noqa: E731
     drawn = {g.name for g in ref if own_code(g) is not None and (cat(g)[0] in "LN" or chr(own_code(g)) in TERMINAL_SYMBOLS)}
-    names = [g.name for g in ref if g.contours and g.width and (g.name in drawn or (drawn_alternate(g) and serif_base(g) in drawn))]
+    names = [g.name for g in ref if g.contours and g.width and (g.name in drawn or (serif_alternate(g) and serif_base(g) in drawn))]
     names += sorted(serif_parts(ref) - set(names))
     metrics = (ref["x"].getBounds(ref).yMax, ref["H"].getBounds(ref).yMax)
     def plain(name):
@@ -3088,6 +3113,10 @@ def build(p: Profile, italic: bool = False) -> Path:
         f.lib.pop(FACETS_KEY, None)
     erase_open_corners(fonts)
     unseat_marks(fonts["Regular"])
+    # each of Inter's tabular classes at one advance per master: Text's condense and Inter
+    # Italic's own brackets move single glyphs apart (SPEC.md, Widths). The classes are the
+    # roman's, since Inter Italic sets a few brackets a unit or 16 units off the others
+    even_tabular(fonts, tabular_classes(load_inter_masters()["Regular"]))
 
     out = ROOT / "build" / (f"{p.key}-italic" if italic else p.key)
     if out.exists():

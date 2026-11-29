@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 INTER_UFO = ROOT / "build" / "ufo"
 INTER_ITALIC_UFO = ROOT / "build" / "ufo-italic"
 MASTERS = {"Thin": 100, "Regular": 400, "Black": 900}
-VERSION = (1, 900)  # major, minor: "Version 1.900"
+VERSION = (1, 910)  # major, minor: "Version 1.910", released as 1.9.1
 VENDOR = "KATA"  # OS/2 achVendID and the vendor in each unique ID (name 3)
 # The style name of each master in an Italic. The masters keep the roman keys
 # (Thin, Regular, Black) inside the build, so every transform reads them alike.
@@ -94,6 +94,58 @@ def cap_stem(font: ufoLib2.Font) -> float:
                 xs.append(x0 + (y - y0) * (x1 - x0) / (y1 - y0))
     assert len(xs) >= 2, "I has no stem halfway up"
     return max(xs) - min(xs)
+
+
+def tabular_classes(font) -> list[set[str]]:
+    """Inter's tabular glyphs (a `tf` part in the name: zero.tf, one.tf.ss01, colon.case.tf)
+    grouped by their advance in `font`, one of Inter's masters: the figures and the signs that
+    line up with them, the brackets, and the punctuation."""
+    classes: dict[float, set[str]] = {}
+    for g in font:
+        if "tf" in g.name.split(".")[1:]:
+            classes.setdefault(g.width, set()).add(g.name)
+    return list(classes.values())
+
+
+def even_tabular(fonts: dict, classes) -> dict:
+    """Give every tabular class one advance in each master, as Inter does.
+
+    A transform that measures each glyph on its own moves a class apart: Text condenses
+    every figure to 0.97 of its ink, so its tabular figures ranged over 26 units, and Inter
+    Italic draws a few brackets of its own. In each master every glyph of a class takes the
+    advance most of the class has (the wider on a tie), and its outline and anchors move half
+    the difference, so it stays centred. A composite's components move with it, and a glyph
+    built from a moved glyph keeps its drawing. Returns {master: {glyph: shift}}."""
+    from collections import Counter
+
+    out = {}
+    for style, f in fonts.items():
+        shifts = {}
+        for names in classes:
+            names = [n for n in names if n in f]
+            if not names:
+                continue
+            counts = Counter(f[n].width for n in names)
+            target = max(counts, key=lambda w: (counts[w], w))
+            for n in names:
+                if f[n].width != target:
+                    shifts[n] = round((target - f[n].width) / 2)
+                    f[n].width = target
+        for g in f:
+            s = shifts.get(g.name, 0)
+            if s:
+                for c in g.contours:
+                    for p in c.points:
+                        p.x += s
+                for a in g.anchors:
+                    a.x += s
+            for comp in g.components:
+                d = s - shifts.get(comp.baseGlyph, 0)
+                if d:
+                    xx, xy, yx, yy, dx, dy = comp.transformation
+                    comp.transformation = (xx, xy, yx, yy, dx + d, dy)
+        out[style] = shifts
+    return out
 
 
 def resize_glyph(font, name: str, scale: float, stem_w: float) -> XMap:
@@ -405,7 +457,7 @@ def set_names(font, family: str, style: str, weight: int) -> None:
 FILTERS_KEY = "com.github.googlei18n.ufo2ft.filters"
 
 
-def erase_open_corners(fonts: dict) -> int:
+def erase_open_corners(fonts: dict, names=None) -> int:
     """Run Inter's eraseOpenCorners filter here, where every master agrees.
 
     Inter's sources ask ufo2ft to erase open corners at compile time, master
@@ -413,13 +465,14 @@ def erase_open_corners(fonts: dict) -> int:
     closed in another; erasing it in one master only breaks compatibility.
     Here the filter runs on copies of every master, its result is kept for a
     glyph only when all masters come out with the same structure, and the
-    compile-time filter is removed. Returns the number of glyphs erased.
+    compile-time filter is removed. With `names`, only those glyphs are
+    looked at. Returns the number of glyphs erased.
     """
     from glyphsLib.filters.eraseOpenCorners import EraseOpenCornersFilter
 
     results = {}
     for style, f in fonts.items():
-        copies = {g.name: copy.deepcopy(g) for g in f}
+        copies = {g.name: copy.deepcopy(g) for g in f if names is None or g.name in names}
         modified = EraseOpenCornersFilter()(f, copies)
         results[style] = (copies, modified)
     shape = lambda g: [[p.type for p in c.points] for c in g.contours]  # noqa: E731

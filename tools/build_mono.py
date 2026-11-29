@@ -51,10 +51,12 @@ from kerf_build.boxdraw import draw_box_glyphs  # noqa: E402
 from kerf_build.terminal import draw_terminal_glyphs  # noqa: E402
 from kerf_build.fontops import (  # noqa: E402
     FILTERS_KEY, ITALIC_MATCH, ROOT, assign_categories, combining_double_acute, composites_to_flatten, decompose, design_distances, dot_size,
-    dotted_circle_anchors, draw_dotted_circle, italic_style, patch_disambiguation, reflow_composites, romanize, set_names, shear, slant_tangent, snapshot,
+    dotted_circle_anchors, draw_dotted_circle, erase_open_corners, italic_style, patch_disambiguation, promote_alternates, reflow_composites, romanize,
+    set_names, shear, slant_tangent, snapshot,
 )
 from kerf_build.outline import XMap, embolden_x, polygon_area, straighten_runs  # noqa: E402
 from kerf_build.profiles import SANS as SANS_PROFILE  # noqa: E402
+from build_sans import SWAPPED_LABELS, small_caps  # noqa: E402
 from kerf_build.missing import complete_anchors, patch_ccmp, unseat_marks  # noqa: E402
 from fontTools.pens.recordingPen import DecomposingRecordingPen  # noqa: E402
 
@@ -64,6 +66,9 @@ OUT = ROOT / "build" / "mono"
 SANS_ITALIC = ROOT / "build" / "sans-italic"
 OUT_ITALIC = ROOT / "build" / "mono-italic"
 FEATURES = ROOT / "vendor" / "inter" / "src" / "features"
+# Katagami Sans's promotions Mono gives back: it keeps Inter's G, without a spur, as it has since
+# 0.1, and cv10 sets the spur (SPEC.md, Katagami Mono)
+SANS_ONLY = ("cv10-g-spur.fea",)
 
 # what Katagami Sans's masters are made from; masters older than any of these are stale
 SANS_SOURCES = [ROOT / "tools" / "build_sans.py", *(ROOT / "tools" / "kerf_build" / f"{name}.py" for name in ("fontops", "outline", "missing", "profiles"))]
@@ -131,9 +136,11 @@ LIGATURES = [
 SPACER = "kerf.spacer"
 
 
-def interpolate_bold(italic: bool, out: Path) -> Path:
-    """Katagami Sans at design weight 740, as a UFO with the masters' point structure, in `out`."""
-    src = SANS_ITALIC / "KatagamiSans-Italic.designspace" if italic else SANS / "KatagamiSans.designspace"
+def interpolate_bold(italic: bool, out: Path, sans: Path | None = None) -> Path:
+    """Katagami Sans at design weight 740, as a UFO with the masters' point structure, in `out`,
+    from the masters in `sans` (Sans's own build folder unless given)."""
+    sans = sans or (SANS_ITALIC if italic else SANS)
+    src = sans / ("KatagamiSans-Italic.designspace" if italic else "KatagamiSans.designspace")
     done = subprocess.run(
         [sys.executable, "-m", "fontmake", "-m", str(src),
          "-i", f"Katagami Sans {'Bold Italic' if italic else 'Bold'}", "-o", "ufo", "--output-dir", str(out)],
@@ -141,7 +148,7 @@ def interpolate_bold(italic: bool, out: Path) -> Path:
     )
     if done.returncode:
         sys.stderr.write(done.stdout + done.stderr)
-        sys.exit(f"fontmake could not interpolate Katagami Sans Bold from {src.relative_to(ROOT)}.")
+        sys.exit(f"fontmake could not interpolate Katagami Sans Bold from {src}.")
     return next(out.glob("*Bold Italic.ufo" if italic else "*Bold.ufo"))
 
 
@@ -517,6 +524,23 @@ def split_carons(font, counts: dict[str, int]) -> None:
         g.components.append(Component(name + ".caron"))
 
 
+def keep_inter(fonts: dict, fea_files) -> None:
+    """Undo the promotions of Katagami Sans named in `fea_files`: swapping a promoted pair again
+    gives Inter's default back, each feature takes Inter's label again, and the small capitals
+    of the capitals swapped are built again from them, as Sans builds its own."""
+    import re
+
+    promote_alternates(fonts, fea_files, FEATURES)
+    capitals = set()
+    for f in fonts.values():
+        for fea in fea_files:
+            old, new = SWAPPED_LABELS[fea]
+            f.features.text = f.features.text.replace(f'name "{new}";', f'name "{old}";')
+    for fea in fea_files:
+        capitals |= {a for a, _ in re.findall(r"^sub\s+(\S+)\s+by\s+(\S+)\s*;", (FEATURES / fea).read_text(), re.M)}
+    erase_open_corners(fonts, set(small_caps(fonts, capitals)))
+
+
 def fit(italic: bool, work: Path) -> tuple[dict, dict]:
     """Katagami Sans's masters (an Italic's stood upright) with a Bold
     interpolated in `work`, fitted to the cell: alternates promoted, every
@@ -524,15 +548,26 @@ def fit(italic: bool, work: Path) -> tuple[dict, dict]:
     advance one cell. Returns the masters and each one's stem and bar, read
     before fitting, for the glyphs drawn on the cell afterwards."""
     sans = SANS_ITALIC if italic else SANS
-    fonts = {
-        "Thin": ufoLib2.Font.open(sans / f"KatagamiSans-Thin{'Italic' if italic else ''}.ufo", lazy=False),
-        "Regular": ufoLib2.Font.open(sans / f"KatagamiSans-{'Italic' if italic else 'Regular'}.ufo", lazy=False),
-        "Bold": ufoLib2.Font.open(interpolate_bold(italic, work), lazy=False),
-    }
+    files = {"Thin": "ThinItalic", "Regular": "Italic", "Black": "BlackItalic"} if italic else {s: s for s in ("Thin", "Regular", "Black")}
+    masters = {style: ufoLib2.Font.open(sans / f"KatagamiSans-{name}.ufo", lazy=False) for style, name in files.items()}
+    # the serif I, the tailed l and the long-flag 1 come promoted from Katagami Sans, and its spurred G
+    # goes back in all three masters, so Bold's small capitals are interpolated as Sans's are
+    t, y0 = (slant_tangent(masters["Regular"]) if italic else 0), masters["Regular"].info.xHeight / 2
+    shear(masters, -t, y0)  # stand the Italic upright about half its x-height, as build_sans.py slanted it
+    keep_inter(masters, SANS_ONLY)
+    shear(masters, t, y0)
+    kept = work / "sans"
+    kept.mkdir(parents=True, exist_ok=True)
+    shutil.copytree(sans / "features", kept / "features", dirs_exist_ok=True)
+    for name in ("KatagamiSans-Italic.designspace", "KatagamiSans.designspace"):
+        if (sans / name).exists():
+            shutil.copy(sans / name, kept / name)
+    for style, name in files.items():
+        masters[style].save(kept / f"KatagamiSans-{name}.ufo", overwrite=True)
+    fonts = {"Thin": masters["Thin"], "Regular": masters["Regular"],
+             "Bold": ufoLib2.Font.open(interpolate_bold(italic, work, kept), lazy=False)}
     if italic:
-        # stand the Italic upright about half its x-height, as build_sans.py slanted it
-        shear(fonts, -slant_tangent(fonts["Regular"]), fonts["Regular"].info.xHeight / 2)
-    # the serif I, the tailed l and the long-flag 1 come promoted from Katagami Sans
+        shear(fonts, -t, y0)
     complete_anchors(fonts)
     features = mono_features(fonts["Regular"].features.text, set(fonts["Regular"].keys()))
     flatten = composites_to_flatten(fonts["Regular"])
@@ -616,7 +651,7 @@ def main(italic: bool = False) -> None:
 
     shutil.copytree(FEATURES, out / "features")
     patch_ccmp(out / "features")
-    patch_disambiguation(out / "features", SANS_PROFILE.promote)  # Sans's swaps, which Mono's glyphs carry
+    patch_disambiguation(out / "features", [fea for fea in SANS_PROFILE.promote if fea not in SANS_ONLY])  # the swaps Mono's glyphs carry
     paths = {}
     for style, f in fonts.items():
         p = out / f"KatagamiMono-{(italic_style(style) if italic else style).replace(' ', '')}.ufo"
