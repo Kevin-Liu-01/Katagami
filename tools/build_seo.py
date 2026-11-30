@@ -26,7 +26,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 from build_site import (CJK, FAMILY, FONTS, ITALICS, MEMBER_PATHS, OPTIONAL, PAGE_META, PUBLIC, REPO, SCRIPT_COUNT, SITE, SITE_URL,  # noqa: E402
                         VERSION, ZIP, emit, asset_stamps, page_graph, record_date, site_facts)
 from build_world import SCRIPTS, SERIF_ONLY  # noqa: E402
+from kerf_build.fontops import VERSION as FONT_VERSION  # noqa: E402
 from kerf_build.sitepath import require_site  # noqa: E402
+from npm_package import release  # noqa: E402
 
 MERGED = len(SCRIPTS)  # scripts merged from Noto
 
@@ -39,6 +41,21 @@ FEATURE_NAMES = {"calt": "Contextual alternates", "case": "Case-sensitive forms"
                  "tnum": "Tabular figures", "salt": "Stylistic alternates", "sinf": "Scientific inferiors", "smcp": "Small capitals",
                  "c2sc": "Small capitals from capitals", "subs": "Subscript", "sups": "Superscript", "zero": "Slashed zero", "liga": "Standard ligatures"}
 WEB_SNIPPET = '<link rel="stylesheet" href="https://katagami.kevinliu.studio/fonts/katagami.css">'
+# the npm packages tools/npm_package.py writes, at the release's version (1.9 is 1.9.0), and their jsDelivr addresses
+NPM_VERSION = release(FONT_VERSION)
+NPM_INSTALL = "npm install @katagami/fonts @katagami/cjk"
+NPM_IMPORT = 'import "@katagami/fonts";\nimport "@katagami/cjk";'
+NO_BUNDLER = "Without a bundler, link the site's stylesheet, which always serves the latest release, or the same files from jsDelivr at a fixed version."
+
+
+def cdn_link(sheet: str = "katagami.css", package: str = "fonts") -> str:
+    return f'<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@katagami/{package}@{NPM_VERSION}/{sheet}">'
+
+
+# the web setup of the Markdown twins, npm first
+WEB_MD = (f"Install the npm packages, which keep the version you install. `@katagami/fonts` holds the five members and `@katagami/cjk` the CJK companions.\n\n"
+          f"```bash\n{NPM_INSTALL}\n```\n\n```js\n{NPM_IMPORT}\n```\n\n{NO_BUNDLER}\n\n```html\n{WEB_SNIPPET}\n```\n\n"
+          f"```html\n{cdn_link()}\n{cdn_link('cjk.css', 'cjk')}\n```\n")
 
 # ---------- facts read from the fonts and the map ----------
 
@@ -295,8 +312,15 @@ def member_pages(F: dict, C: dict, M: dict) -> None:
             ("h2", "Design"), ("list", design),
             ("h2", "Coverage"), ("p", f"{f['family']} has {f['characters']:,} characters and covers {len(f['scripts'])} scripts.{cjk} The [map](/map) shows the languages it sets, and the [glyphs page](/glyphs) shows every character."),
             ("table", ["Script", "Characters"], [[n, f"{c:,}"] for n, c in f["scripts"].items()], 3),
-            ("h2", "Web setup"), ("p", "Link the stylesheet, then set the family. Each script is its own file, so a page loads only the scripts it shows."),
-            ("code", "html", WEB_SNIPPET), ("code", "css", f"body {{ font-family: \"{f['family']}\", {'ui-monospace, monospace' if key == 'mono' else 'system-ui, sans-serif'}; }}"),
+            ("h2", "Web setup"),
+            ("p", "Install the npm package and import this member's stylesheet, then set the family. npm keeps the version you install, and each script is its own file, so a page loads only the scripts it shows."
+                  + ("" if key == "mono" else " `@katagami/cjk` adds Chinese, Japanese and Korean.")),
+            ("code", "bash", "npm install @katagami/fonts" + ("" if key == "mono" else " @katagami/cjk")),
+            ("code", "js", f'import "@katagami/fonts/{key}.css";' + ("" if key == "mono" else '\nimport "@katagami/cjk";')),
+            ("code", "css", f"body {{ font-family: \"{f['family']}\", {'ui-monospace, monospace' if key == 'mono' else 'ui-serif, serif' if key == 'serif' else 'system-ui, sans-serif'}; }}"),
+            ("p", NO_BUNDLER),
+            ("code", "html", WEB_SNIPPET),
+            ("code", "html", cdn_link(f"{key}.css") + ("" if key == "mono" else "\n" + cdn_link("cjk.css", "cjk"))),
             ("p", f"You can also [download the fonts](/download). `{f['file']}` is one variable file with every weight."),
             ("h2", "OpenType features"), ("p", "Turn each feature on with `font-feature-settings`. The [features page](/features) shows each one off and on."),
             ("list", feats, "cols"),
@@ -884,14 +908,14 @@ def write_twins_for_main(facts: dict) -> None:
                         for k in MEMBERS)
     st = FACTS["map"]["stats"]["sans"]
     MAIN_TWINS.update({
-        "index": f"# Katagami\n\n{PAGE_META['index.html'][1]}\n\n## Members\n\n{members}\n\n## Coverage\n\nKatagami draws Latin, Greek and Cyrillic and merges {MERGED} more scripts. Chinese, Japanese and Korean come from four companion fonts. Katagami sets the main language of places where {st['people']} percent of people live, and it sets {st['languages']} of the {st['of']} languages on the map in full.\n\n## Download and web setup\n\n```html\n{WEB_SNIPPET}\n```\n\n- Download: {SITE_URL}/download\n- Source: {REPO}\n- License: SIL Open Font License 1.1\n\n## More\n\n- Glyphs: {SITE_URL}/glyphs\n- Features: {SITE_URL}/features\n- Map: {SITE_URL}/map\n- Font-ify: {SITE_URL}/convert\n- Library: {SITE_URL}/library\n",
+        "index": f"# Katagami\n\n{PAGE_META['index.html'][1]}\n\n## Members\n\n{members}\n\n## Coverage\n\nKatagami draws Latin, Greek and Cyrillic and merges {MERGED} more scripts. Chinese, Japanese and Korean come from four companion fonts. Katagami sets the main language of places where {st['people']} percent of people live, and it sets {st['languages']} of the {st['of']} languages on the map in full.\n\n## Download and web setup\n\n{WEB_MD}\n- Download: {SITE_URL}/download\n- Source: {REPO}\n- License: SIL Open Font License 1.1\n\n## More\n\n- Glyphs: {SITE_URL}/glyphs\n- Features: {SITE_URL}/features\n- Map: {SITE_URL}/map\n- Font-ify: {SITE_URL}/convert\n- Library: {SITE_URL}/library\n",
         "glyphs": f"# Katagami glyphs\n\n{PAGE_META['glyphs.html'][1]}\n\n" + "\n".join(f"- {F[k]['family']} has {F[k]['characters']:,} characters and {F[k]['glyphs']:,} glyphs." for k in MEMBERS) + f"\n\nA search can go in the address, as in {SITE_URL}/glyphs?q=omega.\n",
         "features": f"# Katagami OpenType features\n\n{PAGE_META['features.html'][1]}\n\n" + "\n".join(f"- `{t}` {lab}".rstrip() for t, lab in F["sans"]["features"].items()) + "\n\nTurn one on with `font-feature-settings: \"tnum\";`.\n",
         "map": f"# Where Katagami writes\n\n{PAGE_META['map.html'][1]}\n\n" + "\n".join(f"- {FAMILY[k]} covers {s['languages']} of {s['of']} languages, {s['people']} percent of people and {s['land']} percent of mapped land." for k, s in FACTS["map"]["stats"].items()) + f"\n\n- Every language: {SITE_URL}/languages\n- Every script: {SITE_URL}/scripts\n",
         "convert": f"# Font-ify\n\n{PAGE_META['convert.html'][1]}\n\nFont-ify replaces a monospace stack with Katagami Mono and a serif stack with Katagami Serif. Icon fonts and `var()` stacks stay as they are, and every other stack becomes the member you pick. The original stack stays behind Katagami as its fallback.\n\nA site opens directly from an address such as {SITE_URL}/convert?url=example.com.\n",
-        "about": f"# About Katagami\n\n{PAGE_META['about.html'][1]}\n\nKevin Liu started Katagami on 7 October 2026 to make one type family that feels like a coherent system. It has a sans, a rounded sans, a reading face, a serif and a mono on one skeleton. Katagami starts from Inter's open-source outlines. Its merged scripts and CJK companions come from Noto. The name comes from katagami, the Japanese paper stencils that are cut to dye patterns on cloth. The Japanese word 型紙 means pattern paper.\n\nThe [katagami stencils page]({SITE_URL}/learn/katagami-stencils) has more about the stencils.\n",
+        "about": f"# About Katagami\n\n{PAGE_META['about.html'][1]}\n\nKevin Liu started Katagami on 7 October 2026 to make one type family that feels like a coherent system. It has a sans, a rounded sans, a reading face, a serif and a mono on one skeleton. Katagami starts from Inter's open-source outlines. Its merged scripts come from Noto, and its CJK companions from IBM Plex Sans and Frex Sans GB. The name comes from katagami, the Japanese paper stencils that are cut to dye patterns on cloth. The Japanese word 型紙 means pattern paper.\n\nThe [katagami stencils page]({SITE_URL}/learn/katagami-stencils) has more about the stencils.\n\n## Install\n\nThe fonts are in the [download]({SITE_URL}/download) zip for a computer.\n\n{WEB_MD}",
         "faq": f"# Katagami FAQ\n\n" + "\n\n".join(f"## {q['name']}\n\n{q['acceptedAnswer']['text']}" for q in FACTS["faq"]) + "\n",
-        "download": f"# Download Katagami\n\n{PAGE_META['download.html'][1]}\n\nThe zip with every font is at {SITE_URL}/download/{ZIP}.\n\n" + packages_text() + "\n".join(f"- {F[k]['family']}: `{F[k]['file']}`, {mb(F[k]['size'])}; Italic `{F[k]['italic']}`, {mb(F[k]['italic_size'])}" for k in MEMBERS) + f"\n\nOn the web, link the stylesheet.\n\n```html\n{WEB_SNIPPET}\n```\n",
+        "download": f"# Download Katagami\n\n{PAGE_META['download.html'][1]}\n\nThe zip with every font is at {SITE_URL}/download/{ZIP}.\n\n" + packages_text() + "\n".join(f"- {F[k]['family']}: `{F[k]['file']}`, {mb(F[k]['size'])}; Italic `{F[k]['italic']}`, {mb(F[k]['italic_size'])}" for k in MEMBERS) + f"\n\n## On the web\n\n{WEB_MD}",
     })
     for name, text in MAIN_TWINS.items():
         (PUBLIC / f"{name}.md").write_text(text + f"\n---\n\nSource: {SITE_URL}/{'' if name == 'index' else name}\n")
@@ -911,7 +935,8 @@ def write_llms(facts: dict) -> None:
     def section(name, items):
         return f"## {GROUP_LABELS[name]}\n\n" + "\n".join(f"- [{p['title']}]({SITE_URL}{p['path']}.md): {p['description']}" for p in items) + "\n"
     head = (f"# Katagami\n\n> {PAGE_META['index.html'][1]}\n\nKatagami is made by Kevin Liu, and the current version is {VERSION}. The source is at {REPO}. "
-            f"Every page on {SITE_URL} has a Markdown twin at the same address with `.md`.\n\n")
+            f"Every page on {SITE_URL} has a Markdown twin at the same address with `.md`. The web fonts are on npm as `@katagami/fonts` and `@katagami/cjk`, "
+            f"which `{NPM_INSTALL}` installs at a fixed version.\n\n")
     main = "## Main pages\n\n" + "\n".join(f"- [{m[0]}]({SITE_URL}/{'index' if t == 'index.html' else t.removesuffix('.html')}.md): {m[1]}" for t, m in PAGE_META.items()) + "\n"
     groups = [section(g, [p for p in PAGES if p["group"] == g]) for g in ("Members", "Compare", "Guides", "Learn", "Scripts")]
     tail = f"## Languages\n\n- [Languages in Katagami]({SITE_URL}/languages.md): The map has {sum(1 for p in PAGES if p['group'] == 'Languages')} languages, and each one has its own page.\n"
