@@ -41,3 +41,4 @@ gh release create v1.6 build/release/*.zip --target <commit> --title "Katagami 1
 ## After the site is pushed
 
 21. Check the live site after Vercel reports the deploy. `/download/Katagami-1.6.zip` redirects to the release and the download answers 200 with the zip's size. `/download/files.json` names version 1.6, and every package address in it answers 200. The footer shows the new version, and its commit link opens.
+22. Write the npm packages with `tools/npm_package.py`. It reads the site's web fonts at the site checkout's HEAD, or at the commit `--rev` names, and writes `@katagami/fonts` and `@katagami/cjk` into `build/npm` at the release's version, 1.6.0 for 1.6. Check each with `npm pack --dry-run` in its folder, then publish each with `npm publish --access public` after the owner agrees. The README's jsDelivr addresses name the version, so update them in step 7.
