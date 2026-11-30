@@ -143,6 +143,25 @@ code { font-family: "Katagami Mono", ui-monospace, monospace; }
 .price { font-feature-settings: "tnum"; }
 ```
 
+**With npm.** [`@katagami/fonts`](https://www.npmjs.com/package/@katagami/fonts) holds the same web fonts at each release's version, and [`@katagami/cjk`](https://www.npmjs.com/package/@katagami/cjk) the CJK companions, set under the names of Sans, Round, Text and Serif. Import every member, or one member, and the companions if the page sets Chinese, Japanese or Korean.
+
+```bash
+npm install @katagami/fonts @katagami/cjk
+```
+
+```js
+import "@katagami/fonts";            // all five members
+import "@katagami/fonts/serif.css";  // or one: sans, round, text, serif or mono
+import "@katagami/cjk";              // Chinese, Japanese and Korean
+```
+
+Without a bundler, jsDelivr serves both packages at a fixed version.
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@katagami/fonts@1.9.1/katagami.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@katagami/cjk@1.9.1/cjk.css">
+```
+
 **On any page you are reading.** [Font-ify](https://katagami.kevinliu.studio/convert) shows any website set in Katagami next to the original, and its bookmarklet does the same on the page you are on.
 
 **For an agent.** Every page on the site has a Markdown twin at the same address with `.md`, and [llms.txt](https://katagami.kevinliu.studio/llms.txt) indexes them.
@@ -234,6 +253,7 @@ After a build, these commands write the website into a checkout of its repositor
 | `tools/og.mjs`, `tools/readme.mjs` | the social cards and the README pictures |
 | `tools/stills.mjs`, `tools/readme_shrink.py` | the website's stills, and the README pictures reduced in size |
 | `tools/qa.sh` | fontbakery's Google Fonts profile on the built fonts, one member at a time |
+| `tools/npm_package.py` | the npm packages `@katagami/fonts` and `@katagami/cjk`, from the site's web fonts, in `build/npm` |
 | `tools/proof.py` | comparison proof sheets, written to `build/proofs/` |
 | `tools/confusables.py` | how alike the characters readers confuse are in each member, scored against IBM Plex Sans, and how densely each member sets |
 | `tools/serif_lab/` | the lab Katagami Serif's terminals were designed in: sheets from pickled masters, with no font build |
@@ -252,7 +272,7 @@ The fonts are not hinted yet. They carry the gasp and prep tables an unhinted fo
 
 ## Credits
 
-Katagami starts from [Inter](https://github.com/rsms/inter) by Rasmus Andersson. Its merged scripts and CJK companions come from [Noto](https://github.com/notofonts), and both are under the SIL Open Font License. Camber (Eduardo Manso, Emtype Foundry) was measured for Katagami Sans's proportions and curves, Berkeley Mono (U.S. Graphics) for the mono cell, PP Mori (Pangram Pangram) for Katagami Text's proportions, PP Mori and Geist (Vercel) for Katagami Round, and NewsSerif (Henning Skibbe, Character Type) for the first serifs. Katagami Serif followed the design notes of Signifier (Kris Sowersby, Klim Type Foundry) through 1.3, and now takes its serifs, beaks, contrast and terminals from Geist Serif (Vercel, SIL OFL 1.1), measured from its release files. Katagami contains none of their outlines.
+Katagami starts from [Inter](https://github.com/rsms/inter) by Rasmus Andersson. Its merged scripts come from [Noto](https://github.com/notofonts), and its CJK companions from [IBM Plex Sans](https://github.com/IBM/plex) TC, JP and KR and [Frex Sans GB](https://gitee.com/NightFurySL2001/flex-sc), all under the SIL Open Font License. Camber (Eduardo Manso, Emtype Foundry) was measured for Katagami Sans's proportions and curves, Berkeley Mono (U.S. Graphics) for the mono cell, PP Mori (Pangram Pangram) for Katagami Text's proportions, PP Mori and Geist (Vercel) for Katagami Round, and NewsSerif (Henning Skibbe, Character Type) for the first serifs. Katagami Serif followed the design notes of Signifier (Kris Sowersby, Klim Type Foundry) through 1.3, and now takes its serifs, beaks, contrast and terminals from Geist Serif (Vercel, SIL OFL 1.1), measured from its release files. Katagami contains none of their outlines.
 
 The name comes from katagami (型紙, "pattern paper"), the Japanese paper stencils cut to dye patterns on cloth.
 
