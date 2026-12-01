@@ -15,6 +15,8 @@ The site lives in its own repo, Katagami-Website, checked out next to this one
                                     faces split by unicode-range, so a page downloads
                                     only the scripts it shows, in the roman or the Italic
     data.js     window.KERF: metrics, features, the hero's outlines and the Curves plate
+    hero-letters.js  window.KERF_LETTERS: the characters a visitor can type into the hero, at
+                each stop of its slider, which the home page loads when its word field takes the focus
     glyphs.js   each member's character table and the Unicode names, merged into window.KERF
     content/pages/*.json  a record per hand-written page, asset URLs stamped with hashes
     content/site.json  the numbers the header and footer print, and each asset's hash
@@ -23,6 +25,7 @@ The site lives in its own repo, Katagami-Website, checked out next to this one
 Run after tools/build.sh, then commit and push Katagami-Website; Vercel deploys it.
 After editing only a page fragment, `tools/build_site.py --pages` rewraps the pages.
 After a change to the Curves plate's data, `tools/build_site.py --data` writes data.js and glyphs.js alone.
+`tools/build_site.py --letters` writes hero-letters.js alone, from the Regular masters in build/.
 After a change to the download table's links, `tools/build_site.py --downloads` writes the full zip and the language
 packages (build/release, for the GitHub release) and files.json alone. The site holds no zip: it redirects
 /download/Katagami-<version>.zip to the release's copy.
@@ -258,67 +261,178 @@ def expand(contours: list, plan: list) -> list:
 
 
 def outlines() -> dict:
-    kerf, mono, rnd, text, serif = (ufoLib2.Font.open(p) for p in (KERF_UFO, MONO_UFO, ROUND_UFO, TEXT_UFO, SERIF_UFO))
-    shape = lambda o: [len(c) for c in o["contours"]]  # noqa: E731
+    fonts = [ufoLib2.Font.open(p) for p in (KERF_UFO, MONO_UFO, ROUND_UFO, TEXT_UFO, SERIF_UFO)]
+    return {ch: morph_states(fonts, gname)[0] for ch, gname in OUTLINE_CHARS.items() if ch in HERO}
+
+
+STOPS = ("mono", "round", "hero", "text", "serif")  # the hero slider's stops, left to right
+
+
+def morph_states(fonts: list, gname: str, strict: bool = True) -> tuple[dict, str]:
+    """A glyph at each stop of the hero's slider, and which neighbouring stops morph point for point.
+
+    The stops that share one point structure are drawn so their points correspond, as the word
+    Katagami is drawn. Strict, every stop must, and Mono keeps the Sans outline where its own
+    differs, as the hero's i does. Otherwise a stop whose outline cannot correspond keeps its own,
+    and the joins string marks each pair of neighbours "1" when they morph and "0" when the page
+    crossfades them instead."""
+    kerf, mono, rnd, text, serif = fonts
+    shape = lambda cs: [len(c) for c in cs]  # noqa: E731
+    own = lambda f: {"adv": f[gname].width, "contours": flatten(f, gname)}  # noqa: E731
+    # Katagami Round rounds its vertices, which adds points. Give Sans and
+    # Mono the same corners at zero radius so all three still morph.
+    plan = flat_plan(rnd, gname)
+    rounded = own(rnd)
+    try:
+        sans_c = expand(flatten(kerf, gname), plan)
+        round_ok = shape(rounded["contours"]) == shape(sans_c)
+    except IndexError:
+        round_ok = False
+    if strict:
+        assert round_ok, f"{gname}: round and Katagami Sans outlines differ"
+    if not round_ok:
+        plan, sans_c = [], flatten(kerf, gname)
+    sans_like = {"adv": kerf[gname].width, "contours": sans_c}
+    try:
+        mono_like = {"adv": mono[gname].width, "contours": expand(flatten(mono, gname), plan)}
+        mono_ok = shape(mono_like["contours"]) == shape(sans_c)
+    except IndexError:
+        mono_ok = False
+    # Mono's i is redrawn with a flag and a foot slab, so it cannot morph point
+    # for point; that letter stays on the Sans outline toward the Mono end
+    if not mono_ok and strict:
+        mono_like, mono_ok = sans_like, True
+    text_flat = flatten(text, gname)
+    try:
+        text_c = expand(text_flat, plan)
+        text_ok = shape(text_c) == shape(sans_c)
+    except IndexError:
+        text_ok = False
+    # Serif is Text with slab rectangles added. The other four states carry
+    # each slab at zero height on the edge it grows from, so it draws nothing
+    # until the slider moves from Text toward Serif.
+    marked = flatten_marked(serif, text, gname)
+    serif_base = [c for c, slab in marked if not slab]
+    # Serif's terminal facets each add a point (a foot) to Text's structure: lift them out
+    # here and put them back into every state at the end, as a zero-length step at the
+    # outer corner in the other four, so the facet grows from the corner toward Serif
+    feet = facet_feet(serif, gname)
+    try:
+        for ci, k, _ in sorted(feet, reverse=True):
+            serif_base[ci].pop(k)
+        serif_ok = text_ok and shape(serif_base) == shape(text_flat)
+    except IndexError:
+        serif_ok = False
+    if strict:
+        assert serif_ok, f"{gname}: Serif and Text outlines differ"
+    if serif_ok and text_flat:
+        dx = serif_base[0][0][0] - text_flat[0][0][0]
+        ys = [p[1] for c in serif_base for p in c]
+        mid = (min(ys) + max(ys)) / 2
+        slabs = [c for c, slab in marked if slab]
+        flat = []
+        for c in slabs:
+            lo, hi = min(p[1] for p in c), max(p[1] for p in c)
+            edge = lo if abs(lo - mid) > abs(hi - mid) else hi
+            flat.append([[round(p[0] - dx, 1), edge, p[2]] for p in c])
+        woven = lambda cs, sl=flat: weave(cs, marked, sl)  # noqa: E731
+    else:
+        slabs, feet = [], []
+        woven = lambda cs, sl=None: cs  # noqa: E731
+    shared = {"hero": {"adv": sans_like["adv"], "contours": woven(sans_c)}}
+    if mono_ok:
+        shared["mono"] = {"adv": mono_like["adv"], "contours": woven(mono_like["contours"])}
+    if round_ok:
+        shared["round"] = {"adv": rounded["adv"], "contours": woven(rounded["contours"])}
+    if text_ok:
+        shared["text"] = {"adv": text[gname].width, "contours": woven(text_c)}
+    if serif_ok:
+        shared["serif"] = {"adv": serif[gname].width, "contours": woven(expand(serif_base, plan), slabs)}
+    if feet:
+        base_at = [w for w, (_, slab) in enumerate(marked) if not slab]  # base contour -> woven index
+        own_serif = flatten(serif, gname)
+        for ci, k, prev in sorted(feet):
+            # k counts the feet before it; in Text's structure the foot comes before point k_text,
+            # and Round's corners before that point each grew by three
+            k_text = k - sum(1 for c2, k2, _ in feet if c2 == ci and k2 < k)
+            grown = 3 * sum(1 for pci, idx in plan if pci == ci for i in idx if i < k_text)
+            for key, state in shared.items():
+                c = state["contours"][base_at[ci]]
+                at = k + grown
+                if key == "serif":
+                    c.insert(at, own_serif[ci][k])
+                else:
+                    x, y, _ = c[at - 1] if prev else c[at % len(c)]
+                    c.insert(at, [x, y, "l"])
+    assert len({tuple(shape(st["contours"])) for st in shared.values()}) == 1, f"{gname}: states differ in structure"
+    own_of = {"mono": mono, "round": rnd, "text": text, "serif": serif}
+    states = {key: shared[key] if key in shared else own(own_of[key]) for key in STOPS}
+    # Two stops can share a structure and still start a contour at another point, as Mono's d and q
+    # do. A point that travels farther than TRAVEL of the wider advance, each outline centred on its
+    # own, marks such a pair, and the page crossfades it. In the word Katagami a point travels 254
+    # units at most, and in W, whose Mono is narrowed into its cell, 366.
+    def travel(a: dict, b: dict) -> float:
+        return max((math.hypot(p[0] - a["adv"] / 2 - q[0] + b["adv"] / 2, p[1] - q[1])
+                    for ca, cb in zip(a["contours"], b["contours"]) for p, q in zip(ca, cb)), default=0.0)
+    joins = "".join("1" if a in shared and b in shared and (strict or travel(states[a], states[b]) <= TRAVEL * max(states[a]["adv"], states[b]["adv"], 1)) else "0"
+                    for a, b in zip(STOPS, STOPS[1:]))
+    if strict:
+        assert joins == "1111", f"{gname}: a stop keeps its own outline"
+    return states, joins
+
+
+# The characters a visitor can type into the hero: Basic Latin, Latin-1's letters, Latin Extended-A,
+# and the curly quotes, dashes and ellipsis a phone's keyboard puts in for the plain ones.
+LETTER_CHARS = [*range(0x20, 0x7F), *range(0xC0, 0x180), 0x2013, 0x2014, 0x2018, 0x2019, 0x201C, 0x201D, 0x2026]
+LETTER_DRIFT = 8
+TRAVEL = 0.6
+
+
+def hero_letters(skip: set = frozenset()) -> dict:
+    """window.KERF_LETTERS: each typed character at the five stops, which the home page loads when a
+    visitor starts typing a word into the hero. A stop is [advance, contour lengths, point types,
+    coordinates], the lengths and types 0 when they repeat the stop before, the coordinates whole
+    font units, each point given from the one before it. A character's first entry is its joins."""
+    fonts = [ufoLib2.Font.open(p) for p in (KERF_UFO, MONO_UFO, ROUND_UFO, TEXT_UFO, SERIF_UFO)]
+    cmap = {}
+    for g in fonts[0]:
+        for u in g.unicodes:
+            cmap.setdefault(u, g.name)
     out = {}
-    for ch, gname in OUTLINE_CHARS.items():
-        out[ch] = {}
-        if ch in HERO:
-            # Katagami Round rounds its vertices, which adds points. Give Sans and
-            # Mono the same corners at zero radius so all three still morph.
-            plan = flat_plan(rnd, gname)
-            sans_like = {"adv": kerf[gname].width, "contours": expand(flatten(kerf, gname), plan)}
-            mono_like = {"adv": mono[gname].width, "contours": expand(flatten(mono, gname), plan)}
-            rounded = {"adv": rnd[gname].width, "contours": flatten(rnd, gname)}
-            # Mono's i is redrawn with a flag and a foot slab, so it cannot morph point
-            # for point; that letter stays on the Sans outline toward the Mono end
-            if shape(mono_like) != shape(sans_like):
-                mono_like = sans_like
-            assert shape(rounded) == shape(sans_like), f"{ch}: round and Katagami Sans outlines differ"
-            # Serif is Text with slab rectangles added. The other four states carry
-            # each slab at zero height on the edge it grows from, so it draws nothing
-            # until the slider moves from Text toward Serif.
-            marked = flatten_marked(serif, text, gname)
-            serif_base = [c for c, slab in marked if not slab]
-            # Serif's terminal facets each add a point (a foot) to Text's structure: lift them out
-            # here and put them back into every state at the end, as a zero-length step at the
-            # outer corner in the other four, so the facet grows from the corner toward Serif
-            feet = facet_feet(serif, gname)
-            for ci, k, _ in sorted(feet, reverse=True):
-                serif_base[ci].pop(k)
-            text_flat = flatten(text, gname)
-            assert [len(c) for c in serif_base] == [len(c) for c in text_flat], f"{ch}: Serif and Text outlines differ"
-            dx = serif_base[0][0][0] - text_flat[0][0][0]
-            ys = [p[1] for c in serif_base for p in c]
-            mid = (min(ys) + max(ys)) / 2
-            slabs = [c for c, slab in marked if slab]
-            flat = []
-            for c in slabs:
-                lo, hi = min(p[1] for p in c), max(p[1] for p in c)
-                edge = lo if abs(lo - mid) > abs(hi - mid) else hi
-                flat.append([[round(p[0] - dx, 1), edge, p[2]] for p in c])
-            for key, o in (("hero", sans_like), ("mono", mono_like), ("round", rounded)):
-                out[ch][key] = {"adv": o["adv"], "contours": weave(o["contours"], marked, flat)}
-            out[ch]["text"] = {"adv": text[gname].width, "contours": weave(expand(text_flat, plan), marked, flat)}
-            out[ch]["serif"] = {"adv": serif[gname].width, "contours": weave(expand(serif_base, plan), marked, slabs)}
-            if feet:
-                base_at = [w for w, (_, slab) in enumerate(marked) if not slab]  # base contour -> woven index
-                own = flatten(serif, gname)
-                for ci, k, prev in sorted(feet):
-                    # k counts the feet before it; in Text's structure the foot comes before point k_text,
-                    # and Round's corners before that point each grew by three
-                    k_text = k - sum(1 for c2, k2, _ in feet if c2 == ci and k2 < k)
-                    grown = 3 * sum(1 for pci, idx in plan if pci == ci for i in idx if i < k_text)
-                    for key, state in out[ch].items():
-                        c = state["contours"][base_at[ci]]
-                        at = k + grown
-                        if key == "serif":
-                            c.insert(at, own[ci][k])
-                        else:
-                            x, y, _ = c[at - 1] if prev else c[at % len(c)]
-                            c.insert(at, [x, y, "l"])
-            assert len({tuple(len(c) for c in st["contours"]) for st in out[ch].values()}) == 1, f"{ch}: states differ in structure"
-    return out
+    for u in LETTER_CHARS:
+        gname = cmap.get(u)
+        if not gname or gname in skip or any(gname not in f for f in fonts):
+            continue
+        states, joins = morph_states(fonts, gname, strict=False)
+        packed, prev = [joins], None
+        for key in STOPS:
+            st = states[key]
+            lens = [len(c) for c in st["contours"]]
+            types = "".join(p[2] for c in st["contours"] for p in c)
+            xy, x0, y0 = [], 0, 0
+            for c in st["contours"]:
+                for p in c:
+                    x, y = otRound(p[0]), otRound(p[1])
+                    xy += [x - x0, y - y0]
+                    x0, y0 = x, y
+            packed.append([otRound(st["adv"]), 0 if prev and lens == prev[0] else lens, 0 if prev and types == prev[1] else types, xy])
+            prev = (lens, types)
+        out[chr(u)] = packed
+    return {"version": VERSION, "stops": list(STOPS), "glyphs": out}
+
+
+def write_letters() -> None:
+    # A letter whose outline in build/ lies within LETTER_DRIFT of the font's, about a pixel at the
+    # hero's scale, is drawn from build/. One that lies farther, or has another advance, is left out.
+    skip = set()
+    for key, gname, _, far, built_adv, ships_adv in master_drift(LETTER_CHARS):
+        if far > LETTER_DRIFT or built_adv != ships_adv:
+            skip.add(gname)
+            print(f"left out {gname}: {FAMILY[key]} in build/ lies {far:.1f} units from the font's, advance {built_adv} and {ships_adv}")
+    letters = hero_letters(skip)
+    (PUBLIC / "hero-letters.js").write_text("window.KERF_LETTERS = " + json.dumps(letters, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    joins = Counter(v[0] for v in letters["glyphs"].values())
+    print(f"hero-letters.js: {len(letters['glyphs'])} characters, joins {dict(joins)}")
 
 
 def facet_feet(font, gname: str) -> list:
@@ -520,24 +634,38 @@ def drift(a: list, b: list) -> float:
     return max((min(gap(m, s) for s in b) for m in far[::len(far) // 100 + 1]), default=0)
 
 
+def master_drift(codepoints: list | None = None):
+    """Each glyph in CHECKED, or each character in `codepoints`, as a master in build/ draws it beside the
+    shipped font at the master's weight: (member, glyph, weight, how far the outlines lie apart in font
+    units, the advance in build/, the font's). A character is looked up in each file's own cmap, since the
+    shipped fonts carry production names. The hero draws the Regular masters, so its letters are read in
+    those alone."""
+    for key, path in FONTS.items():
+        font = TTFont(path)
+        stem = path.name.removesuffix("[wght].ttf")
+        ships_cmap = font.getBestCmap()
+        for style, wght in (MASTERS[key] if codepoints is None else {"Regular": 400}).items():
+            ufo = ufoLib2.Font.open(ROOT / "build" / key / f"{stem}-{style}.ufo")
+            shipped = font.getGlyphSet(location={"wght": wght})
+            if codepoints is None:
+                pairs = [(gname, gname) for gname in CHECKED]
+            else:
+                built_cmap = {u: g.name for g in ufo for u in g.unicodes}
+                pairs = [(built_cmap[u], ships_cmap[u]) for u in codepoints if u in built_cmap and u in ships_cmap]
+            for gname, sname in pairs:
+                built, ships = pieces(ufo[gname], ufo), pieces(shipped[sname], shipped)
+                yield key, gname, wght, max(drift(built, ships), drift(ships, built)), otRound(ufo[gname].width), otRound(shipped[sname].width)
+
+
 def stale_masters() -> list[tuple]:
     """Each glyph in CHECKED that a master in build/ draws otherwise than the shipped font does at the
     master's weight, as (member, what differs): an outline more than DRIFT from the font's, or another advance."""
     stale = []
-    for key, path in FONTS.items():
-        font = TTFont(path)
-        stem = path.name.removesuffix("[wght].ttf")
-        for style, wght in MASTERS[key].items():
-            ufo = ufoLib2.Font.open(ROOT / "build" / key / f"{stem}-{style}.ufo")
-            shipped = font.getGlyphSet(location={"wght": wght})
-            for gname in CHECKED:
-                built, ships = pieces(ufo[gname], ufo), pieces(shipped[gname], shipped)
-                far = max(drift(built, ships), drift(ships, built))
-                adv = otRound(ufo[gname].width), otRound(shipped[gname].width)
-                if far:
-                    stale.append((key, f"{FAMILY[key]} {gname} at {wght}: the outline in build/ lies {far:.1f} units from the font's"))
-                if adv[0] != adv[1]:
-                    stale.append((key, f"{FAMILY[key]} {gname} at {wght}: the advance is {adv[0]} in build/ and {adv[1]} in the font"))
+    for key, gname, wght, far, built_adv, ships_adv in master_drift():
+        if far:
+            stale.append((key, f"{FAMILY[key]} {gname} at {wght}: the outline in build/ lies {far:.1f} units from the font's"))
+        if built_adv != ships_adv:
+            stale.append((key, f"{FAMILY[key]} {gname} at {wght}: the advance is {built_adv} in build/ and {ships_adv} in the font"))
     return stale
 
 
@@ -895,7 +1023,7 @@ MEMBER_PATHS = {"sans": "/katagami-sans", "round": "/katagami-round", "text": "/
 def asset_stamps() -> dict:
     # the head films and their posters keep their names when they are recut, so their stamps carry the change
     films = sorted(f"films/{p.name}" for p in (PUBLIC / "films").glob("*") if p.suffix in (".mp4", ".webp"))
-    assets = ["data.js", "glyphs.js", "hero.js", "render.js", "fontify.js", "katagami-apply.js", "katagami-paper.js", *(f"fonts/{name}" for name in FIRST), "site.css", "site.js", "library.css", "glyph-wall.js", "glyph-wall.css", "map/map.json", "download/files.json",
+    assets = ["data.js", "glyphs.js", "hero.js", "hero-letters.js", "render.js", "fontify.js", "katagami-apply.js", "katagami-paper.js", *(f"fonts/{name}" for name in FIRST), "site.css", "site.js", "library.css", "glyph-wall.js", "glyph-wall.css", "map/map.json", "download/files.json",
               "fonts/katagami.css", *(f"fonts/{name}" for name in (*WOFF2.values(), *WOFF2_ITALIC.values())), *films]
     return {rel: hashlib.sha256((PUBLIC / rel).read_bytes()).hexdigest()[:10] for rel in assets if (PUBLIC / rel).exists()}
 
@@ -1310,5 +1438,6 @@ if __name__ == "__main__":
     # --pages rewraps the hand-written pages only, for a change to their markup;
     # --data writes data.js and glyphs.js alone and leaves the web fonts, downloads and pages as they are
     # --first writes the first-paint faces alone
+    # --letters writes hero-letters.js alone, the characters a visitor can type into the hero
     # --downloads writes the zip, the language packages and files.json alone
-    write_pages() if "--pages" in sys.argv else write_data() if "--data" in sys.argv else first_fonts() if "--first" in sys.argv else write_downloads() if "--downloads" in sys.argv else main()
+    write_pages() if "--pages" in sys.argv else write_letters() if "--letters" in sys.argv else write_data() if "--data" in sys.argv else first_fonts() if "--first" in sys.argv else write_downloads() if "--downloads" in sys.argv else main()
