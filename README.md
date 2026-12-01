@@ -17,6 +17,12 @@
   <a href="https://katagami.kevinliu.studio/download">Download</a>
 </p>
 
+<p align="center">
+  <a href="https://www.npmjs.com/package/@katagami/fonts"><img src="https://img.shields.io/npm/v/%40katagami%2Ffonts?logo=npm&amp;label=%40katagami%2Ffonts" alt="@katagami/fonts on npm"></a>
+  <a href="https://www.npmjs.com/package/@katagami/cjk"><img src="https://img.shields.io/npm/v/%40katagami%2Fcjk?logo=npm&amp;label=%40katagami%2Fcjk" alt="@katagami/cjk on npm"></a>
+  <a href="OFL.txt"><img src="https://img.shields.io/badge/license-OFL--1.1-blue" alt="License: OFL-1.1"></a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme/hero-dark.png">
   <img src="docs/readme/hero-light.png" alt="The word Katagami in Katagami Sans, drawn as outlines with every Bézier point and handle on its ascender, cap height, x-height, baseline and descender">
