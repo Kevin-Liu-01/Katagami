@@ -265,7 +265,8 @@ After a build, these commands write the website into a checkout of its repositor
 | `tools/serif_lab/` | the lab Katagami Serif's terminals were designed in: sheets from pickled masters, with no font build |
 | `tools/logo.py` | the mark: a square cut three times, whose leftover piece is the K |
 | `tools/check.py` | checks the fonts in `fonts/` against the numbers in this README and in SPEC.md, and tests the build's pure helpers |
-| `docs/` | the logo, the README pictures and a Google Fonts article for each family |
+| `docs/` | the logo, the README pictures, a Google Fonts article for each family, a Google Fonts license for each member and Katagami Sans's METADATA.pb |
+| `AUTHORS.txt`, `CONTRIBUTORS.txt` | the copyright holders OFL.txt names as The Katagami Project Authors, and the people who contributed |
 | `SPEC.md` | every design decision and its numbers |
 
 ## Status

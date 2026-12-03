@@ -1,0 +1,13 @@
+# This is the official list of project authors for copyright purposes.
+# This file is distinct from the CONTRIBUTORS.txt file.
+# See the latter for an explanation.
+#
+# The Katagami Project Authors in OFL.txt and in each font's copyright string
+# are the names below. The fonts also hold the work of The Inter Project Authors
+# and The Noto Project Authors, and the CJK companions that of IBM Corp. and The
+# Frex Sans Project Authors. OFL.txt gives their copyright notices.
+#
+# Names should be added to this file as:
+# Name or Organization <email address>
+
+Kevin Liu <66856750+Kevin-Liu-01@users.noreply.github.com>
