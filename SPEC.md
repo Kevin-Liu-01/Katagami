@@ -346,6 +346,16 @@ Fontbakery 1.1.0 was run on the 18 files of 1.9 on 29 November 2026. No member h
 
 Fontbakery 1.1.0 was run on all 18 files of 1.9.1 on 3 December 2026, with the results of the run on 1.9. `tools/qa.sh` now stages each member's license and METADATA.pb from `docs/google-fonts` beside its fonts, with its article, so fontbakery also runs its METADATA, license and article checks. Katagami Sans has a METADATA.pb, made by `gftools add-font` and completed by hand. With it Katagami Sans has no FAIL, and each file adds two WARNs: `designer_profiles`, because Google Fonts' designer catalog has no profile for Kevin Liu or for Rasmus Andersson, and `primary_script`, because fontbakery counts the glyphs of the merged scripts and guesses Arabic, where Latin is the primary script.
 
+Google Fonts now checks fonts with Fontspector, the Rust port of fontbakery. Fontspector 1.9.2 was run on the ten member files of 1.9.1 on 3 December 2026 with its googlefonts profile, each member's license and article named as inputs beside its fonts, and Katagami Sans's METADATA.pb. It reads those files only when the command line names them. No member has a FATAL or an ERROR, and each fails the same five checks:
+
+- `opentype/family/unique_names` stops on a configuration key Fontspector lacks, as it does on Google Fonts' own Inter and Geist.
+- `base_has_width` lists 24 zero-width combining marks that Inter encodes in the private use area, such as `archdblsubcomb` and `uni20DC.ss07`. `assign_categories` makes a zero-width glyph a mark only when it has an attaching anchor or a combining category, so these stay bases. Inter on Google Fonts fails the same check.
+- `case_mapping` asks for a capital of ɷ (U+0277).
+- `shape_languages` asks for Ԑ ԑ, Ԓ ԓ, Ԝ ԝ, Ԥ ԥ, Ԩ ԩ, Ҟ ҟ and Ᲊ ᲊ, for Abkhazian, Chukot, Forest and Tundra Enets, Itelmen, Khanty, Orok and Northern Yukaghir.
+- `missing_small_caps_glyphs` lists the letters without a small capital: IPA letters, polytonic Greek and, in the proportional members, Armenian, Georgian and Coptic. It also lists Ι, which `c2sc` does set as `iota.smcp` through the glyph `IotaGreek`.
+
+With its METADATA.pb Katagami Sans also fails `googlefonts/tofu`: the sample texts of nine languages, among them Aghem and Lingala, use combining marks such as U+030C and U+1DC7 that no Google Fonts subset carries, as six of Inter's do. Beside fontbakery's WARNs, Fontspector warns of the missing line and paragraph separators (U+2028 and U+2029), a .notdef of ten contours, the unset WWS bit, the overlap bits, contour counts, and sidebearing variation and ligature carets in the merged scripts.
+
 ## Not done yet
 
 - Hand corrections beyond the Q and 2. Every other glyph is the output of a transform; none has been redrawn by eye.
