@@ -258,13 +258,13 @@ After a build, these commands write the website into a checkout of its repositor
 | `tools/seo/typefaces.json` | facts about the typefaces the comparison pages name, each with its sources |
 | `tools/og.mjs`, `tools/readme.mjs` | the social cards and the README pictures |
 | `tools/stills.mjs`, `tools/readme_shrink.py` | the website's stills, and the README pictures reduced in size |
-| `tools/qa.sh` | fontbakery's Google Fonts profile on the built fonts, one member at a time |
+| `tools/qa.sh` | fontbakery's Google Fonts profile on the built fonts, one member at a time, with the member's article, license and METADATA.pb beside them |
 | `tools/npm_package.py` | the npm packages `@katagami/fonts` and `@katagami/cjk`, from the site's web fonts, in `build/npm` |
 | `tools/proof.py` | comparison proof sheets, written to `build/proofs/` |
 | `tools/confusables.py` | how alike the characters readers confuse are in each member, scored against IBM Plex Sans, and how densely each member sets |
 | `tools/serif_lab/` | the lab Katagami Serif's terminals were designed in: sheets from pickled masters, with no font build |
 | `tools/logo.py` | the mark: a square cut three times, whose leftover piece is the K |
-| `tools/check.py` | checks the fonts in `fonts/` against the numbers in this README and in SPEC.md, and tests the build's pure helpers |
+| `tools/check.py` | checks the fonts in `fonts/` against the numbers in this README and in SPEC.md and against the members' Google Fonts licenses, and tests the build's pure helpers |
 | `docs/` | the logo, the README pictures, a Google Fonts article for each family, a Google Fonts license for each member and Katagami Sans's METADATA.pb |
 | `AUTHORS.txt`, `CONTRIBUTORS.txt` | the copyright holders OFL.txt names as The Katagami Project Authors, and the people who contributed |
 | `SPEC.md` | every design decision and its numbers |

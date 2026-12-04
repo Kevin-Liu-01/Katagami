@@ -3,7 +3,8 @@
 
     .venv/bin/python -B tools/check.py
 
-It reads fonts/, README.md and SPEC.md, tests a few pure helpers of the build
+It reads fonts/, README.md, SPEC.md and the members' Google Fonts licenses in
+docs/google-fonts/, tests a few pure helpers of the build
 code, and writes nothing. It builds nothing and takes about twenty seconds.
 """
 
@@ -118,6 +119,27 @@ def documents() -> list[str]:
           spec, (EXPECT[roman("sans")][0], EXPECT[roman("serif")][0], EXPECT[italic("sans")][0], EXPECT[italic("serif")][0], EXPECT[roman("mono")][0]))
     check("SPEC.md Coverage, Characters", r"\| Characters \| ([\d,]+) \| ([\d,]+) \| ([\d,]+) each \|",
           spec, (EXPECT[roman("sans")][1], EXPECT[italic("sans")][1], EXPECT[roman("mono")][1]))
+    return bad
+
+
+def licenses() -> list[str]:
+    """Each member's Google Fonts license, docs/google-fonts/katagami<member>/OFL.txt: its first line
+    is the copyright string (name 0) of the member's roman and Italic, as Google Fonts asks, and the
+    rest is the repository's OFL.txt after its own first line."""
+    bad = []
+    body = (ROOT / "OFL.txt").read_text().split("\n", 1)[1]
+    for key in MEMBERS:
+        path = ROOT / "docs" / "google-fonts" / f"katagami{key}" / "OFL.txt"
+        if not path.exists():
+            bad.append(f"{path.relative_to(ROOT)}: missing")
+            continue
+        first, rest = path.read_text().split("\n", 1)
+        for name in (roman(key), italic(key)):
+            with TTFont(ROOT / "fonts" / name, lazy=True) as font:
+                if font["name"].getDebugName(0) != first:
+                    bad.append(f"{path.relative_to(ROOT)}: the first line is not name 0 of fonts/{name}")
+        if rest != body:
+            bad.append(f"{path.relative_to(ROOT)}: after the first line it differs from OFL.txt")
     return bad
 
 
@@ -388,7 +410,7 @@ class Clipping(unittest.TestCase):
                     self.assertLessEqual(-bottom, os2.usWinDescent, name)
 
 def main() -> int:
-    bad = fonts() + documents() + tabular()
+    bad = fonts() + documents() + tabular() + licenses()
     for line in bad:
         print("FAIL", line, flush=True)
     print(f"fonts and documents: {len(EXPECT)} files checked, {len(bad)} mismatches", flush=True)
