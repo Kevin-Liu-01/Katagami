@@ -344,6 +344,8 @@ Fontbakery was run on the companions built from Plex and Frex Sans GB. SC, JP an
 
 Fontbakery 1.1.0 was run on the 18 files of 1.9 on 29 November 2026. No member has a FAIL or an ERROR, and each reports the WARNs of 1.1: 8 in each proportional roman, 9 in each proportional Italic, the ninth `outline_direction` for the Tibetan signs, and 5 in each Mono file. The companions report what the run on 1.3 recorded. SC, JP and KR have no FAIL, and TC fails only `file_size`, at 12.1 and 12.4 MiB. The new defaults add no result. It was run again on the ten member files of 1.9.1 with the same results, and the companions of 1.9.1 differ from 1.9's only in their version.
 
+Fontbakery 1.1.0 was run on all 18 files of 1.9.1 on 3 December 2026, with the results of the run on 1.9. `tools/qa.sh` now stages each member's license and METADATA.pb from `docs/google-fonts` beside its fonts, with its article, so fontbakery also runs its METADATA, license and article checks. Katagami Sans has a METADATA.pb, made by `gftools add-font` and completed by hand. With it Katagami Sans has no FAIL, and each file adds two WARNs: `designer_profiles`, because Google Fonts' designer catalog has no profile for Kevin Liu or for Rasmus Andersson, and `primary_script`, because fontbakery counts the glyphs of the merged scripts and guesses Arabic, where Latin is the primary script.
+
 ## Not done yet
 
 - Hand corrections beyond the Q and 2. Every other glyph is the output of a transform; none has been redrawn by eye.
