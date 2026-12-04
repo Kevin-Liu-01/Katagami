@@ -383,7 +383,10 @@ def assign_categories(font) -> None:
     The minimal Glyphs -> UFO conversion drops Glyphs' categories, and ufo2ft
     then guesses from anchors: Inter's j has a `_right` anchor and would
     become a zero-advance mark. Marks are the zero-width glyphs that attach,
-    and the zero-width glyphs Unicode calls combining or enclosing marks.
+    the zero-width glyphs Unicode calls combining or enclosing marks, Inter's
+    zero-width marks in the private use area (named ...comb, such as
+    archdblsubcomb) and the zero-width alternates of marks (uni20DC.ss07).
+    Fontspector's base_has_width fails a zero-width base.
     """
     import unicodedata
 
@@ -391,7 +394,10 @@ def assign_categories(font) -> None:
         if g.width:
             return False
         # enclosing and combining marks without anchors (the Cyrillic U+0488 and U+0489) are marks too
-        return any(a.name.startswith("_") for a in g.anchors) or any(unicodedata.category(chr(u)) in ("Mn", "Me") for u in g.unicodes)
+        if any(a.name.startswith("_") for a in g.anchors) or any(unicodedata.category(chr(u)) in ("Mn", "Me") for u in g.unicodes):
+            return True
+        base = g.name.split(".")[0]
+        return g.name.endswith("comb") or (base != g.name and base in font and mark(font[base]))
 
     font.lib["public.openTypeCategories"] = {g.name: "mark" if mark(g) else "base" for g in font}
 

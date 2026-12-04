@@ -19,7 +19,7 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from kerf_build.fontops import VERSION, cap_stem, even_tabular, patch_disambiguation  # noqa: E402
+from kerf_build.fontops import VERSION, assign_categories, cap_stem, even_tabular, patch_disambiguation  # noqa: E402
 from kerf_build.outline import inside_out, polygon_area, sound  # noqa: E402
 from kerf_build.timing import _TOTALS, stage  # noqa: E402
 
@@ -387,6 +387,28 @@ class DottedCircle(unittest.TestCase):
             bounds = g.getBounds(fonts[style])
             self.assertAlmostEqual(max(xs) - min(xs), dot, delta=1, msg=style)
             self.assertAlmostEqual(bounds.yMax - bounds.yMin, 1020, delta=1, msg=style)
+
+class Categories(unittest.TestCase):
+    """kerf_build/fontops.py assign_categories: which zero-width glyphs are GDEF marks."""
+
+    def test_private_use_marks_and_alternates_of_marks_are_marks(self):
+        import ufoLib2
+        from ufoLib2.objects import Anchor
+        font = ufoLib2.Font()
+        for name, unicodes, width, anchors in (
+                ("acutecomb", [0x0301], 0, [Anchor(0, 0, "_top")]),
+                ("archdblsubcomb", [0xEEAA], 0, []),  # Inter's mark in the private use area
+                ("uni20DC", [0x20DC], 0, []),           # a combining mark without anchors
+                ("uni20DC.ss07", [0xE2C2], 0, []),      # its alternate
+                ("uni200B", [0x200B], 0, []),           # zero width space: a format character
+                ("a", [0x61], 1100, []),
+                ("a.ss07", [], 0, [])):                 # an empty alternate of a base
+            g = font.newGlyph(name)
+            g.unicodes, g.width, g.anchors = unicodes, width, anchors
+        assign_categories(font)
+        marks = {n for n, c in font.lib["public.openTypeCategories"].items() if c == "mark"}
+        self.assertEqual(marks, {"acutecomb", "archdblsubcomb", "uni20DC", "uni20DC.ss07"})
+
 
 class Clipping(unittest.TestCase):
     """tools/finish.py: each member's Windows clipping box holds every glyph at every master."""
