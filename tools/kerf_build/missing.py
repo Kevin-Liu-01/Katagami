@@ -18,6 +18,7 @@ from pathlib import Path
 import ufoLib2
 from fontTools.pens.pointInsidePen import PointInsidePen
 from fontTools.pens.recordingPen import DecomposingRecordingPen
+from fontTools.pens.reverseContourPen import ReverseContourPen
 from fontTools.pens.transformPen import TransformPen
 from ufoLib2.objects import Anchor, Component
 
@@ -318,8 +319,9 @@ def _more_letters(fonts) -> None:
         g.components.append(Component("P", (1, 0, 0, 1, round(shift), 0)))
         _rect(g, shift + mid - 1.5 * uc, 0.7 * cap - bar / 2, shift + mid + 1.5 * uc, 0.7 * cap + bar / 2)
 
-        # Ɑ and Ꞷ: ɑ and ω at the capital's height, emboldened back to the capital stem
-        for u, src in ((0x2C6D, "ascript"), (0xA7B6, "omega")):
+        # Ɑ, Ꞷ and the capital of ɷ (U+A7DD, Unicode 18): ɑ, ω and ɷ at the capital's height,
+        # emboldened back to the capital stem
+        for u, src in ((0x2C6D, "ascript"), (0xA7B6, "omega"), (0xA7DD, "omegaclosed")):
             b = _bounds(f, src)
             d = uc - lc * o_k
             _resized(f, u, src, o_k, d, d, b.xMin * o_k, _bounds(f, "O").yMin, f[src].width * o_k - b.xMax * o_k)
@@ -471,6 +473,97 @@ def _more_letters(fonts) -> None:
             g.components.append(Component(letter, (1, 0, 0, 1, round(dx), 0)))
             leg = _runs(f, letter, (y0 + y1) / 2)[0]
             _rect(g, right - s / 2, y0, dx + (leg[0] + leg[1]) / 2, y1)
+
+    _minority_cyrillic(fonts)
+
+
+# what each group of _minority_cyrillic draws from, in every master of a set
+MINORITY_PARTS = {
+    "same": ("Epsilon1", "epsilon1", "W", "w"),
+    "hooks": ("afii10029", "elcyrillic", "afii10031", "encyrillic", "Enhookcyrillic", "enhookcyrillic"),
+    "descender": ("Pi", "pecyrillic", "_part.cyrtic"),
+    "stroke": ("Kacyr", "k", "dcroat", "crossbar", "crossbar_short.uc", "I"),
+    "tje": ("afii10044", "hardsigncyrillic"),
+}
+
+
+def _minority_cyrillic(fonts) -> None:
+    """The Cyrillic letters the language check asks for Abkhazian, Chukot, Enets,
+    Itelmen, Khanty, Orok and Northern Yukaghir, from Inter's own letters and parts.
+    A group whose parts some master of the set lacks is left out of the set."""
+    have = {k: all(n in f for f in fonts.values() for n in names) for k, names in MINORITY_PARTS.items()}
+    have["hooks"] = have["hooks"] and all(len(f[n].components) == 2 for f in fonts.values() for n in ("Enhookcyrillic", "enhookcyrillic"))
+    for f in fonts.values():
+        _minority_cyrillic_master(f, have)
+
+
+def _minority_cyrillic_master(f, have: dict) -> None:
+    xh, cap = f.info.xHeight, f.info.capHeight
+    lc = stem(f)
+
+    # Ԑ ԑ, reversed ze, are Ɛ ɛ; Ԝ ԝ, we, are W w
+    for u, src in ((0x0510, "Epsilon1"), (0x0511, "epsilon1"), (0x051C, "W"), (0x051D, "w")) if have["same"] else ():
+        g = _new(f, u, f[src].width)
+        g.components.append(Component(src))
+
+    if have["hooks"]:
+        # Ӈ and ӈ hang Inter's hook from the right stem of Н and н. Ԓ and ԓ hang it from the
+        # right stem of Л and л, at the same place on the stem; Ԩ and ԩ hang it from the
+        # left stem of Н and н, as Ɲ hangs it from N's
+        for u, base, hooked, ref, side in ((0x0512, "afii10029", "Enhookcyrillic", "afii10031", -2),
+                                           (0x0513, "elcyrillic", "enhookcyrillic", "encyrillic", -2),
+                                           (0x0528, "afii10031", "Enhookcyrillic", "afii10031", 0),
+                                           (0x0529, "encyrillic", "enhookcyrillic", "encyrillic", 0)):
+            part = f[hooked].components[1]
+            dx = part.transformation[4] + _feet(f, base, 0)[side] - _feet(f, ref, 0)[-2]
+            g = _new(f, u, f[base].width)
+            g.components.append(Component(base))
+            g.components.append(Component(part.baseGlyph, (1, 0, 0, 1, round(dx), 0)))
+
+    # Ԥ and ԥ: П and п with the descender of Ц at the right edge of the right stem, as Ҭ has it
+    tick = _anchor(f, "_part.cyrtic", "_cyrtic")[0] if have["descender"] else 0
+    for u, base in ((0x0524, "Pi"), (0x0525, "pecyrillic")) if have["descender"] else ():
+        g = _new(f, u, f[base].width)
+        g.components.append(Component(base))
+        g.components.append(Component("_part.cyrtic", (1, 0, 0, 1, round(_feet(f, base, 0)[-1] - tick), 0)))
+
+    if have["stroke"]:
+        _ka_with_stroke(f, xh, cap, lc)
+    if have["tje"]:
+        _tje(f, xh, cap)
+
+
+def _ka_with_stroke(f, xh: float, cap: float, lc: float) -> None:
+    """Ҟ and ҟ, ka with stroke, drawn as Unicode draws them and as Ꝁ ꝁ are: К with a bar
+    across its stem 0.75 of the cap height up, and the Latin k with a bar across its
+    ascender at the height of đ's bar, as ꟈ has it. Each bar is as thick as Inter's crossbars
+    and reaches 1.1 stems each side of the stem's middle, short of К's arm. Where it would
+    reach past half the letter's left margin, the letter moves right and widens, as Ᵽ does."""
+    uc = _bounds(f, "I").xMax - _bounds(f, "I").xMin
+    bar = _thickness(f, "crossbar_short.uc")
+    high = _anchor(f, "crossbar", "_cross")[1] + f["dcroat"].components[1].transformation[5]  # where đ's bar is
+    for u, base, s, y in ((0x049E, "Kacyr", uc, 0.75 * cap), (0x049F, "k", lc, high)):
+        foot = _feet(f, base, 0)[:2]
+        mid = (foot[0] + foot[1]) / 2
+        runs = _runs(f, base, y)
+        right = min(mid + 1.1 * s, runs[1][0] - 0.6 * s) if len(runs) > 1 else mid + 1.1 * s
+        shift = max(0, foot[0] / 2 - (mid - 1.1 * s))
+        g = _new(f, u, f[base].width + shift)
+        g.components.append(Component(base, (1, 0, 0, 1, round(shift), 0)))
+        _rect(g, shift + mid - 1.1 * s, y - bar / 2, shift + right, y + bar / 2)
+
+
+def _tje(f, xh: float, cap: float) -> None:
+    """Ᲊ and ᲊ, tje: Ъ and ъ with the bar carried across the stem, as far right of the
+    stem's middle as it reaches left of it. Ъ's own contour is its bar; the copy is
+    mirrored about the stem, measured between the bowl and the bar."""
+    for u, base, h in ((0x1C89, "afii10044", cap), (0x1C8A, "hardsigncyrillic", xh)):
+        stem_run = _runs(f, base, 0.75 * h)[0]
+        axis = round(stem_run[0] + stem_run[1])
+        g = _new(f, u, f[base].width)
+        g.components.append(Component(base))
+        for c in f[base].contours:
+            c.draw(TransformPen(ReverseContourPen(g.getPen()), (-1, 0, 0, 1, axis, 0)))
 
 
 def turned_small_f(fonts) -> None:

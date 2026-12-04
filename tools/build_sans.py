@@ -687,6 +687,8 @@ SMALL_CAP_OPEN = {
     0x0447: (1.12, 0.6, 1),
 }
 SMALL_CAP_SELF = (0x0295,)  # ʕ is drawn at the cap height and has no capital: its small capital is ʕ redrawn
+# case pairs newer than Python's Unicode data: Unicode 18 gives ɷ the capital U+A7DD
+NEWER_CASE = {0x0277: 0xA7DD}
 # Ɤ is ɤ with its arms drawn up and Ʝ is ʝ's tail under a stem, so their small capitals are ɤ and dotless ʝ, tracked
 SMALL_CAP_LOWER = {0x0264: None, 0x029D: "jcrosstail.ccmp"}
 
@@ -875,6 +877,9 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
             pairs[g.name] = cmap[ord(up)]
     if 0x00DF in cmap and 0x1E9E in cmap:
         pairs[cmap[0x00DF]] = cmap[0x1E9E]  # ß capitalises to SS; its small capital is ẞ
+    for lower, upper in NEWER_CASE.items():
+        if lower in cmap and upper in cmap:
+            pairs[cmap[lower]] = cmap[upper]
     for u in SMALL_CAP_SELF:
         if u in cmap:
             pairs[cmap[u]] = cmap[u]
