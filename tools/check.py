@@ -27,11 +27,11 @@ MEMBERS = ("sans", "round", "text", "serif", "mono")
 WIDE, MONO, CJK = (100, 400, 900), (100, 400, 700), (100, 100, 900)  # the weight axis: lowest, default, highest
 # file under fonts/ -> glyphs, characters, weight axis, named instances
 EXPECT = {
-    "sans/KatagamiSans[wght].ttf": (15211, 8346, WIDE, 9), "sans/KatagamiSans-Italic[wght].ttf": (15212, 8346, WIDE, 9),
-    "round/KatagamiRound[wght].ttf": (15211, 8346, WIDE, 9), "round/KatagamiRound-Italic[wght].ttf": (15212, 8346, WIDE, 9),
-    "text/KatagamiText[wght].ttf": (15211, 8346, WIDE, 9), "text/KatagamiText-Italic[wght].ttf": (15212, 8346, WIDE, 9),
-    "serif/KatagamiSerif[wght].ttf": (15220, 8346, WIDE, 9), "serif/KatagamiSerif-Italic[wght].ttf": (15221, 8346, WIDE, 9),
-    "mono/KatagamiMono[wght].ttf": (4123, 3378, MONO, 7), "mono/KatagamiMono-Italic[wght].ttf": (4123, 3378, MONO, 7),
+    "sans/KatagamiSans[wght].ttf": (15234, 8361, WIDE, 9), "sans/KatagamiSans-Italic[wght].ttf": (15235, 8361, WIDE, 9),
+    "round/KatagamiRound[wght].ttf": (15234, 8361, WIDE, 9), "round/KatagamiRound-Italic[wght].ttf": (15235, 8361, WIDE, 9),
+    "text/KatagamiText[wght].ttf": (15234, 8361, WIDE, 9), "text/KatagamiText-Italic[wght].ttf": (15235, 8361, WIDE, 9),
+    "serif/KatagamiSerif[wght].ttf": (15243, 8361, WIDE, 9), "serif/KatagamiSerif-Italic[wght].ttf": (15244, 8361, WIDE, 9),
+    "mono/KatagamiMono[wght].ttf": (4146, 3393, MONO, 7), "mono/KatagamiMono-Italic[wght].ttf": (4146, 3393, MONO, 7),
     "cjk/KatagamiCJKSC[wght].ttf": (8487, 7949, CJK, 9), "cjk/KatagamiCJKSC-Italic[wght].ttf": (8488, 7949, CJK, 9),
     "cjk/KatagamiCJKTC[wght].ttf": (15052, 14325, CJK, 9), "cjk/KatagamiCJKTC-Italic[wght].ttf": (15053, 14325, CJK, 9),
     "cjk/KatagamiCJKJP[wght].ttf": (12582, 7540, CJK, 9), "cjk/KatagamiCJKJP-Italic[wght].ttf": (12583, 7540, CJK, 9),
