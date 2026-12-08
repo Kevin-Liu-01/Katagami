@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni03FC.smcp" format="2">
+  <advance width="1315"/>
+  <anchor x="325" y="-186" name="cross"/>
+  <anchor x="686" y="1118" name="top"/>
+  <anchor x="591" y="-418" name="bottom"/>
+  <outline>
+    <component base="uni03FC" xOffset="31"/>
+  </outline>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcurl.smcp" format="2">
+  <advance width="1635"/>
+  <anchor x="626" y="0" name="bottom"/>
+  <anchor x="952" y="1304" name="cross"/>
+  <anchor x="613" y="1304" name="top"/>
+  <anchor x="1127" y="1490" name="topbar"/>
+  <anchor x="1119" y="0" name="bottomr"/>
+  <anchor x="1263" y="1490" name="raccent"/>
+  <anchor x="626" y="0" name="cedilla"/>
+  <anchor x="1270" y="0" name="ogonek"/>
+  <outline>
+    <component base="dcurl" xOffset="31"/>
+  </outline>
+</glyph>

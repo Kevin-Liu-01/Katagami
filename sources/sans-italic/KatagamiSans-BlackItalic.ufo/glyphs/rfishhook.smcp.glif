@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rfishhook.smcp" format="2">
+  <advance width="873"/>
+  <anchor x="565.5418498980905" y="1118" name="top"/>
+  <anchor x="380.4581501019095" y="0" name="bottom"/>
+  <anchor x="380.4581501019095" y="0" name="cedilla"/>
+  <anchor x="584.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="rfishhook" xOffset="31.0"/>
+  </outline>
+</glyph>

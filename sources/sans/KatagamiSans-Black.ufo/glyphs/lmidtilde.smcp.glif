@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lmidtilde.smcp" format="2">
+  <advance width="1091"/>
+  <anchor x="602" y="0" name="bottom"/>
+  <anchor x="748" y="745" name="centerr"/>
+  <anchor x="546" y="788" name="cross"/>
+  <anchor x="864" y="1490" name="raccent"/>
+  <anchor x="548.5" y="964.0" name="top"/>
+  <anchor x="602" y="0" name="cedilla"/>
+  <anchor x="843" y="0" name="ogonek"/>
+  <outline>
+    <component base="lmidtilde" xOffset="31"/>
+  </outline>
+</glyph>

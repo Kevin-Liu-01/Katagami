@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilonacutehooksymbolgreek.smcp" format="2">
+  <advance width="991"/>
+  <anchor x="224.2142097381797" y="1115.686347289086" name="tonos"/>
+  <anchor x="587.3679879697177" y="1115.686347289086" name="top"/>
+  <anchor x="403.1445223674867" y="2.3136527109140546" name="bottom"/>
+  <anchor x="403.1445223674867" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="620.5884513085927" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <component base="Upsilonhooksymbol.smcp"/>
+    <component base="tonos.top" xOffset="360.3679879697177" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

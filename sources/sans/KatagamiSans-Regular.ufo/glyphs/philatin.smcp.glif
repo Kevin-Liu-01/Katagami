@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="philatin.smcp" format="2">
+  <advance width="1370"/>
+  <anchor x="685" y="1490" name="top"/>
+  <anchor x="685" y="-396" name="bottom"/>
+  <outline>
+    <component base="philatin" xOffset="31"/>
+  </outline>
+</glyph>

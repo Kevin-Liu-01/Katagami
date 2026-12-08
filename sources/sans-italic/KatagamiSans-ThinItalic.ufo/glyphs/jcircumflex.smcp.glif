@@ -7,7 +7,7 @@
   <anchor x="356.81626259309286" y="2.3136527109140546" name="cedilla"/>
   <anchor x="532.4153117379724" y="2.3136527109140546" name="ogonek"/>
   <outline>
-    <component base="j.smcp"/>
+    <component base="jdotless.smcp"/>
     <component base="circumflexcomb" xOffset="291.02036685624154" yOffset="-2.3136527109140843"/>
   </outline>
 </glyph>

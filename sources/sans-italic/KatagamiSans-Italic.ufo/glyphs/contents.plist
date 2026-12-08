@@ -522,6 +522,8 @@
     <string>I_ogonek.1.glif</string>
     <key>Iota</key>
     <string>I_ota.glif</string>
+    <key>Iota.smcp</key>
+    <string>I_ota.smcp.glif</string>
     <key>IotaGreek</key>
     <string>I_otaG_reek.glif</string>
     <key>Iotadieresis</key>
@@ -1078,14 +1080,20 @@
     <string>U_psilon2.glif</string>
     <key>Upsilonacutehooksymbolgreek</key>
     <string>U_psilonacutehooksymbolgreek.glif</string>
+    <key>Upsilonacutehooksymbolgreek.smcp</key>
+    <string>U_psilonacutehooksymbolgreek.smcp.glif</string>
     <key>Upsilondieresis</key>
     <string>U_psilondieresis.glif</string>
     <key>UpsilondieresishookSymbol.ss07</key>
     <string>U_psilondieresishookS_ymbol.ss07.glif</string>
     <key>Upsilondieresishooksymbolgreek</key>
     <string>U_psilondieresishooksymbolgreek.glif</string>
+    <key>Upsilondieresishooksymbolgreek.smcp</key>
+    <string>U_psilondieresishooksymbolgreek.smcp.glif</string>
     <key>Upsilonhooksymbol</key>
     <string>U_psilonhooksymbol.glif</string>
+    <key>Upsilonhooksymbol.smcp</key>
+    <string>U_psilonhooksymbol.smcp.glif</string>
     <key>Upsilontonos</key>
     <string>U_psilontonos.glif</string>
     <key>Uring</key>
@@ -1360,6 +1368,8 @@
     <string>a.2.sups.glif</string>
     <key>a.sc</key>
     <string>a.sc.glif</string>
+    <key>a.sc.smcp</key>
+    <string>a.sc.smcp.glif</string>
     <key>a.smcp</key>
     <string>a.smcp.glif</string>
     <key>a.subs</key>
@@ -1776,6 +1786,8 @@
     <string>arighthalfring.1.glif</string>
     <key>arighthalfring.2</key>
     <string>arighthalfring.2.glif</string>
+    <key>arighthalfring.smcp</key>
+    <string>arighthalfring.smcp.glif</string>
     <key>aring</key>
     <string>aring.glif</string>
     <key>aring.1</key>
@@ -1834,6 +1846,8 @@
     <string>ascript_uni02D_E_.glif</string>
     <key>ascriptturn</key>
     <string>ascriptturn.glif</string>
+    <key>ascriptturn.smcp</key>
+    <string>ascriptturn.smcp.glif</string>
     <key>asterisk</key>
     <string>asterisk.glif</string>
     <key>asterisk.case</key>
@@ -2250,6 +2264,8 @@
     <string>cruzeiro.glif</string>
     <key>cstretch</key>
     <string>cstretch.glif</string>
+    <key>cstretch.smcp</key>
+    <string>cstretch.smcp.glif</string>
     <key>cstroke</key>
     <string>cstroke.glif</string>
     <key>cstroke.smcp</key>
@@ -2300,6 +2316,8 @@
     <string>dcroat.smcp.glif</string>
     <key>dcurl</key>
     <string>dcurl.glif</string>
+    <key>dcurl.smcp</key>
+    <string>dcurl.smcp.glif</string>
     <key>ddotaccent</key>
     <string>ddotaccent.glif</string>
     <key>ddotaccent.smcp</key>
@@ -2334,6 +2352,8 @@
     <string>delta.smcp.glif</string>
     <key>deltaturn</key>
     <string>deltaturn.glif</string>
+    <key>deltaturn.smcp</key>
+    <string>deltaturn.smcp.glif</string>
     <key>dhook</key>
     <string>dhook.glif</string>
     <key>dhook.smcp</key>
@@ -2514,12 +2534,16 @@
     <string>dtopbar.smcp.glif</string>
     <key>dyogh</key>
     <string>dyogh.glif</string>
+    <key>dyogh.smcp</key>
+    <string>dyogh.smcp.glif</string>
     <key>dz</key>
     <string>dz.glif</string>
     <key>dz.smcp</key>
     <string>dz.smcp.glif</string>
     <key>dzaltone</key>
     <string>dzaltone.glif</string>
+    <key>dzaltone.smcp</key>
+    <string>dzaltone.smcp.glif</string>
     <key>dzcaron</key>
     <string>dzcaron.glif</string>
     <key>dzcaron.smcp</key>
@@ -2748,12 +2772,20 @@
     <string>epsilon1.smcp.glif</string>
     <key>epsilon1rev</key>
     <string>epsilon1rev.glif</string>
+    <key>epsilon1rev.smcp</key>
+    <string>epsilon1rev.smcp.glif</string>
     <key>epsilon1revclosed</key>
     <string>epsilon1revclosed.glif</string>
+    <key>epsilon1revclosed.smcp</key>
+    <string>epsilon1revclosed.smcp.glif</string>
     <key>epsilon1revhook</key>
     <string>epsilon1revhook.glif</string>
+    <key>epsilon1revhook.smcp</key>
+    <string>epsilon1revhook.smcp.glif</string>
     <key>epsilonclosed</key>
     <string>epsilonclosed.glif</string>
+    <key>epsilonclosed.smcp</key>
+    <string>epsilonclosed.smcp.glif</string>
     <key>epsilontonos</key>
     <string>epsilontonos.glif</string>
     <key>epsilontonos.smcp</key>
@@ -2786,6 +2818,8 @@
     <string>ercyrillic.smcp.glif</string>
     <key>erev</key>
     <string>erev.glif</string>
+    <key>erev.smcp</key>
+    <string>erev.smcp.glif</string>
     <key>ereversedcyrillic</key>
     <string>ereversedcyrillic.glif</string>
     <key>ereversedcyrillic.smcp</key>
@@ -2804,8 +2838,12 @@
     <string>esh.smcp.glif</string>
     <key>eshcurl</key>
     <string>eshcurl.glif</string>
+    <key>eshcurl.smcp</key>
+    <string>eshcurl.smcp.glif</string>
     <key>eshlooprev</key>
     <string>eshlooprev.glif</string>
+    <key>eshlooprev.smcp</key>
+    <string>eshlooprev.smcp.glif</string>
     <key>estimated</key>
     <string>estimated.glif</string>
     <key>etTironian</key>
@@ -2864,12 +2902,16 @@
     <string>ezhcaron.smcp.glif</string>
     <key>ezhcurl</key>
     <string>ezhcurl.glif</string>
+    <key>ezhcurl.smcp</key>
+    <string>ezhcurl.smcp.glif</string>
     <key>ezhreversed</key>
     <string>ezhreversed.glif</string>
     <key>ezhreversed.smcp</key>
     <string>ezhreversed.smcp.glif</string>
     <key>ezhtail</key>
     <string>ezhtail.glif</string>
+    <key>ezhtail.smcp</key>
+    <string>ezhtail.smcp.glif</string>
     <key>f</key>
     <string>f.glif</string>
     <key>f.1</key>
@@ -2898,6 +2940,8 @@
     <string>feng.glif</string>
     <key>feng.1</key>
     <string>feng.1.glif</string>
+    <key>feng.smcp</key>
+    <string>feng.smcp.glif</string>
     <key>figuredash</key>
     <string>figuredash.glif</string>
     <key>figuredash.case</key>
@@ -2906,8 +2950,12 @@
     <string>figurespace.glif</string>
     <key>finalkaf</key>
     <string>finalkaf.glif</string>
+    <key>finalkaf.smcp</key>
+    <string>finalkaf.smcp.glif</string>
     <key>finalmem</key>
     <string>finalmem.glif</string>
+    <key>finalmem.smcp</key>
+    <string>finalmem.smcp.glif</string>
     <key>finaltsadi</key>
     <string>finaltsadi.glif</string>
     <key>firsttonechinese</key>
@@ -2996,6 +3044,8 @@
     <string>g.glif</string>
     <key>g.sc</key>
     <string>g.sc.glif</string>
+    <key>g.sc.smcp</key>
+    <string>g.sc.smcp.glif</string>
     <key>g.smcp</key>
     <string>g.smcp.glif</string>
     <key>g.subs</key>
@@ -3038,6 +3088,8 @@
     <string>gcommaaccent.smcp.glif</string>
     <key>gcursive</key>
     <string>gcursive.glif</string>
+    <key>gcursive.smcp</key>
+    <string>gcursive.smcp.glif</string>
     <key>gdotaccent</key>
     <string>gdotaccent.glif</string>
     <key>gdotaccent.smcp</key>
@@ -3074,6 +3126,8 @@
     <string>ghook.glif</string>
     <key>ghook.sc</key>
     <string>ghook.sc.glif</string>
+    <key>ghook.sc.smcp</key>
+    <string>ghook.sc.smcp.glif</string>
     <key>ghook.smcp</key>
     <string>ghook.smcp.glif</string>
     <key>gjecyrillic</key>
@@ -3084,12 +3138,20 @@
     <string>glottalstop.glif</string>
     <key>glottalstopbar</key>
     <string>glottalstopbar.glif</string>
+    <key>glottalstopbar.smcp</key>
+    <string>glottalstopbar.smcp.glif</string>
     <key>glottalstopbarinv</key>
     <string>glottalstopbarinv.glif</string>
+    <key>glottalstopbarinv.smcp</key>
+    <string>glottalstopbarinv.smcp.glif</string>
     <key>glottalstopbarrev</key>
     <string>glottalstopbarrev.glif</string>
+    <key>glottalstopbarrev.smcp</key>
+    <string>glottalstopbarrev.smcp.glif</string>
     <key>glottalstopinv</key>
     <string>glottalstopinv.glif</string>
+    <key>glottalstopinv.smcp</key>
+    <string>glottalstopinv.smcp.glif</string>
     <key>glottalstopmod</key>
     <string>glottalstopmod.glif</string>
     <key>glottalstopreversed.numr</key>
@@ -3150,6 +3212,8 @@
     <string>h.glif</string>
     <key>h.sc</key>
     <string>h.sc.glif</string>
+    <key>h.sc.smcp</key>
+    <string>h.sc.smcp.glif</string>
     <key>h.smcp</key>
     <string>h.smcp.glif</string>
     <key>h.subs</key>
@@ -3216,6 +3280,8 @@
     <string>heavyB_lackH_eart.glif</string>
     <key>henghook</key>
     <string>henghook.glif</string>
+    <key>henghook.smcp</key>
+    <string>henghook.smcp.glif</string>
     <key>hhook</key>
     <string>hhook.glif</string>
     <key>hhook.smcp</key>
@@ -3246,8 +3312,12 @@
     <string>hturn.smcp.glif</string>
     <key>hturnhook2</key>
     <string>hturnhook2.glif</string>
+    <key>hturnhook2.smcp</key>
+    <string>hturnhook2.smcp.glif</string>
     <key>hturnlthook</key>
     <string>hturnlthook.glif</string>
+    <key>hturnlthook.smcp</key>
+    <string>hturnlthook.smcp.glif</string>
     <key>hungarumlaut</key>
     <string>hungarumlaut.glif</string>
     <key>hungarumlautcomb</key>
@@ -3440,6 +3510,8 @@
     <string>iotadieresis.ss07.glif</string>
     <key>iotadieresistonos</key>
     <string>iotadieresistonos.glif</string>
+    <key>iotadieresistonos.smcp</key>
+    <string>iotadieresistonos.smcp.glif</string>
     <key>iotasubcomb</key>
     <string>iotasubcomb.glif</string>
     <key>iotatonos</key>
@@ -3498,14 +3570,20 @@
     <string>jcrosstail.ss07.glif</string>
     <key>jdotless</key>
     <string>jdotless.glif</string>
+    <key>jdotless.smcp</key>
+    <string>jdotless.smcp.glif</string>
     <key>jdotlessbar</key>
     <string>jdotlessbar.glif</string>
+    <key>jdotlessbar.smcp</key>
+    <string>jdotlessbar.smcp.glif</string>
     <key>jecyrillic</key>
     <string>jecyrillic.glif</string>
     <key>jecyrillic.smcp</key>
     <string>jecyrillic.smcp.glif</string>
     <key>jhookdblbar</key>
     <string>jhookdblbar.glif</string>
+    <key>jhookdblbar.smcp</key>
+    <string>jhookdblbar.smcp.glif</string>
     <key>jstroke.ss07</key>
     <string>jstroke.ss07.glif</string>
     <key>k</key>
@@ -3574,6 +3652,8 @@
     <string>kdotbelow.ss07.glif</string>
     <key>kgreenlandic</key>
     <string>kgreenlandic.glif</string>
+    <key>kgreenlandic.smcp</key>
+    <string>kgreenlandic.smcp.glif</string>
     <key>khacyrillic</key>
     <string>khacyrillic.glif</string>
     <key>khacyrillic.smcp</key>
@@ -3608,10 +3688,14 @@
     <string>ksicyrillic.smcp.glif</string>
     <key>kturn</key>
     <string>kturn.glif</string>
+    <key>kturn.smcp</key>
+    <string>kturn.smcp.glif</string>
     <key>l</key>
     <string>l.glif</string>
     <key>l.sc</key>
     <string>l.sc.glif</string>
+    <key>l.sc.smcp</key>
+    <string>l.sc.smcp.glif</string>
     <key>l.smcp</key>
     <string>l.smcp.glif</string>
     <key>l.ss02</key>
@@ -3680,6 +3764,8 @@
     <string>lcommaaccent.ss07.glif</string>
     <key>lcurl</key>
     <string>lcurl.glif</string>
+    <key>lcurl.smcp</key>
+    <string>lcurl.smcp.glif</string>
     <key>ldot</key>
     <string>ldot.glif</string>
     <key>ldot.smcp</key>
@@ -3800,6 +3886,8 @@
     <string>llinebelow.ss02.glif</string>
     <key>lmidtilde</key>
     <string>lmidtilde.glif</string>
+    <key>lmidtilde.smcp</key>
+    <string>lmidtilde.smcp.glif</string>
     <key>lmidtilde.ss02</key>
     <string>lmidtilde.ss02.glif</string>
     <key>logicalnot</key>
@@ -3816,6 +3904,8 @@
     <string>lozenge.glif</string>
     <key>lrthook</key>
     <string>lrthook.glif</string>
+    <key>lrthook.smcp</key>
+    <string>lrthook.smcp.glif</string>
     <key>lslash</key>
     <string>lslash.glif</string>
     <key>lslash.smcp</key>
@@ -3824,12 +3914,18 @@
     <string>lslash.ss02.glif</string>
     <key>lsquare</key>
     <string>lsquare.glif</string>
+    <key>lsquare.smcp</key>
+    <string>lsquare.smcp.glif</string>
     <key>lyogh</key>
     <string>lyogh.glif</string>
+    <key>lyogh.smcp</key>
+    <string>lyogh.smcp.glif</string>
     <key>m</key>
     <string>m.glif</string>
     <key>m.sc</key>
     <string>m.sc.glif</string>
+    <key>m.sc.smcp</key>
+    <string>m.sc.smcp.glif</string>
     <key>m.smcp</key>
     <string>m.smcp.glif</string>
     <key>m.subs</key>
@@ -3884,6 +3980,8 @@
     <string>mediumspace-math.glif</string>
     <key>mhook</key>
     <string>mhook.glif</string>
+    <key>mhook.smcp</key>
+    <string>mhook.smcp.glif</string>
     <key>micro</key>
     <string>micro.glif</string>
     <key>micro.smcp</key>
@@ -3918,6 +4016,8 @@
     <string>mturn.smcp.glif</string>
     <key>mturndescend</key>
     <string>mturndescend.glif</string>
+    <key>mturndescend.smcp</key>
+    <string>mturndescend.smcp.glif</string>
     <key>mugreek</key>
     <string>mugreek.glif</string>
     <key>mugreek.smcp</key>
@@ -3940,6 +4040,8 @@
     <string>n.numr.glif</string>
     <key>n.sc</key>
     <string>n.sc.glif</string>
+    <key>n.sc.smcp</key>
+    <string>n.sc.smcp.glif</string>
     <key>n.smcp</key>
     <string>n.smcp.glif</string>
     <key>n.subs</key>
@@ -3976,6 +4078,8 @@
     <string>ncommaaccent.ss07.glif</string>
     <key>ncurl</key>
     <string>ncurl.glif</string>
+    <key>ncurl.smcp</key>
+    <string>ncurl.smcp.glif</string>
     <key>ndotaccent</key>
     <string>ndotaccent.glif</string>
     <key>ndotaccent.smcp</key>
@@ -4064,6 +4168,8 @@
     <string>notequal.tf.glif</string>
     <key>nrthook</key>
     <string>nrthook.glif</string>
+    <key>nrthook.smcp</key>
+    <string>nrthook.smcp.glif</string>
     <key>ntilde</key>
     <string>ntilde.glif</string>
     <key>ntilde.smcp</key>
@@ -4176,6 +4282,8 @@
     <string>oe.glif</string>
     <key>oe.sc</key>
     <string>oe.sc.glif</string>
+    <key>oe.sc.smcp</key>
+    <string>oe.sc.smcp.glif</string>
     <key>oe.smcp</key>
     <string>oe.smcp.glif</string>
     <key>ogonek</key>
@@ -4508,6 +4616,8 @@
     <string>phigreek.smcp.glif</string>
     <key>philatin</key>
     <string>philatin.glif</string>
+    <key>philatin.smcp</key>
+    <string>philatin.smcp.glif</string>
     <key>phook</key>
     <string>phook.glif</string>
     <key>phook.smcp</key>
@@ -4602,6 +4712,8 @@
     <string>q.sups.glif</string>
     <key>qhook</key>
     <string>qhook.glif</string>
+    <key>qhook.smcp</key>
+    <string>qhook.smcp.glif</string>
     <key>qofdagesh</key>
     <string>qofdagesh.glif</string>
     <key>qrthook</key>
@@ -4752,8 +4864,12 @@
     <string>reversedsemicolon.ss07.glif</string>
     <key>rfishhook</key>
     <string>rfishhook.glif</string>
+    <key>rfishhook.smcp</key>
+    <string>rfishhook.smcp.glif</string>
     <key>rfishhookrev</key>
     <string>rfishhookrev.glif</string>
+    <key>rfishhookrev.smcp</key>
+    <string>rfishhookrev.smcp.glif</string>
     <key>rho</key>
     <string>rho.glif</string>
     <key>rho.smcp</key>
@@ -4822,6 +4938,8 @@
     <string>ringsubcomb.glif</string>
     <key>rinv.sc</key>
     <string>rinv.sc.glif</string>
+    <key>rinv.sc.smcp</key>
+    <string>rinv.sc.smcp.glif</string>
     <key>rinvertedbreve</key>
     <string>rinvertedbreve.glif</string>
     <key>rinvertedbreve.smcp</key>
@@ -4866,10 +4984,16 @@
     <string>rrthook.glif</string>
     <key>rturn</key>
     <string>rturn.glif</string>
+    <key>rturn.smcp</key>
+    <string>rturn.smcp.glif</string>
     <key>rturnascend</key>
     <string>rturnascend.glif</string>
+    <key>rturnascend.smcp</key>
+    <string>rturnascend.smcp.glif</string>
     <key>rturnrthook</key>
     <string>rturnrthook.glif</string>
+    <key>rturnrthook.smcp</key>
+    <string>rturnrthook.smcp.glif</string>
     <key>rturnsuper</key>
     <string>rturnsuper.glif</string>
     <key>rupee</key>
@@ -4922,6 +5046,8 @@
     <string>schwadieresiscyrillic.smcp.glif</string>
     <key>schwahook</key>
     <string>schwahook.glif</string>
+    <key>schwahook.smcp</key>
+    <string>schwahook.smcp.glif</string>
     <key>scircumflex</key>
     <string>scircumflex.glif</string>
     <key>scircumflex.smcp</key>
@@ -5096,6 +5222,8 @@
     <string>squaresubcomb.glif</string>
     <key>srthook</key>
     <string>srthook.glif</string>
+    <key>srthook.smcp</key>
+    <string>srthook.smcp.glif</string>
     <key>sterling</key>
     <string>sterling.glif</string>
     <key>summation</key>
@@ -5108,6 +5236,8 @@
     <string>t.1.glif</string>
     <key>t.sc</key>
     <string>t.sc.glif</string>
+    <key>t.sc.smcp</key>
+    <string>t.sc.smcp.glif</string>
     <key>t.smcp</key>
     <string>t.smcp.glif</string>
     <key>t.subs</key>
@@ -5138,6 +5268,8 @@
     <string>tcaron.smcp.glif</string>
     <key>tccurl</key>
     <string>tccurl.glif</string>
+    <key>tccurl.smcp</key>
+    <string>tccurl.smcp.glif</string>
     <key>tcedilla</key>
     <string>tcedilla.glif</string>
     <key>tcedilla.1</key>
@@ -5166,12 +5298,16 @@
     <string>tcommaaccent.ss07.glif</string>
     <key>tcurl</key>
     <string>tcurl.glif</string>
+    <key>tcurl.smcp</key>
+    <string>tcurl.smcp.glif</string>
     <key>tdieresis</key>
     <string>tdieresis.glif</string>
     <key>tdieresis.1</key>
     <string>tdieresis.1.glif</string>
     <key>tdieresis.1.ss07</key>
     <string>tdieresis.1.ss07.glif</string>
+    <key>tdieresis.smcp</key>
+    <string>tdieresis.smcp.glif</string>
     <key>tdieresis.ss07</key>
     <string>tdieresis.ss07.glif</string>
     <key>tdotaccent</key>
@@ -5210,6 +5346,8 @@
     <string>tenroman.glif</string>
     <key>tesh</key>
     <string>tesh.glif</string>
+    <key>tesh.smcp</key>
+    <string>tesh.smcp.glif</string>
     <key>tetsecyrillic</key>
     <string>tetsecyrillic.glif</string>
     <key>tetsecyrillic.smcp</key>
@@ -5348,6 +5486,8 @@
     <string>tpalatalhook.glif</string>
     <key>tpalatalhook.1</key>
     <string>tpalatalhook.1.glif</string>
+    <key>tpalatalhook.smcp</key>
+    <string>tpalatalhook.smcp.glif</string>
     <key>trademark</key>
     <string>trademark.glif</string>
     <key>triagdn</key>
@@ -5374,6 +5514,8 @@
     <string>trthook.smcp.glif</string>
     <key>ts</key>
     <string>ts.glif</string>
+    <key>ts.smcp</key>
+    <string>ts.smcp.glif</string>
     <key>tsecyrillic</key>
     <string>tsecyrillic.glif</string>
     <key>tsecyrillic.smcp</key>
@@ -5384,6 +5526,8 @@
     <string>tshecyrillic.smcp.glif</string>
     <key>tturn</key>
     <string>tturn.glif</string>
+    <key>tturn.smcp</key>
+    <string>tturn.smcp.glif</string>
     <key>tugrik</key>
     <string>tugrik.glif</string>
     <key>twelveroman</key>
@@ -5724,14 +5868,20 @@
     <string>uni0233.smcp.glif</string>
     <key>uni0238</key>
     <string>uni0238.glif</string>
+    <key>uni0238.smcp</key>
+    <string>uni0238.smcp.glif</string>
     <key>uni0239</key>
     <string>uni0239.glif</string>
+    <key>uni0239.smcp</key>
+    <string>uni0239.smcp.glif</string>
     <key>uni023A</key>
     <string>uni023A_.glif</string>
     <key>uni023E</key>
     <string>uni023E_.glif</string>
     <key>uni023F</key>
     <string>uni023F_.glif</string>
+    <key>uni023F.smcp</key>
+    <string>uni023F_.smcp.glif</string>
     <key>uni0240</key>
     <string>uni0240.glif</string>
     <key>uni0240.smcp</key>
@@ -5782,10 +5932,16 @@
     <string>uni027D_.smcp.glif</string>
     <key>uni0299</key>
     <string>uni0299.glif</string>
+    <key>uni0299.smcp</key>
+    <string>uni0299.smcp.glif</string>
     <key>uni02AB</key>
     <string>uni02A_B_.glif</string>
+    <key>uni02AB.smcp</key>
+    <string>uni02A_B_.smcp.glif</string>
     <key>uni02AC</key>
     <string>uni02A_C_.glif</string>
+    <key>uni02AC.smcp</key>
+    <string>uni02A_C_.smcp.glif</string>
     <key>uni02B2.ccmp</key>
     <string>uni02B_2.ccmp.glif</string>
     <key>uni02EA</key>
@@ -5954,6 +6110,8 @@
     <string>uni03F_B_.smcp.glif</string>
     <key>uni03FC</key>
     <string>uni03F_C_.glif</string>
+    <key>uni03FC.smcp</key>
+    <string>uni03F_C_.smcp.glif</string>
     <key>uni03FD</key>
     <string>uni03F_D_.glif</string>
     <key>uni03FE</key>
@@ -6224,8 +6382,12 @@
     <string>uni1E_2D_.ccmp.glif</string>
     <key>uni1E9D</key>
     <string>uni1E_9D_.glif</string>
+    <key>uni1E9D.smcp</key>
+    <string>uni1E_9D_.smcp.glif</string>
     <key>uni1E9F</key>
     <string>uni1E_9F_.glif</string>
+    <key>uni1E9F.smcp</key>
+    <string>uni1E_9F_.smcp.glif</string>
     <key>uni1ECB.ccmp</key>
     <string>uni1E_C_B_.ccmp.glif</string>
     <key>uni1EFA</key>
@@ -6484,24 +6646,32 @@
     <string>uni1F_4D_.glif</string>
     <key>uni1F50</key>
     <string>uni1F_50.glif</string>
+    <key>uni1F50.smcp</key>
+    <string>uni1F_50.smcp.glif</string>
     <key>uni1F51</key>
     <string>uni1F_51.glif</string>
     <key>uni1F51.smcp</key>
     <string>uni1F_51.smcp.glif</string>
     <key>uni1F52</key>
     <string>uni1F_52.glif</string>
+    <key>uni1F52.smcp</key>
+    <string>uni1F_52.smcp.glif</string>
     <key>uni1F53</key>
     <string>uni1F_53.glif</string>
     <key>uni1F53.smcp</key>
     <string>uni1F_53.smcp.glif</string>
     <key>uni1F54</key>
     <string>uni1F_54.glif</string>
+    <key>uni1F54.smcp</key>
+    <string>uni1F_54.smcp.glif</string>
     <key>uni1F55</key>
     <string>uni1F_55.glif</string>
     <key>uni1F55.smcp</key>
     <string>uni1F_55.smcp.glif</string>
     <key>uni1F56</key>
     <string>uni1F_56.glif</string>
+    <key>uni1F56.smcp</key>
+    <string>uni1F_56.smcp.glif</string>
     <key>uni1F57</key>
     <string>uni1F_57.glif</string>
     <key>uni1F57.smcp</key>
@@ -6620,20 +6790,36 @@
     <string>uni1F_7D_.smcp.glif</string>
     <key>uni1F80</key>
     <string>uni1F_80.glif</string>
+    <key>uni1F80.smcp</key>
+    <string>uni1F_80.smcp.glif</string>
     <key>uni1F81</key>
     <string>uni1F_81.glif</string>
+    <key>uni1F81.smcp</key>
+    <string>uni1F_81.smcp.glif</string>
     <key>uni1F82</key>
     <string>uni1F_82.glif</string>
+    <key>uni1F82.smcp</key>
+    <string>uni1F_82.smcp.glif</string>
     <key>uni1F83</key>
     <string>uni1F_83.glif</string>
+    <key>uni1F83.smcp</key>
+    <string>uni1F_83.smcp.glif</string>
     <key>uni1F84</key>
     <string>uni1F_84.glif</string>
+    <key>uni1F84.smcp</key>
+    <string>uni1F_84.smcp.glif</string>
     <key>uni1F85</key>
     <string>uni1F_85.glif</string>
+    <key>uni1F85.smcp</key>
+    <string>uni1F_85.smcp.glif</string>
     <key>uni1F86</key>
     <string>uni1F_86.glif</string>
+    <key>uni1F86.smcp</key>
+    <string>uni1F_86.smcp.glif</string>
     <key>uni1F87</key>
     <string>uni1F_87.glif</string>
+    <key>uni1F87.smcp</key>
+    <string>uni1F_87.smcp.glif</string>
     <key>uni1F88</key>
     <string>uni1F_88.glif</string>
     <key>uni1F89</key>
@@ -6652,20 +6838,36 @@
     <string>uni1F_8F_.glif</string>
     <key>uni1F90</key>
     <string>uni1F_90.glif</string>
+    <key>uni1F90.smcp</key>
+    <string>uni1F_90.smcp.glif</string>
     <key>uni1F91</key>
     <string>uni1F_91.glif</string>
+    <key>uni1F91.smcp</key>
+    <string>uni1F_91.smcp.glif</string>
     <key>uni1F92</key>
     <string>uni1F_92.glif</string>
+    <key>uni1F92.smcp</key>
+    <string>uni1F_92.smcp.glif</string>
     <key>uni1F93</key>
     <string>uni1F_93.glif</string>
+    <key>uni1F93.smcp</key>
+    <string>uni1F_93.smcp.glif</string>
     <key>uni1F94</key>
     <string>uni1F_94.glif</string>
+    <key>uni1F94.smcp</key>
+    <string>uni1F_94.smcp.glif</string>
     <key>uni1F95</key>
     <string>uni1F_95.glif</string>
+    <key>uni1F95.smcp</key>
+    <string>uni1F_95.smcp.glif</string>
     <key>uni1F96</key>
     <string>uni1F_96.glif</string>
+    <key>uni1F96.smcp</key>
+    <string>uni1F_96.smcp.glif</string>
     <key>uni1F97</key>
     <string>uni1F_97.glif</string>
+    <key>uni1F97.smcp</key>
+    <string>uni1F_97.smcp.glif</string>
     <key>uni1F98</key>
     <string>uni1F_98.glif</string>
     <key>uni1F99</key>
@@ -6684,20 +6886,36 @@
     <string>uni1F_9F_.glif</string>
     <key>uni1FA0</key>
     <string>uni1F_A_0.glif</string>
+    <key>uni1FA0.smcp</key>
+    <string>uni1F_A_0.smcp.glif</string>
     <key>uni1FA1</key>
     <string>uni1F_A_1.glif</string>
+    <key>uni1FA1.smcp</key>
+    <string>uni1F_A_1.smcp.glif</string>
     <key>uni1FA2</key>
     <string>uni1F_A_2.glif</string>
+    <key>uni1FA2.smcp</key>
+    <string>uni1F_A_2.smcp.glif</string>
     <key>uni1FA3</key>
     <string>uni1F_A_3.glif</string>
+    <key>uni1FA3.smcp</key>
+    <string>uni1F_A_3.smcp.glif</string>
     <key>uni1FA4</key>
     <string>uni1F_A_4.glif</string>
+    <key>uni1FA4.smcp</key>
+    <string>uni1F_A_4.smcp.glif</string>
     <key>uni1FA5</key>
     <string>uni1F_A_5.glif</string>
+    <key>uni1FA5.smcp</key>
+    <string>uni1F_A_5.smcp.glif</string>
     <key>uni1FA6</key>
     <string>uni1F_A_6.glif</string>
+    <key>uni1FA6.smcp</key>
+    <string>uni1F_A_6.smcp.glif</string>
     <key>uni1FA7</key>
     <string>uni1F_A_7.glif</string>
+    <key>uni1FA7.smcp</key>
+    <string>uni1F_A_7.smcp.glif</string>
     <key>uni1FA8</key>
     <string>uni1F_A_8.glif</string>
     <key>uni1FA9</key>
@@ -6724,14 +6942,24 @@
     <string>uni1F_B_1.smcp.glif</string>
     <key>uni1FB2</key>
     <string>uni1F_B_2.glif</string>
+    <key>uni1FB2.smcp</key>
+    <string>uni1F_B_2.smcp.glif</string>
     <key>uni1FB3</key>
     <string>uni1F_B_3.glif</string>
+    <key>uni1FB3.smcp</key>
+    <string>uni1F_B_3.smcp.glif</string>
     <key>uni1FB4</key>
     <string>uni1F_B_4.glif</string>
+    <key>uni1FB4.smcp</key>
+    <string>uni1F_B_4.smcp.glif</string>
     <key>uni1FB6</key>
     <string>uni1F_B_6.glif</string>
+    <key>uni1FB6.smcp</key>
+    <string>uni1F_B_6.smcp.glif</string>
     <key>uni1FB7</key>
     <string>uni1F_B_7.glif</string>
+    <key>uni1FB7.smcp</key>
+    <string>uni1F_B_7.smcp.glif</string>
     <key>uni1FB8</key>
     <string>uni1F_B_8.glif</string>
     <key>uni1FB9</key>
@@ -6750,14 +6978,24 @@
     <string>uni1F_C_0.glif</string>
     <key>uni1FC2</key>
     <string>uni1F_C_2.glif</string>
+    <key>uni1FC2.smcp</key>
+    <string>uni1F_C_2.smcp.glif</string>
     <key>uni1FC3</key>
     <string>uni1F_C_3.glif</string>
+    <key>uni1FC3.smcp</key>
+    <string>uni1F_C_3.smcp.glif</string>
     <key>uni1FC4</key>
     <string>uni1F_C_4.glif</string>
+    <key>uni1FC4.smcp</key>
+    <string>uni1F_C_4.smcp.glif</string>
     <key>uni1FC6</key>
     <string>uni1F_C_6.glif</string>
+    <key>uni1FC6.smcp</key>
+    <string>uni1F_C_6.smcp.glif</string>
     <key>uni1FC7</key>
     <string>uni1F_C_7.glif</string>
+    <key>uni1FC7.smcp</key>
+    <string>uni1F_C_7.smcp.glif</string>
     <key>uni1FC8</key>
     <string>uni1F_C_8.glif</string>
     <key>uni1FC9</key>
@@ -6784,12 +7022,20 @@
     <string>uni1F_D_1.smcp.glif</string>
     <key>uni1FD2</key>
     <string>uni1F_D_2.glif</string>
+    <key>uni1FD2.smcp</key>
+    <string>uni1F_D_2.smcp.glif</string>
     <key>uni1FD3</key>
     <string>uni1F_D_3.glif</string>
+    <key>uni1FD3.smcp</key>
+    <string>uni1F_D_3.smcp.glif</string>
     <key>uni1FD6</key>
     <string>uni1F_D_6.glif</string>
+    <key>uni1FD6.smcp</key>
+    <string>uni1F_D_6.smcp.glif</string>
     <key>uni1FD7</key>
     <string>uni1F_D_7.glif</string>
+    <key>uni1FD7.smcp</key>
+    <string>uni1F_D_7.smcp.glif</string>
     <key>uni1FD8</key>
     <string>uni1F_D_8.glif</string>
     <key>uni1FD8.1</key>
@@ -6822,18 +7068,28 @@
     <string>uni1F_E_1.smcp.glif</string>
     <key>uni1FE2</key>
     <string>uni1F_E_2.glif</string>
+    <key>uni1FE2.smcp</key>
+    <string>uni1F_E_2.smcp.glif</string>
     <key>uni1FE3</key>
     <string>uni1F_E_3.glif</string>
+    <key>uni1FE3.smcp</key>
+    <string>uni1F_E_3.smcp.glif</string>
     <key>uni1FE4</key>
     <string>uni1F_E_4.glif</string>
+    <key>uni1FE4.smcp</key>
+    <string>uni1F_E_4.smcp.glif</string>
     <key>uni1FE5</key>
     <string>uni1F_E_5.glif</string>
     <key>uni1FE5.smcp</key>
     <string>uni1F_E_5.smcp.glif</string>
     <key>uni1FE6</key>
     <string>uni1F_E_6.glif</string>
+    <key>uni1FE6.smcp</key>
+    <string>uni1F_E_6.smcp.glif</string>
     <key>uni1FE7</key>
     <string>uni1F_E_7.glif</string>
+    <key>uni1FE7.smcp</key>
+    <string>uni1F_E_7.smcp.glif</string>
     <key>uni1FE8</key>
     <string>uni1F_E_8.glif</string>
     <key>uni1FE9</key>
@@ -6848,14 +7104,24 @@
     <string>uni1F_E_F_.tonos.glif</string>
     <key>uni1FF2</key>
     <string>uni1F_F_2.glif</string>
+    <key>uni1FF2.smcp</key>
+    <string>uni1F_F_2.smcp.glif</string>
     <key>uni1FF3</key>
     <string>uni1F_F_3.glif</string>
+    <key>uni1FF3.smcp</key>
+    <string>uni1F_F_3.smcp.glif</string>
     <key>uni1FF4</key>
     <string>uni1F_F_4.glif</string>
+    <key>uni1FF4.smcp</key>
+    <string>uni1F_F_4.smcp.glif</string>
     <key>uni1FF6</key>
     <string>uni1F_F_6.glif</string>
+    <key>uni1FF6.smcp</key>
+    <string>uni1F_F_6.smcp.glif</string>
     <key>uni1FF7</key>
     <string>uni1F_F_7.glif</string>
+    <key>uni1FF7.smcp</key>
+    <string>uni1F_F_7.smcp.glif</string>
     <key>uni1FF8</key>
     <string>uni1F_F_8.glif</string>
     <key>uni1FF9</key>
@@ -6912,6 +7178,8 @@
     <string>uni214D_.glif</string>
     <key>uni214E</key>
     <string>uni214E_.glif</string>
+    <key>uni214E.smcp</key>
+    <string>uni214E_.smcp.glif</string>
     <key>uni217C</key>
     <string>uni217C_.glif</string>
     <key>uni217D</key>
@@ -7134,6 +7402,8 @@
     <string>upsilondieresis.ss07.glif</string>
     <key>upsilondieresistonos</key>
     <string>upsilondieresistonos.glif</string>
+    <key>upsilondieresistonos.smcp</key>
+    <string>upsilondieresistonos.smcp.glif</string>
     <key>upsilondieresistonos.ss07</key>
     <string>upsilondieresistonos.ss07.glif</string>
     <key>upsilonlatin</key>
@@ -7270,8 +7540,12 @@
     <string>won.glif</string>
     <key>wring</key>
     <string>wring.glif</string>
+    <key>wring.smcp</key>
+    <string>wring.smcp.glif</string>
     <key>wturn</key>
     <string>wturn.glif</string>
+    <key>wturn.smcp</key>
+    <string>wturn.smcp.glif</string>
     <key>wynn</key>
     <string>wynn.glif</string>
     <key>wynn.smcp</key>
@@ -7306,6 +7580,8 @@
     <string>y.glif</string>
     <key>y.sc</key>
     <string>y.sc.glif</string>
+    <key>y.sc.smcp</key>
+    <string>y.sc.smcp.glif</string>
     <key>y.smcp</key>
     <string>y.smcp.glif</string>
     <key>y.subs</key>
@@ -7380,12 +7656,16 @@
     <string>ypogegrammeni.glif</string>
     <key>yring</key>
     <string>yring.glif</string>
+    <key>yring.smcp</key>
+    <string>yring.smcp.glif</string>
     <key>ytilde</key>
     <string>ytilde.glif</string>
     <key>ytilde.smcp</key>
     <string>ytilde.smcp.glif</string>
     <key>yturn</key>
     <string>yturn.glif</string>
+    <key>yturn.smcp</key>
+    <string>yturn.smcp.glif</string>
     <key>yusbigcyrillic</key>
     <string>yusbigcyrillic.glif</string>
     <key>yusbigcyrillic.smcp</key>
@@ -7522,5 +7802,7 @@
     <string>zlinebelow.smcp.glif</string>
     <key>zrthook</key>
     <string>zrthook.glif</string>
+    <key>zrthook.smcp</key>
+    <string>zrthook.smcp.glif</string>
   </dict>
 </plist>

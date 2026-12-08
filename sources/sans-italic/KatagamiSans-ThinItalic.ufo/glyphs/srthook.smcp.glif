@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="srthook.smcp" format="2">
+  <advance width="1072"/>
+  <anchor x="456.0" y="0" name="bottom"/>
+  <anchor x="454.0" y="0" name="cedilla"/>
+  <anchor x="117.0" y="256" name="rthook"/>
+  <anchor x="642.0" y="1118" name="top"/>
+  <anchor x="667.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="srthook" xOffset="31.0"/>
+  </outline>
+</glyph>

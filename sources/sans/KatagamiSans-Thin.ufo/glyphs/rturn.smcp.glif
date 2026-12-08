@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturn.smcp" format="2">
+  <advance width="727"/>
+  <anchor x="475" y="1118" name="top"/>
+  <anchor x="453.0" y="1118.0" name="topr"/>
+  <anchor x="475.0" y="582.0" name="cross"/>
+  <anchor x="375" y="0" name="bottom"/>
+  <anchor x="499" y="0" name="bottomr"/>
+  <anchor x="375" y="0" name="cedilla"/>
+  <anchor x="417" y="0" name="ogonek"/>
+  <outline>
+    <component base="rturn" xOffset="31"/>
+  </outline>
+</glyph>

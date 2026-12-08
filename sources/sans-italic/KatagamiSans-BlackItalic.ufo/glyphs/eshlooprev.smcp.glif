@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eshlooprev.smcp" format="2">
+  <advance width="1551"/>
+  <anchor x="931.1260505458358" y="1490" name="top"/>
+  <anchor x="610.9544267481489" y="-444" name="bottom"/>
+  <outline>
+    <component base="eshlooprev" xOffset="31.0"/>
+  </outline>
+</glyph>

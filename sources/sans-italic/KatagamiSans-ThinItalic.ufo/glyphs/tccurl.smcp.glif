@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tccurl.smcp" format="2">
+  <advance width="1621"/>
+  <anchor x="909.1260505458358" y="1490" name="top"/>
+  <anchor x="662.4581501019095" y="0" name="bottom"/>
+  <anchor x="662.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1091.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="tccurl" xOffset="31.0"/>
+  </outline>
+</glyph>

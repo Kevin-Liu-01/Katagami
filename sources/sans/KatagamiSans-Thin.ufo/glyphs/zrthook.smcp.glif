@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zrthook.smcp" format="2">
+  <advance width="1133"/>
+  <anchor x="535" y="0" name="bottom"/>
+  <anchor x="945" y="0" name="bottomr"/>
+  <anchor x="551" y="558" name="cross"/>
+  <anchor x="551" y="1118" name="top"/>
+  <anchor x="535" y="0" name="cedilla"/>
+  <anchor x="962" y="0" name="ogonek"/>
+  <outline>
+    <component base="zrthook" xOffset="31"/>
+  </outline>
+</glyph>

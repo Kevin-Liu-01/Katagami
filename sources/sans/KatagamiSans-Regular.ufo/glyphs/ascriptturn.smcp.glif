@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ascriptturn.smcp" format="2">
+  <advance width="1315"/>
+  <anchor x="671" y="0" name="bottom"/>
+  <anchor x="189" y="0" name="bottomr"/>
+  <anchor x="189" y="0" name="ogonek"/>
+  <anchor x="670" y="1118" name="top"/>
+  <anchor x="189" y="1118" name="topr"/>
+  <anchor x="671" y="0" name="cedilla"/>
+  <outline>
+    <component base="ascriptturn" xOffset="31"/>
+  </outline>
+</glyph>

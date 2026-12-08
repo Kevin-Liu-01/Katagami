@@ -43,11 +43,11 @@ The drawing above is the first thing on [the website](https://katagami.kevinliu.
 
 | Member | For | Weights | Glyphs | Files |
 |---|---|---|---|---|
-| **Katagami Sans** | Interfaces and display: squared bowls, level cuts and square punctuation | 100 to 900 | 15,234 and 15,235 | `fonts/sans/KatagamiSans[wght].ttf`, `KatagamiSans-Italic[wght].ttf` |
-| **Katagami Round** | Softer interfaces: bowls squared less, every corner rounded at 0.22 stems | 100 to 900 | 15,234 and 15,235 | `fonts/round/KatagamiRound[wght].ttf`, `KatagamiRound-Italic[wght].ttf` |
-| **Katagami Text** | Long reading: an x-height 0.71 of the caps and tighter spacing | 100 to 900 | 15,234 and 15,235 | `fonts/text/KatagamiText[wght].ttf`, `KatagamiText-Italic[wght].ttf` |
-| **Katagami Serif** | Reading with serifs: Text with wedge serifs, sloped heads, beaked terminals and high contrast, after Geist Serif, with a two-bowl g in `ss09` | 100 to 900 | 15,243 and 15,244 | `fonts/serif/KatagamiSerif[wght].ttf`, `KatagamiSerif-Italic[wght].ttf` |
-| **Katagami Mono** | Code and terminals: a 0.625 em cell, every confusable character drawn apart, opt-in code ligatures | 100 to 700 | 4,146 and 4,146 | `fonts/mono/KatagamiMono[wght].ttf`, `KatagamiMono-Italic[wght].ttf` |
+| **Katagami Sans** | Interfaces and display: squared bowls, level cuts and square punctuation | 100 to 900 | 15,375 and 15,376 | `fonts/sans/KatagamiSans[wght].ttf`, `KatagamiSans-Italic[wght].ttf` |
+| **Katagami Round** | Softer interfaces: bowls squared less, every corner rounded at 0.22 stems | 100 to 900 | 15,375 and 15,376 | `fonts/round/KatagamiRound[wght].ttf`, `KatagamiRound-Italic[wght].ttf` |
+| **Katagami Text** | Long reading: an x-height 0.71 of the caps and tighter spacing | 100 to 900 | 15,375 and 15,376 | `fonts/text/KatagamiText[wght].ttf`, `KatagamiText-Italic[wght].ttf` |
+| **Katagami Serif** | Reading with serifs: Text with wedge serifs, sloped heads, beaked terminals and high contrast, after Geist Serif, with a two-bowl g in `ss09` | 100 to 900 | 15,384 and 15,385 | `fonts/serif/KatagamiSerif[wght].ttf`, `KatagamiSerif-Italic[wght].ttf` |
+| **Katagami Mono** | Code and terminals: a 0.625 em cell, every confusable character drawn apart, opt-in code ligatures | 100 to 700 | 4,287 and 4,287 | `fonts/mono/KatagamiMono[wght].ttf`, `KatagamiMono-Italic[wght].ttf` |
 
 The Glyphs column gives the roman's count, then the Italic's. Each Italic maps every character its roman maps.
 
@@ -130,7 +130,7 @@ Katagami Mono draws the box-drawing and block elements, all 256 Braille patterns
   <img src="docs/readme/features-light.png" alt="Eight OpenType features, each off and on: fractions, small capitals, slashed zero, single-story a, disambiguation, circled characters, scientific inferiors and code ligatures">
 </picture>
 
-Every member carries Inter's features with their labels, among them tabular and proportional figures, fractions, superiors and inferiors, ordinals, the slashed zero, case-sensitive forms, 16 character variants and 8 stylistic sets. Katagami adds small capitals (`smcp`, `c2sc`) for 628 letters. Katagami Mono adds code ligatures for `->`, `<-`, `=>`, `!=`, `==`, `===`, `!==`, `>=` and `<=` (`dlig`), and each character in a ligature keeps its own cell. The ligatures stay off until you turn them on. The [features page](https://katagami.kevinliu.studio/features) shows every feature off and on, with the CSS to turn it on.
+Every member carries Inter's features with their labels, among them tabular and proportional figures, fractions, superiors and inferiors, ordinals, the slashed zero, case-sensitive forms, 16 character variants and 8 stylistic sets. Katagami adds small capitals (`smcp`, `c2sc`) for every Latin, Greek and Cyrillic letter. Katagami Mono adds code ligatures for `->`, `<-`, `=>`, `!=`, `==`, `===`, `!==`, `>=` and `<=` (`dlig`), and each character in a ligature keeps its own cell. The ligatures stay off until you turn them on. The [features page](https://katagami.kevinliu.studio/features) shows every feature off and on, with the CSS to turn it on.
 
 ## Use it
 

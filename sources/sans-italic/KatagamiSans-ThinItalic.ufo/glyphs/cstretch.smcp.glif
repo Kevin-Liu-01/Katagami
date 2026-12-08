@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cstretch.smcp" format="2">
+  <advance width="1077"/>
+  <anchor x="642.5418498980905" y="1118" name="top"/>
+  <anchor x="384.2855246010937" y="-442" name="bottom"/>
+  <outline>
+    <component base="cstretch" xOffset="31.0"/>
+  </outline>
+</glyph>

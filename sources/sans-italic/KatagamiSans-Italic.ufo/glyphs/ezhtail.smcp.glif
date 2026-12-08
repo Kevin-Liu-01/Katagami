@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhtail.smcp" format="2">
+  <advance width="1171"/>
+  <anchor x="682" y="1118" name="top"/>
+  <anchor x="421.9544267481489" y="-444" name="bottom"/>
+  <outline>
+    <component base="ezhtail" xOffset="31.0"/>
+  </outline>
+</glyph>

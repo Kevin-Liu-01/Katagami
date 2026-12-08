@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wring.smcp" format="2">
+  <advance width="1494"/>
+  <anchor x="654.6186876422247" y="2.3136527109140546" name="bottom"/>
+  <anchor x="839.1844967434383" y="1115.686347289086" name="top"/>
+  <anchor x="654.6186876422247" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="1051.7401592089989" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <component base="w.smcp"/>
+    <component base="ringcomb" xOffset="506.1844967434384" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturnlthook.smcp" format="2">
+  <advance width="1355"/>
+  <anchor x="701.5418498980905" y="1118" name="top"/>
+  <anchor x="447.25869883643213" y="-418" name="bottom"/>
+  <outline>
+    <component base="hturnlthook" xOffset="31.0"/>
+  </outline>
+</glyph>

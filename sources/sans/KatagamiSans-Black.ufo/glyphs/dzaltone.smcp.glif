@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzaltone.smcp" format="2">
+  <advance width="2500"/>
+  <anchor x="683" y="0" name="bottom"/>
+  <anchor x="969" y="1304" name="cross"/>
+  <anchor x="515" y="1304" name="top"/>
+  <anchor x="1251" y="1490" name="topbar"/>
+  <anchor x="1251" y="0" name="bottomr"/>
+  <anchor x="1369" y="1490" name="raccent"/>
+  <anchor x="683" y="0" name="cedilla"/>
+  <anchor x="1903" y="0" name="ogonek"/>
+  <outline>
+    <component base="dzaltone" xOffset="31"/>
+  </outline>
+</glyph>

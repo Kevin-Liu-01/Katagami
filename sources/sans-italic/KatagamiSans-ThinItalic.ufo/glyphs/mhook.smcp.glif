@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mhook.smcp" format="2">
+  <advance width="1835"/>
+  <anchor x="825.4581501019095" y="0" name="bottom"/>
+  <anchor x="1468.4581501019095" y="0" name="lfthook"/>
+  <anchor x="1010.5418498980905" y="1118" name="top"/>
+  <anchor x="825.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1238.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="mhook" xOffset="31.0"/>
+  </outline>
+</glyph>

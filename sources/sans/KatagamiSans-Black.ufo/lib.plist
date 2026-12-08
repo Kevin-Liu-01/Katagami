@@ -3789,6 +3789,8 @@
       <string>base</string>
       <key>Iota</key>
       <string>base</string>
+      <key>Iota.smcp</key>
+      <string>base</string>
       <key>IotaGreek</key>
       <string>base</string>
       <key>Iotadieresis</key>
@@ -4345,13 +4347,19 @@
       <string>base</string>
       <key>Upsilonacutehooksymbolgreek</key>
       <string>base</string>
+      <key>Upsilonacutehooksymbolgreek.smcp</key>
+      <string>base</string>
       <key>Upsilondieresis</key>
       <string>base</string>
       <key>UpsilondieresishookSymbol.ss07</key>
       <string>base</string>
       <key>Upsilondieresishooksymbolgreek</key>
       <string>base</string>
+      <key>Upsilondieresishooksymbolgreek.smcp</key>
+      <string>base</string>
       <key>Upsilonhooksymbol</key>
+      <string>base</string>
+      <key>Upsilonhooksymbol.smcp</key>
       <string>base</string>
       <key>Upsilontonos</key>
       <string>base</string>
@@ -4626,6 +4634,8 @@
       <key>a.2.sups</key>
       <string>base</string>
       <key>a.sc</key>
+      <string>base</string>
+      <key>a.sc.smcp</key>
       <string>base</string>
       <key>a.smcp</key>
       <string>base</string>
@@ -5043,6 +5053,8 @@
       <string>base</string>
       <key>arighthalfring.2</key>
       <string>base</string>
+      <key>arighthalfring.smcp</key>
+      <string>base</string>
       <key>aring</key>
       <string>base</string>
       <key>aring.1</key>
@@ -5100,6 +5112,8 @@
       <key>ascript_uni02DE</key>
       <string>base</string>
       <key>ascriptturn</key>
+      <string>base</string>
+      <key>ascriptturn.smcp</key>
       <string>base</string>
       <key>asterisk</key>
       <string>base</string>
@@ -5517,6 +5531,8 @@
       <string>base</string>
       <key>cstretch</key>
       <string>base</string>
+      <key>cstretch.smcp</key>
+      <string>base</string>
       <key>cstroke</key>
       <string>base</string>
       <key>cstroke.smcp</key>
@@ -5567,6 +5583,8 @@
       <string>base</string>
       <key>dcurl</key>
       <string>base</string>
+      <key>dcurl.smcp</key>
+      <string>base</string>
       <key>ddotaccent</key>
       <string>base</string>
       <key>ddotaccent.smcp</key>
@@ -5600,6 +5618,8 @@
       <key>delta.smcp</key>
       <string>base</string>
       <key>deltaturn</key>
+      <string>base</string>
+      <key>deltaturn.smcp</key>
       <string>base</string>
       <key>dhook</key>
       <string>base</string>
@@ -5781,11 +5801,15 @@
       <string>base</string>
       <key>dyogh</key>
       <string>base</string>
+      <key>dyogh.smcp</key>
+      <string>base</string>
       <key>dz</key>
       <string>base</string>
       <key>dz.smcp</key>
       <string>base</string>
       <key>dzaltone</key>
+      <string>base</string>
+      <key>dzaltone.smcp</key>
       <string>base</string>
       <key>dzcaron</key>
       <string>base</string>
@@ -6015,11 +6039,19 @@
       <string>base</string>
       <key>epsilon1rev</key>
       <string>base</string>
+      <key>epsilon1rev.smcp</key>
+      <string>base</string>
       <key>epsilon1revclosed</key>
+      <string>base</string>
+      <key>epsilon1revclosed.smcp</key>
       <string>base</string>
       <key>epsilon1revhook</key>
       <string>base</string>
+      <key>epsilon1revhook.smcp</key>
+      <string>base</string>
       <key>epsilonclosed</key>
+      <string>base</string>
+      <key>epsilonclosed.smcp</key>
       <string>base</string>
       <key>epsilontonos</key>
       <string>base</string>
@@ -6053,6 +6085,8 @@
       <string>base</string>
       <key>erev</key>
       <string>base</string>
+      <key>erev.smcp</key>
+      <string>base</string>
       <key>ereversedcyrillic</key>
       <string>base</string>
       <key>ereversedcyrillic.smcp</key>
@@ -6071,7 +6105,11 @@
       <string>base</string>
       <key>eshcurl</key>
       <string>base</string>
+      <key>eshcurl.smcp</key>
+      <string>base</string>
       <key>eshlooprev</key>
+      <string>base</string>
+      <key>eshlooprev.smcp</key>
       <string>base</string>
       <key>estimated</key>
       <string>base</string>
@@ -6131,11 +6169,15 @@
       <string>base</string>
       <key>ezhcurl</key>
       <string>base</string>
+      <key>ezhcurl.smcp</key>
+      <string>base</string>
       <key>ezhreversed</key>
       <string>base</string>
       <key>ezhreversed.smcp</key>
       <string>base</string>
       <key>ezhtail</key>
+      <string>base</string>
+      <key>ezhtail.smcp</key>
       <string>base</string>
       <key>f</key>
       <string>base</string>
@@ -6165,6 +6207,8 @@
       <string>base</string>
       <key>feng.1</key>
       <string>base</string>
+      <key>feng.smcp</key>
+      <string>base</string>
       <key>figuredash</key>
       <string>base</string>
       <key>figuredash.case</key>
@@ -6173,7 +6217,11 @@
       <string>base</string>
       <key>finalkaf</key>
       <string>base</string>
+      <key>finalkaf.smcp</key>
+      <string>base</string>
       <key>finalmem</key>
+      <string>base</string>
+      <key>finalmem.smcp</key>
       <string>base</string>
       <key>finaltsadi</key>
       <string>base</string>
@@ -6263,6 +6311,8 @@
       <string>base</string>
       <key>g.sc</key>
       <string>base</string>
+      <key>g.sc.smcp</key>
+      <string>base</string>
       <key>g.smcp</key>
       <string>base</string>
       <key>g.subs</key>
@@ -6305,6 +6355,8 @@
       <string>base</string>
       <key>gcursive</key>
       <string>base</string>
+      <key>gcursive.smcp</key>
+      <string>base</string>
       <key>gdotaccent</key>
       <string>base</string>
       <key>gdotaccent.smcp</key>
@@ -6341,6 +6393,8 @@
       <string>base</string>
       <key>ghook.sc</key>
       <string>base</string>
+      <key>ghook.sc.smcp</key>
+      <string>base</string>
       <key>ghook.smcp</key>
       <string>base</string>
       <key>gjecyrillic</key>
@@ -6351,11 +6405,19 @@
       <string>base</string>
       <key>glottalstopbar</key>
       <string>base</string>
+      <key>glottalstopbar.smcp</key>
+      <string>base</string>
       <key>glottalstopbarinv</key>
+      <string>base</string>
+      <key>glottalstopbarinv.smcp</key>
       <string>base</string>
       <key>glottalstopbarrev</key>
       <string>base</string>
+      <key>glottalstopbarrev.smcp</key>
+      <string>base</string>
       <key>glottalstopinv</key>
+      <string>base</string>
+      <key>glottalstopinv.smcp</key>
       <string>base</string>
       <key>glottalstopmod</key>
       <string>base</string>
@@ -6416,6 +6478,8 @@
       <key>h</key>
       <string>base</string>
       <key>h.sc</key>
+      <string>base</string>
+      <key>h.sc.smcp</key>
       <string>base</string>
       <key>h.smcp</key>
       <string>base</string>
@@ -6483,6 +6547,8 @@
       <string>base</string>
       <key>henghook</key>
       <string>base</string>
+      <key>henghook.smcp</key>
+      <string>base</string>
       <key>hhook</key>
       <string>base</string>
       <key>hhook.smcp</key>
@@ -6513,7 +6579,11 @@
       <string>base</string>
       <key>hturnhook2</key>
       <string>base</string>
+      <key>hturnhook2.smcp</key>
+      <string>base</string>
       <key>hturnlthook</key>
+      <string>base</string>
+      <key>hturnlthook.smcp</key>
       <string>base</string>
       <key>hungarumlaut</key>
       <string>base</string>
@@ -6707,6 +6777,8 @@
       <string>base</string>
       <key>iotadieresistonos</key>
       <string>base</string>
+      <key>iotadieresistonos.smcp</key>
+      <string>base</string>
       <key>iotasubcomb</key>
       <string>base</string>
       <key>iotatonos</key>
@@ -6765,13 +6837,19 @@
       <string>base</string>
       <key>jdotless</key>
       <string>base</string>
+      <key>jdotless.smcp</key>
+      <string>base</string>
       <key>jdotlessbar</key>
+      <string>base</string>
+      <key>jdotlessbar.smcp</key>
       <string>base</string>
       <key>jecyrillic</key>
       <string>base</string>
       <key>jecyrillic.smcp</key>
       <string>base</string>
       <key>jhookdblbar</key>
+      <string>base</string>
+      <key>jhookdblbar.smcp</key>
       <string>base</string>
       <key>jstroke.ss07</key>
       <string>base</string>
@@ -6841,6 +6919,8 @@
       <string>base</string>
       <key>kgreenlandic</key>
       <string>base</string>
+      <key>kgreenlandic.smcp</key>
+      <string>base</string>
       <key>khacyrillic</key>
       <string>base</string>
       <key>khacyrillic.smcp</key>
@@ -6875,9 +6955,13 @@
       <string>base</string>
       <key>kturn</key>
       <string>base</string>
+      <key>kturn.smcp</key>
+      <string>base</string>
       <key>l</key>
       <string>base</string>
       <key>l.sc</key>
+      <string>base</string>
+      <key>l.sc.smcp</key>
       <string>base</string>
       <key>l.smcp</key>
       <string>base</string>
@@ -6946,6 +7030,8 @@
       <key>lcommaaccent.ss07</key>
       <string>base</string>
       <key>lcurl</key>
+      <string>base</string>
+      <key>lcurl.smcp</key>
       <string>base</string>
       <key>ldot</key>
       <string>base</string>
@@ -7067,6 +7153,8 @@
       <string>base</string>
       <key>lmidtilde</key>
       <string>base</string>
+      <key>lmidtilde.smcp</key>
+      <string>base</string>
       <key>lmidtilde.ss02</key>
       <string>base</string>
       <key>logicalnot</key>
@@ -7083,6 +7171,8 @@
       <string>base</string>
       <key>lrthook</key>
       <string>base</string>
+      <key>lrthook.smcp</key>
+      <string>base</string>
       <key>lslash</key>
       <string>base</string>
       <key>lslash.smcp</key>
@@ -7091,11 +7181,17 @@
       <string>base</string>
       <key>lsquare</key>
       <string>base</string>
+      <key>lsquare.smcp</key>
+      <string>base</string>
       <key>lyogh</key>
+      <string>base</string>
+      <key>lyogh.smcp</key>
       <string>base</string>
       <key>m</key>
       <string>base</string>
       <key>m.sc</key>
+      <string>base</string>
+      <key>m.sc.smcp</key>
       <string>base</string>
       <key>m.smcp</key>
       <string>base</string>
@@ -7151,6 +7247,8 @@
       <string>base</string>
       <key>mhook</key>
       <string>base</string>
+      <key>mhook.smcp</key>
+      <string>base</string>
       <key>micro</key>
       <string>base</string>
       <key>micro.smcp</key>
@@ -7185,6 +7283,8 @@
       <string>base</string>
       <key>mturndescend</key>
       <string>base</string>
+      <key>mturndescend.smcp</key>
+      <string>base</string>
       <key>mugreek</key>
       <string>base</string>
       <key>mugreek.smcp</key>
@@ -7206,6 +7306,8 @@
       <key>n.numr</key>
       <string>base</string>
       <key>n.sc</key>
+      <string>base</string>
+      <key>n.sc.smcp</key>
       <string>base</string>
       <key>n.smcp</key>
       <string>base</string>
@@ -7242,6 +7344,8 @@
       <key>ncommaaccent.ss07</key>
       <string>base</string>
       <key>ncurl</key>
+      <string>base</string>
+      <key>ncurl.smcp</key>
       <string>base</string>
       <key>ndotaccent</key>
       <string>base</string>
@@ -7330,6 +7434,8 @@
       <key>notequal.tf</key>
       <string>base</string>
       <key>nrthook</key>
+      <string>base</string>
+      <key>nrthook.smcp</key>
       <string>base</string>
       <key>ntilde</key>
       <string>base</string>
@@ -7442,6 +7548,8 @@
       <key>oe</key>
       <string>base</string>
       <key>oe.sc</key>
+      <string>base</string>
+      <key>oe.sc.smcp</key>
       <string>base</string>
       <key>oe.smcp</key>
       <string>base</string>
@@ -7775,6 +7883,8 @@
       <string>base</string>
       <key>philatin</key>
       <string>base</string>
+      <key>philatin.smcp</key>
+      <string>base</string>
       <key>phook</key>
       <string>base</string>
       <key>phook.smcp</key>
@@ -7868,6 +7978,8 @@
       <key>q.sups</key>
       <string>base</string>
       <key>qhook</key>
+      <string>base</string>
+      <key>qhook.smcp</key>
       <string>base</string>
       <key>qofdagesh</key>
       <string>base</string>
@@ -8019,7 +8131,11 @@
       <string>base</string>
       <key>rfishhook</key>
       <string>base</string>
+      <key>rfishhook.smcp</key>
+      <string>base</string>
       <key>rfishhookrev</key>
+      <string>base</string>
+      <key>rfishhookrev.smcp</key>
       <string>base</string>
       <key>rho</key>
       <string>base</string>
@@ -8089,6 +8205,8 @@
       <string>mark</string>
       <key>rinv.sc</key>
       <string>base</string>
+      <key>rinv.sc.smcp</key>
+      <string>base</string>
       <key>rinvertedbreve</key>
       <string>base</string>
       <key>rinvertedbreve.smcp</key>
@@ -8133,9 +8251,15 @@
       <string>base</string>
       <key>rturn</key>
       <string>base</string>
+      <key>rturn.smcp</key>
+      <string>base</string>
       <key>rturnascend</key>
       <string>base</string>
+      <key>rturnascend.smcp</key>
+      <string>base</string>
       <key>rturnrthook</key>
+      <string>base</string>
+      <key>rturnrthook.smcp</key>
       <string>base</string>
       <key>rturnsuper</key>
       <string>base</string>
@@ -8188,6 +8312,8 @@
       <key>schwadieresiscyrillic.smcp</key>
       <string>base</string>
       <key>schwahook</key>
+      <string>base</string>
+      <key>schwahook.smcp</key>
       <string>base</string>
       <key>scircumflex</key>
       <string>base</string>
@@ -8363,6 +8489,8 @@
       <string>base</string>
       <key>srthook</key>
       <string>base</string>
+      <key>srthook.smcp</key>
+      <string>base</string>
       <key>sterling</key>
       <string>base</string>
       <key>summation</key>
@@ -8374,6 +8502,8 @@
       <key>t.1</key>
       <string>base</string>
       <key>t.sc</key>
+      <string>base</string>
+      <key>t.sc.smcp</key>
       <string>base</string>
       <key>t.smcp</key>
       <string>base</string>
@@ -8405,6 +8535,8 @@
       <string>base</string>
       <key>tccurl</key>
       <string>base</string>
+      <key>tccurl.smcp</key>
+      <string>base</string>
       <key>tcedilla</key>
       <string>base</string>
       <key>tcedilla.1</key>
@@ -8433,11 +8565,15 @@
       <string>base</string>
       <key>tcurl</key>
       <string>base</string>
+      <key>tcurl.smcp</key>
+      <string>base</string>
       <key>tdieresis</key>
       <string>base</string>
       <key>tdieresis.1</key>
       <string>base</string>
       <key>tdieresis.1.ss07</key>
+      <string>base</string>
+      <key>tdieresis.smcp</key>
       <string>base</string>
       <key>tdieresis.ss07</key>
       <string>base</string>
@@ -8476,6 +8612,8 @@
       <key>tenroman</key>
       <string>base</string>
       <key>tesh</key>
+      <string>base</string>
+      <key>tesh.smcp</key>
       <string>base</string>
       <key>tetsecyrillic</key>
       <string>base</string>
@@ -8615,6 +8753,8 @@
       <string>base</string>
       <key>tpalatalhook.1</key>
       <string>base</string>
+      <key>tpalatalhook.smcp</key>
+      <string>base</string>
       <key>trademark</key>
       <string>base</string>
       <key>triagdn</key>
@@ -8641,6 +8781,8 @@
       <string>base</string>
       <key>ts</key>
       <string>base</string>
+      <key>ts.smcp</key>
+      <string>base</string>
       <key>tsecyrillic</key>
       <string>base</string>
       <key>tsecyrillic.smcp</key>
@@ -8650,6 +8792,8 @@
       <key>tshecyrillic.smcp</key>
       <string>base</string>
       <key>tturn</key>
+      <string>base</string>
+      <key>tturn.smcp</key>
       <string>base</string>
       <key>tugrik</key>
       <string>base</string>
@@ -8991,13 +9135,19 @@
       <string>base</string>
       <key>uni0238</key>
       <string>base</string>
+      <key>uni0238.smcp</key>
+      <string>base</string>
       <key>uni0239</key>
+      <string>base</string>
+      <key>uni0239.smcp</key>
       <string>base</string>
       <key>uni023A</key>
       <string>base</string>
       <key>uni023E</key>
       <string>base</string>
       <key>uni023F</key>
+      <string>base</string>
+      <key>uni023F.smcp</key>
       <string>base</string>
       <key>uni0240</key>
       <string>base</string>
@@ -9049,9 +9199,15 @@
       <string>base</string>
       <key>uni0299</key>
       <string>base</string>
+      <key>uni0299.smcp</key>
+      <string>base</string>
       <key>uni02AB</key>
       <string>base</string>
+      <key>uni02AB.smcp</key>
+      <string>base</string>
       <key>uni02AC</key>
+      <string>base</string>
+      <key>uni02AC.smcp</key>
       <string>base</string>
       <key>uni02B2.ccmp</key>
       <string>base</string>
@@ -9220,6 +9376,8 @@
       <key>uni03FB.smcp</key>
       <string>base</string>
       <key>uni03FC</key>
+      <string>base</string>
+      <key>uni03FC.smcp</key>
       <string>base</string>
       <key>uni03FD</key>
       <string>base</string>
@@ -9491,7 +9649,11 @@
       <string>base</string>
       <key>uni1E9D</key>
       <string>base</string>
+      <key>uni1E9D.smcp</key>
+      <string>base</string>
       <key>uni1E9F</key>
+      <string>base</string>
+      <key>uni1E9F.smcp</key>
       <string>base</string>
       <key>uni1ECB.ccmp</key>
       <string>base</string>
@@ -9751,11 +9913,15 @@
       <string>base</string>
       <key>uni1F50</key>
       <string>base</string>
+      <key>uni1F50.smcp</key>
+      <string>base</string>
       <key>uni1F51</key>
       <string>base</string>
       <key>uni1F51.smcp</key>
       <string>base</string>
       <key>uni1F52</key>
+      <string>base</string>
+      <key>uni1F52.smcp</key>
       <string>base</string>
       <key>uni1F53</key>
       <string>base</string>
@@ -9763,11 +9929,15 @@
       <string>base</string>
       <key>uni1F54</key>
       <string>base</string>
+      <key>uni1F54.smcp</key>
+      <string>base</string>
       <key>uni1F55</key>
       <string>base</string>
       <key>uni1F55.smcp</key>
       <string>base</string>
       <key>uni1F56</key>
+      <string>base</string>
+      <key>uni1F56.smcp</key>
       <string>base</string>
       <key>uni1F57</key>
       <string>base</string>
@@ -9887,19 +10057,35 @@
       <string>base</string>
       <key>uni1F80</key>
       <string>base</string>
+      <key>uni1F80.smcp</key>
+      <string>base</string>
       <key>uni1F81</key>
+      <string>base</string>
+      <key>uni1F81.smcp</key>
       <string>base</string>
       <key>uni1F82</key>
       <string>base</string>
+      <key>uni1F82.smcp</key>
+      <string>base</string>
       <key>uni1F83</key>
+      <string>base</string>
+      <key>uni1F83.smcp</key>
       <string>base</string>
       <key>uni1F84</key>
       <string>base</string>
+      <key>uni1F84.smcp</key>
+      <string>base</string>
       <key>uni1F85</key>
+      <string>base</string>
+      <key>uni1F85.smcp</key>
       <string>base</string>
       <key>uni1F86</key>
       <string>base</string>
+      <key>uni1F86.smcp</key>
+      <string>base</string>
       <key>uni1F87</key>
+      <string>base</string>
+      <key>uni1F87.smcp</key>
       <string>base</string>
       <key>uni1F88</key>
       <string>base</string>
@@ -9919,19 +10105,35 @@
       <string>base</string>
       <key>uni1F90</key>
       <string>base</string>
+      <key>uni1F90.smcp</key>
+      <string>base</string>
       <key>uni1F91</key>
+      <string>base</string>
+      <key>uni1F91.smcp</key>
       <string>base</string>
       <key>uni1F92</key>
       <string>base</string>
+      <key>uni1F92.smcp</key>
+      <string>base</string>
       <key>uni1F93</key>
+      <string>base</string>
+      <key>uni1F93.smcp</key>
       <string>base</string>
       <key>uni1F94</key>
       <string>base</string>
+      <key>uni1F94.smcp</key>
+      <string>base</string>
       <key>uni1F95</key>
+      <string>base</string>
+      <key>uni1F95.smcp</key>
       <string>base</string>
       <key>uni1F96</key>
       <string>base</string>
+      <key>uni1F96.smcp</key>
+      <string>base</string>
       <key>uni1F97</key>
+      <string>base</string>
+      <key>uni1F97.smcp</key>
       <string>base</string>
       <key>uni1F98</key>
       <string>base</string>
@@ -9951,19 +10153,35 @@
       <string>base</string>
       <key>uni1FA0</key>
       <string>base</string>
+      <key>uni1FA0.smcp</key>
+      <string>base</string>
       <key>uni1FA1</key>
+      <string>base</string>
+      <key>uni1FA1.smcp</key>
       <string>base</string>
       <key>uni1FA2</key>
       <string>base</string>
+      <key>uni1FA2.smcp</key>
+      <string>base</string>
       <key>uni1FA3</key>
+      <string>base</string>
+      <key>uni1FA3.smcp</key>
       <string>base</string>
       <key>uni1FA4</key>
       <string>base</string>
+      <key>uni1FA4.smcp</key>
+      <string>base</string>
       <key>uni1FA5</key>
+      <string>base</string>
+      <key>uni1FA5.smcp</key>
       <string>base</string>
       <key>uni1FA6</key>
       <string>base</string>
+      <key>uni1FA6.smcp</key>
+      <string>base</string>
       <key>uni1FA7</key>
+      <string>base</string>
+      <key>uni1FA7.smcp</key>
       <string>base</string>
       <key>uni1FA8</key>
       <string>base</string>
@@ -9991,13 +10209,23 @@
       <string>base</string>
       <key>uni1FB2</key>
       <string>base</string>
+      <key>uni1FB2.smcp</key>
+      <string>base</string>
       <key>uni1FB3</key>
+      <string>base</string>
+      <key>uni1FB3.smcp</key>
       <string>base</string>
       <key>uni1FB4</key>
       <string>base</string>
+      <key>uni1FB4.smcp</key>
+      <string>base</string>
       <key>uni1FB6</key>
       <string>base</string>
+      <key>uni1FB6.smcp</key>
+      <string>base</string>
       <key>uni1FB7</key>
+      <string>base</string>
+      <key>uni1FB7.smcp</key>
       <string>base</string>
       <key>uni1FB8</key>
       <string>base</string>
@@ -10017,13 +10245,23 @@
       <string>base</string>
       <key>uni1FC2</key>
       <string>base</string>
+      <key>uni1FC2.smcp</key>
+      <string>base</string>
       <key>uni1FC3</key>
+      <string>base</string>
+      <key>uni1FC3.smcp</key>
       <string>base</string>
       <key>uni1FC4</key>
       <string>base</string>
+      <key>uni1FC4.smcp</key>
+      <string>base</string>
       <key>uni1FC6</key>
       <string>base</string>
+      <key>uni1FC6.smcp</key>
+      <string>base</string>
       <key>uni1FC7</key>
+      <string>base</string>
+      <key>uni1FC7.smcp</key>
       <string>base</string>
       <key>uni1FC8</key>
       <string>base</string>
@@ -10051,11 +10289,19 @@
       <string>base</string>
       <key>uni1FD2</key>
       <string>base</string>
+      <key>uni1FD2.smcp</key>
+      <string>base</string>
       <key>uni1FD3</key>
+      <string>base</string>
+      <key>uni1FD3.smcp</key>
       <string>base</string>
       <key>uni1FD6</key>
       <string>base</string>
+      <key>uni1FD6.smcp</key>
+      <string>base</string>
       <key>uni1FD7</key>
+      <string>base</string>
+      <key>uni1FD7.smcp</key>
       <string>base</string>
       <key>uni1FD8</key>
       <string>base</string>
@@ -10089,9 +10335,15 @@
       <string>base</string>
       <key>uni1FE2</key>
       <string>base</string>
+      <key>uni1FE2.smcp</key>
+      <string>base</string>
       <key>uni1FE3</key>
       <string>base</string>
+      <key>uni1FE3.smcp</key>
+      <string>base</string>
       <key>uni1FE4</key>
+      <string>base</string>
+      <key>uni1FE4.smcp</key>
       <string>base</string>
       <key>uni1FE5</key>
       <string>base</string>
@@ -10099,7 +10351,11 @@
       <string>base</string>
       <key>uni1FE6</key>
       <string>base</string>
+      <key>uni1FE6.smcp</key>
+      <string>base</string>
       <key>uni1FE7</key>
+      <string>base</string>
+      <key>uni1FE7.smcp</key>
       <string>base</string>
       <key>uni1FE8</key>
       <string>base</string>
@@ -10115,13 +10371,23 @@
       <string>base</string>
       <key>uni1FF2</key>
       <string>base</string>
+      <key>uni1FF2.smcp</key>
+      <string>base</string>
       <key>uni1FF3</key>
+      <string>base</string>
+      <key>uni1FF3.smcp</key>
       <string>base</string>
       <key>uni1FF4</key>
       <string>base</string>
+      <key>uni1FF4.smcp</key>
+      <string>base</string>
       <key>uni1FF6</key>
       <string>base</string>
+      <key>uni1FF6.smcp</key>
+      <string>base</string>
       <key>uni1FF7</key>
+      <string>base</string>
+      <key>uni1FF7.smcp</key>
       <string>base</string>
       <key>uni1FF8</key>
       <string>base</string>
@@ -10178,6 +10444,8 @@
       <key>uni214D</key>
       <string>base</string>
       <key>uni214E</key>
+      <string>base</string>
+      <key>uni214E.smcp</key>
       <string>base</string>
       <key>uni217C</key>
       <string>base</string>
@@ -10401,6 +10669,8 @@
       <string>base</string>
       <key>upsilondieresistonos</key>
       <string>base</string>
+      <key>upsilondieresistonos.smcp</key>
+      <string>base</string>
       <key>upsilondieresistonos.ss07</key>
       <string>base</string>
       <key>upsilonlatin</key>
@@ -10537,7 +10807,11 @@
       <string>base</string>
       <key>wring</key>
       <string>base</string>
+      <key>wring.smcp</key>
+      <string>base</string>
       <key>wturn</key>
+      <string>base</string>
+      <key>wturn.smcp</key>
       <string>base</string>
       <key>wynn</key>
       <string>base</string>
@@ -10572,6 +10846,8 @@
       <key>y</key>
       <string>base</string>
       <key>y.sc</key>
+      <string>base</string>
+      <key>y.sc.smcp</key>
       <string>base</string>
       <key>y.smcp</key>
       <string>base</string>
@@ -10647,11 +10923,15 @@
       <string>base</string>
       <key>yring</key>
       <string>base</string>
+      <key>yring.smcp</key>
+      <string>base</string>
       <key>ytilde</key>
       <string>base</string>
       <key>ytilde.smcp</key>
       <string>base</string>
       <key>yturn</key>
+      <string>base</string>
+      <key>yturn.smcp</key>
       <string>base</string>
       <key>yusbigcyrillic</key>
       <string>base</string>
@@ -10788,6 +11068,8 @@
       <key>zlinebelow.smcp</key>
       <string>base</string>
       <key>zrthook</key>
+      <string>base</string>
+      <key>zrthook.smcp</key>
       <string>base</string>
     </dict>
     <key>public.postscriptNames</key>

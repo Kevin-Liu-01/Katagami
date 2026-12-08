@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcurl.smcp" format="2">
+  <advance width="987"/>
+  <anchor x="240.0" y="0" name="bottom"/>
+  <anchor x="442.0" y="0" name="bottomr"/>
+  <anchor x="564.9999999999999" y="745" name="centerr"/>
+  <anchor x="367.0" y="768" name="cross"/>
+  <anchor x="805.0" y="1490" name="raccent"/>
+  <anchor x="488.0" y="1490" name="top"/>
+  <anchor x="240.0" y="0" name="cedilla"/>
+  <anchor x="694.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="lcurl" xOffset="31.0"/>
+  </outline>
+</glyph>

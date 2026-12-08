@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tesh.smcp" format="2">
+  <advance width="1206"/>
+  <anchor x="623" y="1490" name="top"/>
+  <anchor x="623" y="-418" name="bottom"/>
+  <outline>
+    <component base="tesh" xOffset="31"/>
+  </outline>
+</glyph>

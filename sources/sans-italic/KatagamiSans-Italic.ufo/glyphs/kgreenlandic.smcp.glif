@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kgreenlandic.smcp" format="2">
+  <advance width="1138"/>
+  <anchor x="726.5418498980905" y="1118" name="top"/>
+  <anchor x="541.4581501019095" y="0" name="bottom"/>
+  <anchor x="541.4581501019095" y="0" name="cedilla"/>
+  <anchor x="808.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="kgreenlandic" xOffset="31.0"/>
+  </outline>
+</glyph>

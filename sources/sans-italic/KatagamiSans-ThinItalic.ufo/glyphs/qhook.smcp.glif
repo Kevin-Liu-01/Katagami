@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="qhook.smcp" format="2">
+  <advance width="1251"/>
+  <anchor x="837.2586988364321" y="-418" name="bottom"/>
+  <anchor x="879.6392240133753" y="-162" name="cross"/>
+  <anchor x="718.5418498980905" y="1118" name="top"/>
+  <anchor x="1115.5418498980905" y="1118" name="topr"/>
+  <outline>
+    <component base="qhook" xOffset="31.0"/>
+  </outline>
+</glyph>

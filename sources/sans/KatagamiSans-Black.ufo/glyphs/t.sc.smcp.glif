@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t.sc.smcp" format="2">
+  <advance width="1183"/>
+  <anchor x="793" y="0" name="cyrtic"/>
+  <anchor x="592" y="1118" name="top"/>
+  <anchor x="592" y="0" name="bottom"/>
+  <anchor x="592" y="0" name="cedilla"/>
+  <anchor x="917" y="0" name="ogonek"/>
+  <outline>
+    <component base="t.sc" xOffset="31"/>
+  </outline>
+</glyph>

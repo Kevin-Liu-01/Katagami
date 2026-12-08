@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="deltaturn.smcp" format="2">
+  <advance width="1173"/>
+  <anchor x="589" y="1118" name="top"/>
+  <anchor x="588" y="-376" name="bottom"/>
+  <outline>
+    <component base="deltaturn" xOffset="31"/>
+  </outline>
+</glyph>

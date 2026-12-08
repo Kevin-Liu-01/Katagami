@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F83.smcp" format="2">
+  <advance width="1339"/>
+  <anchor x="577.1575199571947" y="19.77288590604027" name="bottom"/>
+  <anchor x="1135.9270932196605" y="19.77288590604027" name="ogonek"/>
+  <anchor x="513.9470018211035" y="1098.2271140939597" name="tonos"/>
+  <anchor x="755.694459683362" y="1098.2271140939597" name="top"/>
+  <anchor x="577.1575199571947" y="19.77288590604027" name="cedilla"/>
+  <outline>
+    <component base="alpha.smcp" xOffset="0.3221892299494396" yOffset="-1.1368683772161603e-13"/>
+    <component base="uni1FBE" xOffset="365.158390941937" yOffset="19.77288590604027"/>
+    <component base="dasiavaria" xOffset="133.73901905716673" yOffset="-19.7728859060403"/>
+  </outline>
+</glyph>

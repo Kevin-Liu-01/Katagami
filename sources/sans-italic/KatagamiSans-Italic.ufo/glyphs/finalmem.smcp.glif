@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="finalmem.smcp" format="2">
+  <advance width="1169"/>
+  <anchor x="740.1260505458358" y="1490" name="top"/>
+  <anchor x="493.4581501019095" y="0" name="bottom"/>
+  <anchor x="493.4581501019095" y="0" name="cedilla"/>
+  <anchor x="737.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="finalmem" xOffset="31.0"/>
+  </outline>
+</glyph>

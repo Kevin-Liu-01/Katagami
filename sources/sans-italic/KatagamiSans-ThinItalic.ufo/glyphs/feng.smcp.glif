@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="feng.smcp" format="2">
+  <advance width="1573"/>
+  <anchor x="852.4581501019095" y="0" name="bottom"/>
+  <anchor x="286.5997256327387" y="768" name="cross"/>
+  <anchor x="1039.5418498980905" y="1118" name="top"/>
+  <anchor x="1252.4581501019095" y="0" name="bottomr"/>
+  <anchor x="452.4581501019095" y="0" name="lfthook"/>
+  <anchor x="683.5418498980905" y="1118" name="topr"/>
+  <anchor x="852.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1029.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="feng" xOffset="31.0"/>
+  </outline>
+</glyph>

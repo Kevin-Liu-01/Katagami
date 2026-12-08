@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lyogh.smcp" format="2">
+  <advance width="1374"/>
+  <anchor x="719" y="1490" name="top"/>
+  <anchor x="719" y="-444" name="bottom"/>
+  <outline>
+    <component base="lyogh" xOffset="31"/>
+  </outline>
+</glyph>

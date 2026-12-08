@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tpalatalhook.smcp" format="2">
+  <advance width="733"/>
+  <anchor x="316.0" y="0" name="bottom"/>
+  <anchor x="371.0" y="0" name="cedilla"/>
+  <anchor x="569.0" y="6" name="lfthook"/>
+  <anchor x="447.0" y="1384" name="top"/>
+  <anchor x="682.0" y="1562" name="raccent"/>
+  <anchor x="471.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="tpalatalhook" xOffset="31.0"/>
+  </outline>
+</glyph>

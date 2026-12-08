@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lrthook.smcp" format="2">
+  <advance width="667"/>
+  <anchor x="333" y="0" name="bottom"/>
+  <anchor x="535" y="0" name="bottomr"/>
+  <anchor x="535" y="745" name="centerr"/>
+  <anchor x="333" y="768" name="cross"/>
+  <anchor x="651" y="1490" name="raccent"/>
+  <anchor x="334" y="1490" name="top"/>
+  <anchor x="333" y="0" name="cedilla"/>
+  <anchor x="629" y="0" name="ogonek"/>
+  <outline>
+    <component base="lrthook" xOffset="31"/>
+  </outline>
+</glyph>

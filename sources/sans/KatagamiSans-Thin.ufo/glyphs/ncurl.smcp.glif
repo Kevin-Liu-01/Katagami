@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncurl.smcp" format="2">
+  <advance width="1577"/>
+  <anchor x="629" y="0" name="bottom"/>
+  <anchor x="1029" y="0" name="bottomr"/>
+  <anchor x="229" y="0" name="lfthook"/>
+  <anchor x="631" y="1118" name="top"/>
+  <anchor x="275" y="1118" name="topr"/>
+  <anchor x="629" y="0" name="cedilla"/>
+  <anchor x="1240" y="0" name="ogonek"/>
+  <outline>
+    <component base="ncurl" xOffset="31"/>
+  </outline>
+</glyph>

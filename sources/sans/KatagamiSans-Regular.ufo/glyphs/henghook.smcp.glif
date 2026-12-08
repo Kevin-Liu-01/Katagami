@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="henghook.smcp" format="2">
+  <advance width="1271"/>
+  <anchor x="636" y="0" name="bottom"/>
+  <anchor x="1084" y="0" name="bottomr"/>
+  <anchor x="903" y="0" name="lfthook"/>
+  <anchor x="636" y="1118" name="top"/>
+  <anchor x="369" y="1118" name="topr"/>
+  <anchor x="636" y="0" name="cedilla"/>
+  <anchor x="904" y="0" name="ogonek"/>
+  <outline>
+    <component base="henghook" xOffset="31"/>
+  </outline>
+</glyph>

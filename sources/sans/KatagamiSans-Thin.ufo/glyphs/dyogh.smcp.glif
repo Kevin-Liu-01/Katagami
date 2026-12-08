@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dyogh.smcp" format="2">
+  <advance width="2041"/>
+  <anchor x="591" y="0" name="bottom"/>
+  <anchor x="977" y="1304" name="cross"/>
+  <anchor x="591" y="1304" name="top"/>
+  <anchor x="1023" y="1490" name="topbar"/>
+  <anchor x="1023" y="0" name="bottomr"/>
+  <anchor x="1153" y="1490" name="raccent"/>
+  <anchor x="591" y="0" name="cedilla"/>
+  <anchor x="1523" y="0" name="ogonek"/>
+  <outline>
+    <component base="dyogh" xOffset="31"/>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gcursive.smcp" format="2">
+  <advance width="1357"/>
+  <anchor x="652" y="-416" name="bottom"/>
+  <anchor x="1026" y="568" name="cross"/>
+  <anchor x="667" y="1118" name="top"/>
+  <anchor x="1225" y="1118" name="topr"/>
+  <outline>
+    <component base="gcursive" xOffset="31"/>
+  </outline>
+</glyph>

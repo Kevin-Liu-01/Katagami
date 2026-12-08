@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilon1revclosed.smcp" format="2">
+  <advance width="1288"/>
+  <anchor x="649" y="1118" name="top"/>
+  <anchor x="649" y="0" name="bottom"/>
+  <anchor x="649" y="0" name="cedilla"/>
+  <anchor x="983" y="0" name="ogonek"/>
+  <outline>
+    <component base="epsilon1revclosed" xOffset="31"/>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tturn.smcp" format="2">
+  <advance width="881"/>
+  <anchor x="448.0" y="1118" name="top"/>
+  <anchor x="447.0" y="1118.0" name="cedilla"/>
+  <anchor x="154.0" y="1103.0" name="lfthook"/>
+  <anchor x="349.0" y="-266" name="bottom"/>
+  <anchor x="-10.0" y="-444.0" name="raccent"/>
+  <outline>
+    <component base="tturn" xOffset="31.0"/>
+  </outline>
+</glyph>

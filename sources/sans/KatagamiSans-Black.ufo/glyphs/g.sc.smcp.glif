@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="g.sc.smcp" format="2">
+  <advance width="1228"/>
+  <anchor x="623" y="0" name="bottom"/>
+  <anchor x="962" y="346" name="cross"/>
+  <anchor x="626" y="1117" name="top"/>
+  <anchor x="1150" y="739" name="topr"/>
+  <anchor x="623" y="0" name="cedilla"/>
+  <anchor x="945" y="0" name="ogonek"/>
+  <outline>
+    <component base="g.sc" xOffset="31"/>
+  </outline>
+</glyph>

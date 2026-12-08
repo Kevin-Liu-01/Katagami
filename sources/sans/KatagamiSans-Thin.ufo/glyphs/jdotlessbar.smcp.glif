@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotlessbar.smcp" format="2">
+  <advance width="509"/>
+  <anchor x="541" y="0" name="_right"/>
+  <anchor x="229" y="-442" name="bottom"/>
+  <anchor x="257" y="628" name="cross"/>
+  <anchor x="258" y="1118" name="top"/>
+  <outline>
+    <component base="jdotlessbar" xOffset="31"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kturn.smcp" format="2">
+  <advance width="1185"/>
+  <anchor x="594" y="1118" name="top"/>
+  <anchor x="903" y="-372" name="bottom"/>
+  <outline>
+    <component base="kturn" xOffset="31"/>
+  </outline>
+</glyph>

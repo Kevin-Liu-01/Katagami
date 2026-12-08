@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturnrthook.smcp" format="2">
+  <advance width="949"/>
+  <anchor x="617" y="1118" name="top"/>
+  <anchor x="415.0" y="1118.0" name="topr"/>
+  <anchor x="617.0" y="582.0" name="cross"/>
+  <anchor x="481" y="0" name="bottom"/>
+  <anchor x="817" y="0" name="bottomr"/>
+  <anchor x="481" y="0" name="cedilla"/>
+  <anchor x="840" y="0" name="ogonek"/>
+  <outline>
+    <component base="rturnrthook" xOffset="31"/>
+  </outline>
+</glyph>

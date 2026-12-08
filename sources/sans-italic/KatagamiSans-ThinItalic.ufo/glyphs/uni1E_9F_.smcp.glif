@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E9F.smcp" format="2">
+  <advance width="933"/>
+  <anchor x="642.1260505458358" y="1490" name="top"/>
+  <anchor x="395.4581501019095" y="0" name="bottom"/>
+  <anchor x="395.4581501019095" y="0" name="cedilla"/>
+  <anchor x="673.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="uni1E9F" xOffset="31.0"/>
+  </outline>
+</glyph>

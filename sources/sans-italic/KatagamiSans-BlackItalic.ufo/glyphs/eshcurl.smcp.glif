@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eshcurl.smcp" format="2">
+  <advance width="1314"/>
+  <anchor x="842.1260505458358" y="1490" name="top"/>
+  <anchor x="524.272111718763" y="-430" name="bottom"/>
+  <outline>
+    <component base="eshcurl" xOffset="31.0"/>
+  </outline>
+</glyph>

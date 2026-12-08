@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wturn.smcp" format="2">
+  <advance width="1737"/>
+  <anchor x="863" y="1118" name="top"/>
+  <anchor x="863" y="0" name="bottom"/>
+  <anchor x="863" y="0" name="cedilla"/>
+  <anchor x="1330" y="0" name="ogonek"/>
+  <outline>
+    <component base="wturn" xOffset="31"/>
+  </outline>
+</glyph>

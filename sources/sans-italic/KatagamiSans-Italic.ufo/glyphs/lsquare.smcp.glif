@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lsquare.smcp" format="2">
+  <advance width="976"/>
+  <anchor x="598.1260505458358" y="1490" name="top"/>
+  <anchor x="351.4581501019095" y="0" name="bottom"/>
+  <anchor x="351.4581501019095" y="0" name="cedilla"/>
+  <anchor x="586.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="lsquare" xOffset="31.0"/>
+  </outline>
+</glyph>

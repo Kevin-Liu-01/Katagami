@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghook.sc.smcp" format="2">
+  <advance width="1238"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="834" y="269" name="cross"/>
+  <anchor x="600" y="1117" name="top"/>
+  <anchor x="1038" y="768" name="topr"/>
+  <anchor x="600" y="0" name="cedilla"/>
+  <anchor x="950" y="0" name="ogonek"/>
+  <outline>
+    <component base="ghook.sc" xOffset="31"/>
+  </outline>
+</glyph>

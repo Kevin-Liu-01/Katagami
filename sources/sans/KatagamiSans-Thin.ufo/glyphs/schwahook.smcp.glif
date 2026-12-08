@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwahook.smcp" format="2">
+  <advance width="1452"/>
+  <anchor x="783" y="1118" name="top"/>
+  <anchor x="783" y="0" name="bottom"/>
+  <anchor x="783" y="0" name="cedilla"/>
+  <anchor x="1160" y="0" name="ogonek"/>
+  <outline>
+    <component base="schwahook" xOffset="31"/>
+  </outline>
+</glyph>

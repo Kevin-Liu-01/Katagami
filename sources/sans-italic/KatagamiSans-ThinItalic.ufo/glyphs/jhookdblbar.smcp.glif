@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jhookdblbar.smcp" format="2">
+  <advance width="722"/>
+  <anchor x="240.99999999999997" y="24" name="cross"/>
+  <anchor x="484.1260505458359" y="1490" name="top"/>
+  <anchor x="158.98795895397586" y="-474" name="bottom"/>
+  <outline>
+    <component base="jhookdblbar" xOffset="31.0"/>
+  </outline>
+</glyph>

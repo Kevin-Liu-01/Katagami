@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ncurl.smcp" format="2">
+  <advance width="1591"/>
+  <anchor x="543.4581501019095" y="0" name="bottom"/>
+  <anchor x="991.4581501019095" y="0" name="bottomr"/>
+  <anchor x="96.4581501019095" y="0" name="lfthook"/>
+  <anchor x="728.5418498980905" y="1118" name="top"/>
+  <anchor x="461.5418498980905" y="1118" name="topr"/>
+  <anchor x="543.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1160.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="ncurl" xOffset="31.0"/>
+  </outline>
+</glyph>

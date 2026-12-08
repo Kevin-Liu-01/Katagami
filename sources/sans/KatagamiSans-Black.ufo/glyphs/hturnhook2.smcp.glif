@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturnhook2.smcp" format="2">
+  <advance width="1561"/>
+  <anchor x="849" y="1118" name="top"/>
+  <anchor x="849" y="-441" name="bottom"/>
+  <outline>
+    <component base="hturnhook2" xOffset="31"/>
+  </outline>
+</glyph>
