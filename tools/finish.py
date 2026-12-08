@@ -1,10 +1,13 @@
 """Finish a member's built fonts: version, naming, STAT, style bits, line metrics
 and the tables an unhinted font needs.
 
-    python tools/finish.py sans|round|text|serif|mono [...] [--roman|--italic]
+    python tools/finish.py sans|round|text|serif|mono [...] [--roman|--italic] [--googlefonts]
 
 Runs on fonts/<member>/<Stem>[wght].ttf and fonts/<member>/<Stem>-Italic[wght].ttf
-in place, after fontmake (and, for the roman, the script merge):
+in place, after fontmake and, in Sans, Round, Text and Serif, the script merge.
+With --googlefonts it runs on fonts/googlefonts/<Stem>[wght].ttf and its Italic
+instead: the member's cores as fontmake compiled them, Latin, Greek and Cyrillic
+without the merged scripts, which tools/build.sh copies there for Google Fonts.
 
   1. Version: head.fontRevision, the version string (name 5) and the unique ID
      (name 3) all read VERSION, and the vendor ID is VENDOR. The script merge
@@ -64,6 +67,7 @@ from kerf_build.profiles import PROFILES  # noqa: E402
 from kerf_build.timing import stage  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
+GOOGLE_FONTS = ROOT / "fonts" / "googlefonts"  # each Google Fonts member's roman and Italic, without the merged scripts
 STEMS = {key: p.file_stem for key, p in PROFILES.items()} | {"mono": "KatagamiMono"}
 WEIGHTS = {100: "Thin", 200: "ExtraLight", 300: "Light", 400: "Regular", 500: "Medium", 600: "SemiBold",
            700: "Bold", 800: "ExtraBold", 900: "Black"}
@@ -521,11 +525,13 @@ def short_names(font: TTFont) -> list[str]:
     return sorted(n for n in mapping if mapping[n] != n)
 
 
-def finish(key: str, only: str | None = None) -> None:
+def finish(key: str, only: str | None = None, folder: Path | None = None) -> None:
+    """Finish the member's roman and Italic in `folder`, fonts/<member> unless named."""
     stem = STEMS[key]
     family = PROFILES[key].family if key in PROFILES else "Katagami Mono"
-    roman_path = ROOT / "fonts" / key / f"{stem}[wght].ttf"
-    italic_path = ROOT / "fonts" / key / f"{stem}-Italic[wght].ttf"
+    folder = folder or ROOT / "fonts" / key
+    roman_path = folder / f"{stem}[wght].ttf"
+    italic_path = folder / f"{stem}-Italic[wght].ttf"
     roman = TTFont(roman_path) if roman_path.exists() else None
     extremes = [master_extremes(p) for p in (roman_path, italic_path) if p.exists()]
     for path, italic in ((roman_path, False), (italic_path, True)):
@@ -567,5 +573,6 @@ def finish(key: str, only: str | None = None) -> None:
 
 if __name__ == "__main__":
     only = next((a[2:] for a in sys.argv[1:] if a in ("--roman", "--italic")), None)
+    folder = GOOGLE_FONTS if "--googlefonts" in sys.argv else None
     for key in (a for a in sys.argv[1:] if not a.startswith("--")):
-        finish(key, only)
+        finish(key, only, folder)

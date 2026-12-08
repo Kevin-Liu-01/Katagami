@@ -141,24 +141,30 @@ run() { local t=$SECONDS; "$@"; echo "timing  $((SECONDS - t)) s  $*"; }
 # proportional KEY STEM: Inter's masters into the member, fontmake, then the script merge.
 # A member's masters go to sources/KEY when that folder exists (Katagami Sans's, committed for
 # Google Fonts) and to build/KEY otherwise, as fontops.masters_dir says; the compiled core stays in build/.
+# A member with a METADATA.pb in docs/google-fonts goes to Google Fonts in Latin, Greek and Cyrillic
+# alone: its cores are also copied to fonts/googlefonts before the merge and finished there.
 proportional() {
-  local key=$1 stem=$2 masters=build
+  local key=$1 stem=$2 masters=build gf=
   [[ -d "sources/$key" ]] && masters=sources
-  mkdir -p "fonts/$key" "build/$key" "build/$key-italic"
+  [[ -f "docs/google-fonts/katagami$key/METADATA.pb" ]] && gf=fonts/googlefonts
+  mkdir -p "fonts/$key" "build/$key" "build/$key-italic" ${gf:+"$gf"}
   if wants "$key" roman; then
     run $PY tools/build_sans.py "$key"
     run .venv/bin/fontmake -m "$masters/$key/$stem.designspace" -o variable \
       --output-path "build/$key/$stem-core[wght].ttf" --flatten-components
+    [[ -z "$gf" ]] || cp "build/$key/$stem-core[wght].ttf" "$gf/$stem[wght].ttf"
     run $PY tools/build_world.py "$key"
   fi
   if wants "$key" italic; then
     run $PY tools/build_sans.py "$key" --italic
     run .venv/bin/fontmake -m "$masters/$key-italic/$stem-Italic.designspace" -o variable \
       --output-path "build/$key-italic/$stem-Italic-core[wght].ttf" --flatten-components
+    [[ -z "$gf" ]] || cp "build/$key-italic/$stem-Italic-core[wght].ttf" "$gf/$stem-Italic[wght].ttf"
     run $PY tools/build_world.py "$key" --italic
   fi
   if wants "$key" roman || wants "$key" italic; then
     run $PY tools/finish.py "$key"
+    [[ -z "$gf" ]] || run $PY tools/finish.py "$key" --googlefonts
   fi
 }
 

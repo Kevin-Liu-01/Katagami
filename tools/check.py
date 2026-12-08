@@ -3,8 +3,8 @@
 
     .venv/bin/python -B tools/check.py
 
-It reads fonts/, README.md, SPEC.md, the members' Google Fonts licenses in
-docs/google-fonts/ and the version of each master in sources/, tests a few pure
+It reads fonts/, README.md, SPEC.md, the members' Google Fonts licenses and
+METADATA.pb files in docs/google-fonts/ and the version of each master in sources/, tests a few pure
 helpers of the build code, and writes nothing. It builds nothing and takes about twenty seconds.
 """
 
@@ -47,6 +47,13 @@ def roman(key: str) -> str:
 
 def italic(key: str) -> str:
     return f"{key}/Katagami{key.title()}-Italic[wght].ttf"
+
+
+def google_fonts(key: str) -> tuple[str, str] | None:
+    """The member's roman and Italic for Google Fonts in fonts/googlefonts, when EXPECT lists them.
+    tools/build.sh writes them, without the merged scripts, for a member with a METADATA.pb."""
+    names = tuple(f"googlefonts/{Path(name).name}" for name in (roman(key), italic(key)))
+    return names if all(name in EXPECT for name in names) else None
 
 
 def fonts() -> list[str]:
@@ -121,13 +128,18 @@ def documents() -> list[str]:
           spec, (EXPECT[roman("sans")][0], EXPECT[roman("serif")][0], EXPECT[italic("sans")][0], EXPECT[italic("serif")][0], EXPECT[roman("mono")][0]))
     check("SPEC.md Coverage, Characters", r"\| Characters \| ([\d,]+) \| ([\d,]+) \| ([\d,]+) each \|",
           spec, (EXPECT[roman("sans")][1], EXPECT[italic("sans")][1], EXPECT[roman("mono")][1]))
+    if names := google_fonts("sans"):
+        r, i = (EXPECT[name] for name in names)
+        check("SPEC.md Google Fonts", r"The roman in `fonts/googlefonts/` has ([\d,]+) glyphs and ([\d,]+) characters, and the Italic ([\d,]+) and ([\d,]+)",
+              spec, (r[0], r[1], i[0], i[1]))
     return bad
 
 
 def licenses() -> list[str]:
     """Each member's Google Fonts license, docs/google-fonts/katagami<member>/OFL.txt: its first line
-    is the copyright string (name 0) of the member's roman and Italic, as Google Fonts asks, and the
-    rest is the repository's OFL.txt after its own first line."""
+    is the copyright string (name 0) of the roman and Italic Google Fonts takes, the member's files in
+    fonts/googlefonts where it has them (google_fonts) and its own otherwise, and the rest is the
+    repository's OFL.txt after its own first line."""
     bad = []
     body = (ROOT / "OFL.txt").read_text().split("\n", 1)[1]
     for key in MEMBERS:
@@ -136,12 +148,23 @@ def licenses() -> list[str]:
             bad.append(f"{path.relative_to(ROOT)}: missing")
             continue
         first, rest = path.read_text().split("\n", 1)
-        for name in (roman(key), italic(key)):
+        for name in google_fonts(key) or (roman(key), italic(key)):
             with TTFont(ROOT / "fonts" / name, lazy=True) as font:
                 if font["name"].getDebugName(0) != first:
                     bad.append(f"{path.relative_to(ROOT)}: the first line is not name 0 of fonts/{name}")
         if rest != body:
             bad.append(f"{path.relative_to(ROOT)}: after the first line it differs from OFL.txt")
+    return bad
+
+
+def metadata() -> list[str]:
+    """Each METADATA.pb in docs/google-fonts: every file its source block names, which Google Fonts'
+    packager copies from the repository, is there."""
+    bad = []
+    for path in sorted((ROOT / "docs" / "google-fonts").glob("*/METADATA.pb")):
+        for name in re.findall(r'source_file: "([^"]+)"', path.read_text()):
+            if not (ROOT / name).is_file():
+                bad.append(f"{path.relative_to(ROOT)}: names {name}, which is not in the repository")
     return bad
 
 
@@ -449,17 +472,16 @@ class Clipping(unittest.TestCase):
         cls.finish = finish
 
     def test_the_box_holds_every_master(self):
-        for key in MEMBERS:
-            for name in (roman(key), italic(key)):
-                path = ROOT / "fonts" / name
-                top, bottom = self.finish.master_extremes(path)
-                with TTFont(path, lazy=True) as font:
-                    os2 = font["OS/2"]
-                    self.assertLessEqual(top, os2.usWinAscent, name)
-                    self.assertLessEqual(-bottom, os2.usWinDescent, name)
+        for name in (n for n in EXPECT if not n.startswith("cjk/")):
+            path = ROOT / "fonts" / name
+            top, bottom = self.finish.master_extremes(path)
+            with TTFont(path, lazy=True) as font:
+                os2 = font["OS/2"]
+                self.assertLessEqual(top, os2.usWinAscent, name)
+                self.assertLessEqual(-bottom, os2.usWinDescent, name)
 
 def main() -> int:
-    bad = fonts() + documents() + tabular() + licenses() + sources()
+    bad = fonts() + documents() + tabular() + licenses() + metadata() + sources()
     for line in bad:
         print("FAIL", line, flush=True)
     print(f"fonts and documents: {len(EXPECT)} files checked, {len(bad)} mismatches", flush=True)
