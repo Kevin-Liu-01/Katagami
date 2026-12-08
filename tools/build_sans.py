@@ -686,15 +686,30 @@ SMALL_CAP_OPEN = {
     0x03C9: (1.10, 0.3, 1),
     0x1EFF: (1.12, 0.5, 0.4),
     0x0295: (1.10, 1, 1),
+    0x0296: (1.10, 1, 1),  # ʖ, ʡ and ʢ have ʕ's hook
+    0x02A1: (1.10, 1, 1),
+    0x02A2: (1.10, 1, 1),
     0x0061: (1.14, 0.45, 1),
     0x0250: (1.14, 0.45, 1),
     0x0447: (1.12, 0.6, 1),
 }
-SMALL_CAP_SELF = (0x0295,)  # ʕ is drawn at the cap height and has no capital: its small capital is ʕ redrawn
+# ʕ, ʖ, ʡ and ʢ are drawn at the cap height and have no capital: each small capital is the letter redrawn
+SMALL_CAP_SELF = (0x0295, 0x0296, 0x02A1, 0x02A2)
 # case pairs newer than Python's Unicode data: Unicode 18 gives ɷ the capital U+A7DD
 NEWER_CASE = {0x0277: 0xA7DD}
-# Ɤ is ɤ with its arms drawn up and Ʝ is ʝ's tail under a stem, so their small capitals are ɤ and dotless ʝ, tracked
+# Ɤ is ɤ with its arms drawn up and Ʝ is ʝ's tail under a stem, so their small capitals are ɤ and dotless ʝ, tracked.
+# Every other lowercase letter that no rule gives a small capital is tracked the same way (small_caps)
 SMALL_CAP_LOWER = {0x0264: None, 0x029D: "jcrosstail.ccmp"}
+SMALL_CAP_AS = {0x0237: 0x006A}  # ȷ has no capital and takes j's small capital, as ı takes i's
+# capitals that c2sc sets as their lowercase's small capital: the Kelvin sign as k's, the angstrom sign as å's,
+# ϴ as θ's and Ⅎ as ⅎ's
+SMALL_CAP_OF = {0x212A: 0x006B, 0x212B: 0x00E5, 0x03F4: 0x03B8, 0x2132: 0x214E}
+# capitals drawn as small capitals of their own, which c2sc alone reaches: ϒ, ϓ and ϔ have no lowercase,
+# and Ɩ's lowercase ɩ is ι's glyph, whose small capital is Ι's
+SMALL_CAP_UPPER = (0x03D2, 0x03D3, 0x03D4, 0x0196)
+# ϓ sets its tonos at the left of ϒ, as Ύ does, where no mark anchor reads it: its small capital is ϒ's with ύ's tonos
+SMALL_CAP_BORROW = {0x03D3: 0x03CD}
+SMALL_CAP_COPY = (0x214E,)  # ⅎ is the small capital F turned (turned_small_f): its small capital is ⅎ, untracked
 
 
 def letter_marks(f, name):
@@ -849,7 +864,7 @@ def clear_horns(f, letters: dict[str, tuple[str, str]]) -> None:
 
 
 def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
-    """Small capitals for every lowercase letter with a capital, as smcp and c2sc.
+    """Small capitals for every lowercase letter and every capital, as smcp and c2sc.
 
     With `capitals`, only the small capitals of those capitals are built, in
     place of the ones the masters have, and the features are left alone:
@@ -869,6 +884,16 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
     bar or stroke scaled, or the lowercase's own dot, tail or mark; ʕ is
     redrawn from itself, ɤ is ɤ tracked, and the accents of ữ and the other
     horned letters clear the horn as the lowercase's do.
+
+    A letter whose capital is several characters (ẗ, ᾳ) is set on the small
+    capital of the letter under its marks, as an accented letter, and c2sc
+    gives it to its titlecase letter (ᾼ). Every lowercase letter left without
+    a small capital (ĸ, ɒ, the phonetic letters) is itself tracked, as ɤ is,
+    so smcp reaches every lowercase letter. c2sc reaches every capital: the Kelvin
+    sign, the angstrom sign, ϴ and Ⅎ take their lowercase's small capital, and
+    ϒ, ϓ, ϔ and Ɩ have their own, drawn and set as the lowercase's are. ⅎ, the
+    small capital F turned, is drawn here (turned_small_f), and its small
+    capital is a copy of it, untracked.
     """
     ref = fonts["Regular"]
     cmap = {u: g.name for g in ref for u in g.unicodes}
@@ -884,10 +909,33 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
     for lower, upper in NEWER_CASE.items():
         if lower in cmap and upper in cmap:
             pairs[cmap[lower]] = cmap[upper]
+    # a letter whose capital is several characters (ẗ is T̈, ᾳ is ΑΙ) is set as an accented letter, on the
+    # small capital of the letter under its marks (ẗ on t's, ᾳ on α's), and c2sc gives it to its titlecase
+    # letter where that is one character (ᾼ)
+    spelled, titled = [], {}
+    for u, name in cmap.items():
+        ch = chr(u)
+        if unicodedata.category(ch) != "Ll" or len(ch.upper()) == 1 or name in pairs or u in SMALL_CAP_PARTS:
+            continue
+        under = letter_marks(ref, name)
+        if under and under[0] in pairs:
+            pairs[name] = pairs[under[0]]
+            spelled.append(name)
+            if len(ch.title()) == 1 and ord(ch.title()) in cmap:
+                titled[name] = cmap[ord(ch.title())]
+    for u, like in SMALL_CAP_AS.items():
+        if u in cmap and like in cmap and cmap[like] in pairs:
+            pairs[cmap[u]] = pairs[cmap[like]]
     for u in SMALL_CAP_SELF:
         if u in cmap:
             pairs[cmap[u]] = cmap[u]
-    capital = dict(pairs)
+    capital = pairs | titled
+    # the capitals with small capitals of their own are drawn and set as the lowercase are, from themselves
+    own = [cmap[u] for u in SMALL_CAP_UPPER if u in cmap]
+    for uc in own:
+        pairs[uc] = uc
+    borrowed = {cmap[u]: cmap[model] for u, model in SMALL_CAP_BORROW.items() if u in cmap and model in cmap}
+    marks_of = lambda f, lc: letter_marks(f, borrowed.get(lc, lc))  # noqa: E731
     anchor = lambda g, name: next(((a.x, a.y) for a in g.anchors if a.name == name), None)  # noqa: E731
 
     def part_shape(f, lc):
@@ -906,8 +954,8 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
     for lc in [*parted, *lowered]:
         pairs.pop(lc, None)
     shape = lambda m: m and (m[0], [(c.baseGlyph, a) for c, a in m[1]])  # noqa: E731
-    drawn = [lc for lc, uc in pairs.items() if ref[uc].contours and not ref[uc].components]
-    marked = {lc: letter_marks(ref, lc) for lc in pairs if lc not in drawn}
+    drawn = [lc for lc, uc in pairs.items() if ref[uc].contours and not ref[uc].components and lc not in spelled]
+    marked = {lc: marks_of(ref, lc) for lc in pairs if lc not in drawn}
     marked = {lc: m for lc, m in marked.items() if m and m[1]}  # ј is j, its dot dropped: a letter with no marks
 
     def parts(uc):
@@ -929,7 +977,9 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
 
     def plan(f, lc):
         """The base lowercase, the small capital it sits on, its marks and the capital's marks."""
-        b, marks = letter_marks(f, lc)
+        b, marks = marks_of(f, lc)
+        if lc in borrowed:  # ϓ: ύ's tonos on the small capital of ϒ, the glyph under ϓ's own tonos
+            return b, f[lc].components[0].baseGlyph, marks, []
         cap = letter_marks(f, pairs[lc])
         if not cap:  # Ἀ moves its A to make room for the breathing
             return b, b if b in have else None, marks, []
@@ -940,7 +990,7 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
     # has a small capital, and each mark has its anchor on both
     built = []
     for lc, m in marked.items():
-        if not all(shape(letter_marks(f, lc)) == shape(m) for f in fonts.values()):
+        if not all(shape(marks_of(f, lc)) == shape(m) for f in fonts.values()):
             continue
         b, base, marks, _ = plan(ref, lc)
         if base and all(anchor(ref[b], a) and anchor(ref[pairs[base]], a) for _, a in marks):
@@ -948,14 +998,21 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
     for lc in built:
         small.setdefault(pairs[lc], lc)
     # an accented letter that cannot be built (ɉ's capital is J with a bar, ʝ's is drawn) is drawn
-    # from its capital, unless the capital carries marks, which emboldening would fuse
+    # from its capital, unless the capital carries marks, which emboldening would fuse, or is
+    # another letter's (ẗ's is T), which has none of its marks
     has_marks = lambda uc: any(anchor(ref[c.baseGlyph], a) for c in ref[uc].components for a in SMALL_CAP_MARKS)  # noqa: E731
-    unbuilt = [lc for lc in marked if lc not in built and not has_marks(pairs[lc])]
+    unbuilt = [lc for lc in marked if lc not in built and lc not in spelled and not has_marks(pairs[lc])]
     redrawn += unbuilt
     for lc in unbuilt:
         small.setdefault(pairs[lc], lc)
     compound = [lc for lc in redrawn if parts(pairs[lc]) and all(n in small and small[n] != lc for n in parts(pairs[lc]))]
     redrawn = [lc for lc in redrawn if lc not in compound]
+    # every other lowercase letter is itself tracked, as ɤ is: the letters with no capital (ĸ, ℓ, ϼ and
+    # the phonetic letters) and those whose capital Katagami does not have (ɒ, ɡ)
+    covered = {*drawn, *redrawn, *compound, *built, *parted, *lowered}
+    for u, name in cmap.items():
+        if unicodedata.category(chr(u)) == "Ll" and name not in covered and u not in SMALL_CAP_COPY:
+            lowered[name] = name
     if capitals is not None:
         keep = lambda lc: capital.get(lc) in capitals  # noqa: E731
         drawn, redrawn, compound, built = ([lc for lc in names if keep(lc)] for names in (drawn, redrawn, compound, built))
@@ -1108,13 +1165,32 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
     made = drawn + redrawn + compound + built + list(parted) + list(lowered)
     if capitals is not None:
         return [f"{lc}.smcp" for lc in made]
-    lc_names = " ".join(made)
-    sc_names = " ".join(f"{lc}.smcp" for lc in made)
+    # ⅎ is drawn from F's small capital, so it is drawn now, and its small capital is a copy of it
+    turned_small_f(fonts)
+    cmap = {u: g.name for g in ref for u in g.unicodes}
+    copies = [cmap[u] for u in SMALL_CAP_COPY if u in cmap]
+    for f in fonts.values():
+        for lc in copies:
+            g = f.newGlyph(f"{lc}.smcp")
+            g.components.append(Component(lc))
+            g.width = f[lc].width
+            for a in f[lc].anchors:
+                g.appendAnchor({"name": a.name, "x": a.x, "y": a.y})
+    # smcp takes the lowercase only: the capitals' own small capitals are for c2sc
+    lower = [lc for lc in made if lc not in own] + copies
+    lc_names = " ".join(lower)
+    sc_names = " ".join(f"{lc}.smcp" for lc in lower)
     # one small cap per capital: dotless i, long s and final sigma share theirs with i, s and sigma
     upper = {}
-    for lc in made:
-        if capital.get(lc, lc) != lc:  # c2sc has nothing to do for ʕ, ʘ, ǰ and ẖ, which have no capital
+    for lc in lower:
+        if capital.get(lc, lc) != lc:  # c2sc has nothing to do for ʕ, ʘ, ǰ, ẖ, ĸ and the other letters with no capital
             upper.setdefault(capital[lc], f"{lc}.smcp")
+    for uc in own:
+        if uc in made:
+            upper[uc] = f"{uc}.smcp"
+    for u, lc in SMALL_CAP_OF.items():
+        if u in cmap and lc in cmap and f"{cmap[lc]}.smcp" in ref:
+            upper.setdefault(cmap[u], f"{cmap[lc]}.smcp")
     uc_names = " ".join(upper)
     uc_sc_names = " ".join(upper.values())
     # Turkish and Azerbaijani i keeps its dot in small capitals, as İ does
@@ -1155,7 +1231,7 @@ feature c2sc {{
   sub @kerfUpperSC by @kerfUpperSmallCaps;
 }} c2sc;
 """ + turkic
-    return [f"{lc}.smcp" for lc in made]
+    return [f"{lc}.smcp" for lc in made + copies]
 
 
 def find_valleys(glyph, xheight: float) -> list[tuple[int, int, int]]:
@@ -3080,8 +3156,7 @@ def transform(p: Profile, italic: bool = False) -> tuple[dict, dict]:
         cut_serifs(fonts, plan, p.serif_reach, p.serif_depth, p.serif_head, p.serif_beak)
         taper_bars(fonts)
     straighten_q(fonts)
-    small_caps(fonts)
-    turned_small_f(fonts)
+    small_caps(fonts)  # and ⅎ, which is drawn from F's small capital
     if p.serif_reach:
         # after the serifs (a facet adds a point, and their plan holds point numbers) and after the
         # small capitals, so each takes its own facets on its own curve, not its capital's re-emboldened

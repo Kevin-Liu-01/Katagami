@@ -462,6 +462,52 @@ class Categories(unittest.TestCase):
         self.assertEqual(marks, {"acutecomb", "archdblsubcomb", "uni20DC", "uni20DC.ss07"})
 
 
+def small_cap_gaps(path, merged=()) -> list[str]:
+    """The letters of a font that no small capital reaches, as Fontspector's missing_small_caps_glyphs
+    reads them: each lowercase letter (Ll) must be on the left of an smcp substitution and each
+    capital (Lu) on the left of a c2sc one. Code points in the `merged` ranges are left out."""
+    import unicodedata
+    left = {"smcp": set(), "c2sc": set()}
+    with TTFont(path, lazy=True) as font:
+        gsub = font["GSUB"].table
+        for rec in gsub.FeatureList.FeatureRecord:
+            if rec.FeatureTag not in left:
+                continue
+            for i in rec.Feature.LookupListIndex:
+                for st in gsub.LookupList.Lookup[i].SubTable:
+                    st = getattr(st, "ExtSubTable", st)
+                    for kind in ("mapping", "alternates", "ligatures"):  # single and multiple, alternate, ligature
+                        left[rec.FeatureTag] |= set(getattr(st, kind, None) or ())
+        cmap = font.getBestCmap()
+    gaps = []
+    for u, name in sorted(cmap.items()):
+        cat = unicodedata.category(chr(u))
+        if cat in ("Ll", "Lu") and not any(lo <= u <= hi for lo, hi in merged) and name not in left["smcp" if cat == "Ll" else "c2sc"]:
+            gaps.append(f"{chr(u)} U+{u:04X} {name}")
+    return gaps
+
+
+class SmallCaps(unittest.TestCase):
+    """tools/build_sans.py small_caps: smcp reaches every lowercase letter and c2sc every capital of
+    Latin, Greek and Cyrillic in every member. The merged scripts' letters are Noto's and are left out."""
+
+    @classmethod
+    def setUpClass(cls):
+        try:
+            from build_world import SCRIPTS
+        except (Exception, SystemExit) as error:
+            raise unittest.SkipTest(f"tools/build_world.py did not import here: {error!r}")
+        cls.merged = [r for ranges in SCRIPTS.values() for r in ranges]
+
+    def test_every_letter_has_a_small_capital(self):
+        for key in MEMBERS:
+            for name in (roman(key), italic(key)):
+                with self.subTest(font=name):
+                    gaps = small_cap_gaps(ROOT / "fonts" / name, self.merged)
+                    if gaps:
+                        self.fail(f"fonts/{name}: {len(gaps)} letters have no small capital: {', '.join(gaps[:12])}")
+
+
 class Clipping(unittest.TestCase):
     """tools/finish.py: each member's Windows clipping box holds every glyph at every master."""
 

@@ -567,8 +567,8 @@ def _tje(f, xh: float, cap: float) -> None:
 
 
 def turned_small_f(fonts) -> None:
-    """ⅎ: the small capital F turned over, as Ⅎ is F turned. Runs after the
-    small capitals are drawn."""
+    """ⅎ: the small capital F turned over, as Ⅎ is F turned. small_caps runs it
+    once the small capitals are drawn, and gives ⅎ a small capital of its own."""
     for f in fonts.values():
         if "f.smcp" not in f:
             continue
