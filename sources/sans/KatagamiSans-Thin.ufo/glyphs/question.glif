@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="question" format="2">
+  <advance width="980"/>
+  <unicode hex="003F"/>
+  <outline>
+    <contour>
+      <point x="424" y="442" type="line"/>
+      <point x="472" y="442" type="line"/>
+      <point x="472" y="544" type="line" smooth="yes"/>
+      <point x="472" y="662"/>
+      <point x="510" y="723"/>
+      <point x="648" y="824" type="curve" smooth="yes"/>
+      <point x="807" y="937"/>
+      <point x="864" y="1023"/>
+      <point x="864" y="1146" type="curve" smooth="yes"/>
+      <point x="864.0" y="1405.28"/>
+      <point x="751.8" y="1510.0"/>
+      <point x="486" y="1510" type="curve" smooth="yes"/>
+      <point x="209.55999999999995" y="1510.0"/>
+      <point x="96.0" y="1357.224"/>
+      <point x="96" y="1118" type="curve"/>
+      <point x="142" y="1118" type="line"/>
+      <point x="142.0" y="1326.4412851405623"/>
+      <point x="250.6302543507363" y="1464.0"/>
+      <point x="486" y="1464" type="curve" smooth="yes"/>
+      <point x="709.5722222222223" y="1464.0"/>
+      <point x="818.0" y="1364.5455555555554"/>
+      <point x="818" y="1146" type="curve" smooth="yes"/>
+      <point x="818" y="1041"/>
+      <point x="770" y="965"/>
+      <point x="622" y="862" type="curve" smooth="yes"/>
+      <point x="473" y="756"/>
+      <point x="424" y="678"/>
+      <point x="424" y="544" type="curve" smooth="yes"/>
+    </contour>
+    <component base="period.ss07" xOffset="171"/>
+  </outline>
+</glyph>

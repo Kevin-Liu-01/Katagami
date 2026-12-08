@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.subs" format="2">
+  <advance width="978"/>
+  <unicode hex="2086"/>
+  <outline>
+    <component base="six.sups" xOffset="-199.0" yOffset="-1200"/>
+  </outline>
+</glyph>

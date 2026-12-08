@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yuslittlecyrillic" format="2">
+  <advance width="1628"/>
+  <unicode hex="0466"/>
+  <anchor x="968.1260505458358" y="1490" name="top"/>
+  <anchor x="721.4581501019095" y="0" name="bottom"/>
+  <anchor x="721.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1181.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="961.0" y="559" type="line"/>
+      <point x="661.0" y="559" type="line"/>
+      <point x="568.0" y="0" type="line"/>
+      <point x="868.0" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="-47.0" y="0" type="line"/>
+      <point x="405.0" y="0" type="line"/>
+      <point x="666.0" y="578" type="line" smooth="yes"/>
+      <point x="779.0" y="829"/>
+      <point x="879.0" y="1104"/>
+      <point x="979.0" y="1371" type="curve"/>
+      <point x="887.0" y="1371" type="line"/>
+      <point x="902.0" y="1104"/>
+      <point x="920.0" y="829"/>
+      <point x="954.0" y="578" type="curve" smooth="yes"/>
+      <point x="1031.0" y="0" type="line"/>
+      <point x="1489.0" y="0" type="line"/>
+      <point x="1235.0" y="1490" type="line"/>
+      <point x="683.0" y="1490" type="line"/>
+    </contour>
+    <contour>
+      <point x="385.0" y="448" type="line"/>
+      <point x="1205.0" y="448" type="line"/>
+      <point x="1242.0" y="670" type="line"/>
+      <point x="422.0" y="670" type="line"/>
+    </contour>
+  </outline>
+</glyph>

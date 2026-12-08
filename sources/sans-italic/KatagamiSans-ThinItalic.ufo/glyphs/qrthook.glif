@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="qrthook" format="2">
+  <advance width="1191"/>
+  <unicode hex="024B"/>
+  <anchor x="508.0" y="0" name="bottom"/>
+  <anchor x="900.0" y="0" name="bottomr"/>
+  <anchor x="900.0" y="0" name="ogonek"/>
+  <anchor x="672.0" y="1118" name="top"/>
+  <anchor x="1085.0" y="1118" name="topr"/>
+  <anchor x="508.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="a" xOffset="67.51879969485049"/>
+    <component base="_part.bottom_rthook_d" xOffset="883.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

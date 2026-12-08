@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gjecyrillic.smcp" format="2">
+  <advance width="976"/>
+  <anchor x="344.2585861480651" y="559.0" name="cross"/>
+  <anchor x="231.73859449540782" y="7.503988281383869" name="cyrtic"/>
+  <anchor x="611.4935663231261" y="1110.4960117186163" name="top"/>
+  <anchor x="426.76694219469323" y="7.503988281383869" name="bottom"/>
+  <anchor x="426.76694219469323" y="7.503988281383869" name="cedilla"/>
+  <anchor x="628.1185062047115" y="7.503988281383869" name="ogonek"/>
+  <outline>
+    <component base="ge-cy.smcp"/>
+    <component base="acutecomb" xOffset="392.4935663231261" yOffset="-7.503988281383727"/>
+  </outline>
+</glyph>

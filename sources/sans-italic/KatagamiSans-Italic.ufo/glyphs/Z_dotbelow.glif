@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zdotbelow" format="2">
+  <advance width="1288"/>
+  <unicode hex="1E92"/>
+  <anchor x="545.4581501019095" y="0" name="bottom"/>
+  <anchor x="1073.4581501019095" y="0" name="bottomr"/>
+  <anchor x="674.7921003238727" y="745" name="cross"/>
+  <anchor x="798.1260505458358" y="1490" name="top"/>
+  <anchor x="545.4581501019095" y="0" name="cedilla"/>
+  <anchor x="864.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="Z"/>
+    <component base="dotbelow.ss07" xOffset="389.32700436600635"/>
+  </outline>
+</glyph>

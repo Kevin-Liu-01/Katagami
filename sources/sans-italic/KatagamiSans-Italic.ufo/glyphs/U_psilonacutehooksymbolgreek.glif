@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilonacutehooksymbolgreek" format="2">
+  <advance width="1726"/>
+  <unicode hex="03D3"/>
+  <anchor x="617.0" y="1490" name="tonos"/>
+  <anchor x="1206.0" y="1490" name="top"/>
+  <anchor x="778.4581501019095" y="0" name="bottom"/>
+  <anchor x="778.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1240.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="Upsilonhooksymbol" xOffset="363.0"/>
+    <component base="tonos" xOffset="-74.0" yOffset="-68"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Upsilonhooksymbol</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

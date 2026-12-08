@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="note-musical" format="2">
+  <advance width="1509"/>
+  <unicode hex="266A"/>
+  <outline>
+    <contour>
+      <point x="290.0" y="-167" type="curve" smooth="yes"/>
+      <point x="612.5466666666666" y="-167.0"/>
+      <point x="771.056" y="-0.6639999999999873"/>
+      <point x="808.0" y="221" type="curve"/>
+      <point x="496.0" y="221" type="line"/>
+      <point x="473.65074955101943" y="296.56175151798226"/>
+      <point x="412.8460495809984" y="355.0"/>
+      <point x="293.0" y="355" type="curve" smooth="yes"/>
+      <point x="105.9234552001656" y="355.0"/>
+      <point x="20.973851450281472" y="255.89212895846853"/>
+      <point x="-8.0" y="86" type="curve" smooth="yes"/>
+      <point x="-38.850359914879846" y="-103.67258318037238"/>
+      <point x="66.69533478449952" y="-167.0"/>
+    </contour>
+    <contour>
+      <point x="528.0" y="221" type="line"/>
+      <point x="808.0" y="221" type="line"/>
+      <point x="975.0" y="1230" type="line"/>
+      <point x="1006.0" y="1230" type="line" smooth="yes"/>
+      <point x="1203.7031847133758" y="1230.0"/>
+      <point x="1275.783184713376" y="1142.96"/>
+      <point x="1243.0" y="945" type="curve" smooth="yes"/>
+      <point x="1231.0" y="872"/>
+      <point x="1186.0" y="800"/>
+      <point x="1130.0" y="746" type="curve"/>
+      <point x="1296.0" y="574" type="line"/>
+      <point x="1394.0" y="666"/>
+      <point x="1479.0" y="800"/>
+      <point x="1503.0" y="945" type="curve" smooth="yes"/>
+      <point x="1565.970099667774" y="1324.08"/>
+      <point x="1427.9300996677741" y="1490.0"/>
+      <point x="1049.0" y="1490" type="curve" smooth="yes"/>
+      <point x="738.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mugreek" format="2">
+  <advance width="1200"/>
+  <unicode hex="03BC"/>
+  <anchor x="674" y="1118" name="top"/>
+  <anchor x="674" y="-418" name="bottom"/>
+  <outline>
+    <component base="micro"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>micro</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

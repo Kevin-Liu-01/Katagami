@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="r.sc" format="2">
+  <advance width="1224"/>
+  <unicode hex="0280"/>
+  <anchor x="745.5418498980905" y="1118" name="top"/>
+  <anchor x="560.4581501019095" y="0" name="bottom"/>
+  <anchor x="560.4581501019095" y="0" name="cedilla"/>
+  <anchor x="891.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="9.458150101909496" y="0" type="line"/>
+      <point x="383.4581501019095" y="0" type="line"/>
+      <point x="518.8771719563604" y="818" type="line"/>
+      <point x="660.8771719563604" y="818" type="line" smooth="yes"/>
+      <point x="769.383838623027" y="818.0"/>
+      <point x="802.4805603557558" y="791.4422222222222"/>
+      <point x="789.6600836032272" y="714" type="curve" smooth="yes"/>
+      <point x="777.1894669153104" y="638.6711111111111"/>
+      <point x="733.5518708808169" y="612.0"/>
+      <point x="620.774093103039" y="612" type="curve" smooth="yes"/>
+      <point x="330.774093103039" y="612" type="line"/>
+      <point x="286.7380786613716" y="346" type="line"/>
+      <point x="627.7380786613716" y="346" type="line" smooth="yes"/>
+      <point x="994.1780786613716" y="346.0"/>
+      <point x="1140.9486295415522" y="443.92"/>
+      <point x="1186.6533771620618" y="720" type="curve" smooth="yes"/>
+      <point x="1235.2055663178971" y="1013.28"/>
+      <point x="1126.0618498980905" y="1118.0"/>
+      <point x="770.5418498980905" y="1118" type="curve" smooth="yes"/>
+      <point x="194.5418498980905" y="1118" type="line"/>
+    </contour>
+    <contour>
+      <point x="683.4581501019095" y="0" type="line"/>
+      <point x="1111.4581501019095" y="0" type="line"/>
+      <point x="878.0469450881578" y="517" type="line"/>
+      <point x="459.04694508815777" y="517" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

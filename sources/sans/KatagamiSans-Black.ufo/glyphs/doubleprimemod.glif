@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doubleprimemod" format="2">
+  <advance width="1060"/>
+  <unicode hex="02BA"/>
+  <anchor x="530" y="1490" name="top"/>
+  <anchor x="530" y="0" name="bottom"/>
+  <anchor x="530" y="0" name="cedilla"/>
+  <anchor x="799" y="0" name="ogonek"/>
+  <outline>
+    <component base="primemod"/>
+    <component base="primemod" xOffset="530"/>
+  </outline>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ndotaccent" format="2">
+  <advance width="1543"/>
+  <unicode hex="1E44"/>
+  <anchor x="772" y="0" name="bottom"/>
+  <anchor x="180" y="0" name="lfthook"/>
+  <anchor x="1363" y="0" name="lfthook2"/>
+  <anchor x="772" y="1862" name="top"/>
+  <anchor x="772" y="0" name="cedilla"/>
+  <anchor x="1126" y="0" name="ogonek"/>
+  <outline>
+    <component base="N"/>
+    <component base="dotaccentcomb.ss07" xOffset="524" yOffset="372"/>
+  </outline>
+</glyph>

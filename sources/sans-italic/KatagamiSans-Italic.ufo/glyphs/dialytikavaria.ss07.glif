@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dialytikavaria.ss07" format="2">
+  <advance width="1378"/>
+  <unicode hex="E2BC"/>
+  <anchor x="781.5418498980905" y="1118" name="_top"/>
+  <outline>
+    <contour>
+      <point x="1202.3569219144779" y="1294.0" type="line"/>
+      <point x="1234.2521010916716" y="1490.0" type="line"/>
+      <point x="1038.2521010916716" y="1490.0" type="line"/>
+      <point x="1006.3569219144778" y="1294.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="626.3569219144777" y="1294.0" type="line"/>
+      <point x="658.2521010916716" y="1490.0" type="line"/>
+      <point x="462.2521010916717" y="1490.0" type="line"/>
+      <point x="430.3569219144778" y="1294.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="916.9210032387268" y="1489.0" type="line"/>
+      <point x="931.2637720045179" y="1783.0" type="line"/>
+      <point x="738.2637720045179" y="1783.0" type="line"/>
+      <point x="791.9210032387268" y="1489.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

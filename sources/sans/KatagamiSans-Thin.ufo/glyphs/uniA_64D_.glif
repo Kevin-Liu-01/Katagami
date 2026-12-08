@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA64D" format="2">
+  <advance width="1480"/>
+  <unicode hex="A64D"/>
+  <anchor x="740" y="1118" name="top"/>
+  <anchor x="740" y="0" name="bottom"/>
+  <anchor x="740" y="0" name="cedilla"/>
+  <anchor x="1065" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="472" y="-20" type="curve" smooth="yes"/>
+      <point x="590.1846270718232" y="-20.0"/>
+      <point x="692.518388121547" y="21.355249999999995"/>
+      <point x="746" y="204" type="curve"/>
+      <point x="734" y="204" type="line"/>
+      <point x="787.481611878453" y="21.355249999999995"/>
+      <point x="891.5603729281768" y="-20.0"/>
+      <point x="1010" y="-20" type="curve" smooth="yes"/>
+      <point x="1206.52" y="-20.0"/>
+      <point x="1282.0" y="50.04000000000002"/>
+      <point x="1282" y="318" type="curve" smooth="yes"/>
+      <point x="1282" y="1118" type="line"/>
+      <point x="1236" y="1118" type="line"/>
+      <point x="1236" y="318" type="line" smooth="yes"/>
+      <point x="1236.0" y="88.4"/>
+      <point x="1162.68" y="26.0"/>
+      <point x="1012" y="26" type="curve" smooth="yes"/>
+      <point x="858.88375" y="26.0"/>
+      <point x="764.0" y="115.4096875"/>
+      <point x="764" y="318" type="curve" smooth="yes"/>
+      <point x="764" y="637" type="line"/>
+      <point x="718" y="637" type="line"/>
+      <point x="718" y="318" type="line" smooth="yes"/>
+      <point x="718.0" y="115.32291666666666"/>
+      <point x="623.2083333333334" y="26.0"/>
+      <point x="466" y="26" type="curve" smooth="yes"/>
+      <point x="317.1111111111111" y="26.0"/>
+      <point x="244.0" y="87.44444444444446"/>
+      <point x="244" y="318" type="curve" smooth="yes"/>
+      <point x="244" y="1118" type="line"/>
+      <point x="198" y="1118" type="line"/>
+      <point x="198" y="318" type="line" smooth="yes"/>
+      <point x="198.0" y="50.71999999999997"/>
+      <point x="273.48" y="-20.0"/>
+    </contour>
+  </outline>
+</glyph>

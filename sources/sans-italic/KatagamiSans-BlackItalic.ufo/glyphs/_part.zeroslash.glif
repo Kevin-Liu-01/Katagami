@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.zeroslash" format="2">
+  <advance width="1494"/>
+  <anchor x="777.792" y="745" name="_center"/>
+  <outline>
+    <contour>
+      <point x="468.99999999999994" y="168" type="line"/>
+      <point x="1225.0" y="1274" type="line"/>
+      <point x="1087.0" y="1326" type="line"/>
+      <point x="335.0" y="226" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

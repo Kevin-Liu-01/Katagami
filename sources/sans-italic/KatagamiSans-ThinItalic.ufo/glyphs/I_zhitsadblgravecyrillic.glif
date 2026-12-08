@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Izhitsadblgravecyrillic" format="2">
+  <advance width="1328"/>
+  <unicode hex="0476"/>
+  <anchor x="891.0" y="1929" name="top"/>
+  <anchor x="571.4581501019095" y="0" name="bottom"/>
+  <anchor x="571.4581501019095" y="0" name="cedilla"/>
+  <anchor x="929.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="afii10148"/>
+    <component base="dblgravecmb" xOffset="207.0" yOffset="372"/>
+  </outline>
+</glyph>

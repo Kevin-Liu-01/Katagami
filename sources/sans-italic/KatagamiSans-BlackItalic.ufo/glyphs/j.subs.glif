@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j.subs" format="2">
+  <advance width="501"/>
+  <unicode hex="2C7C"/>
+  <anchor x="192.0" y="-314" name="_right"/>
+  <anchor x="28.0" y="-528" name="bottom"/>
+  <anchor x="167.0" y="83" name="cross"/>
+  <anchor x="259.0" y="633" name="top"/>
+  <outline>
+    <component base="j.sups" xOffset="-199.0" yOffset="-1200"/>
+  </outline>
+</glyph>

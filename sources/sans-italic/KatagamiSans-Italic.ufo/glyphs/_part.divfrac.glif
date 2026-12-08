@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.divfrac" format="2">
+  <advance width="1320"/>
+  <anchor x="654.0" y="745" name="_center"/>
+  <outline>
+    <contour>
+      <point x="198.0" y="133" type="line"/>
+      <point x="1304.0" y="1234" type="line"/>
+      <point x="1183.0" y="1357" type="line"/>
+      <point x="77.0" y="256" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

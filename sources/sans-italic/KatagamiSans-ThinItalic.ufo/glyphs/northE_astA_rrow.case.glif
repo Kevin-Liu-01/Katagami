@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northEastArrow.case" format="2">
+  <advance width="1523"/>
+  <outline>
+    <component base="northEastArrow" xOffset="25.0" yOffset="149"/>
+  </outline>
+</glyph>

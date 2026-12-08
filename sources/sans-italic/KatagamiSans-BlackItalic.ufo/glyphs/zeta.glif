@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zeta" format="2">
+  <advance width="1137"/>
+  <unicode hex="03B6"/>
+  <anchor x="725.1260505458358" y="1490" name="top"/>
+  <anchor x="430.945608204321" y="-287" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="626.0" y="-287" type="line"/>
+      <point x="941.0" y="-287" type="line"/>
+      <point x="979.9999999999999" y="-54" type="line" smooth="yes"/>
+      <point x="1028.069768362703" y="238.7885891182804"/>
+      <point x="941.8457917524291" y="304.0"/>
+      <point x="651.0" y="304" type="curve" smooth="yes"/>
+      <point x="583.0" y="304" type="line" smooth="yes"/>
+      <point x="449.19502828887414" y="304.0"/>
+      <point x="407.8311006382127" y="338.10709823826465"/>
+      <point x="428.0" y="458" type="curve" smooth="yes"/>
+      <point x="449.0" y="583"/>
+      <point x="547.0" y="684"/>
+      <point x="789.0" y="911" type="curve" smooth="yes"/>
+      <point x="1146.0" y="1247" type="line"/>
+      <point x="1187.0" y="1490" type="line"/>
+      <point x="279.0" y="1490" type="line"/>
+      <point x="228.0" y="1186" type="line"/>
+      <point x="462.0" y="1186" type="line" smooth="yes"/>
+      <point x="593.0" y="1186"/>
+      <point x="839.0" y="1210"/>
+      <point x="933.0" y="1226" type="curve"/>
+      <point x="1002.0" y="1300" type="line"/>
+      <point x="901.0" y="1264"/>
+      <point x="660.0" y="1152"/>
+      <point x="534.0" y="1040" type="curve" smooth="yes"/>
+      <point x="360.0" y="885" type="line" smooth="yes"/>
+      <point x="159.0" y="707"/>
+      <point x="65.0" y="578"/>
+      <point x="36.0" y="405" type="curve" smooth="yes"/>
+      <point x="-15.52000000000001" y="95.88"/>
+      <point x="85.80000000000001" y="0.0"/>
+      <point x="439.0" y="0" type="curve" smooth="yes"/>
+      <point x="531.0" y="0" type="line" smooth="yes"/>
+      <point x="641.7405061931107" y="0.0"/>
+      <point x="668.5753093612608" y="-30.412776923903436"/>
+      <point x="651.0" y="-140" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccentrotate.cn" format="2">
+  <advance width="552"/>
+  <anchor x="338.0" y="1118" name="_top"/>
+  <outline>
+    <contour>
+      <point x="278.0" y="1232" type="line"/>
+      <point x="436.0" y="1232" type="line"/>
+      <point x="457.0" y="1352" type="line" smooth="yes"/>
+      <point x="472.0" y="1437"/>
+      <point x="514.0" y="1504"/>
+      <point x="579.0" y="1585" type="curve"/>
+      <point x="480.0" y="1655" type="line"/>
+      <point x="407.0" y="1592"/>
+      <point x="319.0" y="1484"/>
+      <point x="299.0" y="1361" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

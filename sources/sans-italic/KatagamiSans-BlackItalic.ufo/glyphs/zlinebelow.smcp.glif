@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zlinebelow.smcp" format="2">
+  <advance width="1190"/>
+  <anchor x="506.64642980077406" y="19.78962586527647" name="bottom"/>
+  <anchor x="945.2524522513007" y="19.78962586527647" name="bottomr"/>
+  <anchor x="594.2228798280245" y="559.0" name="cross"/>
+  <anchor x="688.3132806837481" y="1098.2103741347237" name="top"/>
+  <anchor x="506.64642980077406" y="19.78962586527647" name="cedilla"/>
+  <anchor x="770.4311485563443" y="19.78962586527647" name="ogonek"/>
+  <outline>
+    <component base="z.smcp"/>
+    <component base="macronsub" xOffset="182.6464298007741" yOffset="19.78962586527647"/>
+  </outline>
+</glyph>

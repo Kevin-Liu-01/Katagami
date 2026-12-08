@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF5" format="2">
+  <unicode hex="1DF5"/>
+  <anchor x="-502" y="1118" name="_top"/>
+  <anchor x="-502" y="1505" name="top"/>
+  <outline>
+    <component base="uptackmod" xOffset="-872" yOffset="990"/>
+  </outline>
+</glyph>

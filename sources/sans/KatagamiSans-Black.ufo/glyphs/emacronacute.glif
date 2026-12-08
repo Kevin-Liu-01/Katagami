@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emacronacute" format="2">
+  <advance width="1199"/>
+  <unicode hex="1E17"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="606" y="0" name="cedilla"/>
+  <anchor x="1125" y="307" name="ogonek"/>
+  <anchor x="600" y="1118" name="top"/>
+  <outline>
+    <component base="e"/>
+    <component base="macronacutecomb" xOffset="184"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>macronacutecomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

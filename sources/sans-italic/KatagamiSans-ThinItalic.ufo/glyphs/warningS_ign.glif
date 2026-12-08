@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="warningSign" format="2">
+  <advance width="2068"/>
+  <unicode hex="26A0"/>
+  <outline>
+    <contour>
+      <point x="-45.0" y="0" type="line"/>
+      <point x="1927.0" y="0" type="line"/>
+      <point x="1218.0" y="1676" type="line"/>
+    </contour>
+    <contour>
+      <point x="982.0" y="248" type="curve" smooth="yes"/>
+      <point x="936.3244968047329" y="249.14188757988168"/>
+      <point x="915.1513814379732" y="275.20110649281673"/>
+      <point x="922.0" y="322" type="curve" smooth="yes"/>
+      <point x="930.0383621919963" y="367.9334982399786"/>
+      <point x="960.177754852021" y="394.0"/>
+      <point x="1006.0000000000001" y="394" type="curve" smooth="yes"/>
+      <point x="1053.3639705854453" y="394.0"/>
+      <point x="1076.060661764241" y="368.0609243670907"/>
+      <point x="1068.0" y="322" type="curve" smooth="yes"/>
+      <point x="1061.1517229140554" y="275.2034399127105"/>
+      <point x="1029.4067243070042" y="249.15626156846352"/>
+    </contour>
+    <contour>
+      <point x="996.0" y="584" type="line"/>
+      <point x="1084.0" y="1118" type="line"/>
+      <point x="1170.0" y="1118" type="line"/>
+      <point x="1082.0" y="584" type="line"/>
+    </contour>
+  </outline>
+</glyph>

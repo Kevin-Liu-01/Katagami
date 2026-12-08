@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pecyrillic" format="2">
+  <advance width="1301"/>
+  <unicode hex="043F"/>
+  <anchor x="197.0" y="1118.0" name="cyrtic"/>
+  <anchor x="743.0" y="1118.0" name="cyrtic_center"/>
+  <anchor x="742.5418498980905" y="1118" name="top"/>
+  <anchor x="557.4581501019095" y="0" name="bottom"/>
+  <anchor x="557.4581501019095" y="0" name="cedilla"/>
+  <anchor x="886.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1291.0" y="1118.0" type="line"/>
+      <point x="195.0" y="1118.0" type="line"/>
+      <point x="10.0" y="0.0" type="line"/>
+      <point x="412.0" y="0.0" type="line"/>
+      <point x="547.0" y="818.0" type="line"/>
+      <point x="839.0" y="818.0" type="line"/>
+      <point x="704.0" y="0.0" type="line"/>
+      <point x="1106.0" y="0.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>pecyrillicturn</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alternativekeysymbol" format="2">
+  <advance width="2072"/>
+  <unicode hex="2387"/>
+  <outline>
+    <contour>
+      <point x="94.0" y="0" type="line"/>
+      <point x="600.0" y="0" type="line"/>
+      <point x="1558.0" y="1442" type="line"/>
+      <point x="2032.0" y="1442" type="line"/>
+      <point x="2040.0" y="1490" type="line"/>
+      <point x="1532.0" y="1490" type="line"/>
+      <point x="576.0" y="46" type="line"/>
+      <point x="102.00000000000001" y="46" type="line"/>
+    </contour>
+    <contour>
+      <point x="1096.0" y="0" type="line"/>
+      <point x="1792.0" y="0" type="line"/>
+      <point x="1800.0" y="46" type="line"/>
+      <point x="1104.0" y="46" type="line"/>
+    </contour>
+  </outline>
+</glyph>

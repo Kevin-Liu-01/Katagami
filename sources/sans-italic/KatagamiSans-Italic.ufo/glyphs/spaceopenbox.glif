@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="spaceopenbox" format="2">
+  <advance width="1486"/>
+  <unicode hex="2423"/>
+  <outline>
+    <contour>
+      <point x="6.0" y="-320" type="line"/>
+      <point x="1190.0" y="-320" type="line"/>
+      <point x="1264.0" y="140" type="line"/>
+      <point x="1090.0" y="140" type="line"/>
+      <point x="1041.0" y="-154" type="line"/>
+      <point x="210.0" y="-154" type="line"/>
+      <point x="260.0" y="140" type="line"/>
+      <point x="82.0" y="140" type="line"/>
+    </contour>
+  </outline>
+</glyph>

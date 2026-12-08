@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FE5.smcp" format="2">
+  <advance width="1132"/>
+  <anchor x="224.3752272336034" y="1098.2103741347237" name="tonos"/>
+  <anchor x="645.6107141415351" y="1098.2103741347237" name="top"/>
+  <anchor x="238.8506735190993" y="1098.2103741347237" name="topl"/>
+  <anchor x="492.50257987482246" y="19.78962586527647" name="bottom"/>
+  <anchor x="492.50257987482246" y="19.78962586527647" name="cedilla"/>
+  <anchor x="752.3368406994744" y="19.78962586527647" name="ogonek"/>
+  <outline>
+    <component base="rho.smcp"/>
+    <component base="dasia" xOffset="336.61071414153514" yOffset="-19.78962586527632"/>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10049" format="2">
+  <advance width="1260"/>
+  <unicode hex="042F"/>
+  <anchor x="614" y="0" name="bottom"/>
+  <anchor x="634" y="1490" name="top"/>
+  <anchor x="614" y="0" name="cedilla"/>
+  <anchor x="841" y="0" name="ogonek"/>
+  <outline>
+    <component base="R" xScale="-1" xOffset="1260"/>
+  </outline>
+</glyph>

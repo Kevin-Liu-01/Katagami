@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uring" format="2">
+  <advance width="1196"/>
+  <unicode hex="016F"/>
+  <anchor x="598" y="0" name="bottom"/>
+  <anchor x="998" y="0" name="ogonek"/>
+  <anchor x="952" y="1118" name="rtophorn"/>
+  <anchor x="598" y="1118" name="top"/>
+  <anchor x="598" y="0" name="cedilla"/>
+  <outline>
+    <component base="u"/>
+    <component base="ringcomb" xOffset="358"/>
+  </outline>
+</glyph>

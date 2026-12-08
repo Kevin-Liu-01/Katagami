@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="scircumflex.smcp" format="2">
+  <advance width="1160"/>
+  <anchor x="588.7193818080267" y="19.77288590604027" name="bottom"/>
+  <anchor x="585.7662990892303" y="19.77288590604027" name="cedilla"/>
+  <anchor x="584.289757729832" y="1098.2271140939597" name="top"/>
+  <anchor x="858.9264505779018" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <component base="s.smcp"/>
+    <component base="circumflexcomb" xOffset="72.28975772983199" yOffset="-19.7728859060403"/>
+  </outline>
+</glyph>

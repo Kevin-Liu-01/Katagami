@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringlefthalfsubcomb" format="2">
+  <unicode hex="EEC2"/>
+  <outline>
+    <component base="ringhalfleft" xOffset="-1176.0" yOffset="-1594"/>
+  </outline>
+</glyph>

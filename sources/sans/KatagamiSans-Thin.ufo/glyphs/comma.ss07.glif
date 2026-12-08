@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="comma.ss07" format="2">
+  <advance width="554"/>
+  <unicode hex="E2AB"/>
+  <outline>
+    <component base="quoteright" xOffset="-12" yOffset="-1338"/>
+  </outline>
+</glyph>

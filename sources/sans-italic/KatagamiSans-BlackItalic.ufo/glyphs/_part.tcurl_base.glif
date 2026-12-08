@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.tcurl_base" format="2">
+  <advance width="790"/>
+  <anchor x="538.0" y="397" name="bottomr"/>
+  <outline>
+    <contour>
+      <point x="136.0" y="397" type="line"/>
+      <point x="538.0" y="397" type="line"/>
+      <point x="701.0" y="1384" type="line"/>
+      <point x="299.0" y="1384" type="line"/>
+    </contour>
+    <contour>
+      <point x="65.0" y="826" type="line"/>
+      <point x="801.0" y="826" type="line"/>
+      <point x="849.0" y="1118" type="line"/>
+      <point x="113.0" y="1118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

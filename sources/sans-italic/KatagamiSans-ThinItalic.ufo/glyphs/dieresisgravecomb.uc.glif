@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresisgravecomb.uc" format="2">
+  <advance width="1165"/>
+  <unicode hex="E124"/>
+  <anchor x="791.0" y="1822" name="top"/>
+  <anchor x="737.0" y="1490" name="_top"/>
+  <outline>
+    <component base="dieresisgravecomb.lc.ss07" xOffset="62.0" yOffset="372"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>dieresisgravecomb.lc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ghook.1" format="2">
+  <advance width="1420"/>
+  <unicode hex="E004"/>
+  <anchor x="616.4581501019095" y="0" name="bottom"/>
+  <anchor x="956.0624700731511" y="354" name="cross"/>
+  <anchor x="863.1260505458358" y="1490" name="top"/>
+  <anchor x="1321.9802508096818" y="1024" name="topr"/>
+  <outline>
+    <component base="G.1" xOffset="9.97382376664359"/>
+    <component base="_part.top_r_hook_G" xOffset="1128.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>G.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

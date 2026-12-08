@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dyogh" format="2">
+  <advance width="1980"/>
+  <unicode hex="02A4"/>
+  <anchor x="560" y="0" name="bottom"/>
+  <anchor x="946" y="1304" name="cross"/>
+  <anchor x="560" y="1304" name="top"/>
+  <anchor x="992" y="1490" name="topbar"/>
+  <anchor x="992" y="0" name="bottomr"/>
+  <anchor x="1122" y="1490" name="raccent"/>
+  <anchor x="560" y="0" name="cedilla"/>
+  <anchor x="1492" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="996" y="-96" type="curve"/>
+      <point x="950" y="-96" type="line"/>
+      <point x="978.8104924623116" y="-308.34399999999994"/>
+      <point x="1106.114974874372" y="-434.0"/>
+      <point x="1390" y="-434" type="curve" smooth="yes"/>
+      <point x="1717.08" y="-434.0"/>
+      <point x="1832.0" y="-300.03999999999996"/>
+      <point x="1832" y="0" type="curve" smooth="yes"/>
+      <point x="1832.0" y="310.405"/>
+      <point x="1635.1734999999999" y="432.0"/>
+      <point x="1311" y="432" type="curve"/>
+      <point x="1311" y="433" type="line"/>
+      <point x="1794" y="1080" type="line"/>
+      <point x="1794" y="1118" type="line"/>
+      <point x="968" y="1118" type="line"/>
+      <point x="968" y="1072" type="line"/>
+      <point x="1729" y="1072" type="line"/>
+      <point x="1729" y="1071" type="line"/>
+      <point x="1256" y="436" type="line"/>
+      <point x="1256" y="391" type="line"/>
+      <point x="1312" y="391" type="line" smooth="yes"/>
+      <point x="1638.035" y="391.0"/>
+      <point x="1786.0" y="284.055"/>
+      <point x="1786" y="0" type="curve" smooth="yes"/>
+      <point x="1786.0" y="-262.9088888888889"/>
+      <point x="1685.7888888888888" y="-388.0"/>
+      <point x="1390" y="-388" type="curve" smooth="yes"/>
+      <point x="1155.4823839462415" y="-388.0"/>
+      <point x="1025.2228241403168" y="-275.5116340048033"/>
+    </contour>
+    <component base="d"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>d</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

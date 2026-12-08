@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresisbelow.1" format="2">
+  <advance width="1328"/>
+  <unicode hex="EE30"/>
+  <anchor x="572.0" y="0" name="bottom"/>
+  <anchor x="1210.0" y="460" name="ogonek"/>
+  <anchor x="757.0" y="1118" name="top"/>
+  <outline>
+    <component base="u.1"/>
+    <component base="dotdblsubcomb.ss07" xOffset="-1.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>u.1</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dotdblsubcomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

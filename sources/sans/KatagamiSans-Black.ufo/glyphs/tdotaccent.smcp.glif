@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdotaccent.smcp" format="2">
+  <advance width="1178"/>
+  <anchor x="588.9799479302734" y="19.77288590604027" name="bottom"/>
+  <anchor x="735.1864943020585" y="19.77288590604027" name="bottomr"/>
+  <anchor x="589.7037427142922" y="19.77288590604027" name="cedilla"/>
+  <anchor x="588.9799479302734" y="501.82021206251966" name="cross"/>
+  <anchor x="735.1864943020585" y="19.77288590604027" name="cyrtic"/>
+  <anchor x="699.7205498851403" y="19.77288590604027" name="right"/>
+  <anchor x="588.9799479302734" y="1098.2271140939597" name="top"/>
+  <anchor x="869.8123241295436" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <component base="t.smcp"/>
+    <component base="dotaccentcomb.ss07" xOffset="253.9799479302734" yOffset="-19.7728859060403"/>
+  </outline>
+</glyph>

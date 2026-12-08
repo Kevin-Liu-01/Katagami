@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tonefive" format="2">
+  <advance width="1346"/>
+  <unicode hex="01BC"/>
+  <anchor x="666" y="1490" name="top"/>
+  <anchor x="666" y="0" name="bottom"/>
+  <anchor x="666" y="0" name="cedilla"/>
+  <anchor x="1032" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="378" y="1490" type="line"/>
+      <point x="56" y="1490" type="line"/>
+      <point x="56" y="1166" type="line"/>
+      <point x="378" y="1166" type="line"/>
+    </contour>
+    <component base="five" xOffset="22"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

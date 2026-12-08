@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slongdotaccent" format="2">
+  <advance width="644"/>
+  <unicode hex="1E9B"/>
+  <anchor x="155.4581501019095" y="0" name="bottom"/>
+  <anchor x="282.5997256327387" y="768" name="cross"/>
+  <anchor x="551.9742846348722" y="1924" name="top"/>
+  <anchor x="155.4581501019095" y="0" name="cedilla"/>
+  <anchor x="454.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="longs"/>
+    <component base="dotaccentcomb.ss07" xOffset="149.38585978208448" yOffset="434.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>longs</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dotaccentcomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

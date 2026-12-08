@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccent" format="2">
+  <unicode hex="F6C3"/>
+  <anchor x="158.4581501019095" y="0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="-28.06916124027967" y="-523.2" type="line"/>
+      <point x="8.830838759720336" y="-523.2" type="line"/>
+      <point x="173.53083875972033" y="-118.20000000000005" type="line"/>
+      <point x="128.53083875972033" y="-118.20000000000005" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>558</integer>
+    </dict>
+  </lib>
+</glyph>

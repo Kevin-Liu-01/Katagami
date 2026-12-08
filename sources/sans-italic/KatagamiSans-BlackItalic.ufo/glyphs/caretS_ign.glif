@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caretSign" format="2">
+  <advance width="1286"/>
+  <unicode hex="2038"/>
+  <outline>
+    <contour>
+      <point x="494.0" y="-276" type="line"/>
+      <point x="588.0" y="-108" type="line"/>
+      <point x="404.0" y="-108" type="line"/>
+      <point x="-46.0" y="-558" type="line"/>
+      <point x="232.0" y="-558" type="line"/>
+    </contour>
+    <contour>
+      <point x="686.0" y="-558" type="line"/>
+      <point x="960.0" y="-558" type="line"/>
+      <point x="654.0" y="-108" type="line"/>
+      <point x="466.0" y="-108" type="line"/>
+      <point x="498.0" y="-276" type="line"/>
+    </contour>
+  </outline>
+</glyph>

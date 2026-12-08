@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccent.ss03" format="2">
+  <unicode hex="EE9C"/>
+  <anchor x="178.0" y="0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="6.600000000000023" y="-642.5000000000001" type="line"/>
+      <point x="137.3469836139924" y="-586.1929048669668"/>
+      <point x="236.1674083030683" y="-500.6310132005324"/>
+      <point x="267.59999999999997" y="-314.0" type="curve" smooth="yes"/>
+      <point x="287.24165750535093" y="-197.1321378431619"/>
+      <point x="249.88285814880268" y="-143.0"/>
+      <point x="158.69999999999996" y="-143.0" type="curve" smooth="yes"/>
+      <point x="75.33890501634397" y="-143.0"/>
+      <point x="24.79175173951181" y="-188.10361369317337"/>
+      <point x="12.899999999999977" y="-265.4000000000001" type="curve" smooth="yes"/>
+      <point x="1.2039953393774567" y="-341.42403029404653"/>
+      <point x="37.54917659360132" y="-383.29999999999995"/>
+      <point x="104.70000000000002" y="-383.29999999999995" type="curve" smooth="yes"/>
+      <point x="150.034673352843" y="-383.29999999999995"/>
+      <point x="182.816240457431" y="-339.35661736977164"/>
+      <point x="190.2" y="-296.9000000000001" type="curve"/>
+      <point x="173.10000000000002" y="-296.9000000000001" type="line"/>
+      <point x="173.10000000000002" y="-302.29999999999995"/>
+      <point x="172.19999999999996" y="-301.4000000000001"/>
+      <point x="171.3" y="-308.60000000000014" type="curve" smooth="yes"/>
+      <point x="145.24922064486873" y="-459.32236626897384"/>
+      <point x="93.17813592601351" y="-504.2960312556032"/>
+      <point x="-20.400000000000006" y="-559.7" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>comma.ss03</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>558</integer>
+    </dict>
+  </lib>
+</glyph>

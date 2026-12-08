@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rfishhookrev" format="2">
+  <advance width="812"/>
+  <unicode hex="027F"/>
+  <anchor x="462.5418498980905" y="1118" name="top"/>
+  <anchor x="277.4581501019095" y="0" name="bottom"/>
+  <anchor x="277.4581501019095" y="0" name="cedilla"/>
+  <anchor x="481.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="215.0" y="0" type="line"/>
+      <point x="617.0" y="0" type="line"/>
+      <point x="735.0" y="712" type="line" smooth="yes"/>
+      <point x="789.2022535211267" y="1039.52"/>
+      <point x="668.1622535211268" y="1132.0"/>
+      <point x="270.0" y="1132" type="curve" smooth="yes"/>
+      <point x="206.0" y="1132"/>
+      <point x="161.0" y="1126"/>
+      <point x="123.0" y="1119" type="curve"/>
+      <point x="69.0" y="796" type="line"/>
+      <point x="109.0" y="804"/>
+      <point x="150.0" y="806"/>
+      <point x="189.0" y="806" type="curve" smooth="yes"/>
+      <point x="304.0676669947301" y="806.0"/>
+      <point x="340.71294350617956" y="754.8493015361017"/>
+      <point x="319.0" y="628" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

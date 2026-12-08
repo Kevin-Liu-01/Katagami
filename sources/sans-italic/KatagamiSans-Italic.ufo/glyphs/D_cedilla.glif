@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dcedilla" format="2">
+  <advance width="1438"/>
+  <unicode hex="1E10"/>
+  <anchor x="520.4581501019095" y="0" name="bottom"/>
+  <anchor x="422.7921003238727" y="745" name="cross"/>
+  <anchor x="758.1260505458358" y="1490" name="top"/>
+  <anchor x="334.1260505458359" y="1490" name="topl"/>
+  <anchor x="520.4581501019095" y="0" name="cedilla"/>
+  <anchor x="996.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="D" xOffset="0.21548781182116272"/>
+    <component base="commaaccent" xOffset="329.0"/>
+  </outline>
+</glyph>

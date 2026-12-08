@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minusmod" format="2">
+  <advance width="332"/>
+  <unicode hex="02D7"/>
+  <outline>
+    <contour>
+      <point x="-48.0" y="364" type="line"/>
+      <point x="-56.0" y="318" type="line"/>
+      <point x="304.0" y="318" type="line"/>
+      <point x="312.0" y="364" type="line"/>
+    </contour>
+  </outline>
+</glyph>

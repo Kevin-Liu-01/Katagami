@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghestrokecyrillic.smcp" format="2">
+  <advance width="976"/>
+  <anchor x="344.812064321427" y="559.0" name="cross"/>
+  <anchor x="323.34378271249045" y="7.48724832214765" name="cyrtic"/>
+  <anchor x="520.2597450565289" y="1110.5127516778523" name="top"/>
+  <anchor x="449.1923300752218" y="7.48724832214765" name="bottom"/>
+  <anchor x="449.1923300752218" y="7.48724832214765" name="cedilla"/>
+  <anchor x="692.0059979280212" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="872.8466591594973" y="1118.0" type="line"/>
+      <point x="163.97140308995088" y="1118.0" type="line"/>
+      <point x="163.97140308995088" y="0.0" type="line"/>
+      <point x="342.0619035178596" y="0.0" type="line"/>
+      <point x="342.0619035178596" y="979.3978127111391" type="line"/>
+      <point x="872.8466591594973" y="979.3978127111391" type="line"/>
+    </contour>
+    <contour>
+      <point x="25.53800099094635" y="494.5107625782622" type="line"/>
+      <point x="664.8264132246295" y="494.5107625782622" type="line"/>
+      <point x="664.8264132246295" y="623.4892374217377" type="line"/>
+      <point x="25.53800099094635" y="623.4892374217377" type="line"/>
+    </contour>
+  </outline>
+</glyph>

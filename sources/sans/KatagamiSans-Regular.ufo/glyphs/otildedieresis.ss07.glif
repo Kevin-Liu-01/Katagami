@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="otildedieresis.ss07" format="2">
+  <advance width="1161"/>
+  <unicode hex="E254"/>
+  <anchor x="580" y="0" name="bottom"/>
+  <anchor x="579" y="559" name="center"/>
+  <anchor x="1057" y="552" name="ogonek"/>
+  <anchor x="580" y="1118" name="top"/>
+  <anchor x="579" y="1132" name="tophorn"/>
+  <outline>
+    <component base="o"/>
+    <component base="tildedieresiscomb.lc" xOffset="67"/>
+  </outline>
+</glyph>

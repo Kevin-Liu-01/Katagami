@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Xi" format="2">
+  <advance width="1332"/>
+  <unicode hex="039E"/>
+  <anchor x="820.1260505458358" y="1490" name="top"/>
+  <anchor x="573.4581501019095" y="0" name="bottom"/>
+  <anchor x="573.4581501019095" y="0" name="cedilla"/>
+  <anchor x="884.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="55.0" y="0" type="line"/>
+      <point x="1091.0" y="0" type="line"/>
+      <point x="1099.0" y="46" type="line"/>
+      <point x="63.000000000000014" y="46" type="line"/>
+    </contour>
+    <contour>
+      <point x="254.0" y="722" type="line"/>
+      <point x="1132.0" y="722" type="line"/>
+      <point x="1139.0" y="768" type="line"/>
+      <point x="261.0" y="768" type="line"/>
+    </contour>
+    <contour>
+      <point x="302.0" y="1444" type="line"/>
+      <point x="1322.0" y="1444" type="line"/>
+      <point x="1330.0" y="1490" type="line"/>
+      <point x="310.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

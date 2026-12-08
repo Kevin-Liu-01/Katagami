@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sacute.smcp" format="2">
+  <advance width="1023"/>
+  <anchor x="417.23779746850227" y="2.3136527109140546" name="bottom"/>
+  <anchor x="420.28649585365594" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="604.8572680498712" y="1115.686347289086" name="top"/>
+  <anchor x="634.0445731833739" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <component base="s.smcp"/>
+    <component base="acutecomb" xOffset="439.85726804987127" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

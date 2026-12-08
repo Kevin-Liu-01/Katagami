@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Fturn" format="2">
+  <advance width="1209"/>
+  <unicode hex="2132"/>
+  <anchor x="1087.0" y="1490" name="top"/>
+  <anchor x="1032.0" y="1144.0" name="cross"/>
+  <anchor x="1184.0" y="1490.0" name="lfthook"/>
+  <anchor x="482.0" y="0" name="bottom"/>
+  <anchor x="482.0" y="0" name="cedilla"/>
+  <anchor x="757.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1184.0" y="1490.0" type="line"/>
+      <point x="994.0" y="1490.0" type="line"/>
+      <point x="887.0" y="846.0" type="line"/>
+      <point x="244.0" y="846.0" type="line"/>
+      <point x="217.0" y="679.0" type="line"/>
+      <point x="860.0" y="679.0" type="line"/>
+      <point x="775.0" y="167.0" type="line"/>
+      <point x="63.999999999999986" y="167.0" type="line"/>
+      <point x="36.0" y="0.0" type="line"/>
+      <point x="937.0" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

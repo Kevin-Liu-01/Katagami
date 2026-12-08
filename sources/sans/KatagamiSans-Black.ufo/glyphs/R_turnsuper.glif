@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rturnsuper" format="2">
+  <advance width="1032"/>
+  <unicode hex="02B6"/>
+  <anchor x="516" y="1490" name="top"/>
+  <anchor x="516" y="0" name="bottom"/>
+  <anchor x="516" y="0" name="cedilla"/>
+  <anchor x="752" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="678" y="1068" type="line"/>
+      <point x="910" y="1460" type="line"/>
+      <point x="632" y="1460" type="line"/>
+      <point x="402" y="1068" type="line"/>
+    </contour>
+    <contour>
+      <point x="498" y="654" type="line"/>
+      <point x="745.4266666666667" y="655.057378917379"/>
+      <point x="884.0" y="739.1523741690409"/>
+      <point x="884" y="936" type="curve" smooth="yes"/>
+      <point x="884.0" y="1134.4590349720136"/>
+      <point x="776.8270429159318" y="1238.8116510801851"/>
+      <point x="494" y="1240" type="curve" smooth="yes"/>
+      <point x="274" y="1240" type="line"/>
+      <point x="274" y="1030" type="line"/>
+      <point x="526" y="1030" type="line" smooth="yes"/>
+      <point x="603.9655555555555" y="1030.0"/>
+      <point x="640.0" y="999.2388888888889"/>
+      <point x="640" y="948" type="curve" smooth="yes"/>
+      <point x="640.0" y="892.467263681592"/>
+      <point x="604.1022222222223" y="867.0761525704809"/>
+      <point x="532" y="866" type="curve" smooth="yes"/>
+      <point x="370" y="866" type="line"/>
+      <point x="370" y="1460" type="line"/>
+      <point x="122" y="1460" type="line"/>
+      <point x="122" y="654" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohornhookabove" format="2">
+  <advance width="1560"/>
+  <unicode hex="1EDE"/>
+  <anchor x="691.4581501019095" y="0" name="bottom"/>
+  <anchor x="814.7921003238727" y="745" name="center"/>
+  <anchor x="1474.6265513974004" y="744" name="ogonek"/>
+  <anchor x="416.1260505458359" y="1490" name="tonos"/>
+  <anchor x="938.1260505458358" y="1490" name="top"/>
+  <anchor x="941.4370290752845" y="1510" name="tophorn"/>
+  <anchor x="691.4581501019095" y="0" name="cedilla"/>
+  <outline>
+    <component base="Ohorn"/>
+    <component base="hookabovecomb" xOffset="578.555144537454" yOffset="372.0"/>
+  </outline>
+</glyph>

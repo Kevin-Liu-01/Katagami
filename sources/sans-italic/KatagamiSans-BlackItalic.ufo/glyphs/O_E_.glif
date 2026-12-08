@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="OE" format="2">
+  <advance width="2154"/>
+  <unicode hex="0152"/>
+  <anchor x="1420.0" y="0" name="bottom"/>
+  <anchor x="1422.0" y="0" name="cedilla"/>
+  <anchor x="1953.0" y="0" name="ogonek"/>
+  <anchor x="1130.0" y="1490" name="tonos"/>
+  <anchor x="1667.0" y="1490" name="top"/>
+  <outline>
+    <contour>
+      <point x="668.0" y="0" type="curve"/>
+      <point x="1034.0" y="0" type="line"/>
+      <point x="1090.0" y="326" type="line"/>
+      <point x="722.0" y="326" type="line"/>
+      <point x="548.1177993920973" y="326.0"/>
+      <point x="454.45779939209723" y="403.60400000000004"/>
+      <point x="510.0" y="742" type="curve"/>
+      <point x="564.6855950920245" y="1078.368"/>
+      <point x="684.2135950920245" y="1164.0"/>
+      <point x="860.0" y="1164" type="curve"/>
+      <point x="1226.0" y="1164" type="line"/>
+      <point x="1282.0" y="1490" type="line"/>
+      <point x="914.0" y="1490" type="line"/>
+      <point x="495.65096481062676" y="1488.9133791293782"/>
+      <point x="186.12696481062673" y="1276.6173791293782"/>
+      <point x="100.0" y="742" type="curve"/>
+      <point x="12.819162055335958" y="210.51199999999994"/>
+      <point x="248.307162055336" y="0.0"/>
+    </contour>
+    <component base="E" xOffset="880.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

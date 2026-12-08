@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gdotaccent" format="2">
+  <advance width="1482"/>
+  <unicode hex="0120"/>
+  <anchor x="648.4581501019095" y="0" name="bottom"/>
+  <anchor x="1116.3063841909457" y="434" name="cross"/>
+  <anchor x="976.6029481349349" y="1958" name="top"/>
+  <anchor x="1445.6759787213985" y="998" name="topr"/>
+  <anchor x="648.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1033.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="G"/>
+    <component base="dotaccentcomb.ss07" xOffset="471.4550423446902" yOffset="372.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aturn.1" format="2">
+  <advance width="1254"/>
+  <anchor x="669" y="1118" name="top"/>
+  <anchor x="158.0" y="1118.0" name="topr"/>
+  <anchor x="158.0" y="1118.0" name="ogonek"/>
+  <anchor x="660" y="0" name="bottom"/>
+  <anchor x="158.0" y="0.0" name="bottomr"/>
+  <outline>
+    <component base="a.1" xScale="-1.0" yScale="-1.0" xOffset="1254.0" yOffset="1118.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.1</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaboverightcmb" format="2">
+  <unicode hex="0315"/>
+  <anchor x="779.0" y="914.0" name="_markbottom"/>
+  <anchor x="677.0" y="300.0" name="mkmkbottom"/>
+  <anchor x="707.0" y="670.0" name="parent_bottom"/>
+  <outline>
+    <contour>
+      <point x="939.0" y="972.0" type="line"/>
+      <point x="645.0" y="972.0" type="line"/>
+      <point x="611.0" y="762.0" type="line" smooth="yes"/>
+      <point x="587.0" y="623.0"/>
+      <point x="540.0" y="524.0"/>
+      <point x="485.0" y="448.0" type="curve"/>
+      <point x="649.0" y="366.0" type="line"/>
+      <point x="756.0" y="451.0"/>
+      <point x="881.0" y="617.0"/>
+      <point x="905.0" y="762.0" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>46</integer>
+    </dict>
+  </lib>
+</glyph>

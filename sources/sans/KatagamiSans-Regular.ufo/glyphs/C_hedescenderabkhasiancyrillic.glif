@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Chedescenderabkhasiancyrillic" format="2">
+  <advance width="1719"/>
+  <unicode hex="04BE"/>
+  <anchor x="961" y="0" name="cyrtic_center"/>
+  <anchor x="806" y="1490" name="top"/>
+  <anchor x="806" y="-320" name="bottom"/>
+  <outline>
+    <component base="Cheabkhasiancyrillic"/>
+    <component base="_part.cyrtic_center" xOffset="743"/>
+  </outline>
+</glyph>

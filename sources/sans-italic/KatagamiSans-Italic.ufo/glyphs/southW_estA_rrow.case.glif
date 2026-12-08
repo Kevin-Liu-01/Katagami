@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="southWestArrow.case" format="2">
+  <advance width="1587"/>
+  <outline>
+    <component base="southWestArrow" xOffset="33.0" yOffset="202"/>
+  </outline>
+</glyph>

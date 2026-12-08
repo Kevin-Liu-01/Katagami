@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildedieresiscomb.uc" format="2">
+  <advance width="1076"/>
+  <unicode hex="EED1"/>
+  <anchor x="789.0" y="1897.0" name="top"/>
+  <anchor x="604.0" y="1118" name="_top"/>
+  <outline>
+    <component base="tildedieresiscomb.lc.ss07"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>tildedieresiscomb.lc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

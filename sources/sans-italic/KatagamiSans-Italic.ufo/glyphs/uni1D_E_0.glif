@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DE0" format="2">
+  <unicode hex="1DE0"/>
+  <anchor x="-693.0" y="1786.0" name="_markbottom"/>
+  <outline>
+    <contour>
+      <point x="-820.0" y="1626.0" type="line"/>
+      <point x="-831.0" y="1754.0" type="line"/>
+      <point x="-934.0" y="1754.0" type="line"/>
+      <point x="-1023.9999999999999" y="1202.0" type="line"/>
+      <point x="-890.0" y="1202.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="-858.0" y="1498.0" type="line"/>
+      <point x="-840.6161254958997" y="1603.3258278777837"/>
+      <point x="-798.4864630550367" y="1656.0"/>
+      <point x="-705.0" y="1656.0" type="curve" smooth="yes"/>
+      <point x="-636.6514903348831" y="1656.0"/>
+      <point x="-614.3254363469546" y="1622.9574400978659"/>
+      <point x="-630.0" y="1531.0" type="curve" smooth="yes"/>
+      <point x="-686.0" y="1202.0" type="line"/>
+      <point x="-552.0" y="1202.0" type="line"/>
+      <point x="-497.99999999999994" y="1529.0" type="line" smooth="yes"/>
+      <point x="-467.7563066751015" y="1712.6224237583122"/>
+      <point x="-519.1338829167894" y="1764.0"/>
+      <point x="-648.0" y="1764.0" type="curve" smooth="yes"/>
+      <point x="-814.835059017108" y="1764.0"/>
+      <point x="-878.7378450044209" y="1660.9263333722374"/>
+      <point x="-905.0" y="1496.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ccaron.smcp" format="2">
+  <advance width="1111"/>
+  <anchor x="571.9135089914869" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="567.7886753785866" y="559.0" name="center"/>
+  <anchor x="571.9135089914869" y="1115.7030872483222" name="top"/>
+  <anchor x="963.7727022170172" y="767.4834380433314" name="topr"/>
+  <anchor x="555.4141745398856" y="2.2969127516778527" name="bottom"/>
+  <anchor x="800.1543022386379" y="2.2969127516778527" name="ogonek"/>
+  <outline>
+    <component base="c.smcp"/>
+    <component base="caroncomb" xOffset="141.7535089914869" yOffset="-2.296912751677837"/>
+  </outline>
+</glyph>

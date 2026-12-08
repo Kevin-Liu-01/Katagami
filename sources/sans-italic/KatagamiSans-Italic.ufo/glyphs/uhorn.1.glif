@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorn.1" format="2">
+  <advance width="1277"/>
+  <unicode hex="EE37"/>
+  <anchor x="513.0" y="0" name="bottom"/>
+  <anchor x="1030.0" y="418" name="ogonek"/>
+  <anchor x="698.0" y="1118" name="top"/>
+  <outline>
+    <contour>
+      <point x="1016.0" y="998" type="line"/>
+      <point x="1130.0" y="998" type="line" smooth="yes"/>
+      <point x="1254.4893200089373" y="998.0"/>
+      <point x="1307.241311615268" y="1043.4478696916078"/>
+      <point x="1328.0" y="1168" type="curve" smooth="yes"/>
+      <point x="1361.0" y="1366" type="line"/>
+      <point x="1201.0" y="1366" type="line"/>
+      <point x="1166.0" y="1152" type="line" smooth="yes"/>
+      <point x="1161.937066261823" y="1127.6223975709372"/>
+      <point x="1150.3901891766982" y="1118.0"/>
+      <point x="1126.0" y="1118" type="curve" smooth="yes"/>
+      <point x="1036.0" y="1118" type="line"/>
+    </contour>
+    <component base="u.1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

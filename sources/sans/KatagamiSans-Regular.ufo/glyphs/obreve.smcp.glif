@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="obreve.smcp" format="2">
+  <advance width="1174"/>
+  <anchor x="580.8151049051845" y="7.48724832214765" name="bottom"/>
+  <anchor x="580.8151049051845" y="559.0" name="center"/>
+  <anchor x="1020.5447351020224" y="558.2597144272779" name="ogonek"/>
+  <anchor x="233.02894284041258" y="1110.5127516778523" name="tonos"/>
+  <anchor x="580.8151049051845" y="1110.5127516778523" name="top"/>
+  <anchor x="580.8151049051845" y="1125.3184631322913" name="tophorn"/>
+  <anchor x="580.8151049051845" y="7.48724832214765" name="cedilla"/>
+  <outline>
+    <component base="o.smcp"/>
+    <component base="brevecomb" xOffset="198.53510490518454" yOffset="-7.487248322147707"/>
+  </outline>
+</glyph>

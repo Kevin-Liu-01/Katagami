@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="feng.1" format="2">
+  <advance width="2030"/>
+  <unicode hex="EE11"/>
+  <anchor x="1364" y="0" name="bottom"/>
+  <anchor x="398" y="768" name="cross"/>
+  <anchor x="1364" y="1118" name="top"/>
+  <anchor x="1928" y="0" name="bottomr"/>
+  <anchor x="802" y="0" name="lfthook"/>
+  <anchor x="1204" y="1118" name="topr"/>
+  <outline>
+    <component base="f.1"/>
+    <component base="eng" xOffset="700"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>f.1</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>eng</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aemacron.smcp" format="2">
+  <advance width="1539"/>
+  <anchor x="973.5168743750281" y="1115.7030872483222" name="top"/>
+  <anchor x="738.8796000180172" y="2.2969127516778527" name="bottom"/>
+  <anchor x="738.8796000180172" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="1130.4398922571056" y="2.2969127516778527" name="ogonek"/>
+  <outline>
+    <component base="ae.smcp"/>
+    <component base="macroncomb" xOffset="573.5168743750282" yOffset="-2.296912751677837"/>
+  </outline>
+</glyph>

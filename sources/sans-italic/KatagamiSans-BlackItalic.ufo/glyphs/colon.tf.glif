@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon.tf" format="2">
+  <advance width="550"/>
+  <unicode hex="E095"/>
+  <outline>
+    <component base="colon.ss07" xOffset="-107.0"/>
+  </outline>
+</glyph>

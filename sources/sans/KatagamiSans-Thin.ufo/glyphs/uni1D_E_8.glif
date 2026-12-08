@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DE8" format="2">
+  <unicode hex="1DE8"/>
+  <anchor x="-516" y="1118" name="_top"/>
+  <anchor x="-516" y="1996" name="top"/>
+  <outline>
+    <contour>
+      <point x="-750" y="1202" type="line"/>
+      <point x="-718" y="1202" type="line"/>
+      <point x="-706" y="1310" type="line"/>
+      <point x="-706" y="1996" type="line"/>
+      <point x="-750" y="1996" type="line"/>
+    </contour>
+    <contour>
+      <point x="-504" y="1184" type="curve" smooth="yes"/>
+      <point x="-352.93333333333334" y="1184.0"/>
+      <point x="-282.0" y="1265.3866666666668"/>
+      <point x="-282" y="1464" type="curve" smooth="yes"/>
+      <point x="-282" y="1478" type="line" smooth="yes"/>
+      <point x="-282.0" y="1680.8533333333332"/>
+      <point x="-352.93333333333334" y="1760.0"/>
+      <point x="-504" y="1760" type="curve" smooth="yes"/>
+      <point x="-643.8596896969697" y="1760.0"/>
+      <point x="-725.154816" y="1667.603"/>
+      <point x="-742" y="1536" type="curve"/>
+      <point x="-742" y="1408" type="line"/>
+      <point x="-725.139189014121" y="1277.3287148594377"/>
+      <point x="-643.8129995249817" y="1184.0"/>
+    </contour>
+    <contour>
+      <point x="-498" y="1230" type="curve" smooth="yes"/>
+      <point x="-600.8304529403775" y="1231.0939409887274"/>
+      <point x="-674.9542710172484" y="1296.0371012155372"/>
+      <point x="-706" y="1384" type="curve"/>
+      <point x="-706" y="1562" type="line"/>
+      <point x="-671.7934301913537" y="1650.1078313253013"/>
+      <point x="-600.5021970233877" y="1714.0"/>
+      <point x="-504" y="1714" type="curve" smooth="yes"/>
+      <point x="-390.65848969830756" y="1714.0"/>
+      <point x="-329.0946008094187" y="1643.2847222222222"/>
+      <point x="-328" y="1478" type="curve" smooth="yes"/>
+      <point x="-328" y="1464" type="line" smooth="yes"/>
+      <point x="-328.0" y="1301.0038580246915"/>
+      <point x="-387.0680555555556" y="1231.120524691358"/>
+    </contour>
+  </outline>
+</glyph>

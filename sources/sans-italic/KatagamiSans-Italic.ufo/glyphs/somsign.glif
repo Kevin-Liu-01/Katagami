@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="somsign" format="2">
+  <advance width="1027"/>
+  <unicode hex="20C0"/>
+  <outline>
+    <contour>
+      <point x="37.0" y="155" type="line"/>
+      <point x="11.0" y="0" type="line"/>
+      <point x="835.0" y="0" type="line"/>
+      <point x="861.0" y="155" type="line"/>
+    </contour>
+    <contour>
+      <point x="758.0" y="573" type="line"/>
+      <point x="693.0" y="518"/>
+      <point x="621.0" y="491"/>
+      <point x="544.0" y="491" type="curve"/>
+      <point x="378.4798103029239" y="491.0"/>
+      <point x="283.100429291515" y="601.8217569846846"/>
+      <point x="311.0" y="766" type="curve"/>
+      <point x="337.82649695327274" y="930.1781613540288"/>
+      <point x="469.54097731118924" y="1041.0"/>
+      <point x="635.0" y="1041" type="curve"/>
+      <point x="709.0" y="1041"/>
+      <point x="773.0" y="1014"/>
+      <point x="823.0" y="958" type="curve"/>
+      <point x="958.0" y="1074" type="line"/>
+      <point x="889.0" y="1152"/>
+      <point x="786.0" y="1201"/>
+      <point x="662.0" y="1201" type="curve"/>
+      <point x="395.81912033195016" y="1201.0"/>
+      <point x="186.0911203319502" y="1025.624"/>
+      <point x="143.0" y="766" type="curve"/>
+      <point x="99.90887966804978" y="506.376"/>
+      <point x="251.78087966804978" y="331.0"/>
+      <point x="518.0" y="331" type="curve"/>
+      <point x="643.0" y="331"/>
+      <point x="762.0" y="379"/>
+      <point x="856.0" y="458" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Symbol</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Currency</string>
+    </dict>
+  </lib>
+</glyph>

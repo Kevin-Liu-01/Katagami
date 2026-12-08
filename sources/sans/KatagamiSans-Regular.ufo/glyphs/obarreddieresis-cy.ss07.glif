@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="obarreddieresis-cy.ss07" format="2">
+  <advance width="1161"/>
+  <unicode hex="E29C"/>
+  <anchor x="580" y="0" name="bottom"/>
+  <anchor x="579" y="559" name="center"/>
+  <anchor x="1057" y="552" name="ogonek"/>
+  <anchor x="579" y="1490" name="top"/>
+  <anchor x="579" y="1132" name="tophorn"/>
+  <outline>
+    <component base="obarredcyrillic"/>
+    <component base="dieresiscomb.ss07" xOffset="-26"/>
+  </outline>
+</glyph>

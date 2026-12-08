@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="insertionsymbol" format="2">
+  <advance width="1630"/>
+  <unicode hex="2380"/>
+  <anchor x="845.3289857502824" y="712" name="bottom"/>
+  <anchor x="1148.3289857502823" y="712" name="ogonek"/>
+  <anchor x="952.803771236719" y="1331" name="top"/>
+  <outline>
+    <contour>
+      <point x="717.4849758665711" y="-24" type="line"/>
+      <point x="1549.6869093678888" y="690" type="line"/>
+      <point x="1467.5796063092425" y="786" type="line"/>
+      <point x="749.6014676022232" y="170" type="line"/>
+      <point x="237.57960630924248" y="786" type="line"/>
+      <point x="123.68690936788883" y="690" type="line"/>
+    </contour>
+    <component base="a.sups" xOffset="387.2078996761273" yOffset="-186"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.sups</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

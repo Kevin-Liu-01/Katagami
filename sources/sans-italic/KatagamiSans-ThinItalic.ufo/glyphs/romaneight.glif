@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romaneight" format="2">
+  <advance width="2840"/>
+  <unicode hex="2167"/>
+  <anchor x="2492.0" y="0" name="bottom"/>
+  <anchor x="2739.0" y="1490" name="top"/>
+  <anchor x="2619.0" y="768" name="cross"/>
+  <anchor x="2515.0" y="0" name="ogonek"/>
+  <anchor x="2523.0" y="0" name="right"/>
+  <anchor x="2716.0" y="1490" name="tonos"/>
+  <outline>
+    <component base="V"/>
+    <component base="I" xOffset="1310.0"/>
+    <component base="I" xOffset="1820.0"/>
+    <component base="I" xOffset="2330.0"/>
+  </outline>
+</glyph>

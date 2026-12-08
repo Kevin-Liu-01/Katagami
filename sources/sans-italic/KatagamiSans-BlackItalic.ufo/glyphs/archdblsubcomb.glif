@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="archdblsubcomb" format="2">
+  <advance width="30"/>
+  <unicode hex="EEAA"/>
+  <outline>
+    <contour>
+      <point x="-1230.0" y="-110" type="line"/>
+      <point x="-1255.4069470684963" y="-261.3830596164561"/>
+      <point x="-1196.567055491458" y="-368.82452103220385"/>
+      <point x="-1032.0" y="-370" type="curve" smooth="yes"/>
+      <point x="-872.8127678916911" y="-368.7754828299361"/>
+      <point x="-769.475183910806" y="-261.7896374685529"/>
+      <point x="-744.0" y="-110" type="curve"/>
+      <point x="-872.0" y="-110" type="line"/>
+      <point x="-884.3173425610191" y="-173.63960323193226"/>
+      <point x="-935.9964259797302" y="-212.0"/>
+      <point x="-1006.0" y="-212" type="curve" smooth="yes"/>
+      <point x="-1082.5740685187895" y="-212.0"/>
+      <point x="-1117.2910050450973" y="-173.6402102541849"/>
+      <point x="-1106.0" y="-110" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-872.0" y="-110" type="line"/>
+      <point x="-897.4595770023548" y="-261.69664630569764"/>
+      <point x="-837.9997936471484" y="-368.8030318663095"/>
+      <point x="-680.0" y="-370" type="curve" smooth="yes"/>
+      <point x="-513.7865768004601" y="-368.8042199769817"/>
+      <point x="-411.4135050058652" y="-261.42213399328045"/>
+      <point x="-386.0" y="-110" type="curve"/>
+      <point x="-518.0" y="-110" type="line"/>
+      <point x="-529.2823203342675" y="-173.5912600658712"/>
+      <point x="-575.9130024899605" y="-212.0"/>
+      <point x="-654.0" y="-212" type="curve" smooth="yes"/>
+      <point x="-722.5231526431714" y="-212.0"/>
+      <point x="-756.3173425610191" y="-173.63960323193226"/>
+      <point x="-744.0" y="-110" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

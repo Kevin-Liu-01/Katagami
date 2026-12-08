@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="diaeresistonoscomb" format="2">
+  <advance width="1592"/>
+  <unicode hex="EEB4"/>
+  <anchor x="796" y="1118" name="_top"/>
+  <anchor x="443" y="1586" name="top"/>
+  <outline>
+    <component base="dieresistonos.ss07"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

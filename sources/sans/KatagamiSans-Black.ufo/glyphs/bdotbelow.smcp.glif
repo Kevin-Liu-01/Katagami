@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bdotbelow.smcp" format="2">
+  <advance width="1150"/>
+  <anchor x="560.7519513535426" y="19.77288590604027" name="bottom"/>
+  <anchor x="313.2141352191343" y="367.1943822350344" name="cross"/>
+  <anchor x="562.1995409215801" y="1098.2271140939597" name="top"/>
+  <anchor x="149.6365140308995" y="1098.2271140939597" name="topl"/>
+  <anchor x="560.7519513535426" y="19.77288590604027" name="cedilla"/>
+  <anchor x="858.2316075852439" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <component base="b.smcp"/>
+    <component base="dotbelow.ss07" xOffset="233.47195135354264" yOffset="19.77288590604027"/>
+  </outline>
+</glyph>

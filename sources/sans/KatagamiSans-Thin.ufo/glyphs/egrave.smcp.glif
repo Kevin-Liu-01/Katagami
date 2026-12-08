@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="egrave.smcp" format="2">
+  <advance width="990"/>
+  <anchor x="526.8990204333138" y="2.2969127516778527" name="bottom"/>
+  <anchor x="526.8990204333138" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="843.9731868510427" y="2.2969127516778527" name="ogonek"/>
+  <anchor x="209.82485401558486" y="1115.7030872483222" name="tonos"/>
+  <anchor x="526.8990204333138" y="1115.7030872483222" name="top"/>
+  <outline>
+    <component base="e.smcp"/>
+    <component base="gravecomb" xOffset="167.49902043331383" yOffset="-2.296912751677837"/>
+  </outline>
+</glyph>

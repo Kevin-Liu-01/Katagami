@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta" format="2">
+  <advance width="1395"/>
+  <unicode hex="0394"/>
+  <unicode hex="2206"/>
+  <anchor x="851.1260505458358" y="1490" name="top"/>
+  <anchor x="604.4581501019095" y="0" name="bottom"/>
+  <anchor x="604.4581501019095" y="0" name="cedilla"/>
+  <anchor x="991.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="-41.0" y="0" type="line"/>
+      <point x="1250.0" y="0" type="line"/>
+      <point x="953.0" y="1490" type="line"/>
+      <point x="751.0" y="1490" type="line"/>
+    </contour>
+    <contour>
+      <point x="245.0" y="167" type="line"/>
+      <point x="805.0" y="1246" type="line"/>
+      <point x="817.0" y="1246" type="line"/>
+      <point x="1016.9999999999999" y="167" type="line"/>
+    </contour>
+  </outline>
+</glyph>

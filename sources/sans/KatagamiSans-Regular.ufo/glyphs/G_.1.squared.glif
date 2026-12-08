@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="G.1.squared" format="2">
+  <advance width="2828"/>
+  <unicode hex="EE74"/>
+  <anchor x="1419" y="0" name="bottom"/>
+  <anchor x="1797" y="392" name="cross"/>
+  <anchor x="1423" y="1490" name="top"/>
+  <anchor x="2035" y="1023" name="topr"/>
+  <outline>
+    <component base="whiteLargeSquare"/>
+    <component base="G" xOffset="646"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>whiteLargeSquare</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>G.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

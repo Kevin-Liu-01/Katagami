@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilontonos" format="2">
+  <advance width="1177"/>
+  <unicode hex="03AD"/>
+  <anchor x="605" y="1118" name="top"/>
+  <anchor x="588" y="0" name="bottom"/>
+  <anchor x="588" y="0" name="cedilla"/>
+  <anchor x="910" y="0" name="ogonek"/>
+  <outline>
+    <component base="epsilon"/>
+    <component base="tonos.top" xOffset="233"/>
+  </outline>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kgreenlandic" format="2">
+  <advance width="1308"/>
+  <unicode hex="0138"/>
+  <anchor x="801.5418498980905" y="1118" name="top"/>
+  <anchor x="616.4581501019095" y="0" name="bottom"/>
+  <anchor x="616.4581501019095" y="0" name="cedilla"/>
+  <anchor x="981.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="597.0" y="1118" type="line"/>
+      <point x="195.0" y="1118" type="line"/>
+      <point x="10.0" y="0" type="line"/>
+      <point x="412.0" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1409.0" y="1118" type="line"/>
+      <point x="923.0" y="1118" type="line"/>
+      <point x="622.0" y="700" type="line"/>
+      <point x="444.0" y="700" type="line"/>
+      <point x="396.0" y="408" type="line"/>
+      <point x="808.0" y="408" type="line"/>
+    </contour>
+    <contour>
+      <point x="724.0" y="0" type="line"/>
+      <point x="1206.0" y="0" type="line"/>
+      <point x="945.0" y="588" type="line"/>
+      <point x="578.0" y="424" type="line"/>
+    </contour>
+  </outline>
+</glyph>

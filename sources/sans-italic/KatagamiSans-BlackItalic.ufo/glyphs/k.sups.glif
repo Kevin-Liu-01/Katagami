@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="k.sups" format="2">
+  <advance width="927"/>
+  <unicode hex="1D4F"/>
+  <anchor x="516.0" y="886" name="bottom"/>
+  <anchor x="442.0" y="1728" name="top"/>
+  <outline>
+    <contour>
+      <point x="436.0" y="1012" type="line"/>
+      <point x="606.0" y="1186" type="line"/>
+      <point x="688.0" y="1186" type="line"/>
+      <point x="1045.0" y="1540" type="line"/>
+      <point x="729.0" y="1540" type="line"/>
+      <point x="534.0" y="1347" type="line"/>
+      <point x="491.0" y="1347" type="line"/>
+    </contour>
+    <contour>
+      <point x="161.0" y="886" type="line"/>
+      <point x="444.0" y="886" type="line"/>
+      <point x="584.0" y="1728" type="line"/>
+      <point x="301.0" y="1728" type="line"/>
+    </contour>
+    <contour>
+      <point x="620.0" y="886" type="line"/>
+      <point x="942.0" y="886" type="line"/>
+      <point x="719.0" y="1324" type="line"/>
+      <point x="500.0" y="1121" type="line"/>
+    </contour>
+  </outline>
+</glyph>

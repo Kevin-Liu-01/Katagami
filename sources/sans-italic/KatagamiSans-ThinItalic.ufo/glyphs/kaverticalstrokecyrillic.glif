@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kaverticalstrokecyrillic" format="2">
+  <advance width="1119"/>
+  <unicode hex="049D"/>
+  <anchor x="716.5418498980905" y="1118" name="top"/>
+  <anchor x="531.4581501019095" y="0" name="bottom"/>
+  <anchor x="531.4581501019095" y="0" name="cedilla"/>
+  <anchor x="786.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="106.0" y="0" type="line"/>
+      <point x="152.0" y="0" type="line"/>
+      <point x="241.0" y="536" type="line"/>
+      <point x="559.0" y="536" type="line"/>
+      <point x="898.0" y="0" type="line"/>
+      <point x="956.0" y="0" type="line"/>
+      <point x="602.0" y="558" type="line"/>
+      <point x="1123.0" y="1118" type="line"/>
+      <point x="1063.0" y="1118" type="line"/>
+      <point x="566.0" y="582" type="line"/>
+      <point x="248.0" y="582" type="line"/>
+      <point x="337.0" y="1118" type="line"/>
+      <point x="291.0" y="1118" type="line"/>
+    </contour>
+    <contour>
+      <point x="474.0" y="808" type="line"/>
+      <point x="393.0" y="320" type="line"/>
+      <point x="439.0" y="320" type="line"/>
+      <point x="520.0" y="808" type="line"/>
+    </contour>
+  </outline>
+</glyph>

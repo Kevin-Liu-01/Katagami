@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Digamma" format="2">
+  <advance width="1229"/>
+  <unicode hex="03DC"/>
+  <anchor x="620" y="1490" name="top"/>
+  <anchor x="620" y="0" name="bottom"/>
+  <anchor x="620" y="0" name="cedilla"/>
+  <anchor x="934" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="96" y="0" type="line"/>
+      <point x="500" y="0" type="line"/>
+      <point x="500" y="510" type="line"/>
+      <point x="1144" y="510" type="line"/>
+      <point x="1144" y="828" type="line"/>
+      <point x="500" y="828" type="line"/>
+      <point x="500" y="1164" type="line"/>
+      <point x="1144" y="1164" type="line"/>
+      <point x="1144" y="1490" type="line"/>
+      <point x="96" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kjecyrillic.smcp" format="2">
+  <advance width="1023"/>
+  <anchor x="822.7454368234922" y="2.3136527109140546" name="cyrtic"/>
+  <anchor x="611.2793478532757" y="1115.686347289086" name="top"/>
+  <anchor x="480.8564419890502" y="2.3136527109140546" name="bottom"/>
+  <anchor x="480.8564419890502" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="699.0476009265176" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <component base="kacyrillic.smcp"/>
+    <component base="acutecomb" xOffset="446.27934785327574" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

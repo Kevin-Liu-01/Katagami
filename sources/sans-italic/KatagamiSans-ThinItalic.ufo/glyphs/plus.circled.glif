@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plus.circled" format="2">
+  <advance width="2846"/>
+  <unicode hex="2295"/>
+  <outline>
+    <contour>
+      <point x="1318.5499281755626" y="67" type="line"/>
+      <point x="1364.5499281755626" y="67" type="line"/>
+      <point x="1589.034272472183" y="1423" type="line"/>
+      <point x="1543.034272472183" y="1423" type="line"/>
+    </contour>
+    <contour>
+      <point x="771.9844750150068" y="722" type="line"/>
+      <point x="2127.984475015007" y="722" type="line"/>
+      <point x="2135.5997256327387" y="768" type="line"/>
+      <point x="779.5997256327387" y="768" type="line"/>
+    </contour>
+    <component base="largeCircle" xOffset="-0.20745255102883675"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>largeCircle</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

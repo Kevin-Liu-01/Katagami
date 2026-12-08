@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghook.sc" format="2">
+  <advance width="1177"/>
+  <unicode hex="029B"/>
+  <anchor x="569" y="0" name="bottom"/>
+  <anchor x="803" y="269" name="cross"/>
+  <anchor x="569" y="1117" name="top"/>
+  <anchor x="1007" y="768" name="topr"/>
+  <anchor x="569" y="0" name="cedilla"/>
+  <anchor x="919" y="0" name="ogonek"/>
+  <outline>
+    <component base="g.sc"/>
+    <component base="_part.top_r_hook_g_sc" xOffset="870"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

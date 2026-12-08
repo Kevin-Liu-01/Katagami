@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni037D" format="2">
+  <advance width="1232"/>
+  <unicode hex="037D"/>
+  <anchor x="501.0" y="0" name="bottom"/>
+  <anchor x="501.0" y="0" name="cedilla"/>
+  <anchor x="594.0" y="559" name="center"/>
+  <anchor x="686.0" y="1118" name="top"/>
+  <anchor x="83.0" y="707" name="topr"/>
+  <anchor x="856.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="552.0" y="427" type="curve" smooth="yes"/>
+      <point x="634.2629209060098" y="427.0"/>
+      <point x="690.6607132540187" y="474.85267229528034"/>
+      <point x="704.0" y="556" type="curve" smooth="yes"/>
+      <point x="717.3392867459813" y="637.1473277047196"/>
+      <point x="676.3227104928839" y="685.0"/>
+      <point x="594.0" y="685" type="curve" smooth="yes"/>
+      <point x="511.7896473328517" y="685.0"/>
+      <point x="455.330766278901" y="637.0954948633146"/>
+      <point x="442.0" y="556" type="curve" smooth="yes"/>
+      <point x="428.6624180167256" y="474.8630429350807"/>
+      <point x="469.687883389652" y="427.0"/>
+    </contour>
+    <component base="uni037B"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

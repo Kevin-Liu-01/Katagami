@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="djecyrillic" format="2">
+  <advance width="1330"/>
+  <unicode hex="0452"/>
+  <anchor x="571.0" y="0" name="bottom"/>
+  <anchor x="216.0" y="0" name="cedilla"/>
+  <anchor x="491.0" y="1304" name="cross"/>
+  <anchor x="733.0" y="0" name="lfthook"/>
+  <anchor x="449.0" y="1490" name="top"/>
+  <anchor x="884.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="tshecyrillic"/>
+    <component base="_part.bottom_lfthook" xOffset="479.0"/>
+  </outline>
+</glyph>

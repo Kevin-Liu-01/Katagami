@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="accountof" format="2">
+  <advance width="1978"/>
+  <unicode hex="2100"/>
+  <anchor x="1487.1404651312955" y="-14" name="bottom"/>
+  <anchor x="759.7966946623756" y="890" name="ogonek"/>
+  <anchor x="1589.615250617732" y="605" name="top"/>
+  <anchor x="1487.1404651312955" y="-14" name="cedilla"/>
+  <anchor x="1537.2950834112776" y="295" name="center"/>
+  <anchor x="1870.6643078085522" y="412" name="topr"/>
+  <outline>
+    <component base="a.sups" xOffset="-1.3243914117794706" yOffset="-8"/>
+    <component base="fraction" xOffset="822.2921003238727"/>
+    <component base="c.subs" xOffset="1194.6151852943833" yOffset="288.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.sups</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>fraction</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>c.subs</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

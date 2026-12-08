@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fourdotsabovecomb" format="2">
+  <unicode hex="20DC"/>
+  <anchor x="696.5418498980905" y="1118" name="_top"/>
+  <anchor x="766.2379479429851" y="1539" name="top"/>
+  <outline>
+    <component base="dotaccentcomb.ss07" xOffset="-273.4623743069518"/>
+    <component base="dotaccentcomb.ss07" xOffset="146.5376256930482"/>
+    <component base="dotaccentcomb.ss07" xOffset="566.5376256930482"/>
+    <component base="dotaccentcomb.ss07" xOffset="986.5376256930482"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>3</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>2360</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2C65.smcp" format="2">
+  <advance width="1449"/>
+  <anchor x="631.6709656690998" y="19.78962586527647" name="bottom"/>
+  <anchor x="1268.648504016063" y="19.78962586527647" name="ogonek"/>
+  <anchor x="534.8928319367009" y="1098.2103741347237" name="tonos"/>
+  <anchor x="810.4763783199724" y="1098.2103741347237" name="top"/>
+  <anchor x="631.6709656690998" y="19.78962586527647" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="1090.1980177484072" y="1244.4675474549686" type="line"/>
+      <point x="1012.4593384442769" y="1244.4675474549686" type="line"/>
+      <point x="370.90351506965936" y="-127.91509208351805" type="line"/>
+      <point x="448.6421943737897" y="-127.91509208351805" type="line"/>
+    </contour>
+    <component base="a.smcp"/>
+  </outline>
+</glyph>

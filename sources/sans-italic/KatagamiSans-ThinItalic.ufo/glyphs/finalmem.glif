@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="finalmem" format="2">
+  <advance width="1190"/>
+  <unicode hex="02AD"/>
+  <anchor x="754.1260505458358" y="1490" name="top"/>
+  <anchor x="507.4581501019095" y="0" name="bottom"/>
+  <anchor x="507.4581501019095" y="0" name="cedilla"/>
+  <anchor x="741.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="962.0" y="584" type="line"/>
+      <point x="238.0" y="584" type="line"/>
+      <point x="230.0" y="536" type="line"/>
+      <point x="954.0" y="536" type="line"/>
+    </contour>
+    <contour>
+      <point x="260.0" y="584" type="line"/>
+      <point x="214.0" y="584" type="line"/>
+      <point x="117.99999999999999" y="2" type="line"/>
+      <point x="164.0" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="994.0" y="584" type="line"/>
+      <point x="946.0" y="584" type="line"/>
+      <point x="850.0" y="2" type="line"/>
+      <point x="898.0" y="2" type="line"/>
+    </contour>
+    <contour>
+      <point x="1106.0" y="1456" type="line"/>
+      <point x="382.0" y="1456" type="line"/>
+      <point x="374.0" y="1410" type="line"/>
+      <point x="1098.0" y="1410" type="line"/>
+    </contour>
+    <contour>
+      <point x="406.0" y="1456" type="line"/>
+      <point x="360.0" y="1456" type="line"/>
+      <point x="264.0" y="880" type="line"/>
+      <point x="310.0" y="880" type="line"/>
+    </contour>
+    <contour>
+      <point x="1138.0" y="1456" type="line"/>
+      <point x="1092.0" y="1456" type="line"/>
+      <point x="996.0" y="880" type="line"/>
+      <point x="1042.0" y="880" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0367" format="2">
+  <unicode hex="0367"/>
+  <anchor x="-492" y="1170" name="_marktop"/>
+  <anchor x="-492" y="1818" name="_mkmktop"/>
+  <outline>
+    <contour>
+      <point x="-332" y="1324" type="line"/>
+      <point x="-318" y="1202" type="line"/>
+      <point x="-286" y="1202" type="line"/>
+      <point x="-286" y="1754" type="line"/>
+      <point x="-332" y="1754" type="line"/>
+    </contour>
+    <contour>
+      <point x="-332" y="1458" type="line"/>
+      <point x="-332.0" y="1308.9758125"/>
+      <point x="-376.7195486111111" y="1240.0"/>
+      <point x="-510" y="1240" type="curve" smooth="yes"/>
+      <point x="-626.0611111111111" y="1240.0"/>
+      <point x="-652.0" y="1281.1444444444444"/>
+      <point x="-652" y="1434" type="curve" smooth="yes"/>
+      <point x="-652" y="1754" type="line"/>
+      <point x="-698" y="1754" type="line"/>
+      <point x="-698" y="1412" type="line" smooth="yes"/>
+      <point x="-698.0" y="1252.1244444444444"/>
+      <point x="-657.6533333333333" y="1192.0"/>
+      <point x="-514" y="1192" type="curve" smooth="yes"/>
+      <point x="-355.0386978005896" y="1192.0"/>
+      <point x="-303.0402804521726" y="1282.1120426784764"/>
+      <point x="-302" y="1460" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

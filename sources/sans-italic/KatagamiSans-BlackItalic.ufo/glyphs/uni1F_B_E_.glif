@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FBE" format="2">
+  <advance width="649"/>
+  <unicode hex="1FBE"/>
+  <anchor x="212.0" y="0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="198.0" y="-494" type="curve" smooth="yes"/>
+      <point x="247.0" y="-494"/>
+      <point x="331.0" y="-487"/>
+      <point x="373.0" y="-480" type="curve"/>
+      <point x="397.0" y="-334" type="line"/>
+      <point x="368.00000000000006" y="-336"/>
+      <point x="350.0" y="-336"/>
+      <point x="350.0" y="-336" type="curve" smooth="yes"/>
+      <point x="293.8809965129573" y="-336.0"/>
+      <point x="293.8809965129573" y="-324.6743530932419"/>
+      <point x="300.0" y="-290" type="curve" smooth="yes"/>
+      <point x="328.0" y="-118" type="line"/>
+      <point x="56.0" y="-118" type="line"/>
+      <point x="25.0" y="-306" type="line" smooth="yes"/>
+      <point x="3.816841921751802" y="-436.44365763973894"/>
+      <point x="39.485561130927664" y="-494.0"/>
+    </contour>
+  </outline>
+</glyph>

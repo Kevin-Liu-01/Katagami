@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yusbigiotifiedcyrillic" format="2">
+  <advance width="2206"/>
+  <unicode hex="046D"/>
+  <anchor x="1097" y="1118" name="top"/>
+  <anchor x="1097" y="0" name="bottom"/>
+  <anchor x="1097" y="0" name="cedilla"/>
+  <anchor x="1694" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="698" y="0" type="line"/>
+      <point x="1076" y="0" type="line"/>
+      <point x="1076" y="200" type="line" smooth="yes"/>
+      <point x="1076.0" y="325.22"/>
+      <point x="1116.3422222222223" y="344.0"/>
+      <point x="1228" y="344" type="curve" smooth="yes"/>
+      <point x="1566" y="344" type="line" smooth="yes"/>
+      <point x="1689.4844444444445" y="344.0"/>
+      <point x="1716.0" y="313.2977777777778"/>
+      <point x="1716" y="200" type="curve" smooth="yes"/>
+      <point x="1716" y="0" type="line"/>
+      <point x="2092" y="0" type="line"/>
+      <point x="2092" y="200" type="line" smooth="yes"/>
+      <point x="2092.0" y="543.1199999999999"/>
+      <point x="1912.104" y="622.0"/>
+      <point x="1566" y="622" type="curve"/>
+      <point x="1397" y="494" type="line"/>
+      <point x="1064" y="494"/>
+      <point x="698" y="439"/>
+      <point x="698" y="133" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="102" y="0" type="line"/>
+      <point x="502" y="0" type="line"/>
+      <point x="502" y="1118" type="line"/>
+      <point x="102" y="1118" type="line"/>
+    </contour>
+    <contour>
+      <point x="228" y="344" type="line"/>
+      <point x="1234" y="344" type="line"/>
+      <point x="1234" y="622" type="line"/>
+      <point x="228" y="622" type="line"/>
+    </contour>
+    <contour>
+      <point x="1216" y="0" type="line"/>
+      <point x="1588" y="0" type="line"/>
+      <point x="1588" y="462" type="line"/>
+      <point x="1216" y="462" type="line"/>
+    </contour>
+    <contour>
+      <point x="1242" y="354" type="line"/>
+      <point x="1434" y="354" type="line"/>
+      <point x="1476" y="504" type="line"/>
+      <point x="1214" y="1118" type="line"/>
+      <point x="786" y="1118" type="line"/>
+    </contour>
+    <contour>
+      <point x="1376" y="354" type="line"/>
+      <point x="1568" y="354" type="line"/>
+      <point x="2026" y="1118" type="line"/>
+      <point x="1614" y="1118" type="line"/>
+      <point x="1342" y="510" type="line"/>
+    </contour>
+    <contour>
+      <point x="1010" y="898" type="line"/>
+      <point x="1836" y="898" type="line"/>
+      <point x="1836" y="1118" type="line"/>
+      <point x="1010" y="1118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i.smcp.TRK" format="2">
+  <advance width="648"/>
+  <outline>
+    <component base="i.smcp"/>
+    <component base="dotaccentcomb" xOffset="137.66890214705512" yOffset="-2"/>
+  </outline>
+</glyph>

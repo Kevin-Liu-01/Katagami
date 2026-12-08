@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni034D" format="2">
+  <unicode hex="034D"/>
+  <anchor x="-808.5418498980905" y="0" name="_bottom"/>
+  <anchor x="-899.924857310874" y="-552" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-450.0" y="-276" type="line"/>
+      <point x="-1282.0" y="-276" type="line"/>
+      <point x="-1306.0" y="-428" type="line"/>
+      <point x="-474.0" y="-428" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1012.0" y="-552" type="line"/>
+      <point x="-1250.0" y="-300" type="line"/>
+      <point x="-1384.0" y="-352" type="line"/>
+      <point x="-1198.0" y="-552" type="line"/>
+    </contour>
+    <contour>
+      <point x="-1134.0" y="-154" type="line"/>
+      <point x="-1384.0" y="-352" type="line"/>
+      <point x="-1262.0" y="-402" type="line"/>
+      <point x="-948.0" y="-154" type="line"/>
+    </contour>
+    <contour>
+      <point x="-602.0" y="-552" type="line"/>
+      <point x="-350.0" y="-352" type="line"/>
+      <point x="-468.0" y="-300" type="line"/>
+      <point x="-786.0" y="-552" type="line"/>
+    </contour>
+    <contour>
+      <point x="-722.0" y="-154" type="line"/>
+      <point x="-488.0" y="-402" type="line"/>
+      <point x="-350.0" y="-352" type="line"/>
+      <point x="-538.0" y="-154" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>20</integer>
+    </dict>
+  </lib>
+</glyph>

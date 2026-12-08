@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Macute" format="2">
+  <advance width="1958"/>
+  <unicode hex="1E3E"/>
+  <anchor x="979" y="0" name="bottom"/>
+  <anchor x="1862" y="0" name="cyrtic"/>
+  <anchor x="979" y="1954" name="top"/>
+  <anchor x="979" y="0" name="cedilla"/>
+  <anchor x="1509" y="0" name="ogonek"/>
+  <outline>
+    <component base="M"/>
+    <component base="acutecomb" xOffset="675" yOffset="372"/>
+  </outline>
+</glyph>

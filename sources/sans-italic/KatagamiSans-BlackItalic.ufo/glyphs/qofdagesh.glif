@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="qofdagesh" format="2">
+  <advance width="832"/>
+  <unicode hex="02DF"/>
+  <outline>
+    <contour>
+      <point x="352.0" y="1144" type="line"/>
+      <point x="902.0" y="1606" type="line"/>
+      <point x="780.0" y="1752" type="line"/>
+      <point x="230.0" y="1292" type="line"/>
+    </contour>
+    <contour>
+      <point x="672.0" y="1140" type="line"/>
+      <point x="846.0" y="1288" type="line"/>
+      <point x="454.0" y="1754" type="line"/>
+      <point x="282.0" y="1606" type="line"/>
+    </contour>
+  </outline>
+</glyph>

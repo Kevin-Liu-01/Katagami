@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tel" format="2">
+  <advance width="1320"/>
+  <unicode hex="2121"/>
+  <outline>
+    <contour>
+      <point x="642.0" y="954" type="line"/>
+      <point x="920.0" y="954" type="line"/>
+      <point x="928.0" y="1000" type="line"/>
+      <point x="696.0" y="1000" type="line"/>
+      <point x="768.0" y="1442" type="line"/>
+      <point x="1000.0" y="1442" type="line"/>
+      <point x="1010.0" y="1490" type="line"/>
+      <point x="730.0" y="1490" type="line"/>
+    </contour>
+    <contour>
+      <point x="310.0" y="954" type="line"/>
+      <point x="356.0" y="954" type="line"/>
+      <point x="440.0" y="1466" type="line"/>
+      <point x="394.0" y="1466" type="line"/>
+    </contour>
+    <contour>
+      <point x="226.0" y="1442" type="line"/>
+      <point x="600.0" y="1442" type="line"/>
+      <point x="608.0" y="1490" type="line"/>
+      <point x="236.0" y="1490" type="line"/>
+    </contour>
+    <contour>
+      <point x="706.0" y="1210" type="line"/>
+      <point x="916.0" y="1210" type="line"/>
+      <point x="924.0" y="1256" type="line"/>
+      <point x="714.0" y="1256" type="line"/>
+    </contour>
+    <contour>
+      <point x="1042.0" y="954" type="line"/>
+      <point x="1304.0" y="954" type="line"/>
+      <point x="1312.0" y="1000" type="line"/>
+      <point x="1096.0" y="1000" type="line"/>
+      <point x="1178.0" y="1490" type="line"/>
+      <point x="1132.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gmacron.1" format="2">
+  <advance width="1465"/>
+  <unicode hex="E00B"/>
+  <anchor x="741" y="0" name="bottom"/>
+  <anchor x="1137" y="434" name="cross"/>
+  <anchor x="745" y="1904" name="top"/>
+  <anchor x="1373" y="998" name="topr"/>
+  <outline>
+    <component base="G.1"/>
+    <component base="macroncomb" xOffset="329" yOffset="372"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>G.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vturn.smcp" format="2">
+  <advance width="1199"/>
+  <anchor x="600.2105869104995" y="1110.5127516778523" name="top"/>
+  <anchor x="600.2105869104995" y="7.48724832214765" name="bottom"/>
+  <anchor x="600.2105869104995" y="7.48724832214765" name="cedilla"/>
+  <anchor x="881.5191045448403" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="882.0864602582301" y="0.0" type="line"/>
+      <point x="1096.211194080443" y="-8.881784197001252e-16" type="line"/>
+      <point x="684.4203089851771" y="1118.0" type="line"/>
+      <point x="525.1202930212366" y="1118.0" type="line"/>
+      <point x="568.813604735631" y="932.959018083505" type="line"/>
+    </contour>
+    <contour>
+      <point x="628.6316105608627" y="932.9428046113667" type="line"/>
+      <point x="674.0127408572689" y="1118.0" type="line"/>
+      <point x="515.2522796503113" y="1118.0" type="line"/>
+      <point x="104.22680512213687" y="0.0" type="line"/>
+      <point x="319.87679679533414" y="8.881784197001252e-16" type="line"/>
+    </contour>
+  </outline>
+</glyph>

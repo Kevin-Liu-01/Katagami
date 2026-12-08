@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecircumflexhookabove" format="2">
+  <advance width="1227"/>
+  <unicode hex="1EC2"/>
+  <anchor x="562.4581501019095" y="0" name="bottom"/>
+  <anchor x="562.4581501019095" y="0" name="cedilla"/>
+  <anchor x="985.4581501019095" y="0" name="ogonek"/>
+  <anchor x="386.1260505458359" y="1490" name="tonos"/>
+  <anchor x="878.6633061054235" y="1904" name="top"/>
+  <outline>
+    <component base="E"/>
+    <component base="circumflexhookcomb.cn" xOffset="284.5842006477454" yOffset="372"/>
+  </outline>
+</glyph>

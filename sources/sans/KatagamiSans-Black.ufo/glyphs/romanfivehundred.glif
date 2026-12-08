@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romanfivehundred" format="2">
+  <advance width="1444"/>
+  <unicode hex="216E"/>
+  <anchor x="658" y="0" name="bottom"/>
+  <anchor x="353" y="745" name="cross"/>
+  <anchor x="580" y="1490" name="top"/>
+  <anchor x="96" y="1490" name="topl"/>
+  <outline>
+    <component base="D"/>
+  </outline>
+</glyph>

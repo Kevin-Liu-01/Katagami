@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni022A" format="2">
+  <advance width="1481"/>
+  <unicode hex="022A"/>
+  <anchor x="647.4581501019095" y="0" name="bottom"/>
+  <anchor x="771.7921003238727" y="745" name="center"/>
+  <anchor x="1453.1277925153204" y="892" name="ogonek"/>
+  <anchor x="337.1260505458359" y="1490" name="tonos"/>
+  <anchor x="1064.566036564848" y="2229.6" name="top"/>
+  <anchor x="897.4370290752845" y="1510" name="tophorn"/>
+  <anchor x="647.4581501019095" y="0" name="cedilla"/>
+  <outline>
+    <component base="O"/>
+    <component base="dieresismacroncomb.uc" xOffset="75.0"/>
+  </outline>
+</glyph>

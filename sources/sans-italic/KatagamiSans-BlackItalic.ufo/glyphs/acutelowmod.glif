@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutelowmod" format="2">
+  <advance width="835"/>
+  <unicode hex="02CF"/>
+  <anchor x="152.00000000000003" y="-482" name="_top"/>
+  <anchor x="229.0" y="-18" name="top"/>
+  <outline>
+    <component base="acutecomb" xOffset="-114.0" yOffset="-1600"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>acutecomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

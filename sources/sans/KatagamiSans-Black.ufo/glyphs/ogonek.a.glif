@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek.a" format="2">
+  <advance width="530"/>
+  <unicode hex="EEA2"/>
+  <anchor x="530" y="0" name="_ogonek"/>
+  <outline>
+    <contour>
+      <point x="329" y="-426" type="curve" smooth="yes"/>
+      <point x="411" y="-426"/>
+      <point x="509" y="-407"/>
+      <point x="566" y="-375" type="curve"/>
+      <point x="497" y="-195" type="line"/>
+      <point x="477" y="-207"/>
+      <point x="455" y="-214"/>
+      <point x="433" y="-214" type="curve" smooth="yes"/>
+      <point x="389.18" y="-214.0"/>
+      <point x="370.0" y="-190.25333333333333"/>
+      <point x="370" y="-145" type="curve" smooth="yes"/>
+      <point x="370" y="-86"/>
+      <point x="409" y="-37"/>
+      <point x="530" y="0" type="curve"/>
+      <point x="154" y="16" type="line"/>
+      <point x="88" y="-34"/>
+      <point x="41" y="-109"/>
+      <point x="41" y="-200" type="curve" smooth="yes"/>
+      <point x="41.0" y="-360.1066666666667"/>
+      <point x="127.28888888888886" y="-426.0"/>
+    </contour>
+  </outline>
+</glyph>

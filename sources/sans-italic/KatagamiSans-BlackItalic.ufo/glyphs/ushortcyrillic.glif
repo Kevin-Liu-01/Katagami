@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ushortcyrillic" format="2">
+  <advance width="1302"/>
+  <unicode hex="045E"/>
+  <anchor x="942.0" y="0" name="bottom"/>
+  <anchor x="773.0" y="0" name="ogonek"/>
+  <anchor x="825.0" y="1582" name="top"/>
+  <anchor x="942.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="y"/>
+    <component base="brevecomb" xOffset="176.0"/>
+  </outline>
+</glyph>

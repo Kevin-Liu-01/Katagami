@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i.sups.ccmp" format="2">
+  <advance width="503"/>
+  <anchor x="307.0" y="886" name="bottom"/>
+  <anchor x="359.0" y="1240" name="cross"/>
+  <anchor x="445.0" y="886" name="ogonek"/>
+  <anchor x="410.4941645435769" y="1540" name="top"/>
+  <outline>
+    <contour>
+      <point x="162.0" y="886" type="line"/>
+      <point x="445.0" y="886" type="line"/>
+      <point x="553.0" y="1540" type="line"/>
+      <point x="270.0" y="1540" type="line"/>
+    </contour>
+  </outline>
+</glyph>

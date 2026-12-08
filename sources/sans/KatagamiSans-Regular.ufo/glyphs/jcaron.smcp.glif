@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcaron.smcp" format="2">
+  <advance width="964"/>
+  <anchor x="711.2534228187919" y="661.899694608351" name="cross"/>
+  <anchor x="711.2534228187919" y="1110.5127516778523" name="top"/>
+  <anchor x="452.15347236610967" y="7.48724832214765" name="bottom"/>
+  <anchor x="452.15347236610967" y="7.48724832214765" name="cedilla"/>
+  <anchor x="649.8097202828701" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <component base="j.smcp"/>
+    <component base="caroncomb" xOffset="288" yOffset="-7"/>
+  </outline>
+</glyph>

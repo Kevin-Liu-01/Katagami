@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron.smcp" format="2">
+  <advance width="767"/>
+  <anchor x="384.0471996756903" y="7.48724832214765" name="bottom"/>
+  <anchor x="384.0471996756903" y="576.7668537453267" name="cross"/>
+  <anchor x="649.8097202828701" y="7.48724832214765" name="ogonek"/>
+  <anchor x="662.3945750191433" y="7.48724832214765" name="right"/>
+  <anchor x="129.38896265933965" y="1110.5127516778523" name="tonos"/>
+  <anchor x="384.0471996756903" y="1110.5127516778523" name="top"/>
+  <anchor x="384.0471996756903" y="7.48724832214765" name="cedilla"/>
+  <outline>
+    <component base="idotless.smcp"/>
+    <component base="macroncomb" xOffset="-104.95280032430969" yOffset="-7.487248322147707"/>
+  </outline>
+</glyph>

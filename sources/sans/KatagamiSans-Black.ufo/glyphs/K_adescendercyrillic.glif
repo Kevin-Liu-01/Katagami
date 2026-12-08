@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kadescendercyrillic" format="2">
+  <advance width="1655"/>
+  <unicode hex="049A"/>
+  <anchor x="1425" y="0" name="cyrtic"/>
+  <anchor x="712" y="1490" name="top"/>
+  <anchor x="846" y="-320" name="bottom"/>
+  <outline>
+    <component base="Kacyr"/>
+    <component base="_part.cyrtic" xOffset="1039"/>
+  </outline>
+</glyph>

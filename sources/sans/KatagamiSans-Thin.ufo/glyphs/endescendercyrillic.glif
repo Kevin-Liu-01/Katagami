@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endescendercyrillic" format="2">
+  <advance width="1198"/>
+  <unicode hex="04A3"/>
+  <anchor x="597" y="0" name="bottom"/>
+  <anchor x="990" y="0" name="cyrtic"/>
+  <anchor x="944" y="0" name="lfthook"/>
+  <anchor x="597" y="1118" name="top"/>
+  <anchor x="597" y="0" name="cedilla"/>
+  <anchor x="944" y="0" name="ogonek"/>
+  <outline>
+    <component base="encyrillic"/>
+    <component base="_part.cyrtic" xOffset="926"/>
+  </outline>
+</glyph>

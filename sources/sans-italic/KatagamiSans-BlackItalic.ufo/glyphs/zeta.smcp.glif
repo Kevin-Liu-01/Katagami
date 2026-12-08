@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zeta.smcp" format="2">
+  <advance width="1190"/>
+  <anchor x="506.64642980077406" y="19.78962586527647" name="bottom"/>
+  <anchor x="945.2524522513007" y="19.78962586527647" name="bottomr"/>
+  <anchor x="594.2228798280245" y="559.0" name="cross"/>
+  <anchor x="688.3132806837481" y="1098.2103741347237" name="top"/>
+  <anchor x="506.64642980077406" y="19.78962586527647" name="cedilla"/>
+  <anchor x="770.4311485563443" y="19.78962586527647" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="12.413421689055738" y="0.0" type="line"/>
+      <point x="991.4456536491477" y="0.0" type="line"/>
+      <point x="1037.0910855994878" y="275.5290261841367" type="line"/>
+      <point x="578.420405370048" y="275.5290261841367" type="line"/>
+      <point x="1147.1687954076078" y="930.0233859858698" type="line"/>
+      <point x="1178.2036549098177" y="1118.0000000000002" type="line"/>
+      <point x="199.1714229497257" y="1118.0000000000002" type="line"/>
+      <point x="153.52599099938558" y="842.4709738158633" type="line"/>
+      <point x="612.1966712288254" y="842.4709738158633" type="line"/>
+      <point x="43.44828119126546" y="187.97661401413015" type="line"/>
+    </contour>
+  </outline>
+</glyph>

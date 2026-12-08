@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zlinebelow" format="2">
+  <advance width="1244"/>
+  <unicode hex="1E94"/>
+  <anchor x="527.4581501019095" y="0" name="bottom"/>
+  <anchor x="997.4581501019095" y="0" name="bottomr"/>
+  <anchor x="650.6265513974002" y="744" name="cross"/>
+  <anchor x="774.1260505458358" y="1490" name="top"/>
+  <anchor x="527.4581501019095" y="0" name="cedilla"/>
+  <anchor x="810.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="Z"/>
+    <component base="macronsub" xOffset="219.42213566024208"/>
+  </outline>
+</glyph>

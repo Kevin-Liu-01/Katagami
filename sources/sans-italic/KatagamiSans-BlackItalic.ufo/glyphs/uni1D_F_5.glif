@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DF5" format="2">
+  <unicode hex="1DF5"/>
+  <anchor x="-733.4581501019095" y="1118" name="_top"/>
+  <anchor x="-638.1019684537875" y="1694" name="top"/>
+  <outline>
+    <component base="uptackmod" xOffset="-1068.0" yOffset="1074"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>56</integer>
+    </dict>
+  </lib>
+</glyph>

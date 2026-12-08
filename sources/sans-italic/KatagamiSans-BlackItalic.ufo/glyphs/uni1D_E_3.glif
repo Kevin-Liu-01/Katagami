@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DE3" format="2">
+  <unicode hex="1DE3"/>
+  <anchor x="-579.4581501019095" y="1118" name="_top"/>
+  <anchor x="-475.1623264242762" y="1748" name="top"/>
+  <outline>
+    <contour>
+      <point x="-640.0" y="1568" type="line"/>
+      <point x="-579.0" y="1597"/>
+      <point x="-559.0" y="1606"/>
+      <point x="-520.0" y="1606" type="curve" smooth="yes"/>
+      <point x="-483.94906815909815" y="1606.0"/>
+      <point x="-462.69029552738056" y="1589.3626996795253"/>
+      <point x="-468.0" y="1566" type="curve" smooth="yes"/>
+      <point x="-474.0" y="1530"/>
+      <point x="-532.0" y="1498"/>
+      <point x="-626.0" y="1484" type="curve"/>
+      <point x="-582.0" y="1378" type="line"/>
+      <point x="-387.0" y="1423"/>
+      <point x="-303.0" y="1457"/>
+      <point x="-286.0" y="1560" type="curve" smooth="yes"/>
+      <point x="-262.42264641925726" y="1690.2368102555313"/>
+      <point x="-334.6266335998432" y="1748.0"/>
+      <point x="-474.0" y="1748" type="curve" smooth="yes"/>
+      <point x="-588.0" y="1748"/>
+      <point x="-628.0" y="1719"/>
+      <point x="-706.0" y="1684" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-526.0" y="1202" type="line"/>
+      <point x="-346.0" y="1202" type="line"/>
+      <point x="-346.0" y="1214" type="line"/>
+      <point x="-461.99999999999994" y="1490" type="line"/>
+      <point x="-626.0" y="1484" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>46</integer>
+    </dict>
+  </lib>
+</glyph>

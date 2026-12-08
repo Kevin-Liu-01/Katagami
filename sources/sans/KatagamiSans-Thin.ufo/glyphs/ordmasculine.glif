@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordmasculine" format="2">
+  <advance width="951"/>
+  <unicode hex="00BA"/>
+  <anchor x="476" y="656" name="bottom"/>
+  <anchor x="476" y="1075" name="center"/>
+  <anchor x="849" y="1073" name="ogonek"/>
+  <anchor x="476" y="1495" name="top"/>
+  <anchor x="476" y="1506" name="tophorn"/>
+  <outline>
+    <contour>
+      <point x="476" y="638" type="curve" smooth="yes"/>
+      <point x="740.2" y="638.0"/>
+      <point x="849.0" y="764.48"/>
+      <point x="849" y="1073" type="curve" smooth="yes"/>
+      <point x="849.0" y="1379.52"/>
+      <point x="740.2" y="1506.0"/>
+      <point x="476" y="1506" type="curve" smooth="yes"/>
+      <point x="211.47999999999996" y="1506.0"/>
+      <point x="102.0" y="1380.1999999999998"/>
+      <point x="102" y="1073" type="curve" smooth="yes"/>
+      <point x="102.0" y="765.1600000000001"/>
+      <point x="210.79999999999995" y="638.0"/>
+    </contour>
+    <contour>
+      <point x="476" y="682" type="curve" smooth="yes"/>
+      <point x="240.28055555555557" y="682.0"/>
+      <point x="148.0" y="794.8611111111111"/>
+      <point x="148" y="1073" type="curve" smooth="yes"/>
+      <point x="148.0" y="1349.138888888889"/>
+      <point x="241.60833333333338" y="1462.0"/>
+      <point x="476" y="1462" type="curve" smooth="yes"/>
+      <point x="710.9125" y="1462.0"/>
+      <point x="803.0" y="1349.375"/>
+      <point x="803" y="1073" type="curve" smooth="yes"/>
+      <point x="803.0" y="794.625"/>
+      <point x="711.575" y="682.0"/>
+    </contour>
+  </outline>
+</glyph>

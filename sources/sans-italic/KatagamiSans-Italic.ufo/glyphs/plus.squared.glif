@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plus.squared" format="2">
+  <advance width="2828"/>
+  <unicode hex="E155"/>
+  <outline>
+    <contour>
+      <point x="1252.543221734397" y="73" type="line"/>
+      <point x="1414.543221734397" y="73" type="line"/>
+      <point x="1637.0409789133482" y="1417" type="line"/>
+      <point x="1475.0409789133482" y="1417" type="line"/>
+    </contour>
+    <contour>
+      <point x="760.2103819119677" y="669" type="line"/>
+      <point x="2104.210381911968" y="669" type="line"/>
+      <point x="2129.3738187357776" y="821" type="line"/>
+      <point x="785.3738187357776" y="821" type="line"/>
+    </contour>
+    <component base="whiteLargeSquare" xOffset="-0.20790158178829188"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>whiteLargeSquare</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

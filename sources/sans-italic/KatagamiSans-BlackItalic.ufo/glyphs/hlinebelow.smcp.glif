@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hlinebelow.smcp" format="2">
+  <advance width="1272"/>
+  <anchor x="546.4539070858879" y="19.78962586527647" name="bottom"/>
+  <anchor x="207.00469169100825" y="19.78962586527647" name="cedilla"/>
+  <anchor x="1032.8289022785516" y="19.78962586527647" name="cyrtic"/>
+  <anchor x="740.4248873115334" y="19.78962586527647" name="lfthook"/>
+  <anchor x="1032.8289022785516" y="19.78962586527647" name="right"/>
+  <anchor x="238.8506735190993" y="1098.2103741347237" name="tonos"/>
+  <anchor x="725.2256687117628" y="1098.2103741347237" name="top"/>
+  <anchor x="838.4657460981753" y="19.78962586527647" name="ogonek"/>
+  <outline>
+    <component base="h.smcp"/>
+    <component base="macronsub" xOffset="222.31097852944868" yOffset="20"/>
+  </outline>
+</glyph>

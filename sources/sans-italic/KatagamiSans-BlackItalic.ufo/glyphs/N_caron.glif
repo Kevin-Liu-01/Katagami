@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ncaron" format="2">
+  <advance width="1576"/>
+  <unicode hex="0147"/>
+  <anchor x="695.0" y="0" name="bottom"/>
+  <anchor x="3.0" y="0" name="lfthook"/>
+  <anchor x="1387.0" y="0" name="lfthook2"/>
+  <anchor x="1019.0" y="1954" name="top"/>
+  <anchor x="695.0" y="0" name="cedilla"/>
+  <anchor x="1110.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="N"/>
+    <component base="caroncomb" xOffset="338.0" yOffset="372"/>
+  </outline>
+</glyph>

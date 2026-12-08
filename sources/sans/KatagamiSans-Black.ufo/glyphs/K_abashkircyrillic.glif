@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kabashkircyrillic" format="2">
+  <advance width="1898"/>
+  <unicode hex="04A0"/>
+  <anchor x="1768" y="0" name="cyrtic"/>
+  <anchor x="1055" y="1490" name="top"/>
+  <anchor x="954" y="0" name="bottom"/>
+  <anchor x="954" y="0" name="cedilla"/>
+  <anchor x="1493" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="635" y="1490" type="line"/>
+      <point x="56" y="1490" type="line"/>
+      <point x="56" y="1164" type="line"/>
+      <point x="635" y="1164" type="line"/>
+    </contour>
+    <component base="Kacyr" xOffset="343"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

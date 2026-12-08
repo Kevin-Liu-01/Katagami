@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Vcursive" format="2">
+  <advance width="1216"/>
+  <unicode hex="01B2"/>
+  <anchor x="763.1260505458358" y="1490" name="top"/>
+  <anchor x="516.4581501019095" y="0" name="bottom"/>
+  <anchor x="516.4581501019095" y="0" name="cedilla"/>
+  <anchor x="807.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="504.0" y="-24" type="curve" smooth="yes"/>
+      <point x="880.8049769471937" y="-22.788408434253398"/>
+      <point x="1017.1249769471938" y="94.33159156574663"/>
+      <point x="1080.0" y="474" type="curve" smooth="yes"/>
+      <point x="1208.0" y="1262" type="line" smooth="yes"/>
+      <point x="1238.539880239521" y="1458.16"/>
+      <point x="1203.979880239521" y="1510.0"/>
+      <point x="1040.0" y="1510" type="curve" smooth="yes"/>
+      <point x="1008.0" y="1510"/>
+      <point x="979.0" y="1505"/>
+      <point x="952.0" y="1496" type="curve"/>
+      <point x="944.0" y="1450" type="line"/>
+      <point x="973.0" y="1460"/>
+      <point x="996.0" y="1463"/>
+      <point x="1026.0" y="1464" type="curve" smooth="yes"/>
+      <point x="1155.5372858304222" y="1462.9205226180798"/>
+      <point x="1186.7947293939803" y="1417.2365666405722"/>
+      <point x="1162.0" y="1262" type="curve" smooth="yes"/>
+      <point x="1032.0" y="474" type="line" smooth="yes"/>
+      <point x="975.9456075874334" y="131.58077678410342"/>
+      <point x="850.5056075874334" y="22.7807767841035"/>
+      <point x="514.0" y="24" type="curve" smooth="yes"/>
+      <point x="181.5603914755328" y="22.799857008936943"/>
+      <point x="100.2803914755328" y="126.47985700893696"/>
+      <point x="158.0" y="474" type="curve" smooth="yes"/>
+      <point x="322.0" y="1490" type="line"/>
+      <point x="280.0" y="1490" type="line"/>
+      <point x="110.0" y="474" type="line" smooth="yes"/>
+      <point x="48.80126633076203" y="99.46374994426361"/>
+      <point x="145.441266330762" y="-22.77625005573639"/>
+    </contour>
+  </outline>
+</glyph>

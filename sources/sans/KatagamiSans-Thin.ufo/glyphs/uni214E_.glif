@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni214E" format="2">
+  <advance width="989"/>
+  <unicode hex="214E"/>
+  <outline>
+    <component base="f.smcp" xScale="-1" yScale="-1" xOffset="989" yOffset="1118"/>
+  </outline>
+</glyph>

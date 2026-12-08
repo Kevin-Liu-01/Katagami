@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hhook" format="2">
+  <advance width="1196"/>
+  <unicode hex="0266"/>
+  <anchor x="598" y="0" name="bottom"/>
+  <anchor x="998" y="0" name="bottomr"/>
+  <anchor x="952" y="0" name="lfthook"/>
+  <anchor x="600" y="1118" name="top"/>
+  <anchor x="244" y="1118" name="topr"/>
+  <anchor x="598" y="0" name="cedilla"/>
+  <anchor x="838" y="0" name="ogonek"/>
+  <outline>
+    <component base="n"/>
+    <component base="_part.top_r_hook"/>
+  </outline>
+</glyph>

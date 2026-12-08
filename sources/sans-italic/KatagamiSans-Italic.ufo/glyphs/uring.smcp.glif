@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uring.smcp" format="2">
+  <advance width="1226"/>
+  <anchor x="521.9217308627871" y="7.503988281383869" name="bottom"/>
+  <anchor x="1014.1966943431624" y="378.37580287336596" name="ogonek"/>
+  <anchor x="585.5843577188958" y="7.503988281383869" name="right"/>
+  <anchor x="994.2095905627564" y="1110.4960117186163" name="rtophorn"/>
+  <anchor x="704.7667172983552" y="1110.4960117186163" name="top"/>
+  <anchor x="521.9217308627871" y="7.503988281383869" name="cedilla"/>
+  <outline>
+    <component base="u.smcp"/>
+    <component base="ringcomb" xOffset="306.7667172983552" yOffset="-7.503988281383727"/>
+  </outline>
+</glyph>

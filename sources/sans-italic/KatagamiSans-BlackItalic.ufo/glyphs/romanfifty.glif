@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romanfifty" format="2">
+  <advance width="1176"/>
+  <unicode hex="216C"/>
+  <anchor x="516.4581501019095" y="0" name="bottom"/>
+  <anchor x="394.7921003238727" y="745" name="cross"/>
+  <anchor x="665.8168139858718" y="872" name="dot"/>
+  <anchor x="869.1260505458358" y="1490" name="raccent"/>
+  <anchor x="451.1260505458359" y="1490" name="top"/>
+  <outline>
+    <component base="L"/>
+  </outline>
+</glyph>

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bhook" format="2">
+  <advance width="1190"/>
+  <unicode hex="0253"/>
+  <anchor x="336.5418498980905" y="1118" name="_topr"/>
+  <anchor x="537.4581501019095" y="0" name="bottom"/>
+  <anchor x="493.1260505458359" y="1490" name="top"/>
+  <outline>
+    <contour>
+      <point x="533.4849758665711" y="-24" type="curve" smooth="yes"/>
+      <point x="849.924975866571" y="-24.0"/>
+      <point x="991.5157200968836" y="145.32"/>
+      <point x="1059.5033532205828" y="556" type="curve" smooth="yes"/>
+      <point x="1127.0473152213358" y="964.0"/>
+      <point x="1040.2706327216495" y="1134.0"/>
+      <point x="725.1906327216494" y="1134" type="curve" smooth="yes"/>
+      <point x="547.1906327216494" y="1134"/>
+      <point x="382.9869572508471" y="1018.0"/>
+      <point x="295.19485692697447" y="832.0" type="curve"/>
+      <point x="289.19485692697447" y="832.0" type="line"/>
+      <point x="336.5418498980905" y="1118" type="line"/>
+      <point x="290.5418498980905" y="1118" type="line"/>
+      <point x="105.4581501019095" y="0" type="line"/>
+      <point x="151.4581501019095" y="0" type="line"/>
+      <point x="197.81184951419095" y="280" type="line"/>
+      <point x="203.81184951419095" y="280" type="line"/>
+      <point x="232.01974919031827" y="94"/>
+      <point x="353.48497586657106" y="-24"/>
+    </contour>
+    <contour>
+      <point x="541.100226484303" y="22" type="curve" smooth="yes"/>
+      <point x="296.625226484303" y="22.0"/>
+      <point x="191.66894966127322" y="242.89375"/>
+      <point x="243.5033532205827" y="556" type="curve" smooth="yes"/>
+      <point x="295.16496508788657" y="868.0625"/>
+      <point x="475.0128821039175" y="1088.0"/>
+      <point x="717.5753821039175" y="1088" type="curve" smooth="yes"/>
+      <point x="1012.1753821039174" y="1088.0"/>
+      <point x="1078.7296302507216" y="950.0"/>
+      <point x="1013.5033532205827" y="556" type="curve" smooth="yes"/>
+      <point x="948.0453076933824" y="160.59999999999997"/>
+      <point x="836.300226484303" y="22.0"/>
+    </contour>
+    <component base="_part.top_r_hook" xOffset="0.33395022196316404"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>_part.top_r_hook</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

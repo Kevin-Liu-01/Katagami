@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0329" format="2">
+  <unicode hex="0329"/>
+  <anchor x="31.458150101909496" y="0" name="_bottom"/>
+  <anchor x="-67.37455900213351" y="-597" name="bottom"/>
+  <outline>
+    <component base="linevert" xOffset="-291.531659517956" yOffset="-1761"/>
+  </outline>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tenge" format="2">
+  <advance width="1324"/>
+  <unicode hex="20B8"/>
+  <outline>
+    <contour>
+      <point x="866.0" y="1203" type="line"/>
+      <point x="674.0" y="1203" type="line"/>
+      <point x="475.0" y="0" type="line"/>
+      <point x="665.0" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1333.0" y="1203" type="line"/>
+      <point x="207.0" y="1203" type="line"/>
+      <point x="180.0" y="1036" type="line"/>
+      <point x="1306.0" y="1036" type="line"/>
+    </contour>
+    <contour>
+      <point x="1380.0" y="1490" type="line"/>
+      <point x="256.0" y="1490" type="line"/>
+      <point x="227.0" y="1323" type="line"/>
+      <point x="1353.0" y="1323" type="line"/>
+    </contour>
+  </outline>
+</glyph>

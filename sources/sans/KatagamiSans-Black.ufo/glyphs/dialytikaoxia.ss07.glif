@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dialytikaoxia.ss07" format="2">
+  <advance width="1562"/>
+  <unicode hex="E2BD"/>
+  <anchor x="781" y="1118" name="_top"/>
+  <outline>
+    <component base="dieresistonos"/>
+  </outline>
+</glyph>

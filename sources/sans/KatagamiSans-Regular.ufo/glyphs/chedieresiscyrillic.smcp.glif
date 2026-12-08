@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chedieresiscyrillic.smcp" format="2">
+  <advance width="1160"/>
+  <anchor x="572.0797351470654" y="479.7894437187514" name="cross"/>
+  <anchor x="977.7562289986937" y="7.48724832214765" name="cyrtic"/>
+  <anchor x="572.0797351470654" y="1110.5127516778523" name="top"/>
+  <anchor x="572.0797351470654" y="7.48724832214765" name="bottom"/>
+  <anchor x="572.0797351470654" y="7.48724832214765" name="cedilla"/>
+  <anchor x="815.6336885725868" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <component base="checyrillic.smcp"/>
+    <component base="dieresiscomb" xOffset="-32.920264852934565" yOffset="-7.487248322147707"/>
+  </outline>
+</glyph>

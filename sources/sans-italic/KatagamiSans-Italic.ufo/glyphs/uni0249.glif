@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0249" format="2">
+  <advance width="486"/>
+  <unicode hex="0249"/>
+  <anchor x="384.0" y="0" name="_right"/>
+  <anchor x="24.0" y="-457" name="bottom"/>
+  <anchor x="263.0" y="650" name="cross"/>
+  <anchor x="412.0" y="1539" name="top"/>
+  <outline>
+    <component base="uni0249.ccmp" xOffset="1.0"/>
+    <component base="dotaccentcomb" xOffset="2.0"/>
+  </outline>
+</glyph>

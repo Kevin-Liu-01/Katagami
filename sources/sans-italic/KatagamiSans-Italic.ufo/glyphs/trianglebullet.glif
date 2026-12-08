@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trianglebullet" format="2">
+  <advance width="1152"/>
+  <unicode hex="2023"/>
+  <outline>
+    <contour>
+      <point x="288.0" y="268" type="line"/>
+      <point x="880.0" y="594" type="line"/>
+      <point x="396.0" y="920" type="line"/>
+    </contour>
+  </outline>
+</glyph>

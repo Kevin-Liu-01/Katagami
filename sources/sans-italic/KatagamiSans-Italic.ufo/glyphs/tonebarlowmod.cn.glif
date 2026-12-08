@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonebarlowmod.cn" format="2">
+  <advance width="745"/>
+  <unicode hex="02E8"/>
+  <outline>
+    <contour>
+      <point x="755.0" y="1458" type="line"/>
+      <point x="547.0" y="1458" type="line"/>
+      <point x="305.0" y="0" type="line"/>
+      <point x="514.0" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="542.0" y="449" type="line"/>
+      <point x="121.0" y="449" type="line"/>
+      <point x="90.0" y="283" type="line"/>
+      <point x="510.99999999999994" y="283" type="line"/>
+    </contour>
+  </outline>
+</glyph>

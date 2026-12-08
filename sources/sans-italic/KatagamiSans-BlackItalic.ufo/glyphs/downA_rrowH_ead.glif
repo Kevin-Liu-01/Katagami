@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downArrowHead" format="2">
+  <advance width="1690"/>
+  <unicode hex="2304"/>
+  <outline>
+    <contour>
+      <point x="757.0" y="-24" type="line"/>
+      <point x="1498.0" y="618" type="line"/>
+      <point x="1318.0" y="824" type="line"/>
+      <point x="810.0" y="388" type="line"/>
+      <point x="444.0" y="824" type="line"/>
+      <point x="212.0" y="618" type="line"/>
+    </contour>
+  </outline>
+</glyph>

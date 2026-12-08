@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinvcomb" format="2">
+  <advance width="840"/>
+  <unicode hex="EEAB"/>
+  <anchor x="420" y="1118" name="_top"/>
+  <anchor x="420" y="1575" name="top"/>
+  <outline>
+    <contour>
+      <point x="420" y="1583" type="curve" smooth="yes"/>
+      <point x="203.39999999999998" y="1583.0"/>
+      <point x="115.0" y="1463.672"/>
+      <point x="115" y="1282" type="curve"/>
+      <point x="247" y="1282" type="line"/>
+      <point x="247.0" y="1383.841"/>
+      <point x="312.97" y="1449.0"/>
+      <point x="420" y="1449" type="curve" smooth="yes"/>
+      <point x="527.03" y="1449.0"/>
+      <point x="593.0" y="1383.841"/>
+      <point x="593" y="1282" type="curve"/>
+      <point x="725" y="1282" type="line"/>
+      <point x="725.0" y="1463.672"/>
+      <point x="636.6" y="1583.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

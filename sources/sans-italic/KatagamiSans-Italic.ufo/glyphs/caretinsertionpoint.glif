@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caretinsertionpoint" format="2">
+  <advance width="925"/>
+  <unicode hex="2041"/>
+  <outline>
+    <contour>
+      <point x="829.0" y="513" type="line"/>
+      <point x="722.0" y="586" type="line"/>
+      <point x="-78.0" y="-431" type="line"/>
+      <point x="27.0" y="-505" type="line"/>
+    </contour>
+    <contour>
+      <point x="471.0" y="-505" type="line"/>
+      <point x="601.0" y="-436" type="line"/>
+      <point x="387.0" y="27" type="line"/>
+      <point x="259.0" y="-52" type="line"/>
+    </contour>
+  </outline>
+</glyph>

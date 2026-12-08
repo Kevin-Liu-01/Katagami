@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="enghecyrillic" format="2">
+  <advance width="1278"/>
+  <unicode hex="04A5"/>
+  <anchor x="597" y="0" name="bottom"/>
+  <anchor x="990" y="0" name="cyrtic"/>
+  <anchor x="944" y="0" name="lfthook"/>
+  <anchor x="597" y="1118" name="top"/>
+  <anchor x="597" y="0" name="cedilla"/>
+  <anchor x="1038" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="946" y="1072" type="line"/>
+      <point x="1248" y="1072" type="line"/>
+      <point x="1248" y="1118" type="line"/>
+      <point x="946" y="1118" type="line"/>
+    </contour>
+    <component base="encyrillic"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>encyrillic</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

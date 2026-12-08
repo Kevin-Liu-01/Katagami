@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="capslock" format="2">
+  <advance width="2111"/>
+  <unicode hex="21EA"/>
+  <outline>
+    <contour>
+      <point x="590.0" y="302" type="line"/>
+      <point x="1438.0" y="302" type="line"/>
+      <point x="1509.0" y="736" type="line"/>
+      <point x="1955.0" y="736" type="line"/>
+      <point x="1230.0" y="1606" type="line"/>
+      <point x="216.0" y="736" type="line"/>
+      <point x="661.0" y="736" type="line"/>
+    </contour>
+    <contour>
+      <point x="487.0" y="-318" type="line"/>
+      <point x="1336.0" y="-318" type="line"/>
+      <point x="1409.0" y="128" type="line"/>
+      <point x="562.0" y="128" type="line"/>
+    </contour>
+    <contour>
+      <point x="663.0" y="-183" type="line"/>
+      <point x="691.0" y="-5" type="line"/>
+      <point x="1235.0" y="-5" type="line"/>
+      <point x="1205.0" y="-183" type="line"/>
+    </contour>
+    <contour>
+      <point x="765.0" y="436" type="line"/>
+      <point x="837.0" y="872" type="line"/>
+      <point x="578.0" y="872" type="line"/>
+      <point x="1196.0" y="1402" type="line"/>
+      <point x="1640.0" y="872" type="line"/>
+      <point x="1381.0" y="872" type="line"/>
+      <point x="1308.0" y="436" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aringogonek" format="2">
+  <advance width="1310"/>
+  <unicode hex="EE02"/>
+  <anchor x="562.0" y="0" name="bottom"/>
+  <anchor x="1151.0" y="0" name="ogonek"/>
+  <anchor x="720.0" y="1490" name="tonos"/>
+  <anchor x="809.0" y="1490" name="top"/>
+  <outline>
+    <component base="Aring"/>
+    <component base="ogonek.A" xOffset="971.0"/>
+  </outline>
+</glyph>

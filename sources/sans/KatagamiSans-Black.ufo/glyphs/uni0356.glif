@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0356" format="2">
+  <unicode hex="0356"/>
+  <anchor x="-631" y="0" name="_bottom"/>
+  <anchor x="-631" y="-556" name="bottom"/>
+  <outline>
+    <component base="uni02F2" xOffset="-1344"/>
+    <component base="uni02F0" xOffset="-750"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>6</integer>
+    </dict>
+  </lib>
+</glyph>

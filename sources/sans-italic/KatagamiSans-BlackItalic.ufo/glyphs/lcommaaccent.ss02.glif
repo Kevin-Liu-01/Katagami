@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcommaaccent.ss02" format="2">
+  <advance width="606"/>
+  <unicode hex="E057"/>
+  <anchor x="209.0" y="0" name="bottom"/>
+  <anchor x="411.0" y="0" name="bottomr"/>
+  <anchor x="534.0" y="745" name="centerr"/>
+  <anchor x="336.0" y="768" name="cross"/>
+  <anchor x="774.0" y="1490" name="raccent"/>
+  <anchor x="457.0" y="1490" name="top"/>
+  <outline>
+    <component base="l.ss02"/>
+    <component base="commaaccent.ss07" xOffset="4.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>commaaccent</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

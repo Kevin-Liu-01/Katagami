@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gbar.smcp" format="2">
+  <advance width="1318"/>
+  <anchor x="472.5535045688311" y="2.3136527109140546" name="bottom"/>
+  <anchor x="725.601706617523" y="266.833071422775" name="cross"/>
+  <anchor x="663.2865256599094" y="1115.686347289086" name="top"/>
+  <anchor x="997.5885103570002" y="767.4771689847718" name="topr"/>
+  <anchor x="472.5535045688311" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="713.4765194161981" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="428.61292231248655" y="243.08584142641382" type="line"/>
+      <point x="1110.6129223124865" y="243.08584142641382" type="line"/>
+      <point x="1117.6129223124865" y="289.0858414264138" type="line"/>
+      <point x="435.61292231248655" y="289.0858414264138" type="line"/>
+    </contour>
+    <component base="g.smcp"/>
+  </outline>
+</glyph>

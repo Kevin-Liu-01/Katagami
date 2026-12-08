@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldotbelowmacron.ss07" format="2">
+  <advance width="691"/>
+  <unicode hex="E249"/>
+  <anchor x="358" y="0" name="bottom"/>
+  <anchor x="504" y="745" name="centerr"/>
+  <anchor x="302" y="788" name="cross"/>
+  <anchor x="620" y="1490" name="raccent"/>
+  <anchor x="303" y="1904" name="top"/>
+  <outline>
+    <component base="l"/>
+    <component base="dotbelow" xOffset="24"/>
+    <component base="macroncomb" xOffset="-113" yOffset="372"/>
+  </outline>
+</glyph>

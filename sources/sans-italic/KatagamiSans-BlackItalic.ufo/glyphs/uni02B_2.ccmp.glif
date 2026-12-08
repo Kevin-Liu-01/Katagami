@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni02B2.ccmp" format="2">
+  <advance width="702"/>
+  <unicode hex="E0F5"/>
+  <anchor x="507.1260505458359" y="1490" name="top"/>
+  <anchor x="260.4581501019095" y="0" name="bottom"/>
+  <anchor x="260.4581501019095" y="0" name="cedilla"/>
+  <anchor x="398.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="486.0" y="1472" type="line"/>
+      <point x="352.0" y="664" type="line" smooth="yes"/>
+      <point x="339.34815983860403" y="589.1432790450739"/>
+      <point x="273.57720574784923" y="553.1044000912357"/>
+      <point x="204.0" y="552" type="curve" smooth="yes"/>
+      <point x="171.0" y="553"/>
+      <point x="148.0" y="556"/>
+      <point x="122.0" y="558" type="curve"/>
+      <point x="90.0" y="360" type="line"/>
+      <point x="136.0" y="352"/>
+      <point x="165.0" y="349"/>
+      <point x="216.0" y="350" type="curve" smooth="yes"/>
+      <point x="444.9101428390073" y="348.8139370837357"/>
+      <point x="559.8954480394777" y="420.0306422401561"/>
+      <point x="600.0" y="664" type="curve" smooth="yes"/>
+      <point x="734.0" y="1472" type="line"/>
+    </contour>
+  </outline>
+</glyph>

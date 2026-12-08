@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aiecyrillic" format="2">
+  <advance width="1879"/>
+  <unicode hex="04D5"/>
+  <anchor x="1023.5418498980905" y="1118" name="top"/>
+  <anchor x="841.4581501019095" y="0" name="bottom"/>
+  <anchor x="841.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1348.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="ae"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t.subs" format="2">
+  <advance width="371"/>
+  <unicode hex="209C"/>
+  <anchor x="83.0" y="-284" name="bottom"/>
+  <anchor x="92.0" y="-284" name="cedilla"/>
+  <anchor x="192.99999999999997" y="-281" name="lfthook"/>
+  <anchor x="96.0" y="513" name="raccent"/>
+  <anchor x="130.0" y="433" name="top"/>
+  <outline>
+    <component base="t.sups" xOffset="-199.0" yOffset="-1200"/>
+  </outline>
+</glyph>

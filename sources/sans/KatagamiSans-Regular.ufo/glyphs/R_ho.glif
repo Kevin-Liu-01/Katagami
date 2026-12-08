@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rho" format="2">
+  <advance width="1308"/>
+  <unicode hex="03A1"/>
+  <anchor x="147" y="1490" name="tonos"/>
+  <anchor x="652" y="1490" name="top"/>
+  <anchor x="180" y="1490" name="topl"/>
+  <anchor x="689" y="0" name="bottom"/>
+  <anchor x="689" y="0" name="cedilla"/>
+  <anchor x="994" y="0" name="ogonek"/>
+  <outline>
+    <component base="P"/>
+  </outline>
+</glyph>

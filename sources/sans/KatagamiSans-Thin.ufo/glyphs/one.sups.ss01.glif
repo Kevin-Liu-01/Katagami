@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.sups.ss01" format="2">
+  <advance width="544"/>
+  <outline>
+    <contour>
+      <point x="379" y="1683" type="line"/>
+      <point x="314" y="1683" type="line"/>
+      <point x="109" y="1561" type="line"/>
+      <point x="109" y="1506" type="line"/>
+      <point x="324" y="1636" type="line"/>
+      <point x="331" y="1636" type="line"/>
+      <point x="331" y="916" type="line"/>
+      <point x="379" y="916" type="line"/>
+    </contour>
+  </outline>
+</glyph>

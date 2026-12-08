@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FD8" format="2">
+  <advance width="903"/>
+  <unicode hex="1FD8"/>
+  <anchor x="359.0" y="0" name="bottom"/>
+  <anchor x="486.0" y="769" name="cross"/>
+  <anchor x="718.0" y="0" name="ogonek"/>
+  <anchor x="735.0" y="0" name="right"/>
+  <anchor x="262.0" y="1490" name="tonos"/>
+  <anchor x="679.0" y="1930" name="top"/>
+  <anchor x="359.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="I"/>
+    <component base="brevecomb" xOffset="125.0" yOffset="372"/>
+  </outline>
+</glyph>

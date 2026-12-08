@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pdotaccent.smcp" format="2">
+  <advance width="1133"/>
+  <anchor x="135.16061835052474" y="1098.2271140939597" name="tonos"/>
+  <anchor x="556.4091826494302" y="1098.2271140939597" name="top"/>
+  <anchor x="149.6365140308995" y="1098.2271140939597" name="topl"/>
+  <anchor x="582.4657948741047" y="19.77288590604027" name="bottom"/>
+  <anchor x="582.4657948741047" y="19.77288590604027" name="cedilla"/>
+  <anchor x="842.3081223368316" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <component base="p.smcp"/>
+    <component base="dotaccentcomb.ss07" xOffset="230.44918264943033" yOffset="-19.7728859060403"/>
+  </outline>
+</glyph>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rinv.sc" format="2">
+  <advance width="1067"/>
+  <unicode hex="0281"/>
+  <anchor x="691.5418498980905" y="1118" name="top"/>
+  <anchor x="506.4581501019095" y="0" name="bottom"/>
+  <anchor x="506.4581501019095" y="0" name="cedilla"/>
+  <anchor x="746.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="106.0" y="0" type="line"/>
+      <point x="482.0" y="0" type="line" smooth="yes"/>
+      <point x="746.3581347150259" y="0.0"/>
+      <point x="863.318134715026" y="88.4"/>
+      <point x="901.0" y="323" type="curve" smooth="yes"/>
+      <point x="939.8985263157895" y="553.96"/>
+      <point x="852.1785263157894" y="641.0"/>
+      <point x="588.0" y="641" type="curve" smooth="yes"/>
+      <point x="236.0" y="641" type="line"/>
+      <point x="229.0" y="597" type="line"/>
+      <point x="580.0" y="597" type="line" smooth="yes"/>
+      <point x="798.3318511880442" y="597.0"/>
+      <point x="886.985288741573" y="511.48473722712697"/>
+      <point x="855.0" y="323" type="curve" smooth="yes"/>
+      <point x="824.096965197688" y="130.71445011894696"/>
+      <point x="706.9152758477595" y="44.0"/>
+      <point x="488.0" y="44" type="curve" smooth="yes"/>
+      <point x="159.0" y="44" type="line"/>
+      <point x="337.0" y="1118" type="line"/>
+      <point x="291.0" y="1118" type="line"/>
+    </contour>
+    <contour>
+      <point x="645.0" y="610" type="line"/>
+      <point x="697.0" y="610" type="line"/>
+      <point x="1092.0" y="1118" type="line"/>
+      <point x="1039.0" y="1118" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

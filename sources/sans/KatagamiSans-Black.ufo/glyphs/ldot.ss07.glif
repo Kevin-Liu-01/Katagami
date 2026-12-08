@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldot.ss07" format="2">
+  <advance width="1076"/>
+  <unicode hex="E247"/>
+  <anchor x="302" y="0" name="bottom"/>
+  <anchor x="504" y="0" name="bottomr"/>
+  <anchor x="504" y="745" name="centerr"/>
+  <anchor x="302" y="768" name="cross"/>
+  <anchor x="620" y="1490" name="raccent"/>
+  <anchor x="303" y="1490" name="top"/>
+  <outline>
+    <component base="l"/>
+    <component base="periodcentered" xOffset="456" yOffset="40"/>
+  </outline>
+</glyph>

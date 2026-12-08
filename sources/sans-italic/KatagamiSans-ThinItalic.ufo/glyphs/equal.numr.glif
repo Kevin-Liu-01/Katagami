@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal.numr" format="2">
+  <advance width="763"/>
+  <outline>
+    <component base="equal.dnom" xOffset="120.0" yOffset="723"/>
+  </outline>
+</glyph>

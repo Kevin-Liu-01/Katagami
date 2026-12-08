@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcrosstail" format="2">
+  <advance width="454"/>
+  <unicode hex="029D"/>
+  <anchor x="128" y="-460" name="bottom"/>
+  <anchor x="308" y="582" name="cross"/>
+  <anchor x="332" y="0" name="ogonek"/>
+  <anchor x="308" y="1434" name="top"/>
+  <outline>
+    <component base="jcrosstail.ccmp"/>
+    <component base="dotaccentcomb.ss07" xOffset="122"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>jcrosstail.ccmp</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

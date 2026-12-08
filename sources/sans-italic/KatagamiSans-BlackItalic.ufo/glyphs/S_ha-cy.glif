@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sha-cy" format="2">
+  <advance width="2080"/>
+  <unicode hex="0428"/>
+  <anchor x="1891.0" y="0" name="cyrtic"/>
+  <anchor x="1194.1260505458358" y="1490" name="top"/>
+  <anchor x="947.4581501019095" y="0" name="bottom"/>
+  <anchor x="947.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1513.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="250.0" y="1490" type="line"/>
+      <point x="3.0" y="0" type="line"/>
+      <point x="1891.0" y="0" type="line"/>
+      <point x="2138.0" y="1490" type="line"/>
+      <point x="1734.0" y="1490" type="line"/>
+      <point x="1541.0" y="326" type="line"/>
+      <point x="1197.0" y="326" type="line"/>
+      <point x="1390.0" y="1490" type="line"/>
+      <point x="1000.0" y="1490" type="line"/>
+      <point x="807.0" y="326" type="line"/>
+      <point x="461.0" y="326" type="line"/>
+      <point x="654.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="y.sc" format="2">
+  <advance width="1194"/>
+  <unicode hex="028F"/>
+  <anchor x="597" y="1118" name="top"/>
+  <anchor x="597" y="0" name="bottom"/>
+  <anchor x="597" y="0" name="cedilla"/>
+  <anchor x="948" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="408" y="0" type="line"/>
+      <point x="780" y="0" type="line"/>
+      <point x="780" y="480" type="line"/>
+      <point x="408" y="480" type="line"/>
+    </contour>
+    <contour>
+      <point x="438" y="314" type="line"/>
+      <point x="630" y="314" type="line"/>
+      <point x="666" y="518" type="line"/>
+      <point x="416" y="1118" type="line"/>
+      <point x="12" y="1118" type="line"/>
+    </contour>
+    <contour>
+      <point x="568" y="314" type="line"/>
+      <point x="760" y="314" type="line"/>
+      <point x="1182" y="1118" type="line"/>
+      <point x="784" y="1118" type="line"/>
+      <point x="534" y="524" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

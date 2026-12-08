@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevetildecomb.cn" format="2">
+  <advance width="769"/>
+  <anchor x="598.0" y="1846" name="top"/>
+  <anchor x="477.0" y="1118" name="_top"/>
+  <outline>
+    <contour>
+      <point x="499.0" y="1249" type="curve" smooth="yes"/>
+      <point x="697.755934717133" y="1249.0"/>
+      <point x="802.0997371202731" y="1360.5253356878027"/>
+      <point x="830.0" y="1529" type="curve"/>
+      <point x="702.0" y="1529" type="line"/>
+      <point x="686.4576417972498" y="1433.6735363564655"/>
+      <point x="622.3593912464902" y="1373.0"/>
+      <point x="519.0" y="1373" type="curve" smooth="yes"/>
+      <point x="415.83646032672516" y="1373.0"/>
+      <point x="372.45764179724983" y="1433.6735363564655"/>
+      <point x="388.0" y="1529" type="curve"/>
+      <point x="260.0" y="1529" type="line"/>
+      <point x="232.09973712027306" y="1360.5253356878027"/>
+      <point x="300.0143065857143" y="1249.0"/>
+    </contour>
+    <component base="tildecomb" xOffset="-69.0" yOffset="329"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>tildecomb</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

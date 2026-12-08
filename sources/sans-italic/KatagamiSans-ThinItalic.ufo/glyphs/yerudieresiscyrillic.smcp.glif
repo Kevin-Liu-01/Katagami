@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yerudieresiscyrillic.smcp" format="2">
+  <advance width="1286"/>
+  <anchor x="1061.1118056627117" y="576.1862899163074" name="cross"/>
+  <anchor x="966.2135961248407" y="2.3136527109140546" name="bottom"/>
+  <anchor x="983.399886041148" y="2.3136527109140546" name="ogonek"/>
+  <anchor x="989.3777260120376" y="2.3136527109140546" name="right"/>
+  <anchor x="1133.5931153097467" y="1115.686347289086" name="tonos"/>
+  <anchor x="736.0667572455943" y="1115.686347289086" name="top"/>
+  <anchor x="966.2135961248407" y="2.3136527109140546" name="cedilla"/>
+  <outline>
+    <component base="yericyrillic.smcp"/>
+    <component base="dieresiscomb" xOffset="45.06675724559435" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="izhitsadblgravecyrillic.smcp" format="2">
+  <advance width="1352"/>
+  <anchor x="765.7569183111514" y="1098.2103741347237" name="top"/>
+  <anchor x="586.592980730546" y="19.78962586527647" name="bottom"/>
+  <anchor x="586.592980730546" y="19.78962586527647" name="cedilla"/>
+  <anchor x="923.8708791826012" y="19.78962586527647" name="ogonek"/>
+  <outline>
+    <component base="izhitsacyrillic.smcp"/>
+    <component base="dblgravecmb" xOffset="-72.24308168884863" yOffset="-19.78962586527632"/>
+  </outline>
+</glyph>

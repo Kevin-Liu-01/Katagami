@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wynn" format="2">
+  <advance width="1440"/>
+  <unicode hex="01BF"/>
+  <anchor x="720" y="1118" name="top"/>
+  <anchor x="720" y="-416" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="564" y="910" type="line"/>
+      <point x="542" y="1118" type="line"/>
+      <point x="186" y="1118" type="line"/>
+      <point x="186" y="-416" type="line"/>
+      <point x="564" y="-416" type="line"/>
+    </contour>
+    <contour>
+      <point x="542" y="574" type="line"/>
+      <point x="528.6209153220049" y="767.4821476510067"/>
+      <point x="559.8228497310677" y="834.0"/>
+      <point x="718" y="834" type="curve" smooth="yes"/>
+      <point x="855.3333333333334" y="834.0"/>
+      <point x="876.0" y="756.1555555555556"/>
+      <point x="876" y="588" type="curve" smooth="yes"/>
+      <point x="876" y="532" type="line" smooth="yes"/>
+      <point x="876.0" y="204.6222222222222"/>
+      <point x="698.816" y="90.52266666666667"/>
+      <point x="392" y="82" type="curve"/>
+      <point x="436" y="-212" type="line"/>
+      <point x="992.744" y="-93.07358790170132"/>
+      <point x="1254.0" y="59.474706994328926"/>
+      <point x="1254" y="532" type="curve" smooth="yes"/>
+      <point x="1254" y="588" type="line" smooth="yes"/>
+      <point x="1254.0" y="983.08"/>
+      <point x="1146.56" y="1132.0"/>
+      <point x="812" y="1132" type="curve" smooth="yes"/>
+      <point x="517.6995286195286" y="1132.0"/>
+      <point x="443.0258585858586" y="892.44"/>
+      <point x="392" y="570" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

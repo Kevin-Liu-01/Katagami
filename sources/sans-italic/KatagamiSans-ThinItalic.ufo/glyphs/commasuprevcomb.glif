@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commasuprevcomb" format="2">
+  <unicode hex="EEB2"/>
+  <outline>
+    <component base="commareversedmod" xOffset="-728.0"/>
+  </outline>
+</glyph>

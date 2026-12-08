@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresisgrave.smcp" format="2">
+  <advance width="1230"/>
+  <anchor x="525.0442955078456" y="19.77288590604027" name="bottom"/>
+  <anchor x="1055.3935053375408" y="407.72689014008375" name="ogonek"/>
+  <anchor x="617.690027862244" y="19.77288590604027" name="right"/>
+  <anchor x="877.29198339851" y="1098.2271140939597" name="rtophorn"/>
+  <anchor x="703.5812352340129" y="1098.2271140939597" name="top"/>
+  <anchor x="525.0442955078456" y="19.77288590604027" name="cedilla"/>
+  <outline>
+    <component base="u.smcp" xOffset="0.11416154501085696" yOffset="-0.00020222769558131404"/>
+    <component base="dieresisgravecomb.lc.ss07" xOffset="-56.51720139784737" yOffset="-31.7728859060403"/>
+  </outline>
+</glyph>

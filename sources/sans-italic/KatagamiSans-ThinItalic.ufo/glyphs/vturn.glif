@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vturn" format="2">
+  <advance width="1114"/>
+  <unicode hex="028C"/>
+  <anchor x="654.0" y="1118" name="top"/>
+  <anchor x="465.0" y="0" name="bottom"/>
+  <anchor x="465.0" y="0" name="cedilla"/>
+  <anchor x="738.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="679.0" y="1118.0" type="line"/>
+      <point x="619.0" y="1118.0" type="line"/>
+      <point x="7.0" y="0.0" type="line"/>
+      <point x="58.0" y="0.0" type="line"/>
+      <point x="486.0" y="782.0" type="line" smooth="yes"/>
+      <point x="542.0" y="883.0"/>
+      <point x="595.0" y="987.0"/>
+      <point x="653.0" y="1088.0" type="curve"/>
+      <point x="640.0" y="1088.0" type="line"/>
+      <point x="664.0" y="987.0"/>
+      <point x="683.0" y="883.0"/>
+      <point x="705.0" y="782.0" type="curve" smooth="yes"/>
+      <point x="875.0" y="0.0" type="line"/>
+      <point x="921.0" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

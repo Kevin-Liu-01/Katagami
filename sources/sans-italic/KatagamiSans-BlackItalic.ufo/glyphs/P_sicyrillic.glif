@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Psicyrillic" format="2">
+  <advance width="1856"/>
+  <unicode hex="0470"/>
+  <anchor x="1082.1260505458358" y="1490" name="top"/>
+  <anchor x="835.4581501019095" y="0" name="bottom"/>
+  <anchor x="835.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1334.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="Psi"/>
+  </outline>
+</glyph>

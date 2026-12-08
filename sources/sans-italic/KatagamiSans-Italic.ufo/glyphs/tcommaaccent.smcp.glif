@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcommaaccent.smcp" format="2">
+  <advance width="1079"/>
+  <anchor x="449.3759467709423" y="7.503988281383869" name="bottom"/>
+  <anchor x="519.700941553853" y="7.503988281383869" name="bottomr"/>
+  <anchor x="450.1162098739203" y="7.503988281383869" name="cedilla"/>
+  <anchor x="542.6490977461713" y="572.3247358536041" name="cross"/>
+  <anchor x="519.700941553853" y="7.503988281383869" name="cyrtic"/>
+  <anchor x="482.6877864049526" y="7.503988281383869" name="right"/>
+  <anchor x="632.2209332065103" y="1110.4960117186163" name="top"/>
+  <anchor x="699.1837640906002" y="7.503988281383869" name="ogonek"/>
+  <outline>
+    <component base="t.smcp"/>
+    <component base="commaaccent.ss07" xOffset="266.3759467709423" yOffset="7.503988281383869"/>
+  </outline>
+</glyph>

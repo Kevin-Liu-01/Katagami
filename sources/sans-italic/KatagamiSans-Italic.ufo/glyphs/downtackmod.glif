@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downtackmod" format="2">
+  <advance width="741"/>
+  <unicode hex="02D5"/>
+  <outline>
+    <contour>
+      <point x="136.0" y="398" type="line"/>
+      <point x="551.0" y="398" type="line"/>
+      <point x="575.0" y="541" type="line"/>
+      <point x="160.0" y="541" type="line"/>
+    </contour>
+    <contour>
+      <point x="227.00000000000003" y="171" type="line"/>
+      <point x="383.0" y="171" type="line"/>
+      <point x="445.0" y="541" type="line"/>
+      <point x="290.0" y="541" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="archdblsubcomb" format="2">
+  <advance width="30"/>
+  <unicode hex="EEAA"/>
+  <outline>
+    <contour>
+      <point x="-1120" y="-110" type="line"/>
+      <point x="-1120.0" y="-261.54100000000005"/>
+      <point x="-1042.82" y="-370.0"/>
+      <point x="-878" y="-370" type="curve" smooth="yes"/>
+      <point x="-719.0319621749409" y="-370.0"/>
+      <point x="-634.0" y="-261.9191063829787"/>
+      <point x="-634" y="-110" type="curve"/>
+      <point x="-762" y="-110" type="line"/>
+      <point x="-762.0" y="-173.64000000000001"/>
+      <point x="-807.7566666666667" y="-212.0"/>
+      <point x="-878" y="-212" type="curve" smooth="yes"/>
+      <point x="-954.4585663082437" y="-212.0"/>
+      <point x="-995.0262365591398" y="-173.62666666666667"/>
+      <point x="-994" y="-110" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-762" y="-110" type="line"/>
+      <point x="-762.0" y="-261.8639424460432"/>
+      <point x="-683.5160671462829" y="-370.0"/>
+      <point x="-526" y="-370" type="curve" smooth="yes"/>
+      <point x="-359.99" y="-370.0"/>
+      <point x="-276.0" y="-261.54100000000005"/>
+      <point x="-276" y="-110" type="curve"/>
+      <point x="-408" y="-110" type="line"/>
+      <point x="-408.0" y="-173.62666666666667"/>
+      <point x="-447.76444444444445" y="-212.0"/>
+      <point x="-526" y="-212" type="curve" smooth="yes"/>
+      <point x="-594.2872729903086" y="-212.0"/>
+      <point x="-634.0" y="-173.64015817138485"/>
+      <point x="-634" y="-110" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

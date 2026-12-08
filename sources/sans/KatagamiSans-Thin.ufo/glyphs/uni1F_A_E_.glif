@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FAE" format="2">
+  <advance width="1964"/>
+  <unicode hex="1FAE"/>
+  <anchor x="1193" y="0" name="bottom"/>
+  <anchor x="687" y="1490" name="tonos"/>
+  <anchor x="1193" y="1490" name="top"/>
+  <anchor x="1193" y="0" name="cedilla"/>
+  <anchor x="1478" y="0" name="ogonek"/>
+  <outline>
+    <component base="Omega" xOffset="422"/>
+    <component base="uni1FBE" xOffset="985"/>
+    <component base="uni1FCF.tonos" xOffset="128" yOffset="-75"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Omega</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>uni1FCF.tonos</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

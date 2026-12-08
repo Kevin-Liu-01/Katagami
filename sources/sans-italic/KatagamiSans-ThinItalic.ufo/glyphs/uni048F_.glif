@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni048F" format="2">
+  <advance width="1244"/>
+  <unicode hex="048F"/>
+  <anchor x="52.0" y="-418" name="bottom"/>
+  <anchor x="95.0" y="-162" name="cross"/>
+  <anchor x="713.0" y="1118" name="top"/>
+  <anchor x="329.0" y="1118" name="topr"/>
+  <outline>
+    <contour>
+      <point x="718.0" y="258" type="line"/>
+      <point x="686.0" y="226" type="line"/>
+      <point x="924.0" y="-48" type="line"/>
+      <point x="955.9999999999999" y="-14" type="line"/>
+    </contour>
+    <component base="p" xOffset="-8.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>p</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

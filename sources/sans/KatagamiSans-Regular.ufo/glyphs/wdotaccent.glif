@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wdotaccent" format="2">
+  <advance width="1676"/>
+  <unicode hex="1E87"/>
+  <anchor x="838" y="0" name="bottom"/>
+  <anchor x="838" y="1490" name="top"/>
+  <anchor x="838" y="0" name="cedilla"/>
+  <anchor x="1299" y="0" name="ogonek"/>
+  <outline>
+    <component base="w"/>
+    <component base="dotaccentcomb.ss07" xOffset="590"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FCF.tonos" format="2">
+  <advance width="798"/>
+  <unicode hex="EE97"/>
+  <anchor x="862.0" y="1570" name="_tonos"/>
+  <outline>
+    <component base="psiliperispomeni"/>
+  </outline>
+</glyph>

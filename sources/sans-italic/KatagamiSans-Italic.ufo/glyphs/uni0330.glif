@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0330" format="2">
+  <unicode hex="0330"/>
+  <anchor x="424.916300203819" y="0" name="_bottom"/>
+  <anchor x="359.52447424720765" y="-395" name="bottom"/>
+  <outline>
+    <component base="tildecomb" xOffset="-282.757566414917" yOffset="-1708"/>
+  </outline>
+</glyph>

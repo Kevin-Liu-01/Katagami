@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10029" format="2">
+  <advance width="1532"/>
+  <unicode hex="041B"/>
+  <anchor x="800" y="0" name="bottom"/>
+  <anchor x="1352" y="0" name="cyrtic"/>
+  <anchor x="886" y="1490" name="top"/>
+  <anchor x="800" y="0" name="cedilla"/>
+  <anchor x="1101" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="98" y="0" type="line"/>
+      <point x="153" y="0" type="line" smooth="yes"/>
+      <point x="452.17464788732394" y="0.0"/>
+      <point x="505.29464788732395" y="102.39999999999998"/>
+      <point x="539" y="515" type="curve" smooth="yes"/>
+      <point x="605" y="1323" type="line"/>
+      <point x="1162" y="1323" type="line"/>
+      <point x="1162" y="0" type="line"/>
+      <point x="1352" y="0" type="line"/>
+      <point x="1352" y="1490" type="line"/>
+      <point x="432" y="1490" type="line"/>
+      <point x="353" y="531" type="line" smooth="yes"/>
+      <point x="326.836325618948" y="213.8962665016502"/>
+      <point x="287.627971658552" y="167.0"/>
+      <point x="138" y="167" type="curve" smooth="yes"/>
+      <point x="98" y="167" type="line"/>
+    </contour>
+  </outline>
+</glyph>

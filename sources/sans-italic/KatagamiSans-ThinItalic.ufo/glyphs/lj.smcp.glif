@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lj.smcp" format="2">
+  <advance width="1878"/>
+  <anchor x="421.8252722765164" y="2.3136527109140546" name="bottom"/>
+  <anchor x="1640.0681482499476" y="662.8649694942053" name="cross"/>
+  <anchor x="497.16891890695445" y="561.2416899890835" name="dot"/>
+  <anchor x="604.6484666349312" y="1115.686347289086" name="raccent"/>
+  <anchor x="1715.7794712240195" y="1115.686347289086" name="top"/>
+  <anchor x="421.8252722765164" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="1263.2062481792154" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <component base="l.smcp"/>
+    <component base="j.smcp" xOffset="965.0"/>
+  </outline>
+</glyph>

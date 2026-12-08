@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aringbelow" format="2">
+  <advance width="1222"/>
+  <unicode hex="1E01"/>
+  <anchor x="509.4581501019095" y="0" name="bottom"/>
+  <anchor x="1027.4581501019095" y="0" name="ogonek"/>
+  <anchor x="708.5418498980905" y="1118" name="top"/>
+  <anchor x="509.4581501019095" y="0" name="cedilla"/>
+  <outline>
+    <component base="a"/>
+    <component base="uni02F3" xOffset="197.27845669465086"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>uni02F3</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

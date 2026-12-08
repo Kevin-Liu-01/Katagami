@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idieresisacute.1.ss07" format="2">
+  <advance width="1038"/>
+  <unicode hex="E228"/>
+  <anchor x="426.0" y="0" name="bottom"/>
+  <anchor x="554.0" y="788" name="cross"/>
+  <anchor x="887.0" y="0" name="ogonek"/>
+  <anchor x="913.0" y="0" name="right"/>
+  <anchor x="212.0" y="1490" name="tonos"/>
+  <anchor x="813.3999999999999" y="2264.6" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="dieresisacutecomb.uc" xOffset="-146.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I.1</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dieresisacutecomb.uc.ss07</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

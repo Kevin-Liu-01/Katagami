@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gheupturncyrillic" format="2">
+  <advance width="895"/>
+  <unicode hex="0491"/>
+  <anchor x="332.0" y="558" name="cross"/>
+  <anchor x="246.0" y="0" name="cyrtic"/>
+  <anchor x="594.0" y="1118" name="top"/>
+  <anchor x="413.4581501019095" y="0" name="bottom"/>
+  <anchor x="413.4581501019095" y="0" name="cedilla"/>
+  <anchor x="621.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="775.0" y="1118" type="line"/>
+      <point x="945.0" y="1118" type="line"/>
+      <point x="990.0" y="1390" type="line"/>
+      <point x="820.0" y="1390" type="line"/>
+    </contour>
+    <component base="ge-cy"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>ge-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

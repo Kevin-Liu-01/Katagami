@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis.three.ss07" format="2">
+  <advance width="1630"/>
+  <unicode hex="E2C7"/>
+  <anchor x="908.0" y="1118" name="_top"/>
+  <anchor x="978.0" y="1538" name="top"/>
+  <outline>
+    <contour>
+      <point x="1358.0" y="1301" type="curve" smooth="yes"/>
+      <point x="1429.9193849921699" y="1301.0"/>
+      <point x="1483.8038082987925" y="1347.9315944928649"/>
+      <point x="1496.0" y="1420" type="curve" smooth="yes"/>
+      <point x="1508.1751127455013" y="1491.9438480416002"/>
+      <point x="1469.9398167800377" y="1538.0"/>
+      <point x="1398.0" y="1538" type="curve" smooth="yes"/>
+      <point x="1325.0502614170136" y="1538.0"/>
+      <point x="1271.1754272102933" y="1491.9457062426422"/>
+      <point x="1259.0" y="1420" type="curve" smooth="yes"/>
+      <point x="1246.7922457222026" y="1347.863270176652"/>
+      <point x="1284.9771325328077" y="1301.0"/>
+    </contour>
+    <contour>
+      <point x="518.0" y="1301" type="curve" smooth="yes"/>
+      <point x="589.91938499217" y="1301.0"/>
+      <point x="643.8038082987924" y="1347.9315944928649"/>
+      <point x="656.0" y="1420" type="curve" smooth="yes"/>
+      <point x="668.1751127455016" y="1491.9438480416002"/>
+      <point x="629.9398167800376" y="1538.0"/>
+      <point x="558.0" y="1538" type="curve" smooth="yes"/>
+      <point x="485.05026141701364" y="1538.0"/>
+      <point x="431.17542721029326" y="1491.9457062426422"/>
+      <point x="419.0" y="1420" type="curve" smooth="yes"/>
+      <point x="406.79224572220267" y="1347.863270176652"/>
+      <point x="444.9771325328078" y="1301.0"/>
+    </contour>
+    <contour>
+      <point x="938.0" y="1301" type="curve" smooth="yes"/>
+      <point x="1009.91938499217" y="1301.0"/>
+      <point x="1063.8038082987923" y="1347.9315944928649"/>
+      <point x="1076.0" y="1420" type="curve" smooth="yes"/>
+      <point x="1088.1751127455016" y="1491.9438480416002"/>
+      <point x="1049.9398167800377" y="1538.0"/>
+      <point x="978.0" y="1538" type="curve" smooth="yes"/>
+      <point x="905.0502614170135" y="1538.0"/>
+      <point x="851.1754272102933" y="1491.9457062426422"/>
+      <point x="839.0" y="1420" type="curve" smooth="yes"/>
+      <point x="826.7922457222026" y="1347.863270176652"/>
+      <point x="864.9771325328078" y="1301.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dotaccentcomb.ss07</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>dotaccentcomb.ss07</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

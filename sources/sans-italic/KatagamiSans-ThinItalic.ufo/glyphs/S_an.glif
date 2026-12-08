@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="San" format="2">
+  <advance width="1832"/>
+  <unicode hex="03FA"/>
+  <anchor x="823.0" y="0" name="bottom"/>
+  <anchor x="1475.0" y="0" name="cyrtic"/>
+  <anchor x="1070.0" y="1490" name="top"/>
+  <anchor x="823.0" y="0" name="cedilla"/>
+  <anchor x="1233.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="M"/>
+  </outline>
+</glyph>

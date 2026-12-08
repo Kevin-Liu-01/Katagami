@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j.sups.ccmp" format="2">
+  <advance width="338"/>
+  <anchor x="409.0" y="916" name="_right"/>
+  <anchor x="169.0" y="686" name="bottom"/>
+  <anchor x="283.0" y="1243" name="cross"/>
+  <anchor x="325.5457039702376" y="1499" name="top"/>
+  <outline>
+    <contour>
+      <point x="302.0" y="1499" type="line"/>
+      <point x="194.0" y="848" type="line" smooth="yes"/>
+      <point x="182.56020422967978" y="779.3612253780788"/>
+      <point x="120.47125699825537" y="746.0"/>
+      <point x="45.0" y="746" type="curve" smooth="yes"/>
+      <point x="32.0" y="746" type="line"/>
+      <point x="25.0" y="701" type="line"/>
+      <point x="38.0" y="701" type="line" smooth="yes"/>
+      <point x="158.54131360758115" y="701.0"/>
+      <point x="224.94435710254623" y="745.5290997554472"/>
+      <point x="242.0" y="849" type="curve" smooth="yes"/>
+      <point x="349.0" y="1499" type="line"/>
+    </contour>
+  </outline>
+</glyph>

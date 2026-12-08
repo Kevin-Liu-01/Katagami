@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pe-cy" format="2">
+  <advance width="1536"/>
+  <unicode hex="041F"/>
+  <anchor x="922.1260505458358" y="1490" name="top"/>
+  <anchor x="675.4581501019095" y="0" name="bottom"/>
+  <anchor x="675.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1078.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="Pi"/>
+  </outline>
+</glyph>

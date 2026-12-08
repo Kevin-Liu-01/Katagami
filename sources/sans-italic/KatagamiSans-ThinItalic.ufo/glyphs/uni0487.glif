@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0487" format="2">
+  <unicode hex="0487"/>
+  <anchor x="-382.4581501019095" y="1118" name="_top"/>
+  <anchor x="-318.22516663060514" y="1506" name="top"/>
+  <outline>
+    <contour>
+      <point x="-151.99999999999997" y="1394" type="line" smooth="yes"/>
+      <point x="-251.99999999999997" y="1393"/>
+      <point x="-320.0" y="1505"/>
+      <point x="-456.0" y="1506" type="curve" smooth="yes"/>
+      <point x="-560.5024484298164" y="1504.864103821415"/>
+      <point x="-607.0021104665811" y="1465.9873372005134"/>
+      <point x="-624.0" y="1364" type="curve" smooth="yes"/>
+      <point x="-626.0" y="1346" type="line"/>
+      <point x="-580.0" y="1346" type="line"/>
+      <point x="-578.0" y="1364" type="line" smooth="yes"/>
+      <point x="-566.3560868879397" y="1430.6878660054367"/>
+      <point x="-534.4487072219587" y="1459.0499812640865"/>
+      <point x="-462.0" y="1458" type="curve" smooth="yes"/>
+      <point x="-333.0" y="1459"/>
+      <point x="-263.0" y="1347"/>
+      <point x="-162.00000000000003" y="1346" type="curve" smooth="yes"/>
+      <point x="-62.0" y="1346" type="line"/>
+      <point x="-56.0" y="1394" type="line"/>
+    </contour>
+  </outline>
+</glyph>

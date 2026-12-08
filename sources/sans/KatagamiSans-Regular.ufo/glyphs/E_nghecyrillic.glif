@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Enghecyrillic" format="2">
+  <advance width="2018"/>
+  <unicode hex="04A4"/>
+  <anchor x="760" y="0" name="bottom"/>
+  <anchor x="277" y="1" name="cedilla"/>
+  <anchor x="1342" y="0" name="cyrtic"/>
+  <anchor x="1152" y="0" name="lfthook"/>
+  <anchor x="1342" y="0" name="right"/>
+  <anchor x="180" y="1490" name="tonos"/>
+  <anchor x="760" y="1490" name="top"/>
+  <anchor x="1572" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1920" y="1490" type="line"/>
+      <point x="1158" y="1490" type="line"/>
+      <point x="1286" y="1330" type="line"/>
+      <point x="1920" y="1330" type="line"/>
+    </contour>
+    <component base="H"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

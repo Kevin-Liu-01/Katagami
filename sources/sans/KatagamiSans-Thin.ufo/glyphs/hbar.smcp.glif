@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar.smcp" format="2">
+  <advance width="1216"/>
+  <anchor x="608.8576709157245" y="2.2969127516778527" name="bottom"/>
+  <anchor x="237.4731952614747" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="997.4289532903923" y="2.2969127516778527" name="cyrtic"/>
+  <anchor x="963.0553398495563" y="2.2969127516778527" name="lfthook"/>
+  <anchor x="997.4289532903923" y="2.2969127516778527" name="right"/>
+  <anchor x="220.2863885410567" y="1115.7030872483222" name="tonos"/>
+  <anchor x="608.8576709157245" y="1115.7030872483222" name="top"/>
+  <anchor x="893.5608605017792" y="2.2969127516778527" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1089.8525212377822" y="811.6264888968965" type="line"/>
+      <point x="126.36831566145669" y="811.6264888968965" type="line"/>
+      <point x="126.36831566145669" y="771.1645450204945" type="line"/>
+      <point x="1089.8525212377822" y="771.1645450204945" type="line"/>
+    </contour>
+    <contour>
+      <point x="214.5441066618621" y="0.0" type="line"/>
+      <point x="260.4022838610873" y="0.0" type="line"/>
+      <point x="260.4022838610873" y="551.4723199855863" type="line"/>
+      <point x="957.3130579703617" y="551.4723199855863" type="line"/>
+      <point x="957.3130579703617" y="0.0" type="line"/>
+      <point x="1003.1712351695869" y="0.0" type="line"/>
+      <point x="1003.1712351695869" y="1118.0" type="line"/>
+      <point x="957.3130579703617" y="1118.0" type="line"/>
+      <point x="957.3130579703617" y="590.4397589297779" type="line"/>
+      <point x="260.4022838610873" y="590.4397589297779" type="line"/>
+      <point x="260.4022838610873" y="1118.0" type="line"/>
+      <point x="214.5441066618621" y="1118.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

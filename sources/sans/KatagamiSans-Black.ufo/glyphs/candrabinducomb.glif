@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="candrabinducomb" format="2">
+  <advance width="30"/>
+  <unicode hex="EEB0"/>
+  <outline>
+    <contour>
+      <point x="-702" y="1236" type="curve" smooth="yes"/>
+      <point x="-411.9176811594203" y="1236.0"/>
+      <point x="-304.13797101449273" y="1363.3066666666666"/>
+      <point x="-302" y="1560" type="curve"/>
+      <point x="-556" y="1560" type="line"/>
+      <point x="-556.0" y="1495.2353333333333"/>
+      <point x="-591.3266666666667" y="1440.0"/>
+      <point x="-702" y="1440" type="curve" smooth="yes"/>
+      <point x="-816.5232974910394" y="1440.0"/>
+      <point x="-851.0436559139785" y="1495.2933333333333"/>
+      <point x="-850" y="1560" type="curve"/>
+      <point x="-1100" y="1560" type="line"/>
+      <point x="-1100.0" y="1355.1226666666666"/>
+      <point x="-989.0533333333333" y="1236.0"/>
+    </contour>
+    <contour>
+      <point x="-698" y="1550" type="curve" smooth="yes"/>
+      <point x="-565.4360761245675" y="1551.077755478662"/>
+      <point x="-496.1794094579008" y="1611.567755478662"/>
+      <point x="-494" y="1714" type="curve" smooth="yes"/>
+      <point x="-496.1846594982079" y="1815.5866666666666"/>
+      <point x="-565.3535483870968" y="1876.0"/>
+      <point x="-698" y="1876" type="curve" smooth="yes"/>
+      <point x="-835.6977777777778" y="1876.0"/>
+      <point x="-908.0" y="1813.28"/>
+      <point x="-908" y="1716" type="curve" smooth="yes"/>
+      <point x="-908.0" y="1625.0753623188407"/>
+      <point x="-844.56" y="1551.0620289855071"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

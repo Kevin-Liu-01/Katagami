@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ascript" format="2">
+  <advance width="1322"/>
+  <unicode hex="0251"/>
+  <anchor x="563.0" y="0" name="bottom"/>
+  <anchor x="1127.0" y="0" name="bottomr"/>
+  <anchor x="1127.0" y="0" name="ogonek"/>
+  <anchor x="759.0" y="1118" name="top"/>
+  <anchor x="1312.0" y="1118" name="topr"/>
+  <anchor x="1050.0" y="564" name="rhotichook"/>
+  <anchor x="563.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="a" xOffset="55.68476242119884" yOffset="2.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rturnrthook" format="2">
+  <advance width="667"/>
+  <unicode hex="027B"/>
+  <anchor x="539.0" y="1118" name="top"/>
+  <anchor x="515.0" y="1118.0" name="topr"/>
+  <anchor x="448.0" y="582.0" name="cross"/>
+  <anchor x="258.0" y="0" name="bottom"/>
+  <anchor x="376.0" y="0" name="bottomr"/>
+  <anchor x="258.0" y="0" name="cedilla"/>
+  <anchor x="462.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="rturn"/>
+    <component base="_part.bottom_rthook_r" xOffset="359.0"/>
+  </outline>
+</glyph>

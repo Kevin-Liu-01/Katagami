@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="L" format="2">
+  <advance width="1179"/>
+  <unicode hex="004C"/>
+  <anchor x="632.1700000000001" y="0" name="bottom"/>
+  <anchor x="405.57" y="745" name="cross"/>
+  <anchor x="622.9000000000001" y="797" name="dot"/>
+  <anchor x="635.26" y="1490" name="raccent"/>
+  <anchor x="277.85" y="1490" name="top"/>
+  <anchor x="632.1700000000001" y="0" name="cedilla"/>
+  <anchor x="905.12" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="180.0" y="0" type="line"/>
+      <point x="1081.0" y="0" type="line"/>
+      <point x="1081.0" y="168" type="line"/>
+      <point x="370.30000000000007" y="168" type="line"/>
+      <point x="370.30000000000007" y="1490" type="line"/>
+      <point x="180.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

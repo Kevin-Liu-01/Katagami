@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullseye.smcp" format="2">
+  <advance width="1232"/>
+  <anchor x="512.4373346020524" y="19.78962586527647" name="bottom"/>
+  <anchor x="602.1368947331999" y="559.0" name="center"/>
+  <anchor x="1082.022235568819" y="665.394530198395" name="ogonek"/>
+  <anchor x="299.04521990741534" y="1098.2103741347237" name="tonos"/>
+  <anchor x="691.1850597815003" y="1098.2103741347237" name="top"/>
+  <anchor x="693.3788844893196" y="1112.6858204202197" name="tophorn"/>
+  <anchor x="512.4373346020524" y="19.78962586527647" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="539.8100770988891" y="497.8551792851129" type="line"/>
+      <point x="669.4752123710693" y="497.8551792851129" type="line"/>
+      <point x="689.8148414333722" y="619.8929536589296" type="line"/>
+      <point x="560.149706161192" y="619.8929536589296" type="line"/>
+    </contour>
+    <component base="o.smcp"/>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nu" format="2">
+  <advance width="1543"/>
+  <unicode hex="039D"/>
+  <anchor x="679.0" y="0" name="bottom"/>
+  <anchor x="87.0" y="0" name="lfthook"/>
+  <anchor x="1270.0" y="0" name="lfthook2"/>
+  <anchor x="926.0" y="1490" name="top"/>
+  <anchor x="679.0" y="0" name="cedilla"/>
+  <anchor x="1033.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="N"/>
+  </outline>
+</glyph>

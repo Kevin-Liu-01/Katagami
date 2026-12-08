@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <anchor x="517" y="1118" name="_top"/>
+  <anchor x="517" y="1521" name="top"/>
+  <outline>
+    <contour>
+      <point x="648" y="1313" type="curve" smooth="yes"/>
+      <point x="755.4418857254836" y="1313.0"/>
+      <point x="803.8668937599731" y="1390.8071534391534"/>
+      <point x="808" y="1521" type="curve"/>
+      <point x="685" y="1521" type="line"/>
+      <point x="677.9572293896156" y="1462.6456149425287"/>
+      <point x="662.6791937508258" y="1440.0"/>
+      <point x="629" y="1440" type="curve" smooth="yes"/>
+      <point x="562" y="1440"/>
+      <point x="492" y="1525"/>
+      <point x="388" y="1525" type="curve" smooth="yes"/>
+      <point x="272.71829135802466" y="1525.0"/>
+      <point x="230.15162074074075" y="1441.5486222222223"/>
+      <point x="226" y="1317" type="curve"/>
+      <point x="352" y="1317" type="line"/>
+      <point x="354.03346920885383" y="1356.6526495726496"/>
+      <point x="369.24136459931333" y="1396.0"/>
+      <point x="405" y="1396" type="curve" smooth="yes"/>
+      <point x="456" y="1396"/>
+      <point x="549" y="1313"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>1034</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinverteddoublecmb" format="2">
+  <unicode hex="0361"/>
+  <anchor x="13.541849898090504" y="1118" name="_top"/>
+  <anchor x="74.46385483994615" y="1486" name="top"/>
+  <outline>
+    <contour>
+      <point x="800.0" y="1080" type="line"/>
+      <point x="753.0" y="1268"/>
+      <point x="642.0" y="1487"/>
+      <point x="76.0" y="1486" type="curve" smooth="yes"/>
+      <point x="-495.0" y="1487"/>
+      <point x="-681.0" y="1268"/>
+      <point x="-786.0" y="1080" type="curve"/>
+      <point x="-532.0" y="1080" type="line"/>
+      <point x="-454.99999999999994" y="1140"/>
+      <point x="-367.0" y="1283"/>
+      <point x="40.0" y="1282" type="curve" smooth="yes"/>
+      <point x="444.0" y="1283"/>
+      <point x="497.0" y="1140"/>
+      <point x="546.0" y="1080" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

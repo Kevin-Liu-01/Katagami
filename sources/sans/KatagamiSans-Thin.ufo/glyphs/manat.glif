@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="manat" format="2">
+  <advance width="1392"/>
+  <unicode hex="20BC"/>
+  <outline>
+    <contour>
+      <point x="1216" y="0" type="line"/>
+      <point x="1216" y="200" type="line" smooth="yes"/>
+      <point x="1216.0" y="713.5600000000001"/>
+      <point x="1071.84" y="872.0"/>
+      <point x="694" y="872" type="curve" smooth="yes"/>
+      <point x="316.649840546697" y="872.0"/>
+      <point x="173.16984054669703" y="713.5600000000001"/>
+      <point x="172" y="200" type="curve" smooth="yes"/>
+      <point x="172" y="0" type="line"/>
+      <point x="218" y="0" type="line"/>
+      <point x="218" y="198" type="line" smooth="yes"/>
+      <point x="218.0" y="690.6800000000001"/>
+      <point x="356.72" y="826.0"/>
+      <point x="694" y="826" type="curve" smooth="yes"/>
+      <point x="1030.8126511627906" y="826.0"/>
+      <point x="1168.8526511627906" y="691.36"/>
+      <point x="1170" y="198" type="curve" smooth="yes"/>
+      <point x="1170" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="718" y="1118" type="line"/>
+      <point x="670" y="1118" type="line"/>
+      <point x="670" y="0" type="line"/>
+      <point x="718" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

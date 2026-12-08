@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aacute.1" format="2">
+  <advance width="1190"/>
+  <unicode hex="E02D"/>
+  <anchor x="507.4581501019095" y="0" name="bottom"/>
+  <anchor x="899.4581501019095" y="0" name="bottomr"/>
+  <anchor x="899.4581501019095" y="0" name="ogonek"/>
+  <anchor x="751.217828619489" y="1557" name="top"/>
+  <anchor x="1084.5418498980905" y="1118" name="topr"/>
+  <outline>
+    <component base="a.1"/>
+    <component base="acutecomb" xOffset="517.5376256927655"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>a.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

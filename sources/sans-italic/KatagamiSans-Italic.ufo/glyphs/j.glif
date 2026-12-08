@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j" format="2">
+  <advance width="496"/>
+  <unicode hex="006A"/>
+  <anchor x="383.0" y="0" name="_right"/>
+  <anchor x="23.0" y="-457" name="bottom"/>
+  <anchor x="262.0" y="650" name="cross"/>
+  <anchor x="403.0" y="1490" name="top"/>
+  <outline>
+    <component base="jdotless"/>
+    <component base="dotaccentcomb.ss07"/>
+  </outline>
+</glyph>

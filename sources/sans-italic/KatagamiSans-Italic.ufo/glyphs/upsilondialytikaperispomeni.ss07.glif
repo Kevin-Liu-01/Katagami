@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondialytikaperispomeni.ss07" format="2">
+  <advance width="1211"/>
+  <unicode hex="E2A8"/>
+  <anchor x="512.4581501019095" y="0" name="bottom"/>
+  <anchor x="1029.6576013673869" y="418" name="ogonek"/>
+  <anchor x="699" y="1118" name="top"/>
+  <outline>
+    <component base="upsilon" xOffset="-0.34299012068242973"/>
+    <component base="dialytikaperispomeni.ss07" xOffset="156.84630705296271" yOffset="3.5"/>
+  </outline>
+</glyph>

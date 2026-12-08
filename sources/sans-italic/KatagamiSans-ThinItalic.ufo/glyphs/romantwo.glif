@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romantwo" format="2">
+  <advance width="1020"/>
+  <unicode hex="2161"/>
+  <anchor x="672.0" y="0" name="bottom"/>
+  <anchor x="799.0" y="768" name="cross"/>
+  <anchor x="695.0" y="0" name="ogonek"/>
+  <anchor x="703.0" y="0" name="right"/>
+  <anchor x="896.0" y="1490" name="tonos"/>
+  <anchor x="919.0" y="1490" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="I" xOffset="510.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilon1revhook" format="2">
+  <advance width="1698"/>
+  <unicode hex="025D"/>
+  <anchor x="664.5418498980905" y="1118" name="top"/>
+  <anchor x="772.4581501019095" y="0" name="bottom"/>
+  <anchor x="772.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1260.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1453.744785102537" y="340" type="curve" smooth="yes"/>
+      <point x="1536.744785102537" y="340"/>
+      <point x="1599.2146061172928" y="367"/>
+      <point x="1651.677720690883" y="400" type="curve"/>
+      <point x="1616.4295823677633" y="622" type="line"/>
+      <point x="1587.105190955984" y="614"/>
+      <point x="1564.1118973971493" y="608"/>
+      <point x="1545.1118973971493" y="608" type="curve" smooth="yes"/>
+      <point x="1474.1118973971493" y="608"/>
+      <point x="1447.0113007796683" y="698"/>
+      <point x="1449.6826851625638" y="992" type="curve"/>
+      <point x="1029.188150485809" y="838" type="line"/>
+      <point x="992.4362888089287" y="616" type="line"/>
+      <point x="1190.1768497061407" y="699" type="line"/>
+      <point x="1193.7896180880323" y="449"/>
+      <point x="1282.744785102537" y="340"/>
+    </contour>
+    <component base="epsilon1rev" xOffset="-0.5690843020737475"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

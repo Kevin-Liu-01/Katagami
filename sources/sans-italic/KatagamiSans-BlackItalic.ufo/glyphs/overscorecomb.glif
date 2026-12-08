@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="overscorecomb" format="2">
+  <advance width="50"/>
+  <unicode hex="EEC0"/>
+  <anchor x="-766.0" y="2019" name="_bottom"/>
+  <outline>
+    <component base="underscore" xOffset="-1204.0" yOffset="1864"/>
+  </outline>
+</glyph>

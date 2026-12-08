@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idotbelow.1" format="2">
+  <advance width="550"/>
+  <unicode hex="E01D"/>
+  <anchor x="275" y="0" name="bottom"/>
+  <anchor x="275" y="769" name="cross"/>
+  <anchor x="370" y="0" name="ogonek"/>
+  <anchor x="386" y="0" name="right"/>
+  <anchor x="180" y="1490" name="tonos"/>
+  <anchor x="275" y="1490" name="top"/>
+  <outline>
+    <component base="I.1"/>
+    <component base="dotbelow.ss07" xOffset="27"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

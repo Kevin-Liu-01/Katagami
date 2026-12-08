@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upWhiteArrow" format="2">
+  <advance width="2374"/>
+  <unicode hex="21E7"/>
+  <outline>
+    <contour>
+      <point x="140.0" y="558" type="line"/>
+      <point x="652.0" y="558" type="line"/>
+      <point x="558.0" y="0" type="line"/>
+      <point x="1630.0" y="0" type="line"/>
+      <point x="1722.0" y="558" type="line"/>
+      <point x="2234.0" y="558" type="line"/>
+      <point x="1360.0" y="1606" type="line"/>
+    </contour>
+    <contour>
+      <point x="784.0" y="776" type="line"/>
+      <point x="1320.0" y="1236" type="line"/>
+      <point x="1704.0" y="776" type="line"/>
+      <point x="1454.0" y="776" type="line"/>
+      <point x="1360.0" y="218" type="line"/>
+      <point x="900.0" y="218" type="line"/>
+      <point x="992.0" y="776" type="line"/>
+    </contour>
+  </outline>
+</glyph>

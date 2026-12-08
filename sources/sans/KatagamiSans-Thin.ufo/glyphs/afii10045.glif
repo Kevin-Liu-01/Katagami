@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10045" format="2">
+  <advance width="1623"/>
+  <unicode hex="042B"/>
+  <anchor x="1368" y="768" name="cross"/>
+  <anchor x="1368" y="0" name="bottom"/>
+  <anchor x="1391" y="0" name="ogonek"/>
+  <anchor x="1399" y="0" name="right"/>
+  <anchor x="1345" y="1490" name="tonos"/>
+  <anchor x="813" y="1490" name="top"/>
+  <anchor x="1368" y="0" name="cedilla"/>
+  <outline>
+    <component base="Softsign-cy"/>
+    <component base="I.1" xOffset="1113"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>I</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

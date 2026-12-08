@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzcaron.smcp" format="2">
+  <advance width="2137"/>
+  <anchor x="1043.7586061889103" y="1115.7030872483222" name="top"/>
+  <anchor x="1043.7586061889103" y="2.2969127516778527" name="bottom"/>
+  <anchor x="1043.7586061889103" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="1543.6705060132429" y="2.2969127516778527" name="ogonek"/>
+  <outline>
+    <component base="d.smcp"/>
+    <component base="zcaron.smcp" xOffset="1112"/>
+  </outline>
+</glyph>

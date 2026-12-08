@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedmod" format="2">
+  <advance width="646"/>
+  <unicode hex="02BB"/>
+  <anchor x="478.1260505458359" y="1490" name="top"/>
+  <anchor x="231.4581501019095" y="0" name="bottom"/>
+  <anchor x="231.4581501019095" y="0" name="cedilla"/>
+  <anchor x="342.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="216.0" y="1016" type="line"/>
+      <point x="510.0" y="1016" type="line"/>
+      <point x="544.0" y="1222" type="line" smooth="yes"/>
+      <point x="569.0" y="1370"/>
+      <point x="618.0" y="1460"/>
+      <point x="670.0" y="1536" type="curve"/>
+      <point x="506.0" y="1618" type="line"/>
+      <point x="403.0" y="1533"/>
+      <point x="275.0" y="1373"/>
+      <point x="250.0" y="1222" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

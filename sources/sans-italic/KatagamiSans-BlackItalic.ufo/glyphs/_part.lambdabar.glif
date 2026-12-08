@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.lambdabar" format="2">
+  <advance width="1420"/>
+  <anchor x="692.1638069569879" y="1158" name="_bar"/>
+  <outline>
+    <contour>
+      <point x="291.69609804489465" y="980" type="line"/>
+      <point x="1047.7857640158852" y="1198" type="line"/>
+      <point x="1066.9894394866876" y="1314" type="line"/>
+      <point x="311.8930670745316" y="1102" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

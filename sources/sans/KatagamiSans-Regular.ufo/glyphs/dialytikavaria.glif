@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dialytikavaria" format="2">
+  <advance width="1366"/>
+  <unicode hex="1FED"/>
+  <anchor x="683" y="1118" name="_top"/>
+  <anchor x="971" y="1490" name="top"/>
+  <outline>
+    <component base="dieresistonos.ss07" xScale="-1" xOffset="1366"/>
+  </outline>
+</glyph>

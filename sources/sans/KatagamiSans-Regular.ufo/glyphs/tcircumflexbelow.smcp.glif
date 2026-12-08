@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcircumflexbelow.smcp" format="2">
+  <advance width="1078"/>
+  <anchor x="539.5071699472996" y="7.48724832214765" name="bottom"/>
+  <anchor x="609.8342993558849" y="7.48724832214765" name="bottomr"/>
+  <anchor x="540.2474555200216" y="7.48724832214765" name="cedilla"/>
+  <anchor x="539.5071699472996" y="572.3251403089951" name="cross"/>
+  <anchor x="609.8342993558849" y="7.48724832214765" name="cyrtic"/>
+  <anchor x="572.8200207197874" y="7.48724832214765" name="right"/>
+  <anchor x="539.5071699472996" y="1110.5127516778523" name="top"/>
+  <anchor x="788.9834079545966" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <component base="t.smcp"/>
+    <component base="circumflexsubcomb" xOffset="1135.5071699472996" yOffset="7.48724832214765"/>
+  </outline>
+</glyph>

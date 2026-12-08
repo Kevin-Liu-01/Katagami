@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscomb" format="2">
+  <unicode hex="0308"/>
+  <anchor x="605" y="1118" name="_top"/>
+  <anchor x="605" y="1490" name="top"/>
+  <outline>
+    <component base="dotaccentcomb.ss07" xOffset="147"/>
+    <component base="dotaccentcomb.ss07" xOffset="567"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>1210</integer>
+    </dict>
+  </lib>
+</glyph>

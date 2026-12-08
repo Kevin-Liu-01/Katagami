@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cheabkhasiancyrillic" format="2">
+  <advance width="1614"/>
+  <unicode hex="04BD"/>
+  <anchor x="901.4581501019095" y="0" name="bottom"/>
+  <anchor x="907.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1498.2816705289467" y="307" name="ogonek"/>
+  <anchor x="1086.5418498980905" y="1118" name="top"/>
+  <outline>
+    <contour>
+      <point x="452.1073030586464" y="463" type="curve"/>
+      <point x="489.1902625884715" y="687" type="line"/>
+      <point x="350.16892925513815" y="687.0"/>
+      <point x="321.06221756961367" y="758.7126666666667"/>
+      <point x="346.1076731918243" y="910" type="curve"/>
+      <point x="78.10767319182428" y="910" type="line"/>
+      <point x="27.304018635963782" y="603.12"/>
+      <point x="144.22730305864636" y="463.0"/>
+    </contour>
+    <component base="e" xOffset="372.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

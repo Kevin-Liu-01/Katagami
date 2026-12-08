@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0325" format="2">
+  <unicode hex="0325"/>
+  <anchor x="338.916300203819" y="0" name="_bottom"/>
+  <anchor x="233.2960851144062" y="-638" name="bottom"/>
+  <outline>
+    <component base="ringcomb" xOffset="-304.1133779298609" yOffset="-1837"/>
+  </outline>
+</glyph>

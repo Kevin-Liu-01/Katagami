@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DEE" format="2">
+  <unicode hex="1DEE"/>
+  <anchor x="-676.0" y="1780.0" name="_markbottom"/>
+  <outline>
+    <contour>
+      <point x="-872.0" y="1668.0" type="line"/>
+      <point x="-870.0" y="1748.0" type="line"/>
+      <point x="-904.0" y="1748.0" type="line"/>
+      <point x="-1034.0" y="954.0" type="line"/>
+      <point x="-990.0000000000001" y="954.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="-660.0" y="1766.0" type="curve" smooth="yes"/>
+      <point x="-797.4725608633605" y="1766.0"/>
+      <point x="-887.0799940731165" y="1679.3085909026177"/>
+      <point x="-937.9999999999999" y="1512.0" type="curve"/>
+      <point x="-950.0" y="1454.0" type="line"/>
+      <point x="-953.1196540704084" y="1280.3392567472729"/>
+      <point x="-893.2523855169181" y="1190.0"/>
+      <point x="-748.0" y="1190.0" type="curve" smooth="yes"/>
+      <point x="-593.9041813097676" y="1190.0"/>
+      <point x="-502.0128097463692" y="1292.7528349224226"/>
+      <point x="-480.0" y="1472.0" type="curve"/>
+      <point x="-480.00000000000006" y="1484.0" type="line"/>
+      <point x="-455.07921604228557" y="1678.1744416705249"/>
+      <point x="-512.7919365043911" y="1766.0"/>
+    </contour>
+    <contour>
+      <point x="-664.0" y="1720.0" type="curve" smooth="yes"/>
+      <point x="-558.0717452855995" y="1718.8609865084472"/>
+      <point x="-503.28042215243727" y="1654.9377761864246"/>
+      <point x="-526.0" y="1484.0" type="curve" smooth="yes"/>
+      <point x="-528.0" y="1472.0" type="line" smooth="yes"/>
+      <point x="-546.8893135051092" y="1315.3298115164475"/>
+      <point x="-637.671917385862" y="1237.0424321824914"/>
+      <point x="-744.0" y="1236.0" type="curve"/>
+      <point x="-838.6265147934803" y="1237.0285490738422"/>
+      <point x="-900.4452008909662" y="1301.7004052989043"/>
+      <point x="-920.0" y="1418.0" type="curve"/>
+      <point x="-897.9999999999999" y="1540.0" type="line"/>
+      <point x="-839.5770211909069" y="1655.8209930776757"/>
+      <point x="-756.6519925427692" y="1718.8970000887766"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>uni0369</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

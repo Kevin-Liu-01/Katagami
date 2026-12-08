@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zdotaccent.smcp" format="2">
+  <advance width="1003"/>
+  <anchor x="499.7588108643755" y="2.2969127516778527" name="bottom"/>
+  <anchor x="850.9674699337868" y="2.2969127516778527" name="bottomr"/>
+  <anchor x="499.7588108643755" y="558.2527475338949" name="cross"/>
+  <anchor x="499.7588108643755" y="1115.7030872483222" name="top"/>
+  <anchor x="499.7588108643755" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="711.2312587721274" y="2.2969127516778527" name="ogonek"/>
+  <outline>
+    <component base="z.smcp"/>
+    <component base="dotaccentcomb.ss07" xOffset="313.7588108643755" yOffset="-2.296912751677837"/>
+  </outline>
+</glyph>

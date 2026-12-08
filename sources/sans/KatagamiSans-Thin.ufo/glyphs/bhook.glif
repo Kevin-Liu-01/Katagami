@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bhook" format="2">
+  <advance width="1190"/>
+  <unicode hex="0253"/>
+  <anchor x="244" y="1118" name="_topr"/>
+  <anchor x="630" y="0" name="bottom"/>
+  <anchor x="339" y="1490" name="top"/>
+  <outline>
+    <contour>
+      <point x="630" y="-24" type="curve" smooth="yes"/>
+      <point x="946.4399999999999" y="-24.0"/>
+      <point x="1060.0" y="145.32"/>
+      <point x="1060" y="556" type="curve" smooth="yes"/>
+      <point x="1060.0" y="964.0"/>
+      <point x="945.0799999999999" y="1134.0"/>
+      <point x="630" y="1134" type="curve" smooth="yes"/>
+      <point x="452" y="1134"/>
+      <point x="307" y="1018.0"/>
+      <point x="250" y="832.0" type="curve"/>
+      <point x="244" y="832.0" type="line"/>
+      <point x="244" y="1118" type="line"/>
+      <point x="198" y="1118" type="line"/>
+      <point x="198" y="0" type="line"/>
+      <point x="244" y="0" type="line"/>
+      <point x="244" y="280" type="line"/>
+      <point x="250" y="280" type="line"/>
+      <point x="309" y="94"/>
+      <point x="450" y="-24"/>
+    </contour>
+    <contour>
+      <point x="630" y="22" type="curve" smooth="yes"/>
+      <point x="385.525" y="22.0"/>
+      <point x="244.0" y="242.89375"/>
+      <point x="244" y="556" type="curve" smooth="yes"/>
+      <point x="244.0" y="868.0625"/>
+      <point x="387.4375" y="1088.0"/>
+      <point x="630" y="1088" type="curve" smooth="yes"/>
+      <point x="924.5999999999999" y="1088.0"/>
+      <point x="1014.0" y="950.0"/>
+      <point x="1014" y="556" type="curve" smooth="yes"/>
+      <point x="1014.0" y="160.59999999999997"/>
+      <point x="925.2" y="22.0"/>
+    </contour>
+    <component base="_part.top_r_hook"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>_part.top_r_hook</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CPP</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04CD" format="2">
+  <advance width="1832"/>
+  <unicode hex="04CD"/>
+  <anchor x="916" y="0" name="bottom"/>
+  <anchor x="1568" y="0" name="cyrtic"/>
+  <anchor x="916" y="1490" name="top"/>
+  <anchor x="916" y="0" name="cedilla"/>
+  <anchor x="1430" y="0" name="ogonek"/>
+  <outline>
+    <component base="M"/>
+    <component base="_part.cyrtail" xOffset="1472"/>
+  </outline>
+</glyph>

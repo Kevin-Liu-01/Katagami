@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fdotaccent" format="2">
+  <advance width="676"/>
+  <unicode hex="1E1F"/>
+  <anchor x="248" y="0" name="bottom"/>
+  <anchor x="248" y="768" name="cross"/>
+  <anchor x="326" y="1924" name="top"/>
+  <anchor x="248" y="0" name="cedilla"/>
+  <anchor x="547" y="0" name="ogonek"/>
+  <outline>
+    <component base="f"/>
+    <component base="dotaccentcomb.ss07" xOffset="78" yOffset="434"/>
+  </outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonekcomb" format="2">
+  <unicode hex="0328"/>
+  <anchor x="349.0" y="0" name="_ogonek"/>
+  <outline>
+    <contour>
+      <point x="164.0" y="-436" type="curve" smooth="yes"/>
+      <point x="246.0" y="-436"/>
+      <point x="309.0" y="-409"/>
+      <point x="353.0" y="-386" type="curve"/>
+      <point x="315.0" y="-257" type="line"/>
+      <point x="288.0" y="-272"/>
+      <point x="253.99999999999997" y="-285"/>
+      <point x="216.99999999999997" y="-285" type="curve" smooth="yes"/>
+      <point x="161.46735660344498" y="-285.0"/>
+      <point x="138.6330979385273" y="-260.33900064188884"/>
+      <point x="147.0" y="-207" type="curve" smooth="yes"/>
+      <point x="160.0" y="-124"/>
+      <point x="246.0" y="-65"/>
+      <point x="349.0" y="0" type="curve"/>
+      <point x="175.0" y="16" type="line"/>
+      <point x="54.0" y="-57"/>
+      <point x="-23.0" y="-147"/>
+      <point x="-39.0" y="-242" type="curve" smooth="yes"/>
+      <point x="-62.49756614041834" y="-381.86646512153766"/>
+      <point x="11.249568331689801" y="-436.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>550</integer>
+    </dict>
+  </lib>
+</glyph>

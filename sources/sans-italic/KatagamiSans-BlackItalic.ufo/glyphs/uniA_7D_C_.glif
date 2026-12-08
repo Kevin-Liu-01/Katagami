@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA7DC" format="2">
+  <advance width="1628"/>
+  <unicode hex="A7DC"/>
+  <anchor x="968.1260505458358" y="1490" name="top"/>
+  <anchor x="721.4581501019095" y="0" name="bottom"/>
+  <anchor x="721.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1182.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="Lambda" xOffset="0.4581501019094958"/>
+    <component base="_part.lambdabar" xOffset="432.2615512054505" yOffset="-234"/>
+  </outline>
+</glyph>

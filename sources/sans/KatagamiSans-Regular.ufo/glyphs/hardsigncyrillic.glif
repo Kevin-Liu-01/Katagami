@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hardsigncyrillic" format="2">
+  <advance width="1318"/>
+  <unicode hex="044A"/>
+  <anchor x="617" y="1118" name="top"/>
+  <anchor x="617" y="0" name="bottom"/>
+  <anchor x="617" y="0" name="cedilla"/>
+  <anchor x="975" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="20" y="972" type="line"/>
+      <point x="412" y="972" type="line"/>
+      <point x="412" y="1118" type="line"/>
+      <point x="20" y="1118" type="line"/>
+    </contour>
+    <component base="softsigncyrillic" xOffset="174"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

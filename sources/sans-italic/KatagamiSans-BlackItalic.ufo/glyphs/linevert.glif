@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="linevert" format="2">
+  <advance width="446"/>
+  <unicode hex="02C8"/>
+  <anchor x="379.1260505458359" y="1490" name="top"/>
+  <anchor x="132.4581501019095" y="0" name="bottom"/>
+  <anchor x="132.4581501019095" y="0" name="cedilla"/>
+  <anchor x="198.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="506.0" y="1592" type="line"/>
+      <point x="286.0" y="1592" type="line"/>
+      <point x="210.0" y="1132" type="line"/>
+      <point x="430.0" y="1132" type="line"/>
+    </contour>
+  </outline>
+</glyph>

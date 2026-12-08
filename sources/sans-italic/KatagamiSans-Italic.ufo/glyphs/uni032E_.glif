@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni032E" format="2">
+  <unicode hex="032E"/>
+  <anchor x="295.916300203819" y="0" name="_bottom"/>
+  <anchor x="218.77050046766482" y="-466" name="bottom"/>
+  <outline>
+    <component base="brevecomb" xOffset="-288.2206809885073" yOffset="-1741"/>
+  </outline>
+</glyph>

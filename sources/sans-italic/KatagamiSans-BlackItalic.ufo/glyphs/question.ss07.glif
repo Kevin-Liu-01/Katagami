@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="question.ss07" format="2">
+  <advance width="1229"/>
+  <unicode hex="E2B0"/>
+  <outline>
+    <contour>
+      <point x="380.0" y="466" type="line"/>
+      <point x="722.0" y="466" type="line"/>
+      <point x="728.0" y="500" type="line" smooth="yes"/>
+      <point x="748.0" y="616"/>
+      <point x="812.0" y="674"/>
+      <point x="927.0" y="736" type="curve" smooth="yes"/>
+      <point x="1084.0" y="819"/>
+      <point x="1198.0" y="923"/>
+      <point x="1227.0" y="1100" type="curve" smooth="yes"/>
+      <point x="1279.2263736263735" y="1416.84"/>
+      <point x="1113.3063736263737" y="1510.0"/>
+      <point x="717.0" y="1510" type="curve" smooth="yes"/>
+      <point x="369.74199999999996" y="1510.0"/>
+      <point x="213.13060000000002" y="1388.864"/>
+      <point x="158.0" y="1056" type="curve"/>
+      <point x="530.0" y="1056" type="line"/>
+      <point x="544.7439097722227" y="1144.463458633336"/>
+      <point x="602.984132796287" y="1198.0"/>
+      <point x="699.0" y="1198" type="curve" smooth="yes"/>
+      <point x="785.635903654393" y="1198.0"/>
+      <point x="823.0306539284529" y="1161.3531447314213"/>
+      <point x="809.0" y="1076" type="curve" smooth="yes"/>
+      <point x="796.0" y="995"/>
+      <point x="717.0" y="945"/>
+      <point x="615.0" y="884" type="curve" smooth="yes"/>
+      <point x="495.0" y="814"/>
+      <point x="428.0" y="740"/>
+      <point x="386.0" y="500" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="470.0" y="-24" type="curve" smooth="yes"/>
+      <point x="612.5965094020415" y="-24.0"/>
+      <point x="695.1609168868406" y="40.6896388540693"/>
+      <point x="717.0" y="175" type="curve" smooth="yes"/>
+      <point x="738.8335827970964" y="309.2765342021425"/>
+      <point x="678.3682397490978" y="374.0"/>
+      <point x="536.0" y="374" type="curve" smooth="yes"/>
+      <point x="393.30936420547397" y="374.0"/>
+      <point x="310.8528255122159" y="309.39487690012766"/>
+      <point x="289.0" y="175" type="curve" smooth="yes"/>
+      <point x="267.1609168868405" y="40.6896388540693"/>
+      <point x="327.59465844787894" y="-24.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>period.ss07</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

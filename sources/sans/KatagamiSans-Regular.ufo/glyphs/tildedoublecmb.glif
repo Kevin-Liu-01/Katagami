@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildedoublecmb" format="2">
+  <unicode hex="0360"/>
+  <anchor x="8" y="1118" name="_top"/>
+  <anchor x="8" y="1528" name="top"/>
+  <outline>
+    <contour>
+      <point x="-836" y="1246" type="line"/>
+      <point x="-804.3823141908006" y="1328.613953243392"/>
+      <point x="-739.4175859001255" y="1365.0"/>
+      <point x="-635" y="1365" type="curve" smooth="yes"/>
+      <point x="-324" y="1365"/>
+      <point x="280" y="1265"/>
+      <point x="651" y="1265" type="curve" smooth="yes"/>
+      <point x="847.0553283927054" y="1265.0"/>
+      <point x="941.9733103684707" y="1349.0698449871772"/>
+      <point x="963" y="1491" type="curve"/>
+      <point x="849" y="1528" type="line"/>
+      <point x="825.5912012599955" y="1442.5069959060706"/>
+      <point x="753.9731093575969" y="1408.0"/>
+      <point x="648" y="1408" type="curve" smooth="yes"/>
+      <point x="351" y="1408"/>
+      <point x="-322" y="1510"/>
+      <point x="-638" y="1510" type="curve" smooth="yes"/>
+      <point x="-836.806315574031" y="1510.0"/>
+      <point x="-925.4866243127464" y="1406.9361231056885"/>
+      <point x="-948" y="1274" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

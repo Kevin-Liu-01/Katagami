@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni03F4" format="2">
+  <advance width="1566"/>
+  <unicode hex="03F4"/>
+  <anchor x="691.4581501019095" y="0" name="bottom"/>
+  <anchor x="814.7921003238727" y="745" name="center"/>
+  <anchor x="1474.6265513974004" y="744" name="ogonek"/>
+  <anchor x="416.1260505458359" y="1490" name="tonos"/>
+  <anchor x="938.1260505458358" y="1490" name="top"/>
+  <anchor x="941.4370290752845" y="1510" name="tophorn"/>
+  <anchor x="691.4581501019095" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="1335.870465515195" y="824" type="line"/>
+      <point x="311.87046551519495" y="824" type="line"/>
+      <point x="285.38263727960555" y="664" type="line"/>
+      <point x="1309.3826372796057" y="664" type="line"/>
+    </contour>
+    <component base="O" xOffset="2.3237066060895586"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

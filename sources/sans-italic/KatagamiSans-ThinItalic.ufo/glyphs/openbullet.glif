@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="openbullet" format="2">
+  <advance width="1154"/>
+  <unicode hex="25E6"/>
+  <outline>
+    <contour>
+      <point x="559.0" y="408" type="curve" smooth="yes"/>
+      <point x="660.0" y="407"/>
+      <point x="752.0" y="486"/>
+      <point x="769.0" y="590" type="curve" smooth="yes"/>
+      <point x="788.0" y="692"/>
+      <point x="712.0" y="780"/>
+      <point x="607.0" y="780" type="curve" smooth="yes"/>
+      <point x="504.0" y="780"/>
+      <point x="414.0" y="701"/>
+      <point x="397.0" y="600" type="curve" smooth="yes"/>
+      <point x="379.0" y="495"/>
+      <point x="450.0" y="407"/>
+    </contour>
+    <contour>
+      <point x="559.0" y="454" type="curve" smooth="yes"/>
+      <point x="480.0" y="454"/>
+      <point x="429.0" y="515"/>
+      <point x="441.0" y="590" type="curve" smooth="yes"/>
+      <point x="456.0" y="673"/>
+      <point x="526.0" y="734"/>
+      <point x="605.0" y="734" type="curve" smooth="yes"/>
+      <point x="685.0" y="734"/>
+      <point x="736.0" y="673"/>
+      <point x="723.0" y="594" type="curve" smooth="yes"/>
+      <point x="709.0" y="515"/>
+      <point x="638.0" y="454"/>
+    </contour>
+  </outline>
+</glyph>

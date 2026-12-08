@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DC6" format="2">
+  <unicode hex="1DC6"/>
+  <anchor x="-469" y="1118" name="_top"/>
+  <anchor x="-469" y="1536" name="top"/>
+  <outline>
+    <contour>
+      <point x="-714" y="1490" type="line"/>
+      <point x="-360" y="1490" type="line"/>
+      <point x="-274" y="1254" type="line"/>
+      <point x="-224" y="1254" type="line"/>
+      <point x="-338" y="1536" type="line"/>
+      <point x="-714" y="1536" type="line"/>
+    </contour>
+  </outline>
+</glyph>

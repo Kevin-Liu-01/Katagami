@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="paragraphreversed" format="2">
+  <advance width="1141"/>
+  <unicode hex="204B"/>
+  <outline>
+    <contour>
+      <point x="418.0" y="552" type="line"/>
+      <point x="502.0" y="552" type="line" smooth="yes"/>
+      <point x="874.9858302583026" y="552.0"/>
+      <point x="1016.4258302583027" y="687.3199999999999"/>
+      <point x="1072.0" y="1022" type="curve" smooth="yes"/>
+      <point x="1126.5995505617977" y="1353.32"/>
+      <point x="1030.7195505617979" y="1490.0"/>
+      <point x="658.0" y="1490" type="curve" smooth="yes"/>
+      <point x="402.0" y="1490" type="line"/>
+      <point x="396.0" y="1442" type="line"/>
+      <point x="566.0" y="1442" type="line"/>
+    </contour>
+    <contour>
+      <point x="140.0" y="0" type="line"/>
+      <point x="186.0" y="0" type="line"/>
+      <point x="434.0" y="1490" type="line"/>
+      <point x="386.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

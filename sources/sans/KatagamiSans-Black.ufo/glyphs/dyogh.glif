@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dyogh" format="2">
+  <advance width="2108"/>
+  <unicode hex="02A4"/>
+  <anchor x="652" y="0" name="bottom"/>
+  <anchor x="938" y="1304" name="cross"/>
+  <anchor x="484" y="1304" name="top"/>
+  <anchor x="1220" y="1490" name="topbar"/>
+  <anchor x="1220" y="0" name="bottomr"/>
+  <anchor x="1338" y="1490" name="raccent"/>
+  <anchor x="652" y="0" name="cedilla"/>
+  <anchor x="1643" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1226" y="-64" type="curve"/>
+      <point x="827" y="-64" type="line"/>
+      <point x="851.4886515837104" y="-299.30400000000003"/>
+      <point x="1010.0021719457013" y="-434.0"/>
+      <point x="1406" y="-434" type="curve" smooth="yes"/>
+      <point x="1844.2" y="-434.0"/>
+      <point x="2038.0" y="-323.15999999999997"/>
+      <point x="2038" y="14" type="curve" smooth="yes"/>
+      <point x="2038.0" y="238.60727272727271"/>
+      <point x="1951.216" y="375.8741818181818"/>
+      <point x="1590" y="420" type="curve"/>
+      <point x="1590" y="432" type="line"/>
+      <point x="1992" y="826" type="line"/>
+      <point x="1992" y="1118" type="line"/>
+      <point x="1106" y="1118" type="line"/>
+      <point x="1106" y="794" type="line"/>
+      <point x="1576" y="794" type="line"/>
+      <point x="1576" y="786" type="line"/>
+      <point x="1289" y="487" type="line"/>
+      <point x="1289" y="202" type="line"/>
+      <point x="1398" y="202" type="line" smooth="yes"/>
+      <point x="1554.24" y="202.0"/>
+      <point x="1610.0" y="161.88"/>
+      <point x="1610" y="48" type="curve" smooth="yes"/>
+      <point x="1610.0" y="-84.62222222222223"/>
+      <point x="1557.4755555555555" y="-133.0"/>
+      <point x="1414" y="-133" type="curve" smooth="yes"/>
+      <point x="1296.5863678485657" y="-133.0"/>
+      <point x="1238.4828907574517" y="-107.69011765108073"/>
+    </contour>
+    <component base="d"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>d</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

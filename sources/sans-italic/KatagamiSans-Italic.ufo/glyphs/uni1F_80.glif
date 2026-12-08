@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F80" format="2">
+  <advance width="1360"/>
+  <unicode hex="1F80"/>
+  <anchor x="504.0" y="0" name="bottom"/>
+  <anchor x="706.0" y="1118" name="top"/>
+  <anchor x="504.0" y="0" name="cedilla"/>
+  <anchor x="952.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="alpha"/>
+    <component base="uni1FBE" xOffset="364.0"/>
+    <component base="koronis" xOffset="414.0"/>
+  </outline>
+</glyph>

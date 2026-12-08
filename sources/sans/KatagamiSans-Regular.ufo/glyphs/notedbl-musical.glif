@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="notedbl-musical" format="2">
+  <advance width="2033"/>
+  <unicode hex="266B"/>
+  <outline>
+    <contour>
+      <point x="1853" y="404" type="line"/>
+      <point x="1853" y="1602" type="line"/>
+      <point x="711" y="1373" type="line"/>
+      <point x="711" y="157" type="line"/>
+      <point x="871" y="221" type="line"/>
+      <point x="871" y="1105" type="line"/>
+      <point x="1693" y="1270" type="line"/>
+      <point x="1693" y="340" type="line"/>
+    </contour>
+    <contour>
+      <point x="1405" y="57" type="curve" smooth="yes"/>
+      <point x="1702.04" y="57.0"/>
+      <point x="1853.0" y="198.024"/>
+      <point x="1853" y="404" type="curve"/>
+      <point x="1645" y="348" type="line"/>
+      <point x="1611.8304261432506" y="465.6984878787879"/>
+      <point x="1520.1085113865931" y="565.0"/>
+      <point x="1368" y="565" type="curve" smooth="yes"/>
+      <point x="1185.3944444444444" y="565.0"/>
+      <point x="1104.0" y="477.9433333333333"/>
+      <point x="1104" y="302" type="curve" smooth="yes"/>
+      <point x="1104.0" y="132.6888888888889"/>
+      <point x="1188.4222222222222" y="57.0"/>
+    </contour>
+    <contour>
+      <point x="423" y="-126" type="curve" smooth="yes"/>
+      <point x="720.04" y="-126.0"/>
+      <point x="871.0" y="15.024000000000001"/>
+      <point x="871" y="221" type="curve"/>
+      <point x="663" y="165" type="line"/>
+      <point x="629.8304261432506" y="282.6984878787879"/>
+      <point x="538.1085113865931" y="382.0"/>
+      <point x="386" y="382" type="curve" smooth="yes"/>
+      <point x="203.39444444444445" y="382.0"/>
+      <point x="122.0" y="294.9433333333333"/>
+      <point x="122" y="119" type="curve" smooth="yes"/>
+      <point x="122.0" y="-50.3111111111111"/>
+      <point x="206.42222222222222" y="-126.0"/>
+    </contour>
+  </outline>
+</glyph>

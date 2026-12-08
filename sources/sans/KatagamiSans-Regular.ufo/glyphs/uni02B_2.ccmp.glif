@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni02B2.ccmp" format="2">
+  <advance width="367"/>
+  <unicode hex="E0F5"/>
+  <anchor x="184" y="1490" name="top"/>
+  <anchor x="184" y="0" name="bottom"/>
+  <anchor x="184" y="0" name="cedilla"/>
+  <anchor x="281" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="161" y="1453" type="line"/>
+      <point x="161" y="628" type="line" smooth="yes"/>
+      <point x="161.0" y="523.44"/>
+      <point x="140.27444444444444" y="491.0"/>
+      <point x="72" y="491" type="curve" smooth="yes"/>
+      <point x="59" y="491"/>
+      <point x="38" y="495"/>
+      <point x="24" y="497" type="curve"/>
+      <point x="24" y="341" type="line"/>
+      <point x="48" y="333"/>
+      <point x="84" y="329"/>
+      <point x="112" y="329" type="curve" smooth="yes"/>
+      <point x="292.78666666666663" y="329.0"/>
+      <point x="344.0" y="415.84000000000003"/>
+      <point x="344" y="628" type="curve" smooth="yes"/>
+      <point x="345" y="1453" type="line"/>
+    </contour>
+  </outline>
+</glyph>

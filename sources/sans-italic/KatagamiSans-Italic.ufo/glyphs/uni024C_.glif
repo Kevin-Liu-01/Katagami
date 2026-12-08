@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni024C" format="2">
+  <advance width="1300"/>
+  <unicode hex="024C"/>
+  <anchor x="602.0" y="0" name="bottom"/>
+  <anchor x="823.0" y="1490" name="top"/>
+  <anchor x="602.0" y="0" name="cedilla"/>
+  <anchor x="931.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="306.0" y="582" type="line"/>
+      <point x="332.0" y="744" type="line"/>
+      <point x="56.0" y="744" type="line"/>
+      <point x="30.0" y="582" type="line"/>
+    </contour>
+    <component base="R" xOffset="18.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

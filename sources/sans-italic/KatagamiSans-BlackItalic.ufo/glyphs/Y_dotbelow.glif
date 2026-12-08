@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ydotbelow" format="2">
+  <advance width="1588"/>
+  <unicode hex="1EF4"/>
+  <anchor x="706.0" y="0" name="bottom"/>
+  <anchor x="760.0" y="323" name="cross"/>
+  <anchor x="910.0" y="0" name="ogonek"/>
+  <anchor x="200.0" y="1490" name="tonos"/>
+  <anchor x="948.0" y="1490" name="top"/>
+  <anchor x="706.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="Y"/>
+    <component base="dotbelow.ss07" xOffset="463.0"/>
+  </outline>
+</glyph>

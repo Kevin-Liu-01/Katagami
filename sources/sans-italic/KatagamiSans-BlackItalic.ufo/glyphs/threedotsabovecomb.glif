@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threedotsabovecomb" format="2">
+  <unicode hex="20DB"/>
+  <anchor x="756.5418498980905" y="1118" name="_top"/>
+  <anchor x="836.3364324578037" y="1600" name="top"/>
+  <outline>
+    <component base="dotaccentcomb.ss07" xScale="0.8" xOffset="-65.0"/>
+    <component base="dotaccentcomb.ss07" xScale="0.8" xOffset="397.0"/>
+    <component base="dotaccentcomb.ss07" xScale="0.8" xOffset="859.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>2292</integer>
+    </dict>
+  </lib>
+</glyph>

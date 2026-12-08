@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kappa1.smcp" format="2">
+  <advance width="1286"/>
+  <anchor x="622.9983027791541" y="19.77288590604027" name="bottom"/>
+  <anchor x="622.9983027791541" y="1098.2271140939597" name="top"/>
+  <anchor x="622.9983027791541" y="19.77288590604027" name="cedilla"/>
+  <anchor x="967.5246199720733" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="322.4092979595514" y="162.49994532089102" type="line"/>
+      <point x="685.150209732836" y="531.8009382456356" type="line"/>
+      <point x="716.1597227753505" y="520.0364651096371" type="line"/>
+      <point x="1255.928211634356" y="1118.0" type="line"/>
+      <point x="781.1236784418429" y="1118.0" type="line"/>
+      <point x="552.0291290217094" y="833.4254844608154" type="line" smooth="yes"/>
+      <point x="434.7565969486508" y="683.1619144931392"/>
+      <point x="386.8912671897026" y="601.6449512125678"/>
+      <point x="322.4092979595514" y="460.66902435829974" type="curve"/>
+    </contour>
+    <contour>
+      <point x="100.20429926579884" y="0.0" type="line"/>
+      <point x="491.4818215395703" y="0.0" type="line"/>
+      <point x="491.4818215395703" y="413.9172671826153" type="line"/>
+      <point x="485.710174484042" y="556.3211293564802" type="line"/>
+      <point x="491.4818215395703" y="866.4290322630186" type="line"/>
+      <point x="491.4818215395703" y="1118.0" type="line"/>
+      <point x="100.20429926579884" y="1118.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="799.8281488832827" y="0.0" type="line"/>
+      <point x="1263.2120706890494" y="0.0" type="line"/>
+      <point x="758.9954031459826" y="696.0129686706963" type="line"/>
+      <point x="507.19757659541676" y="456.9239070265" type="line"/>
+    </contour>
+  </outline>
+</glyph>

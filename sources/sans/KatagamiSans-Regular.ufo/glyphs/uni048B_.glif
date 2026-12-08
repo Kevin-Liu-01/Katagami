@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni048B" format="2">
+  <advance width="1211"/>
+  <unicode hex="048B"/>
+  <anchor x="1053" y="0" name="cyrtic"/>
+  <anchor x="605" y="1558" name="top"/>
+  <anchor x="702" y="-320" name="bottom"/>
+  <outline>
+    <component base="iicyrillic"/>
+    <component base="brevecomb" xOffset="216"/>
+    <component base="_part.cyrtail" xOffset="762"/>
+  </outline>
+</glyph>

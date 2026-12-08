@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam" format="2">
+  <advance width="776"/>
+  <unicode hex="0021"/>
+  <outline>
+    <contour>
+      <point x="206" y="466" type="line"/>
+      <point x="570" y="466" type="line"/>
+      <point x="600" y="1490" type="line"/>
+      <point x="176" y="1490" type="line"/>
+    </contour>
+    <component base="period.ss07" yScale="0.9144" xOffset="6"/>
+  </outline>
+</glyph>

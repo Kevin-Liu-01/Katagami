@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="delta.smcp" format="2">
+  <advance width="1339"/>
+  <anchor x="669.3211689563533" y="1098.2271140939597" name="top"/>
+  <anchor x="669.3211689563533" y="19.77288590604027" name="bottom"/>
+  <anchor x="669.3211689563533" y="19.77288590604027" name="cedilla"/>
+  <anchor x="1002.9905643889914" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="45.066813259304425" y="0.0" type="line"/>
+      <point x="1293.5755246534022" y="0.0" type="line"/>
+      <point x="904.8233235813784" y="1118.0" type="line"/>
+      <point x="433.8190143313283" y="1118.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="567.8223126811043" y="275.5028714021891" type="line"/>
+      <point x="673.6639376604658" y="821.2441385523175" type="line"/>
+      <point x="664.9784002522408" y="821.2441385523175" type="line"/>
+      <point x="772.0986956629414" y="275.5028714021891" type="line"/>
+    </contour>
+  </outline>
+</glyph>

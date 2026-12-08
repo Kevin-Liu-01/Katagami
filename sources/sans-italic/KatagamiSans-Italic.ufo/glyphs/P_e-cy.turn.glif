@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pe-cy.turn" format="2">
+  <advance width="1479"/>
+  <unicode hex="EE87"/>
+  <anchor x="1206.0" y="0" name="cyrtic"/>
+  <anchor x="646.0" y="0" name="cyrtic_center"/>
+  <outline>
+    <contour>
+      <point x="1206.0" y="0" type="line"/>
+      <point x="1453.0" y="1490" type="line"/>
+      <point x="1263.0" y="1490" type="line"/>
+      <point x="1043.0" y="167" type="line"/>
+      <point x="304.0" y="167" type="line"/>
+      <point x="524.0" y="1490" type="line"/>
+      <point x="334.0" y="1490" type="line"/>
+      <point x="87.0" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

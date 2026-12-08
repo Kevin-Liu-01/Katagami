@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pi" format="2">
+  <advance width="1522"/>
+  <unicode hex="03A0"/>
+  <anchor x="761" y="1490" name="top"/>
+  <anchor x="761" y="0" name="bottom"/>
+  <anchor x="761" y="0" name="cedilla"/>
+  <anchor x="1110" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1342" y="1490" type="line"/>
+      <point x="180" y="1490" type="line"/>
+      <point x="180" y="0" type="line"/>
+      <point x="370" y="0" type="line"/>
+      <point x="370" y="1322" type="line"/>
+      <point x="1152" y="1322" type="line"/>
+      <point x="1152" y="0" type="line"/>
+      <point x="1342" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

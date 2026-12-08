@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="reversedsemicolon.ss07" format="2">
+  <advance width="774"/>
+  <unicode hex="E2B2"/>
+  <outline>
+    <contour>
+      <point x="498.00000000000006" y="-426" type="line"/>
+      <point x="521.0" y="240" type="line"/>
+      <point x="141.0" y="240" type="line"/>
+      <point x="238.0" y="-426" type="line"/>
+    </contour>
+    <contour>
+      <point x="398.0" y="661" type="curve" smooth="yes"/>
+      <point x="528.5570241906348" y="661.0"/>
+      <point x="616.8474919808741" y="734.8583720937579"/>
+      <point x="638.0" y="864" type="curve" smooth="yes"/>
+      <point x="659.0891989597399" y="992.7551094384115"/>
+      <point x="595.9383725050553" y="1067.0"/>
+      <point x="466.0" y="1067" type="curve" smooth="yes"/>
+      <point x="335.6766583017662" y="1067.0"/>
+      <point x="247.11540522785324" y="992.9151056016304"/>
+      <point x="226.0" y="864" type="curve" smooth="yes"/>
+      <point x="204.87931812266055" y="735.0526790646645"/>
+      <point x="267.866654338582" y="661.0"/>
+    </contour>
+  </outline>
+</glyph>

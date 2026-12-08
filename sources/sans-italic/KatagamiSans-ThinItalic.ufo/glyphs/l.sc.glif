@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l.sc" format="2">
+  <advance width="810"/>
+  <unicode hex="029F"/>
+  <anchor x="406.0" y="0" name="bottom"/>
+  <anchor x="317.0" y="559" name="cross"/>
+  <anchor x="484.0" y="565" name="dot"/>
+  <anchor x="590.0" y="1117" name="raccent"/>
+  <anchor x="314.0" y="1117" name="top"/>
+  <anchor x="406.0" y="0" name="cedilla"/>
+  <anchor x="586.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="105.0" y="0" type="line"/>
+      <point x="707.0" y="0" type="line"/>
+      <point x="714.0" y="44" type="line"/>
+      <point x="160.0" y="44" type="line"/>
+      <point x="338.0" y="1117" type="line"/>
+      <point x="290.0" y="1117" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

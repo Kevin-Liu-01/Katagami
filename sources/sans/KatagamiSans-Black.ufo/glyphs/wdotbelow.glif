@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wdotbelow" format="2">
+  <advance width="1796"/>
+  <unicode hex="1E89"/>
+  <anchor x="888" y="0" name="bottom"/>
+  <anchor x="896" y="1118" name="top"/>
+  <anchor x="888" y="0" name="cedilla"/>
+  <anchor x="1438" y="0" name="ogonek"/>
+  <outline>
+    <component base="w"/>
+    <component base="dotbelow.ss07" xOffset="553"/>
+  </outline>
+</glyph>

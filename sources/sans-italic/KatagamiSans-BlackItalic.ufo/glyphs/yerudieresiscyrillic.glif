@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yerudieresiscyrillic" format="2">
+  <advance width="1775"/>
+  <unicode hex="04F9"/>
+  <anchor x="1382.0" y="0" name="bottom"/>
+  <anchor x="1477.0" y="610" name="cross"/>
+  <anchor x="1580.0" y="0" name="ogonek"/>
+  <anchor x="1056.0" y="1585" name="top"/>
+  <anchor x="1382.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="yericyrillic"/>
+    <component base="dieresiscomb" xOffset="221.0"/>
+  </outline>
+</glyph>

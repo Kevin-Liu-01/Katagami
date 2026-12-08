@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FDF.tonos" format="2">
+  <advance width="555"/>
+  <unicode hex="EE98"/>
+  <anchor x="724.0" y="1565" name="_tonos"/>
+  <outline>
+    <component base="dasiaperispomeni"/>
+  </outline>
+</glyph>

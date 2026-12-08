@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA92E" format="2">
+  <advance width="874"/>
+  <unicode hex="A92E"/>
+  <outline>
+    <contour>
+      <point x="894" y="538" type="line"/>
+      <point x="767.6266935483872" y="730.6675"/>
+      <point x="649.587311827957" y="794.0"/>
+      <point x="436" y="794" type="curve" smooth="yes"/>
+      <point x="222.85620967741934" y="794.0"/>
+      <point x="104.30161290322582" y="730.6675"/>
+      <point x="-20" y="538" type="curve"/>
+      <point x="34" y="538" type="line"/>
+      <point x="116" y="668"/>
+      <point x="266" y="748"/>
+      <point x="436" y="748" type="curve" smooth="yes"/>
+      <point x="607" y="748"/>
+      <point x="757" y="668"/>
+      <point x="840" y="538" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

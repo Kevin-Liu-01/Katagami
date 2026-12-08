@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="undertie" format="2">
+  <advance width="1673"/>
+  <unicode hex="203F"/>
+  <outline>
+    <contour>
+      <point x="665.0" y="-483" type="curve" smooth="yes"/>
+      <point x="1061.0" y="-483"/>
+      <point x="1327.0" y="-351"/>
+      <point x="1475.0" y="-196" type="curve"/>
+      <point x="1397.0" y="-116" type="line"/>
+      <point x="1243.0" y="-204"/>
+      <point x="1016.0" y="-281"/>
+      <point x="697.0" y="-281" type="curve" smooth="yes"/>
+      <point x="372.0" y="-281"/>
+      <point x="191.0" y="-206"/>
+      <point x="77.0" y="-116" type="curve"/>
+      <point x="-50.0" y="-196" type="line"/>
+      <point x="80.0" y="-367"/>
+      <point x="275.0" y="-483"/>
+    </contour>
+  </outline>
+</glyph>

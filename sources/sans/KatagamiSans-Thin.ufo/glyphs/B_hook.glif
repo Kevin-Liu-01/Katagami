@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Bhook" format="2">
+  <advance width="1470"/>
+  <unicode hex="0181"/>
+  <anchor x="796" y="0" name="bottom"/>
+  <anchor x="454" y="390" name="cross"/>
+  <anchor x="778" y="1490" name="top"/>
+  <anchor x="390" y="1490" name="topl"/>
+  <anchor x="796" y="0" name="cedilla"/>
+  <anchor x="1066" y="0" name="ogonek"/>
+  <outline>
+    <component base="B" xOffset="160"/>
+    <component base="_part.top_left_hook" xOffset="20"/>
+  </outline>
+</glyph>

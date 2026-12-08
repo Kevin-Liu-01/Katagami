@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohornhookabove.smcp" format="2">
+  <advance width="1339"/>
+  <anchor x="654.8452732759786" y="19.77288590604027" name="bottom"/>
+  <anchor x="654.8452732759786" y="559.0" name="center"/>
+  <anchor x="1178.872696905545" y="558.2762052159812" name="ogonek"/>
+  <anchor x="230.70152984099815" y="1098.2271140939597" name="tonos"/>
+  <anchor x="654.8452732759786" y="1098.2271140939597" name="top"/>
+  <anchor x="654.8452732759786" y="1112.7030097743345" name="tophorn"/>
+  <anchor x="654.8452732759786" y="19.77288590604027" name="cedilla"/>
+  <outline>
+    <component base="ohorn.smcp"/>
+    <component base="hookabovecomb" xOffset="292.84527327597857" yOffset="4.227114093959699"/>
+  </outline>
+</glyph>

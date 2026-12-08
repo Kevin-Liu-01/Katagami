@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gdotaccent.1.ss07" format="2">
+  <advance width="1464"/>
+  <unicode hex="E226"/>
+  <anchor x="648.4581501019095" y="0" name="bottom"/>
+  <anchor x="1115.3063841909457" y="434" name="cross"/>
+  <anchor x="978.920633105549" y="1972" name="top"/>
+  <anchor x="1445.6759787213985" y="998" name="topr"/>
+  <outline>
+    <component base="G.1"/>
+    <component base="dotaccentcomb" xOffset="471.5842006477454" yOffset="372"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>G.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0355" format="2">
+  <unicode hex="0355"/>
+  <anchor x="-734" y="0" name="_bottom"/>
+  <anchor x="-734" y="-556" name="bottom"/>
+  <outline>
+    <component base="uni02F2" xOffset="-1154"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>46</integer>
+    </dict>
+  </lib>
+</glyph>

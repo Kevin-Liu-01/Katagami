@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ljecyrillic" format="2">
+  <advance width="1893"/>
+  <unicode hex="0459"/>
+  <anchor x="600" y="0" name="bottom"/>
+  <anchor x="1041" y="0" name="cyrtic"/>
+  <anchor x="643" y="1118" name="top"/>
+  <anchor x="600" y="0" name="cedilla"/>
+  <anchor x="1439" y="0" name="ogonek"/>
+  <outline>
+    <component base="elcyrillic" xOffset="21"/>
+    <component base="softsigncyrillic" xOffset="749"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>elcyrillic</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>softsigncyrillic</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Udieresiscyrillic" format="2">
+  <advance width="1537"/>
+  <unicode hex="04F0"/>
+  <anchor x="1002.4373992084625" y="1957" name="top"/>
+  <anchor x="675.4581501019095" y="0" name="bottom"/>
+  <anchor x="675.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1109.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="U-cy" xOffset="0.12605054583582387"/>
+    <component base="dieresiscomb" xOffset="166.15963063462112" yOffset="367.0"/>
+  </outline>
+</glyph>

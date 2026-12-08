@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oxia" format="2">
+  <advance width="554"/>
+  <unicode hex="1FFD"/>
+  <anchor x="317.0" y="1118" name="_top"/>
+  <outline>
+    <contour>
+      <point x="279.0" y="1264" type="line"/>
+      <point x="404.0" y="1264" type="line"/>
+      <point x="555.0" y="1558" type="line"/>
+      <point x="362.0" y="1558" type="line"/>
+    </contour>
+  </outline>
+</glyph>

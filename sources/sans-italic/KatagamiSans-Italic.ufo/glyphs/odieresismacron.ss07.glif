@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="odieresismacron.ss07" format="2">
+  <advance width="1161"/>
+  <unicode hex="E250"/>
+  <anchor x="486.4581501019095" y="0" name="bottom"/>
+  <anchor x="579.0" y="559" name="center"/>
+  <anchor x="1055.841157514693" y="552" name="ogonek"/>
+  <anchor x="671.5418498980905" y="1118" name="top"/>
+  <anchor x="673.8595348687046" y="1132" name="tophorn"/>
+  <outline>
+    <component base="o" xOffset="0.8000916207579394"/>
+    <component base="dieresismacroncomb.lc.ss07" xOffset="-21.153692947037293" yOffset="3.5"/>
+  </outline>
+</glyph>

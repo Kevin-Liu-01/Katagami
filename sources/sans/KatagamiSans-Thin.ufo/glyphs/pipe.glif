@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pipe" format="2">
+  <advance width="382"/>
+  <unicode hex="01C0"/>
+  <anchor x="192" y="1490" name="top"/>
+  <anchor x="192" y="0" name="bottom"/>
+  <anchor x="192" y="0" name="cedilla"/>
+  <anchor x="206" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="216" y="1516" type="line"/>
+      <point x="168" y="1516" type="line"/>
+      <point x="168" y="0" type="line"/>
+      <point x="216" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

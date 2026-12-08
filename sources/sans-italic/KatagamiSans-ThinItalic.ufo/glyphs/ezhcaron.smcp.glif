@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhcaron.smcp" format="2">
+  <advance width="1136"/>
+  <anchor x="660.6676362038969" y="1115.7030872483222" name="top"/>
+  <anchor x="409.70997497364425" y="-327.9886772667898" name="bottom"/>
+  <outline>
+    <component base="ezh.smcp" xOffset="-0.643464219117658" yOffset="-0.004965813411047293"/>
+    <component base="caroncomb" xOffset="136.34696814587804" yOffset="-2.296912751677837"/>
+  </outline>
+</glyph>

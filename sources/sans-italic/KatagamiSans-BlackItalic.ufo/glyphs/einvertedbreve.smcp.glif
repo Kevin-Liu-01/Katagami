@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="einvertedbreve.smcp" format="2">
+  <advance width="1102"/>
+  <anchor x="464.29127396941294" y="19.78962586527647" name="bottom"/>
+  <anchor x="465.79672038310457" y="19.78962586527647" name="cedilla"/>
+  <anchor x="865.4927432182183" y="19.78962586527647" name="ogonek"/>
+  <anchor x="238.8602880976701" y="1098.2103741347237" name="tonos"/>
+  <anchor x="643.0726501738586" y="1098.2103741347237" name="top"/>
+  <outline>
+    <component base="e.smcp"/>
+    <component base="breveinvcomb" xOffset="52.67859814390544" yOffset="-19.78962586527632"/>
+  </outline>
+</glyph>

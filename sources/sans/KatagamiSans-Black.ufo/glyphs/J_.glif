@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="J" format="2">
+  <advance width="1220"/>
+  <unicode hex="004A"/>
+  <anchor x="920" y="884" name="cross"/>
+  <anchor x="924" y="1490" name="top"/>
+  <anchor x="582" y="0" name="bottom"/>
+  <anchor x="582" y="0" name="cedilla"/>
+  <anchor x="907" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="586" y="-20" type="curve" smooth="yes"/>
+      <point x="1000.48" y="-20.0"/>
+      <point x="1124.0" y="92.00000000000006"/>
+      <point x="1124" y="468" type="curve" smooth="yes"/>
+      <point x="1124" y="1490" type="line"/>
+      <point x="726" y="1490" type="line"/>
+      <point x="726" y="460" type="line" smooth="yes"/>
+      <point x="726.0" y="330.855"/>
+      <point x="691.875" y="294.0"/>
+      <point x="586" y="294" type="curve" smooth="yes"/>
+      <point x="478.74375" y="294.0"/>
+      <point x="444.0" y="330.7875"/>
+      <point x="444" y="458" type="curve" smooth="yes"/>
+      <point x="444" y="559" type="line"/>
+      <point x="40" y="559" type="line"/>
+      <point x="40" y="466" type="line" smooth="yes"/>
+      <point x="40.0" y="91.36000000000007"/>
+      <point x="165.44" y="-20.0"/>
+    </contour>
+  </outline>
+</glyph>

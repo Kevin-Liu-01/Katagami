@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nlegrightlong" format="2">
+  <advance width="1331"/>
+  <unicode hex="019E"/>
+  <anchor x="211.0" y="0" name="bottom"/>
+  <anchor x="759.0" y="1118" name="top"/>
+  <anchor x="211.0" y="0" name="cedilla"/>
+  <anchor x="910.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="eta"/>
+  </outline>
+</glyph>

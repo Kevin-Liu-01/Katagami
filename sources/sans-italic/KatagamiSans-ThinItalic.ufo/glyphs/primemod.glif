@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="primemod" format="2">
+  <advance width="408"/>
+  <unicode hex="02B9"/>
+  <anchor x="357.1260505458359" y="1490" name="top"/>
+  <anchor x="110.4581501019095" y="0" name="bottom"/>
+  <anchor x="110.4581501019095" y="0" name="cedilla"/>
+  <anchor x="127.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="258.0" y="1000" type="line"/>
+      <point x="294.0" y="1000" type="line"/>
+      <point x="386.0" y="1490" type="line"/>
+      <point x="328.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

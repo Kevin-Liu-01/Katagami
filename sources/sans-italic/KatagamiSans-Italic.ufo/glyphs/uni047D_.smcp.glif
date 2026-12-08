@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni047D.smcp" format="2">
+  <advance width="1458"/>
+  <anchor x="820.341071931117" y="1110.4960117186163" name="top"/>
+  <anchor x="637.7419265434256" y="7.503988281383869" name="bottom"/>
+  <anchor x="637.7419265434256" y="7.503988281383869" name="cedilla"/>
+  <anchor x="965.6784811626833" y="7.503988281383869" name="ogonek"/>
+  <outline>
+    <component base="omegacyrillic.smcp"/>
+    <component base="titlocyrilliccmb" xOffset="1302.7992220330264" yOffset="-7.503988281383727"/>
+  </outline>
+</glyph>

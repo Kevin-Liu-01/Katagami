@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04C6" format="2">
+  <advance width="1287"/>
+  <unicode hex="04C6"/>
+  <anchor x="609" y="0" name="bottom"/>
+  <anchor x="1185" y="0" name="cyrtic"/>
+  <anchor x="697" y="1118" name="top"/>
+  <anchor x="609" y="0" name="cedilla"/>
+  <anchor x="1101" y="0" name="ogonek"/>
+  <outline>
+    <component base="elcyrillic"/>
+    <component base="_part.cyrtail" xOffset="753"/>
+  </outline>
+</glyph>

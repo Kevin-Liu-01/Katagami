@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="digamma" format="2">
+  <advance width="1067"/>
+  <unicode hex="03DD"/>
+  <anchor x="646.5418498980905" y="1118" name="top"/>
+  <anchor x="392.25869883643213" y="-418" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="37.0" y="-418" type="line"/>
+      <point x="83.0" y="-418" type="line"/>
+      <point x="223.0" y="426" type="line"/>
+      <point x="887.0" y="426" type="line"/>
+      <point x="894.0" y="472" type="line"/>
+      <point x="230.0" y="472" type="line"/>
+      <point x="329.0" y="1072" type="line"/>
+      <point x="993.0" y="1072" type="line"/>
+      <point x="1001.0" y="1118" type="line"/>
+      <point x="291.0" y="1118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

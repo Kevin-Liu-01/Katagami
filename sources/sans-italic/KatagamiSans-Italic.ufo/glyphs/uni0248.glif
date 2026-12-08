@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0248" format="2">
+  <advance width="1239"/>
+  <unicode hex="0248"/>
+  <anchor x="948.0" y="884" name="cross"/>
+  <anchor x="1049.0" y="1490" name="top"/>
+  <anchor x="566.4581501019095" y="0" name="bottom"/>
+  <anchor x="566.4581501019095" y="0" name="cedilla"/>
+  <anchor x="901.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="J"/>
+    <component base="_part.crossbar_compact" xOffset="554.0" yOffset="139"/>
+  </outline>
+</glyph>

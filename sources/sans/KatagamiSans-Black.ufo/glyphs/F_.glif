@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="F" format="2">
+  <advance width="1222"/>
+  <unicode hex="0046"/>
+  <anchor x="306.08000000000004" y="0" name="bottom"/>
+  <anchor x="306.08000000000004" y="250" name="cross"/>
+  <anchor x="96.0" y="0" name="lfthook"/>
+  <anchor x="643.04" y="1490" name="top"/>
+  <anchor x="306.08000000000004" y="0" name="cedilla"/>
+  <anchor x="967.52" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="96.0" y="0" type="line"/>
+      <point x="500.08000000000004" y="0" type="line"/>
+      <point x="500.08000000000004" y="510" type="line"/>
+      <point x="1103.2800000000002" y="510" type="line"/>
+      <point x="1103.2800000000002" y="828" type="line"/>
+      <point x="500.08000000000004" y="828" type="line"/>
+      <point x="500.08000000000004" y="1164" type="line"/>
+      <point x="1169.8400000000001" y="1164" type="line"/>
+      <point x="1169.8400000000001" y="1490" type="line"/>
+      <point x="96.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

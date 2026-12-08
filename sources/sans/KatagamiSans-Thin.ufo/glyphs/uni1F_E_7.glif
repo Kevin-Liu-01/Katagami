@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FE7" format="2">
+  <advance width="1196"/>
+  <unicode hex="1FE7"/>
+  <anchor x="598" y="0" name="bottom"/>
+  <anchor x="998" y="368" name="ogonek"/>
+  <anchor x="598" y="1118" name="top"/>
+  <anchor x="598" y="0" name="cedilla"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="dialytikaperispomeni" xOffset="182"/>
+  </outline>
+</glyph>

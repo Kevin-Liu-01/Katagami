@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hcedilla" format="2">
+  <advance width="1506"/>
+  <unicode hex="1E28"/>
+  <anchor x="661.0" y="0" name="bottom"/>
+  <anchor x="164.0" y="0" name="cedilla"/>
+  <anchor x="1181.0" y="0" name="cyrtic"/>
+  <anchor x="1135.0" y="0" name="lfthook"/>
+  <anchor x="1181.0" y="0" name="right"/>
+  <anchor x="386.0" y="1490" name="tonos"/>
+  <anchor x="908.0" y="1490" name="top"/>
+  <anchor x="959.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="H"/>
+    <component base="cedillacomb" xOffset="39.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>cedilla</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>cedillacomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

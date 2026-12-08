@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecedillabreve" format="2">
+  <advance width="1227"/>
+  <unicode hex="1E1C"/>
+  <anchor x="655" y="0" name="bottom"/>
+  <anchor x="655" y="0" name="cedilla"/>
+  <anchor x="1079" y="0" name="ogonek"/>
+  <anchor x="232" y="1490" name="tonos"/>
+  <anchor x="655" y="1904" name="top"/>
+  <outline>
+    <component base="E"/>
+    <component base="cedillacomb" xOffset="440"/>
+    <component base="brevecomb" xOffset="303" yOffset="372"/>
+  </outline>
+</glyph>

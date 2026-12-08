@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chedescenderabkhasiancyrillic.smcp" format="2">
+  <advance width="1307"/>
+  <anchor x="690.3081897211837" y="2.2969127516778527" name="cyrtic_center"/>
+  <anchor x="595.4071265258322" y="1115.7030872483222" name="top"/>
+  <anchor x="595.4071265258322" y="2.2969127516778527" name="bottom"/>
+  <anchor x="595.4071265258322" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="926.439969010405" y="2.2969127516778527" name="ogonek"/>
+  <outline>
+    <component base="cheabkhasiancyrillic.smcp"/>
+    <component base="cedillacomb" xOffset="378.40712652583215" yOffset="2.2969127516778527"/>
+  </outline>
+</glyph>

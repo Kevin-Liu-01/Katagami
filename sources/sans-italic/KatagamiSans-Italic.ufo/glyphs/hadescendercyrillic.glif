@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hadescendercyrillic" format="2">
+  <advance width="1158"/>
+  <unicode hex="04B3"/>
+  <anchor x="467" y="0" name="bottom"/>
+  <anchor x="912.0" y="0" name="cyrtic"/>
+  <anchor x="779.0" y="0" name="right"/>
+  <anchor x="651.0" y="1118" name="top"/>
+  <anchor x="466.0" y="0" name="cedilla"/>
+  <anchor x="841.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="x"/>
+    <component base="_part.cyrtic" xOffset="839.0"/>
+  </outline>
+</glyph>

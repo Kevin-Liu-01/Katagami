@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni035D" format="2">
+  <unicode hex="035D"/>
+  <anchor x="152.0" y="1186" name="_marktop_dd"/>
+  <outline>
+    <contour>
+      <point x="158.0" y="1218" type="curve" smooth="yes"/>
+      <point x="409.0" y="1219"/>
+      <point x="687.0" y="1316"/>
+      <point x="842.0" y="1454" type="curve"/>
+      <point x="794.0" y="1454" type="line"/>
+      <point x="640.0" y="1343"/>
+      <point x="375.0" y="1265"/>
+      <point x="168.0" y="1266" type="curve" smooth="yes"/>
+      <point x="-41.0" y="1265"/>
+      <point x="-272.0" y="1343"/>
+      <point x="-404.00000000000006" y="1454" type="curve"/>
+      <point x="-452.00000000000006" y="1454" type="line"/>
+      <point x="-336.0" y="1311"/>
+      <point x="-86.0" y="1219"/>
+    </contour>
+  </outline>
+</glyph>

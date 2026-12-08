@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tturn" format="2">
+  <advance width="494"/>
+  <unicode hex="0287"/>
+  <anchor x="310.0" y="1118" name="top"/>
+  <anchor x="275.0" y="1118.0" name="cedilla"/>
+  <anchor x="132.0" y="1114.0" name="lfthook"/>
+  <anchor x="158.99999999999997" y="-266" name="bottom"/>
+  <anchor x="217.00000000000003" y="-408.0" name="raccent"/>
+  <outline>
+    <contour>
+      <point x="-51.0" y="0.0" type="line"/>
+      <point x="391.0" y="0.0" type="line"/>
+      <point x="399.0" y="46.0" type="line"/>
+      <point x="-43.0" y="46.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="181.99999999999997" y="-266.0" type="line"/>
+      <point x="376.0" y="905.0" type="line" smooth="yes"/>
+      <point x="407.2425945945946" y="1098.7040864864864"/>
+      <point x="356.2425945945946" y="1166.0240864864866"/>
+      <point x="171.0" y="1123.0" type="curve" smooth="yes"/>
+      <point x="158.0" y="1120.0"/>
+      <point x="145.0" y="1117.0"/>
+      <point x="132.0" y="1114.0" type="curve"/>
+      <point x="136.0" y="1069.0" type="line"/>
+      <point x="147.0" y="1072.0"/>
+      <point x="160.0" y="1075.0"/>
+      <point x="171.0" y="1078.0" type="curve" smooth="yes"/>
+      <point x="303.0479661750853" y="1111.8304706729557"/>
+      <point x="355.1212433047043" y="1054.635231858456"/>
+      <point x="330.0" y="905.0" type="curve" smooth="yes"/>
+      <point x="135.99999999999997" y="-266.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

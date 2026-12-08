@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tetsecyrillic" format="2">
+  <advance width="1787"/>
+  <unicode hex="04B4"/>
+  <anchor x="1514.0" y="0" name="cyrtic"/>
+  <anchor x="1017.0" y="0" name="cyrtic_center"/>
+  <anchor x="1092.1260505458358" y="1490" name="top"/>
+  <anchor x="792.4824936307307" y="-320" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="275.0" y="1444" type="line"/>
+      <point x="1281.0" y="1444" type="line"/>
+      <point x="1289.0" y="1490" type="line"/>
+      <point x="283.0" y="1490" type="line"/>
+    </contour>
+    <component base="afii10040" xOffset="377.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>afii10040</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

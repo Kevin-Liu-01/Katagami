@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="carondot.lc.ss07" format="2">
+  <advance width="726"/>
+  <unicode hex="E2CB"/>
+  <anchor x="558.0" y="1728" name="top"/>
+  <anchor x="456.0" y="1118" name="_top"/>
+  <outline>
+    <component base="caroncomb" xOffset="-69.0" yOffset="-1"/>
+    <component base="dotaccentcomb" xOffset="221.0" yOffset="261"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>caroncomb</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dotaccentcomb.ss07</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

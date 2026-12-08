@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2C64" format="2">
+  <advance width="1368"/>
+  <unicode hex="2C64"/>
+  <anchor x="873.1260505458358" y="1490" name="top"/>
+  <anchor x="553.4510735275662" y="-441" name="bottom"/>
+  <outline>
+    <component base="R" xOffset="0.4581501019094958"/>
+    <component base="_part.bottom_rthook_uc" xOffset="-30.517321302680386"/>
+  </outline>
+</glyph>

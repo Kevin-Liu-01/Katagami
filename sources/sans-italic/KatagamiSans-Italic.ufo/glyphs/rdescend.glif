@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rdescend" format="2">
+  <advance width="774"/>
+  <unicode hex="E05E"/>
+  <anchor x="157.0" y="0" name="bottom"/>
+  <anchor x="248.0" y="0" name="bottomr"/>
+  <anchor x="248.0" y="536" name="cross"/>
+  <anchor x="522.0" y="1118" name="top"/>
+  <outline>
+    <contour>
+      <point x="-4.0" y="-418" type="line"/>
+      <point x="168.00000000000003" y="-418" type="line"/>
+      <point x="238.0" y="0" type="line"/>
+      <point x="66.0" y="0" type="line"/>
+    </contour>
+    <component base="r" xOffset="2.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

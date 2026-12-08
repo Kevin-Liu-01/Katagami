@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mdotaccent.ss07" format="2">
+  <advance width="1774"/>
+  <unicode hex="E24A"/>
+  <anchor x="794.4581501019095" y="0" name="bottom"/>
+  <anchor x="1437.4581501019095" y="0" name="lfthook"/>
+  <anchor x="1037.31842523697" y="1467" name="top"/>
+  <outline>
+    <component base="m"/>
+    <component base="dotaccentcomb" xOffset="700.8362473912147"/>
+  </outline>
+</glyph>

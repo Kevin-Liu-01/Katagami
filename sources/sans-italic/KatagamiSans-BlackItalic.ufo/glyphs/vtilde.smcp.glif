@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vtilde.smcp" format="2">
+  <advance width="1339"/>
+  <anchor x="579.7474335425285" y="19.78962586527647" name="bottom"/>
+  <anchor x="758.5191951684034" y="1098.2103741347237" name="top"/>
+  <anchor x="579.7474335425285" y="19.78962586527647" name="cedilla"/>
+  <anchor x="913.7380667827541" y="19.78962586527647" name="ogonek"/>
+  <outline>
+    <component base="v.smcp"/>
+    <component base="tildecomb" xOffset="153.51919516840337" yOffset="-19.78962586527632"/>
+  </outline>
+</glyph>

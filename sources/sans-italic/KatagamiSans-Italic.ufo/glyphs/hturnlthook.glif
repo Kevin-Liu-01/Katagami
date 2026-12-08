@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hturnlthook" format="2">
+  <advance width="1294"/>
+  <unicode hex="02AE"/>
+  <anchor x="670.5418498980905" y="1118" name="top"/>
+  <anchor x="416.25869883643213" y="-418" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="794.0" y="-418" type="line"/>
+      <point x="974.0" y="-418" type="line"/>
+      <point x="1228.0" y="1118" type="line"/>
+      <point x="1048.0" y="1118" type="line"/>
+      <point x="937.0" y="448" type="line" smooth="yes"/>
+      <point x="899.4386536844942" y="221.45813003460478"/>
+      <point x="802.6386879379588" y="148.0"/>
+      <point x="605.0" y="148" type="curve" smooth="yes"/>
+      <point x="420.1396620931509" y="148.0"/>
+      <point x="366.0934294631766" y="224.38534211703035"/>
+      <point x="399.0" y="423" type="curve" smooth="yes"/>
+      <point x="466.0" y="828" type="line" smooth="yes"/>
+      <point x="504.57185929648233" y="1060.6"/>
+      <point x="425.01185929648244" y="1132.0"/>
+      <point x="217.0" y="1132" type="curve" smooth="yes"/>
+      <point x="169.0" y="1132"/>
+      <point x="139.0" y="1131"/>
+      <point x="113.0" y="1122" type="curve"/>
+      <point x="88.0" y="971" type="line"/>
+      <point x="102.0" y="974"/>
+      <point x="124.0" y="977"/>
+      <point x="145.0" y="977" type="curve" smooth="yes"/>
+      <point x="247.31248335230342" y="977.0"/>
+      <point x="304.8944417868027" y="949.4608024878482"/>
+      <point x="285.0" y="828" type="curve" smooth="yes"/>
+      <point x="216.0" y="408" type="line" smooth="yes"/>
+      <point x="162.53485714285716" y="82.56"/>
+      <point x="248.89485714285712" y="-14.0"/>
+      <point x="525.0" y="-14" type="curve" smooth="yes"/>
+      <point x="726.8827591694104" y="-14.0"/>
+      <point x="822.1634749794541" y="-14"/>
+      <point x="918.8113084166868" y="149.05" type="curve"/>
+      <point x="887.8113084166868" y="149.05" type="line"/>
+    </contour>
+  </outline>
+</glyph>

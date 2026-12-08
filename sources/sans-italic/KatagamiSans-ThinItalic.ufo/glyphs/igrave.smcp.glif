@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="igrave.smcp" format="2">
+  <advance width="648"/>
+  <anchor x="231.68650970179164" y="2.3136527109140546" name="bottom"/>
+  <anchor x="325.83748924330143" y="576.1862899163074" name="cross"/>
+  <anchor x="428.9552287411455" y="2.3136527109140546" name="ogonek"/>
+  <anchor x="447.6359786501752" y="2.3136527109140546" name="right"/>
+  <anchor x="248.87279961809895" y="1115.686347289086" name="tonos"/>
+  <anchor x="416.2523188030054" y="1115.686347289086" name="top"/>
+  <anchor x="231.68650970179164" y="2.3136527109140546" name="cedilla"/>
+  <outline>
+    <component base="idotless.smcp"/>
+    <component base="gravecomb" xOffset="-40.74768119699464" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.q_big" format="2">
+  <advance width="1601"/>
+  <anchor x="1412.0" y="0" name="bottomr"/>
+  <outline>
+    <contour>
+      <point x="1659.0" y="1490" type="line"/>
+      <point x="1257.0" y="1490" type="line"/>
+      <point x="1222.0" y="1280" type="line"/>
+      <point x="1212.0" y="1280" type="line"/>
+      <point x="1154.6221826122971" y="1410.9946396964535"/>
+      <point x="1068.028387503067" y="1510.0"/>
+      <point x="848.0" y="1510" type="curve" smooth="yes"/>
+      <point x="413.2694588235294" y="1510.0"/>
+      <point x="190.2294588235294" y="1278.12"/>
+      <point x="101.0" y="744" type="curve" smooth="yes"/>
+      <point x="12.750118764845602" y="213.24"/>
+      <point x="153.51011876484557" y="-20.0"/>
+      <point x="595.0" y="-20" type="curve" smooth="yes"/>
+      <point x="815.9172793983528" y="-20.0"/>
+      <point x="934.3192676275643" y="76.84161202355276"/>
+      <point x="1035.0" y="210" type="curve"/>
+      <point x="1045.0" y="210" type="line"/>
+      <point x="1010.0" y="0" type="line"/>
+      <point x="1412.0" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="757.0" y="332" type="curve" smooth="yes"/>
+      <point x="513.841947565543" y="332.0"/>
+      <point x="463.4419475655431" y="419.00000000000006"/>
+      <point x="517.0" y="744" type="curve" smooth="yes"/>
+      <point x="571.8059701492537" y="1070.4"/>
+      <point x="651.0059701492537" y="1158.0"/>
+      <point x="894.0" y="1158" type="curve" smooth="yes"/>
+      <point x="1138.0059701492537" y="1158.0"/>
+      <point x="1187.8059701492539" y="1070.4"/>
+      <point x="1133.0" y="744" type="curve" smooth="yes"/>
+      <point x="1079.441947565543" y="419.00000000000006"/>
+      <point x="1000.841947565543" y="332.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

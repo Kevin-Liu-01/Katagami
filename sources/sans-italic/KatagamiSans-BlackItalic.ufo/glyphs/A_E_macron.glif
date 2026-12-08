@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AEmacron" format="2">
+  <advance width="2145"/>
+  <unicode hex="01E2"/>
+  <anchor x="1574.6633061054235" y="1904" name="top"/>
+  <anchor x="960.4581501019095" y="0" name="bottom"/>
+  <anchor x="960.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1564.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="AE"/>
+    <component base="macroncomb" xOffset="996.9596306346212" yOffset="372.0"/>
+  </outline>
+</glyph>

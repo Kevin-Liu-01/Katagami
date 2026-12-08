@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcommaaccent" format="2">
+  <advance width="1324"/>
+  <unicode hex="0162"/>
+  <anchor x="571.0" y="0" name="bottom"/>
+  <anchor x="666.0" y="0" name="bottomr"/>
+  <anchor x="572.0" y="0" name="cedilla"/>
+  <anchor x="697.0" y="763" name="cross"/>
+  <anchor x="666.0" y="0" name="cyrtic"/>
+  <anchor x="616.0" y="0" name="right"/>
+  <anchor x="818.0" y="1490" name="top"/>
+  <anchor x="908.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="T"/>
+    <component base="cedillacomb" xOffset="399.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>cedilla</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>cedillacomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

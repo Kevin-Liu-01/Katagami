@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rfishhookrev" format="2">
+  <advance width="812"/>
+  <unicode hex="027F"/>
+  <anchor x="370" y="1118" name="top"/>
+  <anchor x="370" y="0" name="bottom"/>
+  <anchor x="370" y="0" name="cedilla"/>
+  <anchor x="574" y="0" name="ogonek"/>
+  <outline>
+    <component base="rfishhook" xScale="-1" xOffset="812"/>
+  </outline>
+</glyph>

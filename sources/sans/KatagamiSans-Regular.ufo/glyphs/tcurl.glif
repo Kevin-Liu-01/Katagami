@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcurl" format="2">
+  <advance width="836"/>
+  <unicode hex="0236"/>
+  <anchor x="367" y="398" name="bottomr"/>
+  <anchor x="379" y="1490" name="top"/>
+  <anchor x="379" y="0" name="bottom"/>
+  <anchor x="379" y="0" name="cedilla"/>
+  <anchor x="633" y="0" name="ogonek"/>
+  <outline>
+    <component base="_part.tcurl_base"/>
+    <component base="_part.curl_sw" xOffset="-108" yOffset="398"/>
+  </outline>
+</glyph>

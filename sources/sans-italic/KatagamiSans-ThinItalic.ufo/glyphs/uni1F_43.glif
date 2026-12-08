@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F43" format="2">
+  <advance width="1116"/>
+  <unicode hex="1F43"/>
+  <anchor x="466.4581501019095" y="0" name="bottom"/>
+  <anchor x="559.0" y="559" name="center"/>
+  <anchor x="985.5033532205827" y="556" name="ogonek"/>
+  <anchor x="651.5418498980905" y="1118" name="top"/>
+  <anchor x="654.1906327216494" y="1134" name="tophorn"/>
+  <anchor x="466.4581501019095" y="0" name="cedilla"/>
+  <outline>
+    <component base="o" xOffset="0.8305602220415267"/>
+    <component base="dasiavaria" xOffset="205.0291441846939"/>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pemiddlehookcyrillic" format="2">
+  <advance width="1954"/>
+  <unicode hex="04A7"/>
+  <anchor x="104.0" y="1118.0" name="cyrtic"/>
+  <anchor x="650.0" y="1118.0" name="cyrtic_center"/>
+  <anchor x="997" y="1118" name="top"/>
+  <anchor x="997" y="-274" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1514" y="-274" type="line"/>
+      <point x="1788.04" y="-145.8368060836502"/>
+      <point x="1892.0" y="-9.349353612167306"/>
+      <point x="1892" y="200" type="curve" smooth="yes"/>
+      <point x="1892.0" y="598.72"/>
+      <point x="1712.48" y="698.0"/>
+      <point x="1240" y="698" type="curve" smooth="yes"/>
+      <point x="1078" y="698" type="line"/>
+      <point x="1078" y="398" type="line"/>
+      <point x="1240" y="398" type="line" smooth="yes"/>
+      <point x="1446.935890410959" y="398.0"/>
+      <point x="1524.455890410959" y="362.64"/>
+      <point x="1520" y="200" type="curve" smooth="yes"/>
+      <point x="1516" y="79"/>
+      <point x="1436" y="29"/>
+      <point x="1334" y="-46" type="curve"/>
+    </contour>
+    <component base="pecyrillic"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

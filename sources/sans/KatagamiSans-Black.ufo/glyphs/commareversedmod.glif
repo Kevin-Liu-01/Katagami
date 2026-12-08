@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commareversedmod" format="2">
+  <advance width="646"/>
+  <unicode hex="02BD"/>
+  <anchor x="323" y="1490" name="top"/>
+  <anchor x="323" y="0" name="bottom"/>
+  <anchor x="323" y="0" name="cedilla"/>
+  <anchor x="441" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="272" y="992" type="curve"/>
+      <point x="520" y="992" type="line"/>
+      <point x="496" y="1072"/>
+      <point x="429" y="1280"/>
+      <point x="430" y="1478" type="curve" smooth="yes"/>
+      <point x="430" y="1560" type="line"/>
+      <point x="126" y="1560" type="line"/>
+      <point x="132" y="1478" type="line" smooth="yes"/>
+      <point x="148" y="1267"/>
+      <point x="237" y="1072"/>
+    </contour>
+  </outline>
+</glyph>

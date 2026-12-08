@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="btopbar" format="2">
+  <advance width="1157"/>
+  <unicode hex="0183"/>
+  <anchor x="614" y="0" name="bottom"/>
+  <anchor x="242" y="1304" name="cross"/>
+  <anchor x="614" y="1304" name="top"/>
+  <anchor x="198" y="1490" name="topbar"/>
+  <anchor x="614" y="0" name="cedilla"/>
+  <anchor x="862" y="0" name="ogonek"/>
+  <outline>
+    <component base="b"/>
+    <component base="_part.topbar" xOffset="57"/>
+  </outline>
+</glyph>

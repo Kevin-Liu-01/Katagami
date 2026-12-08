@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dasia" format="2">
+  <advance width="497"/>
+  <unicode hex="1FFE"/>
+  <anchor x="309.0" y="1118" name="_top"/>
+  <outline>
+    <contour>
+      <point x="479.0" y="1239" type="curve" smooth="yes"/>
+      <point x="492.0" y="1239" type="line"/>
+      <point x="507.0" y="1329" type="line"/>
+      <point x="494.0" y="1329" type="line" smooth="yes"/>
+      <point x="417.12133677608597" y="1329.0"/>
+      <point x="386.7601113980072" y="1346.480705520712"/>
+      <point x="393.0" y="1386" type="curve" smooth="yes"/>
+      <point x="399.2066087127529" y="1423.2396522765175"/>
+      <point x="431.79617373063564" y="1440.0"/>
+      <point x="498.0" y="1440" type="curve" smooth="yes"/>
+      <point x="563.0" y="1440" type="line"/>
+      <point x="590.0" y="1602" type="line"/>
+      <point x="539.0" y="1602" type="line" smooth="yes"/>
+      <point x="336.7193178013429" y="1602.0"/>
+      <point x="242.92040131918617" y="1544.7245554223998"/>
+      <point x="222.0" y="1417" type="curve" smooth="yes"/>
+      <point x="200.1470691832148" y="1289.1603547218065"/>
+      <point x="277.44335350862156" y="1239.0"/>
+    </contour>
+  </outline>
+</glyph>

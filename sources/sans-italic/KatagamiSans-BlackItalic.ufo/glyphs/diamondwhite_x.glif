@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="diamondwhite_x" format="2">
+  <advance width="2188"/>
+  <unicode hex="E000"/>
+  <outline>
+    <contour>
+      <point x="506.0" y="314" type="line"/>
+      <point x="1009.0" y="744" type="line"/>
+      <point x="648.0" y="1170" type="line"/>
+      <point x="147.0" y="744" type="line"/>
+    </contour>
+    <contour>
+      <point x="554.0" y="602" type="line"/>
+      <point x="441.0" y="744" type="line"/>
+      <point x="600.0" y="882" type="line"/>
+      <point x="717.0" y="744" type="line"/>
+    </contour>
+    <contour>
+      <point x="970.0" y="-232" type="line"/>
+      <point x="1464.0" y="192" type="line"/>
+      <point x="1111.0" y="622" type="line"/>
+      <point x="610.0" y="192" type="line"/>
+    </contour>
+    <contour>
+      <point x="1016.9999999999999" y="56" type="line"/>
+      <point x="902.0" y="192" type="line"/>
+      <point x="1062.0" y="328" type="line"/>
+      <point x="1176.0" y="192" type="line"/>
+    </contour>
+    <contour>
+      <point x="1606.0" y="314" type="line"/>
+      <point x="2103.0" y="744" type="line"/>
+      <point x="1748.0" y="1170" type="line"/>
+      <point x="1253.0" y="744" type="line"/>
+    </contour>
+    <contour>
+      <point x="1654.0" y="602" type="line"/>
+      <point x="1537.0" y="744" type="line"/>
+      <point x="1700.0" y="882" type="line"/>
+      <point x="1815.0" y="744" type="line"/>
+    </contour>
+    <contour>
+      <point x="1151.0" y="866" type="line"/>
+      <point x="1646.0" y="1292" type="line"/>
+      <point x="1293.0" y="1722" type="line"/>
+      <point x="792.0" y="1292" type="line"/>
+    </contour>
+    <contour>
+      <point x="1199.0" y="1154" type="line"/>
+      <point x="1084.0" y="1292" type="line"/>
+      <point x="1245.0" y="1434" type="line"/>
+      <point x="1358.0" y="1292" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rdotbelow.ss07" format="2">
+  <advance width="1260"/>
+  <unicode hex="E20A"/>
+  <anchor x="646" y="0" name="bottom"/>
+  <anchor x="626" y="1490" name="top"/>
+  <outline>
+    <component base="R"/>
+    <component base="dotbelow" xOffset="460"/>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Q_rthook" format="2">
+  <advance width="1600"/>
+  <unicode hex="024A"/>
+  <anchor x="1504" y="0" name="bottomr"/>
+  <anchor x="896" y="1490" name="top"/>
+  <anchor x="896" y="-441" name="bottom"/>
+  <outline>
+    <component base="_part.q_big"/>
+    <component base="_part.bottom_rthook" xOffset="974"/>
+  </outline>
+</glyph>

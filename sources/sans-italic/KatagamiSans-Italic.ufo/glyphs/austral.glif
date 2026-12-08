@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="austral" format="2">
+  <advance width="1413"/>
+  <unicode hex="20B3"/>
+  <anchor x="613.0" y="0" name="bottom"/>
+  <anchor x="860.0" y="1490" name="top"/>
+  <outline>
+    <contour>
+      <point x="116.0" y="734" type="line"/>
+      <point x="1344.0" y="734" type="line"/>
+      <point x="1367.0" y="878" type="line"/>
+      <point x="139.0" y="878" type="line"/>
+    </contour>
+    <contour>
+      <point x="60.0" y="398" type="line"/>
+      <point x="1288.0" y="398" type="line"/>
+      <point x="1312.0" y="544" type="line"/>
+      <point x="84.0" y="544" type="line"/>
+    </contour>
+    <component base="Lambda"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

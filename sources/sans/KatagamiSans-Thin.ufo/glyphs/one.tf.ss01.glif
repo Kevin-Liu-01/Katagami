@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.tf.ss01" format="2">
+  <advance width="1320"/>
+  <unicode hex="E07C"/>
+  <outline>
+    <contour>
+      <point x="251" y="0" type="line"/>
+      <point x="1068" y="0" type="line"/>
+      <point x="1068" y="46" type="line"/>
+      <point x="251" y="46" type="line"/>
+    </contour>
+    <component base="one.ss01" xOffset="184"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>one.ss01</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcurl" format="2">
+  <advance width="1510"/>
+  <unicode hex="0221"/>
+  <anchor x="560" y="0" name="bottom"/>
+  <anchor x="946" y="1304" name="cross"/>
+  <anchor x="560" y="1304" name="top"/>
+  <anchor x="992" y="1490" name="topbar"/>
+  <anchor x="992" y="0" name="bottomr"/>
+  <anchor x="1122" y="1490" name="raccent"/>
+  <anchor x="560" y="0" name="cedilla"/>
+  <anchor x="1191" y="0" name="ogonek"/>
+  <outline>
+    <component base="d"/>
+    <component base="_part.curl_sw" xOffset="694"/>
+  </outline>
+</glyph>

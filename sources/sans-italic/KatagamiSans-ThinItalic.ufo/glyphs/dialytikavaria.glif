@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dialytikavaria" format="2">
+  <advance width="1196"/>
+  <unicode hex="1FED"/>
+  <anchor x="690.5418498980905" y="1118" name="_top"/>
+  <anchor x="944.8553106633797" y="1434" name="top"/>
+  <outline>
+    <contour>
+      <point x="530.5136522971222" y="1373.0" type="curve" smooth="yes"/>
+      <point x="559.1200138844025" y="1373.0"/>
+      <point x="579.9871593328868" y="1391.2945372116824"/>
+      <point x="585.0752513855309" y="1420.0" type="curve" smooth="yes"/>
+      <point x="590.1594582641226" y="1448.6835438218282"/>
+      <point x="574.4186926042598" y="1467.0"/>
+      <point x="545.6368504739398" y="1467.0" type="curve" smooth="yes"/>
+      <point x="517.0304888866596" y="1467.0"/>
+      <point x="496.1633434381753" y="1448.7054627883176"/>
+      <point x="491.075251385531" y="1420.0" type="curve" smooth="yes"/>
+      <point x="485.9910445069396" y="1391.3164561781718"/>
+      <point x="501.73181016680223" y="1373.0"/>
+    </contour>
+    <contour>
+      <point x="934.5136522971222" y="1373.0" type="curve" smooth="yes"/>
+      <point x="963.1200138844025" y="1373.0"/>
+      <point x="983.9871593328868" y="1391.2945372116824"/>
+      <point x="989.0752513855309" y="1420.0" type="curve" smooth="yes"/>
+      <point x="994.1594582641225" y="1448.6835438218282"/>
+      <point x="978.4186926042598" y="1467.0"/>
+      <point x="949.6368504739398" y="1467.0" type="curve" smooth="yes"/>
+      <point x="921.0304888866596" y="1467.0"/>
+      <point x="900.1633434381753" y="1448.7054627883176"/>
+      <point x="895.0752513855309" y="1420.0" type="curve" smooth="yes"/>
+      <point x="889.9910445069395" y="1391.3164561781718"/>
+      <point x="905.7318101668021" y="1373.0"/>
+    </contour>
+    <contour>
+      <point x="758.0752513855311" y="1420.0" type="line"/>
+      <point x="764.7960630924249" y="1694.0" type="line"/>
+      <point x="715.7960630924249" y="1694.0" type="line"/>
+      <point x="722.0752513855311" y="1420.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

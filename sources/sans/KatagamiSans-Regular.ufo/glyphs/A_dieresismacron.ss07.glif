@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Adieresismacron.ss07" format="2">
+  <advance width="1413"/>
+  <unicode hex="E1E5"/>
+  <anchor x="706" y="0" name="bottom"/>
+  <anchor x="1361" y="0" name="ogonek"/>
+  <anchor x="493" y="1490" name="tonos"/>
+  <anchor x="706" y="1490" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="dieresismacroncomb.uc" xOffset="106"/>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kdotbelow.smcp" format="2">
+  <advance width="1286"/>
+  <anchor x="622.9983027791541" y="19.77288590604027" name="bottom"/>
+  <anchor x="622.9983027791541" y="1098.2271140939597" name="top"/>
+  <anchor x="622.9983027791541" y="19.77288590604027" name="cedilla"/>
+  <anchor x="967.5246199720733" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <component base="k.smcp"/>
+    <component base="dotbelow.ss07" xOffset="287.9983027791541" yOffset="19.77288590604027"/>
+  </outline>
+</glyph>

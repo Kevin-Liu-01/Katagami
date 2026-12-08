@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA640" format="2">
+  <advance width="1244"/>
+  <unicode hex="A640"/>
+  <anchor x="622" y="1490" name="top"/>
+  <anchor x="622" y="-418" name="bottom"/>
+  <outline>
+    <component base="Zhook"/>
+  </outline>
+</glyph>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1EFA" format="2">
+  <advance width="1220"/>
+  <unicode hex="1EFA"/>
+  <anchor x="813.4581501019095" y="0" name="bottom"/>
+  <anchor x="684.7921003238727" y="745" name="cross"/>
+  <anchor x="914.28874710329" y="748" name="dot"/>
+  <anchor x="1058.1260505458358" y="1490" name="raccent"/>
+  <anchor x="677.1260505458358" y="1490" name="top"/>
+  <anchor x="813.4581501019095" y="0" name="cedilla"/>
+  <anchor x="992.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="L" xOffset="-58.0"/>
+    <component base="L" xOffset="267.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="diaeresistonoscomb" format="2">
+  <advance width="1582"/>
+  <unicode hex="EEB4"/>
+  <anchor x="888.0" y="1118" name="_top"/>
+  <anchor x="613.0" y="1586" name="top"/>
+  <outline>
+    <component base="dieresistonos.ss07"/>
+  </outline>
+</glyph>

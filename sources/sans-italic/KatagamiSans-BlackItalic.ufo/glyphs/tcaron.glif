@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcaron" format="2">
+  <advance width="952"/>
+  <unicode hex="0165"/>
+  <anchor x="361.0" y="0" name="bottom"/>
+  <anchor x="404.0" y="0" name="cedilla"/>
+  <anchor x="697.0" y="15" name="lfthook"/>
+  <anchor x="501.0" y="1384" name="top"/>
+  <anchor x="861.0" y="1562" name="raccent"/>
+  <anchor x="684.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="t"/>
+    <component base="commaaccentright.cn" xOffset="581.0" yOffset="72"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>t</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

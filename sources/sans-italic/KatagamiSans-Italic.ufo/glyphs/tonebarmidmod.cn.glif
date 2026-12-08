@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonebarmidmod.cn" format="2">
+  <advance width="745"/>
+  <unicode hex="02E7"/>
+  <outline>
+    <contour>
+      <point x="755.0" y="1458" type="line"/>
+      <point x="547.0" y="1458" type="line"/>
+      <point x="305.0" y="0" type="line"/>
+      <point x="515.0" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="600.0" y="811" type="line"/>
+      <point x="179.0" y="811" type="line"/>
+      <point x="152.0" y="645" type="line"/>
+      <point x="573.0" y="645" type="line"/>
+    </contour>
+  </outline>
+</glyph>

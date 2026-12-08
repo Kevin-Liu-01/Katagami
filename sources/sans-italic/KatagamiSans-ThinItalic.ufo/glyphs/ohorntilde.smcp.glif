@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorntilde.smcp" format="2">
+  <advance width="1216"/>
+  <anchor x="516.3811383154047" y="2.3136527109140546" name="bottom"/>
+  <anchor x="609.0376578641922" y="559.0" name="center"/>
+  <anchor x="1080.5397855681024" y="694.2486293413752" name="ogonek"/>
+  <anchor x="336.2987091923581" y="1115.686347289086" name="tonos"/>
+  <anchor x="700.9469474166184" y="1115.686347289086" name="top"/>
+  <anchor x="703.1886374057019" y="1130.6309472163098" name="tophorn"/>
+  <anchor x="516.3811383154047" y="2.3136527109140546" name="cedilla"/>
+  <outline>
+    <component base="ohorn.smcp"/>
+    <component base="tildecomb" xOffset="104.94694741661844" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

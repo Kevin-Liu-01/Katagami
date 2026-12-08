@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10040" format="2">
+  <advance width="1476"/>
+  <unicode hex="0426"/>
+  <anchor x="1299" y="0" name="cyrtic"/>
+  <anchor x="739" y="0" name="cyrtic_center"/>
+  <anchor x="739" y="1490" name="top"/>
+  <anchor x="813" y="-320" name="bottom"/>
+  <outline>
+    <component base="Pe-cy.turn"/>
+    <component base="_part.cyrtic" xOffset="1140"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>right</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>_part.cyrtic</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

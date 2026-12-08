@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0366" format="2">
+  <unicode hex="0366"/>
+  <anchor x="-606.4581501019095" y="1118" name="_top"/>
+  <anchor x="-500.17573930660694" y="1760" name="top"/>
+  <outline>
+    <contour>
+      <point x="-594.0" y="1186" type="curve" smooth="yes"/>
+      <point x="-381.88295653947057" y="1187.1465786133"/>
+      <point x="-300.84318562582285" y="1276.0059765449314"/>
+      <point x="-270.0" y="1466" type="curve" smooth="yes"/>
+      <point x="-270.0" y="1478" type="line" smooth="yes"/>
+      <point x="-236.69719831157187" y="1671.649624632712"/>
+      <point x="-288.2938175260681" y="1760.0"/>
+      <point x="-500.0" y="1760" type="curve" smooth="yes"/>
+      <point x="-709.5769856500964" y="1760.0"/>
+      <point x="-792.7926953068511" y="1671.094327289792"/>
+      <point x="-826.0" y="1478" type="curve" smooth="yes"/>
+      <point x="-826.0" y="1466" type="line" smooth="yes"/>
+      <point x="-856.6641116439779" y="1273.4293788758187"/>
+      <point x="-802.9189483552921" y="1187.1542483334547"/>
+    </contour>
+    <contour>
+      <point x="-570.0" y="1330" type="curve" smooth="yes"/>
+      <point x="-647.7644552969192" y="1328.9491289824741"/>
+      <point x="-657.5932426861026" y="1381.3693283914515"/>
+      <point x="-646.0" y="1466" type="curve" smooth="yes"/>
+      <point x="-646.0" y="1478" type="line" smooth="yes"/>
+      <point x="-630.7092664515071" y="1560.3347191072692"/>
+      <point x="-601.9933813822171" y="1616.9460353867269"/>
+      <point x="-524.0" y="1618" type="curve" smooth="yes"/>
+      <point x="-443.2301498660842" y="1616.9510409073519"/>
+      <point x="-435.8627240542687" y="1560.4674430167656"/>
+      <point x="-450.0" y="1478" type="curve" smooth="yes"/>
+      <point x="-450.0" y="1466" type="line" smooth="yes"/>
+      <point x="-462.90310823024566" y="1383.8893112620729"/>
+      <point x="-489.1428237930235" y="1328.9499068025068"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>40</integer>
+    </dict>
+  </lib>
+</glyph>

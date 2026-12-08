@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10029" format="2">
+  <advance width="1568"/>
+  <unicode hex="041B"/>
+  <anchor x="677.0" y="0" name="bottom"/>
+  <anchor x="1243.0" y="0" name="cyrtic"/>
+  <anchor x="1062.0" y="1490" name="top"/>
+  <anchor x="677.0" y="0" name="cedilla"/>
+  <anchor x="1001.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="35.0" y="0" type="line"/>
+      <point x="60.0" y="0" type="line" smooth="yes"/>
+      <point x="290.7238781163435" y="0.0"/>
+      <point x="359.2038781163435" y="112.63999999999999"/>
+      <point x="465.0" y="537" type="curve" smooth="yes"/>
+      <point x="689.0" y="1444" type="line"/>
+      <point x="1436.0" y="1444" type="line"/>
+      <point x="1197.0" y="0" type="line"/>
+      <point x="1243.0" y="0" type="line"/>
+      <point x="1490.0" y="1490" type="line"/>
+      <point x="655.0" y="1490" type="line"/>
+      <point x="420.0" y="541" type="line" smooth="yes"/>
+      <point x="324.4552370957192" y="159.91916404844335"/>
+      <point x="252.87089752473798" y="46.0"/>
+      <point x="68.00000000000001" y="46" type="curve" smooth="yes"/>
+      <point x="43.0" y="46" type="line"/>
+    </contour>
+  </outline>
+</glyph>

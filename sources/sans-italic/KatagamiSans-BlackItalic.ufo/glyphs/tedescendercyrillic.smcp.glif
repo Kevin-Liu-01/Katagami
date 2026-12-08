@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tedescendercyrillic.smcp" format="2">
+  <advance width="1178"/>
+  <anchor x="499.40870665802606" y="19.78962586527647" name="bottom"/>
+  <anchor x="645.610714141535" y="19.78962586527647" name="bottomr"/>
+  <anchor x="494.3423004581025" y="19.78962586527647" name="cedilla"/>
+  <anchor x="579.0236612282538" y="501.82198717229113" name="cross"/>
+  <anchor x="645.610714141535" y="19.78962586527647" name="cyrtic"/>
+  <anchor x="610.14587074207" y="19.78962586527647" name="right"/>
+  <anchor x="678.180468283901" y="1098.2103741347237" name="top"/>
+  <anchor x="780.5639609561915" y="19.78962586527647" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="118.06114759992053" y="842.4709738158633" type="line"/>
+      <point x="440.13174253571276" y="842.4709738158633" type="line"/>
+      <point x="300.443685880677" y="0.0" type="line"/>
+      <point x="691.7958334834652" y="0.0" type="line"/>
+      <point x="831.483890138501" y="842.4709738158633" type="line"/>
+      <point x="1153.5706520467022" y="842.4709738158633" type="line"/>
+      <point x="1199.2160839970425" y="1118.0000000000002" type="line"/>
+      <point x="163.70657955026067" y="1118.0000000000002" type="line"/>
+    </contour>
+    <contour>
+      <point x="380.7914462687611" y="-231.60714056793495" type="line"/>
+      <point x="757.2137989513915" y="-231.60714056793495" type="line"/>
+      <point x="859.5728360486384" y="256.71094601299194" type="line"/>
+      <point x="392.4691871586537" y="256.71094601299194" type="line"/>
+      <point x="349.61767050904643" y="0.0" type="line"/>
+      <point x="419.1513789253254" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldotbelowmacron.smcp" format="2">
+  <advance width="1011"/>
+  <anchor x="525.3728623107068" y="19.77288590604027" name="bottom"/>
+  <anchor x="346.45079170127474" y="559.0" name="cross"/>
+  <anchor x="529.8459140759426" y="650.9219375703797" name="dot"/>
+  <anchor x="602.9057595747939" y="1098.2271140939597" name="raccent"/>
+  <anchor x="297.2472222836809" y="1098.2271140939597" name="top"/>
+  <anchor x="525.3728623107068" y="19.77288590604027" name="cedilla"/>
+  <anchor x="749.770959200036" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <component base="l.smcp"/>
+    <component base="dotbelow.ss07" xOffset="190.37286231070675" yOffset="19.77288590604027"/>
+    <component base="macroncomb" xOffset="-118.75277771631909" yOffset="-19.7728859060403"/>
+  </outline>
+</glyph>

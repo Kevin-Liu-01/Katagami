@@ -1,0 +1,10 @@
+featureNames { name "Disambiguation (no slashed zero)"; };
+
+# Note: Should be synchronized with ss02
+
+# l
+
+# germandbls
+sub germandbls by germandbls.1;
+
+# I

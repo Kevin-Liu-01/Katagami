@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdotbelow.ss07" format="2">
+  <advance width="818"/>
+  <unicode hex="E260"/>
+  <anchor x="452" y="0" name="bottom"/>
+  <anchor x="495" y="0" name="cedilla"/>
+  <anchor x="786" y="15" name="lfthook"/>
+  <anchor x="363" y="1384" name="top"/>
+  <anchor x="694" y="1562" name="raccent"/>
+  <outline>
+    <component base="t"/>
+    <component base="dotbelow" xOffset="118"/>
+  </outline>
+</glyph>

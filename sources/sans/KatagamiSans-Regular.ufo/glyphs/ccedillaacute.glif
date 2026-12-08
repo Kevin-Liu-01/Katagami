@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ccedillaacute" format="2">
+  <advance width="1124"/>
+  <unicode hex="1E09"/>
+  <anchor x="590" y="0" name="bottom"/>
+  <anchor x="589" y="0" name="cedilla"/>
+  <anchor x="589" y="559" name="center"/>
+  <anchor x="589" y="1558" name="top"/>
+  <anchor x="1020" y="823" name="topr"/>
+  <anchor x="840" y="0" name="ogonek"/>
+  <outline>
+    <component base="c"/>
+    <component base="cedillacomb" xOffset="320"/>
+    <component base="acutecomb" xOffset="338"/>
+  </outline>
+</glyph>

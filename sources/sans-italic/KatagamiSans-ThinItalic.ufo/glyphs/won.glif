@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="won" format="2">
+  <advance width="1742"/>
+  <unicode hex="20A9"/>
+  <outline>
+    <contour>
+      <point x="1778.0" y="922" type="line"/>
+      <point x="88.0" y="922" type="line"/>
+      <point x="78.0" y="876" type="line"/>
+      <point x="1768.0" y="876" type="line"/>
+    </contour>
+    <contour>
+      <point x="1720.0" y="576" type="line"/>
+      <point x="30.0" y="576" type="line"/>
+      <point x="20.0" y="530" type="line"/>
+      <point x="1710.0" y="530" type="line"/>
+    </contour>
+    <contour>
+      <point x="218.0" y="1490" type="line"/>
+      <point x="168.0" y="1490" type="line"/>
+      <point x="332.0" y="0" type="line"/>
+      <point x="396.0" y="0" type="line"/>
+      <point x="1010.0" y="1416" type="line"/>
+      <point x="1016.0" y="1416" type="line"/>
+      <point x="1158.0" y="0" type="line"/>
+      <point x="1224.0" y="0" type="line"/>
+      <point x="1882.0" y="1490" type="line"/>
+      <point x="1830.0" y="1490" type="line"/>
+      <point x="1204.0" y="72" type="line"/>
+      <point x="1198.0" y="72" type="line"/>
+      <point x="1056.0" y="1490" type="line"/>
+      <point x="992.0" y="1490" type="line"/>
+      <point x="376.0" y="72" type="line"/>
+      <point x="370.0" y="72" type="line"/>
+    </contour>
+  </outline>
+</glyph>

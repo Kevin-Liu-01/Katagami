@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cheverticalstrokecyrillic.smcp" format="2">
+  <advance width="1160"/>
+  <anchor x="558.1946229087094" y="479.79184798135316" name="cross"/>
+  <anchor x="886.1311775279671" y="7.503988281383869" name="cyrtic"/>
+  <anchor x="663.3119835315866" y="1110.4960117186163" name="top"/>
+  <anchor x="480.80614871208786" y="7.503988281383869" name="bottom"/>
+  <anchor x="480.80614871208786" y="7.503988281383869" name="cedilla"/>
+  <anchor x="724.3527095918525" y="7.503988281383869" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="445.783317251167" y="220.28047443923202" type="line"/>
+      <point x="606.5187226440972" y="220.28047443923202" type="line"/>
+      <point x="692.4868866348307" y="739.3032215234741" type="line"/>
+      <point x="531.7514812419006" y="739.3032215234741" type="line"/>
+    </contour>
+    <component base="checyrillic.smcp"/>
+  </outline>
+</glyph>

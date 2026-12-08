@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="titlocyrilliccmb" format="2">
+  <unicode hex="0483"/>
+  <anchor x="-531" y="1118" name="_top"/>
+  <anchor x="-531" y="1500" name="top"/>
+  <outline>
+    <contour>
+      <point x="-306" y="1346" type="line"/>
+      <point x="-306" y="1500" type="line"/>
+      <point x="-352" y="1500" type="line"/>
+      <point x="-354" y="1392" type="line"/>
+      <point x="-756" y="1392" type="line"/>
+      <point x="-756" y="1220" type="line"/>
+      <point x="-710" y="1220" type="line"/>
+      <point x="-710" y="1346" type="line"/>
+    </contour>
+  </outline>
+</glyph>

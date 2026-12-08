@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gedescender-cy" format="2">
+  <advance width="895"/>
+  <unicode hex="04F7"/>
+  <anchor x="332.0" y="558" name="cross"/>
+  <anchor x="246.0" y="0" name="cyrtic"/>
+  <anchor x="594.0" y="1118" name="top"/>
+  <anchor x="360.4824936307307" y="-320" name="bottom"/>
+  <outline>
+    <component base="ge-cy"/>
+    <component base="_part.cyrtic" xOffset="173.0"/>
+  </outline>
+</glyph>

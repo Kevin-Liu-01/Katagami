@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzaltone" format="2">
+  <advance width="2439"/>
+  <unicode hex="02A3"/>
+  <anchor x="559.4581501019095" y="0" name="bottom"/>
+  <anchor x="1061.3339502219633" y="1304" name="cross"/>
+  <anchor x="607.3339502219632" y="1304" name="top"/>
+  <anchor x="1374.1260505458358" y="1490" name="topbar"/>
+  <anchor x="1127.4581501019095" y="0" name="bottomr"/>
+  <anchor x="1492.1260505458358" y="1490" name="raccent"/>
+  <anchor x="559.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1779.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1252.4581501019095" y="0" type="line"/>
+      <point x="2232.4581501019093" y="0" type="line"/>
+      <point x="2283.1161216024743" y="306" type="line"/>
+      <point x="1821.1161216024743" y="306" type="line"/>
+      <point x="1822.1094151613088" y="312" type="line"/>
+      <point x="2358.8168139858717" y="872" type="line"/>
+      <point x="2399.5418498980907" y="1118" type="line"/>
+      <point x="1230.5418498980905" y="1118" type="line"/>
+      <point x="1179.8838783975257" y="812" type="line"/>
+      <point x="1874.8838783975257" y="812" type="line"/>
+      <point x="1873.8905848386912" y="806" type="line"/>
+      <point x="1289.2100117787897" y="222" type="line"/>
+    </contour>
+    <component base="d"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>d</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

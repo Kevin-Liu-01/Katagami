@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F07.smcp" format="2">
+  <advance width="1145"/>
+  <anchor x="572.0797351470654" y="7.48724832214765" name="bottom"/>
+  <anchor x="1056.9667852799423" y="7.48724832214765" name="ogonek"/>
+  <anchor x="414.3989081572902" y="1110.5127516778523" name="tonos"/>
+  <anchor x="572.0797351470654" y="1110.5127516778523" name="top"/>
+  <anchor x="572.0797351470654" y="7.48724832214765" name="cedilla"/>
+  <outline>
+    <component base="alpha.smcp"/>
+    <component base="dasiaperispomeni" xOffset="282.07973514706543" yOffset="-7.487248322147707"/>
+  </outline>
+</glyph>

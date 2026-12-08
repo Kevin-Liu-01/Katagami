@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ukcyrillic" format="2">
+  <advance width="2488"/>
+  <unicode hex="0479"/>
+  <anchor x="2164" y="0" name="bottom"/>
+  <anchor x="610" y="559" name="center"/>
+  <anchor x="2004" y="0" name="ogonek"/>
+  <anchor x="1805" y="1118" name="top"/>
+  <anchor x="610" y="1132" name="tophorn"/>
+  <anchor x="2164" y="0" name="cedilla"/>
+  <outline>
+    <component base="o"/>
+    <component base="ucyrillic" xOffset="1150"/>
+  </outline>
+</glyph>

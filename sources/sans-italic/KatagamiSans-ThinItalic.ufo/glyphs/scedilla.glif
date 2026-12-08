@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="scedilla" format="2">
+  <advance width="1011"/>
+  <unicode hex="015F"/>
+  <anchor x="425.0" y="0" name="bottom"/>
+  <anchor x="423.0" y="0" name="cedilla"/>
+  <anchor x="86.0" y="256" name="rthook"/>
+  <anchor x="611.0" y="1118" name="top"/>
+  <anchor x="636.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="s"/>
+    <component base="cedillacomb" xOffset="298.0"/>
+  </outline>
+</glyph>

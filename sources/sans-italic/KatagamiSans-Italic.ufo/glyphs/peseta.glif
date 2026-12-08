@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="peseta" format="2">
+  <advance width="1978"/>
+  <unicode hex="20A7"/>
+  <anchor x="301.1260505458359" y="1490" name="tonos"/>
+  <anchor x="1722.577864339758" y="1384" name="top"/>
+  <anchor x="334.1260505458359" y="1490" name="topl"/>
+  <anchor x="1592.4581501019095" y="0" name="bottom"/>
+  <anchor x="1646.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1845.4514436607442" y="6" name="lfthook"/>
+  <anchor x="1958.0455732518512" y="1562" name="raccent"/>
+  <outline>
+    <component base="P" xOffset="0.21613024436976502"/>
+    <component base="t" xOffset="1307.2875059853698"/>
+  </outline>
+</glyph>

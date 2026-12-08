@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni03F5.smcp" format="2">
+  <advance width="990"/>
+  <anchor x="525.9126471780551" y="2.2969127516778527" name="bottom"/>
+  <anchor x="525.9126471780551" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="842.7476928066303" y="2.2969127516778527" name="ogonek"/>
+  <anchor x="209.82485401558486" y="1115.7030872483222" name="tonos"/>
+  <anchor x="525.9126471780551" y="1115.7030872483222" name="top"/>
+  <outline>
+    <contour>
+      <point x="204.08257213639024" y="0.0" type="line"/>
+      <point x="848.3405241926037" y="0.0" type="line"/>
+      <point x="848.3405241926037" y="38.9674389441917" type="line"/>
+      <point x="249.9407493356155" y="38.9674389441917" type="line"/>
+      <point x="249.9407493356155" y="539.5162805279042" type="line"/>
+      <point x="798.6034000486466" y="539.5162805279042" type="line"/>
+      <point x="798.6034000486466" y="578.4837194720958" type="line"/>
+      <point x="249.9407493356155" y="578.4837194720958" type="line"/>
+      <point x="249.9407493356155" y="1079.0325610558084" type="line"/>
+      <point x="831.2433877681184" y="1079.0325610558084" type="line"/>
+      <point x="831.2433877681184" y="1118.0" type="line"/>
+      <point x="204.08257213639024" y="1118.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F33" format="2">
+  <advance width="564"/>
+  <unicode hex="1F33"/>
+  <anchor x="340.5418498980905" y="1118" name="top"/>
+  <anchor x="133.4581501019095" y="0" name="bottom"/>
+  <anchor x="133.4581501019095" y="0" name="cedilla"/>
+  <anchor x="321.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota" xOffset="-0.7550298308740366"/>
+    <component base="dasiavaria" xOffset="-193.78906288826545"/>
+  </outline>
+</glyph>

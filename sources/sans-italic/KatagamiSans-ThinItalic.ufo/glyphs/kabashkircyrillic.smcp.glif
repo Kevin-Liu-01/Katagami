@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kabashkircyrillic.smcp" format="2">
+  <advance width="1281"/>
+  <anchor x="1080.5397855681026" y="2.3136527109140546" name="cyrtic"/>
+  <anchor x="869.0736965978859" y="1115.686347289086" name="top"/>
+  <anchor x="571.2712715487542" y="2.3136527109140546" name="bottom"/>
+  <anchor x="571.2712715487542" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="889.5912499986208" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="586.8586539781543" y="1118.0" type="line"/>
+      <point x="219.60850751382208" y="1118.0" type="line"/>
+      <point x="212.76786378796413" y="1079.000114745557" type="line"/>
+      <point x="580.0180102522962" y="1079.000114745557" type="line"/>
+    </contour>
+    <contour>
+      <point x="368.98622515993236" y="0.0" type="line"/>
+      <point x="414.93102481498124" y="0.0" type="line"/>
+      <point x="506.0930843710464" y="552.2029673109188" type="line"/>
+      <point x="707.5041938366701" y="552.2029673109188" type="line"/>
+      <point x="1059.4495221227903" y="0.0" type="line"/>
+      <point x="1113.88014107705" y="0.0" type="line"/>
+      <point x="747.2279646457148" y="571.696799607004" type="line"/>
+      <point x="1282.0851904611868" y="1118.0" type="line"/>
+      <point x="1220.8829929014535" y="1118.0" type="line"/>
+      <point x="707.5359854013163" y="591.2028525653617" type="line"/>
+      <point x="512.8366662806272" y="591.2028525653617" type="line"/>
+      <point x="600.2625758548866" y="1118.0" type="line"/>
+      <point x="554.3206581056469" y="1118.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

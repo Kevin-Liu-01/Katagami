@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ncircumflexbelow" format="2">
+  <advance width="1576"/>
+  <unicode hex="1E4A"/>
+  <anchor x="695.0" y="0" name="bottom"/>
+  <anchor x="3.0" y="0" name="lfthook"/>
+  <anchor x="1387.0" y="0" name="lfthook2"/>
+  <anchor x="942.0" y="1490" name="top"/>
+  <anchor x="695.0" y="0" name="cedilla"/>
+  <anchor x="1110.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="N"/>
+    <component base="circumflexsubcomb" xOffset="1452.0"/>
+  </outline>
+</glyph>

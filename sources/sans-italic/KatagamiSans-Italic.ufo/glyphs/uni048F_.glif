@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni048F" format="2">
+  <advance width="1248"/>
+  <unicode hex="048F"/>
+  <anchor x="85.0" y="-417" name="bottom"/>
+  <anchor x="130.0" y="-162" name="cross"/>
+  <anchor x="757.0" y="1118" name="top"/>
+  <anchor x="431.0" y="1118" name="topr"/>
+  <outline>
+    <contour>
+      <point x="760.0" y="390" type="line"/>
+      <point x="626.0" y="280" type="line"/>
+      <point x="902.0" y="-96" type="line"/>
+      <point x="1036.0" y="14" type="line"/>
+    </contour>
+    <component base="p"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

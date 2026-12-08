@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tau" format="2">
+  <advance width="1122"/>
+  <unicode hex="03C4"/>
+  <anchor x="561" y="1118" name="top"/>
+  <anchor x="561" y="0" name="bottom"/>
+  <anchor x="561" y="0" name="cedilla"/>
+  <anchor x="886" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="739" y="-17" type="curve" smooth="yes"/>
+      <point x="811" y="-17"/>
+      <point x="892" y="-10"/>
+      <point x="984" y="15" type="curve"/>
+      <point x="936" y="302" type="line"/>
+      <point x="921" y="297"/>
+      <point x="862" y="289"/>
+      <point x="838" y="289" type="curve" smooth="yes"/>
+      <point x="781.6522222222222" y="289.0"/>
+      <point x="762.0" y="308.65222222222224"/>
+      <point x="762" y="359" type="curve" smooth="yes"/>
+      <point x="762" y="818" type="line"/>
+      <point x="1102" y="818" type="line"/>
+      <point x="1102" y="1118" type="line"/>
+      <point x="20" y="1118" type="line"/>
+      <point x="20" y="818" type="line"/>
+      <point x="360" y="818" type="line"/>
+      <point x="360" y="322" type="line" smooth="yes"/>
+      <point x="360.0" y="61.879999999999995"/>
+      <point x="447.04" y="-17.0"/>
+    </contour>
+  </outline>
+</glyph>

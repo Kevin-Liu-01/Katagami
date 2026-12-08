@@ -1,0 +1,18 @@
+featureNames { name "Disambiguation"; };
+
+# Note: All by zero should be synchronized with ss04
+# Note: Glyphs will go crazy if we use include() inside these files,
+# so we instead copy-paste.
+
+# l
+
+# germandbls
+sub germandbls by germandbls.1;
+
+# I
+
+# zero
+sub zero by zero.slash;
+sub zero.tf by zero.tf.slash;
+sub zero.squared by zero.slash.squared;
+sub zero.circled by zero.slash.circled;

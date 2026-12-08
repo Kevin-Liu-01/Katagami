@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Blinebelow" format="2">
+  <advance width="1310"/>
+  <unicode hex="1E06"/>
+  <anchor x="543.0" y="0" name="bottom"/>
+  <anchor x="266.0" y="390" name="cross"/>
+  <anchor x="772.0" y="1490" name="top"/>
+  <anchor x="384.0" y="1490" name="topl"/>
+  <anchor x="543.0" y="0" name="cedilla"/>
+  <anchor x="875.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="B"/>
+    <component base="macronsub" xOffset="235.0"/>
+  </outline>
+</glyph>

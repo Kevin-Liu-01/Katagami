@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA78C.smcp" format="2">
+  <advance width="553"/>
+  <anchor x="368.04031601155384" y="1110.4960117186163" name="top"/>
+  <anchor x="185.4411706238625" y="7.503988281383869" name="bottom"/>
+  <anchor x="185.4411706238625" y="7.503988281383869" name="cedilla"/>
+  <anchor x="223.93485197871894" y="7.503988281383869" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="147.36480732596956" y="275.37787430781907" type="line"/>
+      <point x="312.21000244510634" y="275.37787430781907" type="line"/>
+      <point x="451.70519077536716" y="1118.0000000000002" type="line"/>
+      <point x="286.85999565623035" y="1118.0000000000002" type="line"/>
+    </contour>
+  </outline>
+</glyph>

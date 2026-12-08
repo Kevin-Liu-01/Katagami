@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adotaccent.ss07" format="2">
+  <advance width="1222"/>
+  <unicode hex="E22F"/>
+  <anchor x="509.4581501019095" y="0" name="bottom"/>
+  <anchor x="1027.4581501019095" y="0" name="ogonek"/>
+  <anchor x="788.3364324578037" y="1600" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="dotaccentcomb" xOffset="282.203174619238"/>
+  </outline>
+</glyph>

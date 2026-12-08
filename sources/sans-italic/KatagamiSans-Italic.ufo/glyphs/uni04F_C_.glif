@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04FC" format="2">
+  <advance width="1437"/>
+  <unicode hex="04FC"/>
+  <anchor x="605.0" y="0" name="bottom"/>
+  <anchor x="732.0" y="764" name="cross"/>
+  <anchor x="1175.0" y="0" name="cyrtic"/>
+  <anchor x="852.0" y="1490" name="top"/>
+  <anchor x="605.0" y="0" name="cedilla"/>
+  <anchor x="1065.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="X"/>
+    <component base="_part.cyrtic_hook" xOffset="957.0"/>
+  </outline>
+</glyph>

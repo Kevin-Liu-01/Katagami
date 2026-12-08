@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1EFB.smcp" format="2">
+  <advance width="1361"/>
+  <anchor x="817.1142597180307" y="7.48724832214765" name="bottom"/>
+  <anchor x="650.5500058555921" y="559.0" name="cross"/>
+  <anchor x="810.4516895635331" y="597.4948497815412" name="dot"/>
+  <anchor x="819.3351164361966" y="1110.5127516778523" name="raccent"/>
+  <anchor x="556.5337381199045" y="1110.5127516778523" name="top"/>
+  <anchor x="817.1142597180307" y="7.48724832214765" name="cedilla"/>
+  <anchor x="957.0282329624791" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <component base="l.smcp"/>
+    <component base="l.smcp" xOffset="400"/>
+  </outline>
+</glyph>

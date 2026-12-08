@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0365" format="2">
+  <unicode hex="0365"/>
+  <anchor x="-395.4581501019095" y="1118" name="_top"/>
+  <anchor x="-261.3635196592381" y="1928" name="top"/>
+  <outline>
+    <contour>
+      <point x="-268.0" y="1754" type="line"/>
+      <point x="-314.0" y="1754" type="line"/>
+      <point x="-406.0" y="1202" type="line"/>
+      <point x="-360.0" y="1202" type="line"/>
+    </contour>
+    <contour>
+      <point x="-316.0" y="1886" type="curve" smooth="yes"/>
+      <point x="-321.38877581898873" y="1857.9783657412588"/>
+      <point x="-302.9438790949435" y="1834.0"/>
+      <point x="-272.0" y="1834" type="curve" smooth="yes"/>
+      <point x="-247.74884872798185" y="1834.0"/>
+      <point x="-228.38170716773433" y="1850.6004070516408"/>
+      <point x="-222.0" y="1874" type="curve" smooth="yes"/>
+      <point x="-214.54887384780156" y="1904.868951201965"/>
+      <point x="-234.76502274661155" y="1926.9229318188486"/>
+      <point x="-266.0" y="1928" type="curve" smooth="yes"/>
+      <point x="-290.4123568151871" y="1926.9385931819484"/>
+      <point x="-310.62850571399713" y="1908.560276001212"/>
+    </contour>
+  </outline>
+</glyph>

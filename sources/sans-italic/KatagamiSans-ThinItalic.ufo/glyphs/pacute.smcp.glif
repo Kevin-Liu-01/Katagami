@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pacute.smcp" format="2">
+  <advance width="1000"/>
+  <anchor x="270.54246951257346" y="1115.686347289086" name="tonos"/>
+  <anchor x="605.3015078823862" y="1115.686347289086" name="top"/>
+  <anchor x="301.92612935974336" y="1115.686347289086" name="topl"/>
+  <anchor x="439.75879218918493" y="2.3136527109140546" name="bottom"/>
+  <anchor x="439.75879218918493" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="633.2913612467329" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <component base="p.smcp"/>
+    <component base="acutecomb" xOffset="438.53018183992" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

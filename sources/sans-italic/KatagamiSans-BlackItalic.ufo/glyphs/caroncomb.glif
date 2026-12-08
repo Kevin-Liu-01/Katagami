@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb" format="2">
+  <unicode hex="030C"/>
+  <anchor x="604.0" y="1118" name="_top"/>
+  <anchor x="681.0" y="1582" name="top"/>
+  <outline>
+    <contour>
+      <point x="539.0" y="1582" type="line"/>
+      <point x="207.0" y="1582" type="line"/>
+      <point x="206.0" y="1576" type="line"/>
+      <point x="487.0" y="1256" type="line"/>
+      <point x="767.0" y="1256" type="line"/>
+      <point x="1154.0" y="1576" type="line"/>
+      <point x="1155.0" y="1582" type="line"/>
+      <point x="823.0" y="1582" type="line"/>
+      <point x="653.0" y="1416" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>1024</integer>
+    </dict>
+  </lib>
+</glyph>

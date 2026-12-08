@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zhedescendercyrillic" format="2">
+  <advance width="2006"/>
+  <unicode hex="0496"/>
+  <anchor x="1846" y="0" name="cyrtic"/>
+  <anchor x="983" y="1490" name="top"/>
+  <anchor x="1025" y="-320" name="bottom"/>
+  <outline>
+    <component base="Zhe-cy"/>
+    <component base="_part.cyrtic" xOffset="1687"/>
+  </outline>
+</glyph>

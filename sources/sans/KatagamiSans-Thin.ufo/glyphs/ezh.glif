@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezh" format="2">
+  <advance width="1194"/>
+  <unicode hex="0292"/>
+  <anchor x="597" y="1118" name="top"/>
+  <anchor x="603" y="-392" name="bottom"/>
+  <outline>
+    <component base="dzeabkhasiancyrillic"/>
+  </outline>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflexdotbelow.smcp" format="2">
+  <advance width="1127"/>
+  <anchor x="562.6774685104275" y="2.2969127516778527" name="bottom"/>
+  <anchor x="562.6774685104275" y="559.0" name="center"/>
+  <anchor x="976.9542357191118" y="558.2527475338949" name="ogonek"/>
+  <anchor x="239.8644031530111" y="1115.7030872483222" name="tonos"/>
+  <anchor x="562.6774685104275" y="1115.7030872483222" name="top"/>
+  <anchor x="562.6774685104275" y="1130.6481365704249" name="tophorn"/>
+  <anchor x="562.6774685104275" y="2.2969127516778527" name="cedilla"/>
+  <outline>
+    <component base="o.smcp"/>
+    <component base="circumflexcomb" xOffset="132.7974685104275" yOffset="-2.296912751677837"/>
+    <component base="dotbelow.ss07" xOffset="378.7974685104275" yOffset="2.2969127516778527"/>
+  </outline>
+</glyph>

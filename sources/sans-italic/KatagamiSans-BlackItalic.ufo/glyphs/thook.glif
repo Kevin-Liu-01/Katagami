@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thook" format="2">
+  <advance width="832"/>
+  <unicode hex="01AD"/>
+  <anchor x="669.0" y="1118" name="_topr"/>
+  <anchor x="372.0" y="0" name="bottom"/>
+  <anchor x="539.0" y="1542" name="top"/>
+  <anchor x="669.0" y="1118" name="topr"/>
+  <outline>
+    <contour>
+      <point x="458.00000000000006" y="-17" type="curve" smooth="yes"/>
+      <point x="530.0" y="-17"/>
+      <point x="603.0" y="-7"/>
+      <point x="699.0" y="18" type="curve"/>
+      <point x="688.0" y="302" type="line"/>
+      <point x="672.0" y="297"/>
+      <point x="632.0" y="290"/>
+      <point x="608.0" y="290" type="curve" smooth="yes"/>
+      <point x="551.194911939287" y="290.0"/>
+      <point x="535.3499199599153" y="309.1807797645025"/>
+      <point x="544.0" y="360" type="curve" smooth="yes"/>
+      <point x="648.0" y="990" type="line"/>
+      <point x="246.0" y="990" type="line"/>
+      <point x="135.0" y="322" type="line" smooth="yes"/>
+      <point x="91.84392875263784" y="61.89719221184424"/>
+      <point x="165.98008350342258" y="-17.0"/>
+    </contour>
+    <contour>
+      <point x="77.0" y="826" type="line"/>
+      <point x="813.0" y="826" type="line"/>
+      <point x="861.0" y="1118" type="line"/>
+      <point x="125.0" y="1118" type="line"/>
+    </contour>
+    <component base="_part.top_r_hook" xOffset="76.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

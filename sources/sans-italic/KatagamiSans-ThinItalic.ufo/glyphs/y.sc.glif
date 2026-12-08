@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="y.sc" format="2">
+  <advance width="1176"/>
+  <unicode hex="028F"/>
+  <anchor x="680.5418498980905" y="1118" name="top"/>
+  <anchor x="495.4581501019095" y="0" name="bottom"/>
+  <anchor x="495.4581501019095" y="0" name="cedilla"/>
+  <anchor x="788.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="467.4581501019095" y="0" type="line"/>
+      <point x="513.4581501019095" y="0" type="line"/>
+      <point x="581.6643078085523" y="412" type="line"/>
+      <point x="535.6643078085523" y="412" type="line"/>
+    </contour>
+    <contour>
+      <point x="533.677720690883" y="400" type="line"/>
+      <point x="575.677720690883" y="400" type="line"/>
+      <point x="578.6576013673869" y="418" type="line"/>
+      <point x="247.5418498980905" y="1118" type="line"/>
+      <point x="192.5418498980905" y="1118" type="line"/>
+    </contour>
+    <contour>
+      <point x="537.677720690883" y="400" type="line"/>
+      <point x="579.677720690883" y="400" type="line"/>
+      <point x="1168.5418498980905" y="1118" type="line"/>
+      <point x="1112.5418498980905" y="1118" type="line"/>
+      <point x="540.6576013673869" y="418" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

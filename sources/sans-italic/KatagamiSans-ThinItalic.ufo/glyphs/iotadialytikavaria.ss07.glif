@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadialytikavaria.ss07" format="2">
+  <advance width="472"/>
+  <unicode hex="E2A4"/>
+  <anchor x="567.8553106633797" y="1434" name="top"/>
+  <outline>
+    <component base="iota" xOffset="-0.25005424819867256" yOffset="0.009799894975344614"/>
+    <component base="dialytikavaria.ss07" xOffset="-377.0"/>
+  </outline>
+</glyph>

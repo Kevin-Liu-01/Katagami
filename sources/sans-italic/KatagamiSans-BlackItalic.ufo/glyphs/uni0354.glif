@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0354" format="2">
+  <unicode hex="0354"/>
+  <anchor x="-772.5418498980905" y="0" name="_bottom"/>
+  <anchor x="-864.5870530167638" y="-556" name="bottom"/>
+  <outline>
+    <component base="uni02F1" xOffset="-1100.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>40</integer>
+    </dict>
+  </lib>
+</glyph>

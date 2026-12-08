@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mdotbelow.smcp" format="2">
+  <advance width="1468"/>
+  <anchor x="731.2411332822845" y="7.48724832214765" name="bottom"/>
+  <anchor x="1282.753884960137" y="7.48724832214765" name="cyrtic"/>
+  <anchor x="731.2411332822845" y="1110.5127516778523" name="top"/>
+  <anchor x="731.2411332822845" y="7.48724832214765" name="cedilla"/>
+  <anchor x="1065.1099265798837" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <component base="m.smcp"/>
+    <component base="dotbelow.ss07" xOffset="483.2411332822844" yOffset="7.48724832214765"/>
+  </outline>
+</glyph>

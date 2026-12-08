@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslashacute" format="2">
+  <advance width="1483"/>
+  <unicode hex="01FE"/>
+  <anchor x="649.4581501019095" y="0" name="bottom"/>
+  <anchor x="772.7921003238727" y="745" name="center"/>
+  <anchor x="1443.6265513974004" y="744" name="ogonek"/>
+  <anchor x="352.1260505458359" y="1490" name="tonos"/>
+  <anchor x="972.9407524290452" y="1954" name="top"/>
+  <anchor x="899.4370290752845" y="1510" name="tophorn"/>
+  <anchor x="649.4581501019095" y="0" name="cedilla"/>
+  <outline>
+    <component base="Oslash"/>
+    <component base="acutecomb" xOffset="621.9562774140385" yOffset="372.0"/>
+  </outline>
+</glyph>

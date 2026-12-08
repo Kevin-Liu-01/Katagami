@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni047A" format="2">
+  <advance width="1566"/>
+  <unicode hex="047A"/>
+  <anchor x="937.1260505458358" y="1490" name="top"/>
+  <anchor x="667.2813003957688" y="-140" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="816.472673383774" y="1329" type="line"/>
+      <point x="1006.472673383774" y="1329" type="line"/>
+      <point x="1056.3029002519766" y="1630" type="line"/>
+      <point x="866.3029002519767" y="1630" type="line"/>
+    </contour>
+    <contour>
+      <point x="573.2813003957688" y="-140" type="line"/>
+      <point x="763.2813003957688" y="-140" type="line"/>
+      <point x="813.1115272639713" y="161" type="line"/>
+      <point x="623.1115272639713" y="161" type="line"/>
+    </contour>
+    <component base="O"/>
+  </outline>
+</glyph>

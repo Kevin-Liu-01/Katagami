@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscoredbl" format="2">
+  <advance width="872"/>
+  <unicode hex="2017"/>
+  <outline>
+    <contour>
+      <point x="764.0" y="-248" type="line"/>
+      <point x="-158.0" y="-248" type="line"/>
+      <point x="-168.0" y="-294" type="line"/>
+      <point x="754.0" y="-294" type="line"/>
+    </contour>
+    <contour>
+      <point x="804.0" y="0" type="line"/>
+      <point x="-118.0" y="0" type="line"/>
+      <point x="-126.0" y="-46" type="line"/>
+      <point x="796.0" y="-46" type="line"/>
+    </contour>
+  </outline>
+</glyph>

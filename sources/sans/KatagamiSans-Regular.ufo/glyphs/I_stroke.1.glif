@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Istroke.1" format="2">
+  <advance width="690"/>
+  <unicode hex="E00F"/>
+  <anchor x="345" y="0" name="bottom"/>
+  <anchor x="345" y="769" name="cross"/>
+  <anchor x="440" y="0" name="ogonek"/>
+  <anchor x="456" y="0" name="right"/>
+  <anchor x="250" y="1490" name="tonos"/>
+  <anchor x="345" y="1490" name="top"/>
+  <outline>
+    <component base="I.1" xOffset="70"/>
+    <component base="_part.crossbar_compact" xOffset="-18" yOffset="24"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>I.1</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>_part.crossbar_compact</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

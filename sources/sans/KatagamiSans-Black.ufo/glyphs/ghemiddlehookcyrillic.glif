@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghemiddlehookcyrillic" format="2">
+  <advance width="1232"/>
+  <unicode hex="0495"/>
+  <anchor x="370" y="559" name="cross"/>
+  <anchor x="504" y="0" name="cyrtic"/>
+  <anchor x="520" y="1118" name="top"/>
+  <anchor x="636" y="-376" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="549" y="-376" type="line"/>
+      <point x="588" y="-376" type="line" smooth="yes"/>
+      <point x="999.3199999999999" y="-376.0"/>
+      <point x="1170.0" y="-225.73360000000002"/>
+      <point x="1170" y="157" type="curve" smooth="yes"/>
+      <point x="1170.0" y="510.20772"/>
+      <point x="1021.76" y="640.0"/>
+      <point x="748" y="640" type="curve" smooth="yes"/>
+      <point x="505.8" y="640.0"/>
+      <point x="414.0" y="474.568"/>
+      <point x="414" y="175" type="curve"/>
+      <point x="502" y="175" type="line"/>
+      <point x="502.0" y="304.1443333333333"/>
+      <point x="535.7877777777778" y="360.0"/>
+      <point x="644" y="360" type="curve" smooth="yes"/>
+      <point x="770.5222222222222" y="360.0"/>
+      <point x="810.0" y="311.9088888888889"/>
+      <point x="810" y="157" type="curve" smooth="yes"/>
+      <point x="810.0" y="-38.879999999999995"/>
+      <point x="759.6800000000001" y="-96.0"/>
+      <point x="588" y="-96" type="curve" smooth="yes"/>
+      <point x="549" y="-96" type="line"/>
+    </contour>
+    <component base="ge-cy"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>ge-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lrthook" format="2">
+  <advance width="442"/>
+  <unicode hex="026D"/>
+  <anchor x="129.4581501019095" y="0" name="bottom"/>
+  <anchor x="151.4581501019095" y="0" name="bottomr"/>
+  <anchor x="274.7921003238727" y="745" name="centerr"/>
+  <anchor x="256.5997256327387" y="768" name="cross"/>
+  <anchor x="536.1260505458358" y="1490" name="raccent"/>
+  <anchor x="375.1260505458359" y="1490" name="top"/>
+  <anchor x="129.4581501019095" y="0" name="cedilla"/>
+  <anchor x="310.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="l.ss02" xOffset="0.29210032387268825"/>
+    <component base="_part.bottom_rthook" xOffset="134.3584244691708"/>
+  </outline>
+</glyph>

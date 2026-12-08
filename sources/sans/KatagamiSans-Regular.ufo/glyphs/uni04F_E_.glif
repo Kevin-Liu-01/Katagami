@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04FE" format="2">
+  <advance width="1397"/>
+  <unicode hex="04FE"/>
+  <anchor x="698" y="0" name="bottom"/>
+  <anchor x="698" y="764" name="cross"/>
+  <anchor x="1268" y="0" name="cyrtic"/>
+  <anchor x="698" y="1490" name="top"/>
+  <anchor x="698" y="0" name="cedilla"/>
+  <anchor x="1083" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="174" y="699" type="line"/>
+      <point x="1212" y="699" type="line"/>
+      <point x="1212" y="833" type="line"/>
+      <point x="174" y="833" type="line"/>
+    </contour>
+    <component base="X"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

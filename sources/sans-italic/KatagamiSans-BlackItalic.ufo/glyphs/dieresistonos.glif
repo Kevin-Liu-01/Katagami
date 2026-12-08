@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresistonos" format="2">
+  <advance width="1592"/>
+  <unicode hex="0385"/>
+  <anchor x="888.0" y="1118" name="_top"/>
+  <anchor x="613.0" y="1586" name="top"/>
+  <outline>
+    <contour>
+      <point x="388.0" y="1256" type="line"/>
+      <point x="728.0" y="1256" type="line"/>
+      <point x="783.0" y="1586" type="line"/>
+      <point x="443.0" y="1586" type="line"/>
+    </contour>
+    <contour>
+      <point x="1094.0" y="1256" type="line"/>
+      <point x="1434.0" y="1256" type="line"/>
+      <point x="1489.0" y="1586" type="line"/>
+      <point x="1149.0" y="1586" type="line"/>
+    </contour>
+    <component base="tonos.top" xOffset="446.0" yOffset="235"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

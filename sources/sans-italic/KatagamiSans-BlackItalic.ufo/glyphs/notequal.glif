@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="notequal" format="2">
+  <advance width="1420"/>
+  <unicode hex="2260"/>
+  <outline>
+    <contour>
+      <point x="242.4581501019095" y="0" type="line"/>
+      <point x="534.4581501019095" y="0" type="line"/>
+      <point x="1192.7723511335544" y="1210" type="line"/>
+      <point x="900.7723511335544" y="1210" type="line"/>
+    </contour>
+    <component base="equal" xOffset="0.5997256327386822"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

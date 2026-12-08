@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lbelt" format="2">
+  <advance width="851"/>
+  <unicode hex="026C"/>
+  <anchor x="489.0" y="0" name="bottom"/>
+  <anchor x="639.0" y="745" name="centerr"/>
+  <anchor x="554.0" y="769" name="cross"/>
+  <anchor x="906.0" y="1490" name="raccent"/>
+  <anchor x="673.0" y="1490" name="top"/>
+  <anchor x="489.0" y="0" name="cedilla"/>
+  <anchor x="558.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="378.0" y="600" type="curve" smooth="yes"/>
+      <point x="787.0" y="600" type="line"/>
+      <point x="811.0" y="746" type="line"/>
+      <point x="350.0" y="746" type="line" smooth="yes"/>
+      <point x="273.53393930554574" y="746.0"/>
+      <point x="239.68592960080446" y="800.6775541384281"/>
+      <point x="250.0" y="866" type="curve" smooth="yes"/>
+      <point x="262.0940224404756" y="934.1663083008625"/>
+      <point x="310.5719655837941" y="980.0"/>
+      <point x="377.0" y="980" type="curve" smooth="yes"/>
+      <point x="463.9446587746432" y="980.0"/>
+      <point x="489.14411540852075" y="932.2079270736805"/>
+      <point x="478.0" y="862" type="curve" smooth="yes"/>
+      <point x="468.0" y="802" type="line"/>
+      <point x="488.0" y="802" type="line"/>
+      <point x="495.0" y="844" type="line" smooth="yes"/>
+      <point x="526.4064336579667" y="1035.928205687574"/>
+      <point x="510.78500368846653" y="1132.0"/>
+      <point x="345.0" y="1132" type="curve" smooth="yes"/>
+      <point x="181.07296196004285" y="1132.0"/>
+      <point x="102.2133374967408" y="1057.6041278648095"/>
+      <point x="72.0" y="874" type="curve" smooth="yes"/>
+      <point x="36.3090438971907" y="663.3082268769645"/>
+      <point x="107.26991358345853" y="600.0"/>
+    </contour>
+    <component base="l" xOffset="270.0"/>
+  </outline>
+</glyph>

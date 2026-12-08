@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="digamma.smcp" format="2">
+  <advance width="953"/>
+  <anchor x="600.1650866567641" y="1115.686347289086" name="top"/>
+  <anchor x="415.8474323056268" y="2.3136527109140546" name="bottom"/>
+  <anchor x="415.8474323056268" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="594.4354014359511" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="111.1918764153221" y="0.0" type="line"/>
+      <point x="157.13021565506762" y="0.0" type="line"/>
+      <point x="246.7978152184103" y="539.5000573727785" type="line"/>
+      <point x="808.7964461544381" y="539.5000573727785" type="line"/>
+      <point x="814.6383758936179" y="578.4999426272215" type="line"/>
+      <point x="252.8018698092467" y="578.4999426272215" type="line"/>
+      <point x="335.7183748420965" y="1077.5056547528347" type="line"/>
+      <point x="897.6324739964514" y="1077.5056547528347" type="line"/>
+      <point x="904.3892897255371" y="1118.0" type="line"/>
+      <point x="296.5263093610366" y="1118.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

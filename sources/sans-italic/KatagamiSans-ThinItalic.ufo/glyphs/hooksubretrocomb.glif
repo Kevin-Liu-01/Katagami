@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hooksubretrocomb" format="2">
+  <unicode hex="EEBA"/>
+  <outline>
+    <contour>
+      <point x="-258.0" y="-454" type="curve" smooth="yes"/>
+      <point x="-241.0" y="-454"/>
+      <point x="-221.0" y="-451"/>
+      <point x="-210.0" y="-446" type="curve"/>
+      <point x="-204.0" y="-406" type="line"/>
+      <point x="-214.0" y="-409"/>
+      <point x="-227.0" y="-410"/>
+      <point x="-238.0" y="-410" type="curve" smooth="yes"/>
+      <point x="-312.8411266593629" y="-410.0"/>
+      <point x="-333.1361827874015" y="-371.1011424212594"/>
+      <point x="-316.0" y="-264" type="curve" smooth="yes"/>
+      <point x="-260.0" y="62" type="line"/>
+      <point x="-306.0" y="62" type="line"/>
+      <point x="-360.0" y="-264" type="line" smooth="yes"/>
+      <point x="-384.5450806582851" y="-408.9328572203501"/>
+      <point x="-359.9630027784761" y="-454.0"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tau.smcp" format="2">
+  <advance width="1017"/>
+  <anchor x="415.5050888066441" y="2.3136527109140546" name="bottom"/>
+  <anchor x="433.43860871931264" y="2.3136527109140546" name="bottomr"/>
+  <anchor x="416.25231880300527" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="510.4032983445152" y="576.1862899163074" name="cross"/>
+  <anchor x="433.43860871931264" y="2.3136527109140546" name="cyrtic"/>
+  <anchor x="424.47184876297837" y="2.3136527109140546" name="right"/>
+  <anchor x="600.0708979078579" y="1115.686347289086" name="top"/>
+  <anchor x="642.2581212030672" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="212.76786378796413" y="1079.000114745557" type="line"/>
+      <point x="571.4870544091688" y="1079.000114745557" type="line"/>
+      <point x="392.8990852788446" y="0.0" type="line"/>
+      <point x="438.839928673719" y="0.0" type="line"/>
+      <point x="617.4278978040433" y="1079.000114745557" type="line"/>
+      <point x="976.0499083237265" y="1079.000114745557" type="line"/>
+      <point x="982.8905520495845" y="1118.0" type="line"/>
+      <point x="219.60850751382208" y="1118.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

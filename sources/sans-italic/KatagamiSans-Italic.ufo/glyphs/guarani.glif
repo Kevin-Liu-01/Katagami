@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guarani" format="2">
+  <advance width="1528"/>
+  <unicode hex="20B2"/>
+  <anchor x="680.4581501019095" y="0" name="bottom"/>
+  <anchor x="1123.3533292791035" y="392" name="cross"/>
+  <anchor x="931.1260505458358" y="1490" name="top"/>
+  <anchor x="1465.8147018832092" y="1023" name="topr"/>
+  <outline>
+    <contour>
+      <point x="582.3684841309189" y="-218" type="line"/>
+      <point x="702.3684841309189" y="-218" type="line"/>
+      <point x="1021.2157165168264" y="1708" type="line"/>
+      <point x="901.2157165168264" y="1708" type="line"/>
+    </contour>
+    <component base="G"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>G</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

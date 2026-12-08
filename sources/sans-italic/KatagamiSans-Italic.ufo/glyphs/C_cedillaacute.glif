@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ccedillaacute" format="2">
+  <advance width="1408"/>
+  <unicode hex="1E08"/>
+  <anchor x="640.6371119107127" y="-11" name="cedilla"/>
+  <anchor x="764.7921003238727" y="745" name="center"/>
+  <anchor x="964.9675781937068" y="1930" name="top"/>
+  <anchor x="1373.4836040302644" y="1021" name="topr"/>
+  <anchor x="545.4376606452354" y="-429" name="bottom"/>
+  <outline>
+    <component base="C"/>
+    <component base="cedillacomb" xOffset="463.17896180880325" yOffset="-11"/>
+    <component base="acutecomb" xOffset="666.5842006477454" yOffset="372"/>
+  </outline>
+</glyph>

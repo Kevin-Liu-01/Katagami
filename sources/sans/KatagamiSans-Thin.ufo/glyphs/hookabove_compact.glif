@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabove_compact" format="2">
+  <advance width="429"/>
+  <unicode hex="EEB8"/>
+  <anchor x="220" y="1118" name="_top"/>
+  <outline>
+    <contour>
+      <point x="243" y="1283" type="line"/>
+      <point x="292" y="1364" type="line" smooth="yes"/>
+      <point x="359" y="1475"/>
+      <point x="339" y="1557"/>
+      <point x="205" y="1557" type="curve" smooth="yes"/>
+      <point x="100" y="1557" type="line"/>
+      <point x="100" y="1513" type="line"/>
+      <point x="205" y="1513" type="line" smooth="yes"/>
+      <point x="302.20485553772073" y="1513.0"/>
+      <point x="302.20485553772073" y="1470.1446428571428"/>
+      <point x="251" y="1379" type="curve" smooth="yes"/>
+      <point x="197" y="1283" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

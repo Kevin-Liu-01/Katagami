@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10146" format="2">
+  <advance width="1410"/>
+  <unicode hex="0462"/>
+  <anchor x="428" y="1179" name="cross"/>
+  <anchor x="664" y="1490" name="top"/>
+  <anchor x="664" y="0" name="bottom"/>
+  <anchor x="664" y="0" name="cedilla"/>
+  <anchor x="1049" y="0" name="ogonek"/>
+  <outline>
+    <component base="Softsign-cy" xOffset="80"/>
+    <component base="crossbar.uc" xOffset="-28" yOffset="434"/>
+  </outline>
+</glyph>

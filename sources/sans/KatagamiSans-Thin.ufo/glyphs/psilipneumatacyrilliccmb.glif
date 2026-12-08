@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="psilipneumatacyrilliccmb" format="2">
+  <unicode hex="0486"/>
+  <anchor x="-446" y="1118" name="_top"/>
+  <anchor x="-446" y="1570" name="top"/>
+  <outline>
+    <contour>
+      <point x="-402" y="1470" type="line"/>
+      <point x="-402" y="1570" type="line"/>
+      <point x="-450" y="1570" type="line"/>
+      <point x="-448" y="1466" type="line"/>
+      <point x="-490" y="1384" type="line"/>
+      <point x="-466" y="1362" type="line"/>
+    </contour>
+  </outline>
+</glyph>

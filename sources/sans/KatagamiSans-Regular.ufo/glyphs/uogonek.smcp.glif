@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uogonek.smcp" format="2">
+  <advance width="1227"/>
+  <anchor x="614.2760127922165" y="7.48724832214765" name="bottom"/>
+  <anchor x="1044.3819305436691" y="382.812033692176" name="ogonek"/>
+  <anchor x="677.9405720463042" y="7.48724832214765" name="right"/>
+  <anchor x="903.7276717264988" y="1110.5127516778523" name="rtophorn"/>
+  <anchor x="614.2760127922165" y="1110.5127516778523" name="top"/>
+  <anchor x="614.2760127922165" y="7.48724832214765" name="cedilla"/>
+  <outline>
+    <component base="u.smcp"/>
+    <component base="ogonek.U" xScale="0.7402855727219494" yScale="0.7402855727219494" xOffset="438" yOffset="7"/>
+  </outline>
+</glyph>

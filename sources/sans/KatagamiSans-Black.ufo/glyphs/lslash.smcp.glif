@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash.smcp" format="2">
+  <advance width="1084"/>
+  <anchor x="593.3227166343859" y="19.77288590604027" name="bottom"/>
+  <anchor x="416.71678933381384" y="559.0" name="cross"/>
+  <anchor x="597.6654853384982" y="650.9219375703797" name="dot"/>
+  <anchor x="670.044963740372" y="1098.2271140939597" name="raccent"/>
+  <anchor x="368.2225388045583" y="1098.2271140939597" name="top"/>
+  <anchor x="593.3227166343859" y="19.77288590604027" name="cedilla"/>
+  <anchor x="786.5759239673888" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="172.58377766767262" y="0.0" type="line"/>
+      <point x="1012.7009214071438" y="0.0" type="line"/>
+      <point x="1012.7009214071438" y="275.5028714021891" type="line"/>
+      <point x="563.9047276284851" y="275.5028714021891" type="line"/>
+      <point x="563.9047276284851" y="1118.0" type="line"/>
+      <point x="172.58377766767262" y="1118.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="34.338973920093686" y="231.59962098316822" type="line"/>
+      <point x="810.6753212918336" y="642.3582581239622" type="line"/>
+      <point x="810.6753212918336" y="923.3139130017875" type="line"/>
+      <point x="34.338973920093686" y="512.5552758609934" type="line"/>
+    </contour>
+  </outline>
+</glyph>

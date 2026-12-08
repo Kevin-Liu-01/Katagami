@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dasiapneumatacyrilliccmb" format="2">
+  <unicode hex="0485"/>
+  <anchor x="-546" y="1118" name="_top"/>
+  <anchor x="-546" y="1626" name="top"/>
+  <outline>
+    <contour>
+      <point x="-504" y="1301" type="line"/>
+      <point x="-421" y="1369" type="line"/>
+      <point x="-482" y="1484" type="line"/>
+      <point x="-479" y="1626" type="line"/>
+      <point x="-670" y="1626" type="line"/>
+      <point x="-670" y="1502" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorntilde" format="2">
+  <advance width="1232"/>
+  <unicode hex="1EEF"/>
+  <anchor x="506.0" y="0" name="bottom"/>
+  <anchor x="906.0" y="0" name="ogonek"/>
+  <anchor x="1045.0" y="1118" name="rtophorn"/>
+  <anchor x="754.0" y="1498" name="top"/>
+  <anchor x="506.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="uhorn"/>
+    <component base="tildecomb" xOffset="95.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="peso" format="2">
+  <advance width="1268"/>
+  <unicode hex="20B1"/>
+  <outline>
+    <contour>
+      <point x="232" y="0" type="line"/>
+      <point x="278" y="0" type="line"/>
+      <point x="278" y="1444" type="line"/>
+      <point x="646" y="1444" type="line" smooth="yes"/>
+      <point x="929.44" y="1444.0"/>
+      <point x="1026.0" y="1329.08"/>
+      <point x="1026" y="1006" type="curve" smooth="yes"/>
+      <point x="1026.0" y="684.28"/>
+      <point x="929.44" y="568.0"/>
+      <point x="646" y="568" type="curve" smooth="yes"/>
+      <point x="256" y="568" type="line"/>
+      <point x="256" y="522" type="line"/>
+      <point x="646" y="522" type="line" smooth="yes"/>
+      <point x="960.48" y="522.0"/>
+      <point x="1072.0" y="650.52"/>
+      <point x="1072" y="1006" type="curve" smooth="yes"/>
+      <point x="1072.0" y="1362.8400000000001"/>
+      <point x="960.48" y="1490.0"/>
+      <point x="646" y="1490" type="curve" smooth="yes"/>
+      <point x="232" y="1490" type="line"/>
+    </contour>
+    <contour>
+      <point x="76" y="827" type="line"/>
+      <point x="1228" y="827" type="line"/>
+      <point x="1228" y="873" type="line"/>
+      <point x="76" y="873" type="line"/>
+    </contour>
+    <contour>
+      <point x="76" y="1139" type="line"/>
+      <point x="1228" y="1139" type="line"/>
+      <point x="1228" y="1185" type="line"/>
+      <point x="76" y="1185" type="line"/>
+    </contour>
+  </outline>
+</glyph>

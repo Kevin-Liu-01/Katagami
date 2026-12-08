@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tedescendercyrillic" format="2">
+  <advance width="954"/>
+  <unicode hex="04AD"/>
+  <anchor x="568" y="0" name="cyrtic"/>
+  <anchor x="477" y="1118" name="top"/>
+  <anchor x="477" y="-320" name="bottom"/>
+  <outline>
+    <component base="tecyrillic"/>
+    <component base="_part.cyrtic" xOffset="409"/>
+  </outline>
+</glyph>

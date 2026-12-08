@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron.smcp" format="2">
+  <advance width="950"/>
+  <anchor x="513.956607720373" y="2.2969127516778527" name="bottom"/>
+  <anchor x="326.3962387279853" y="559.0" name="cross"/>
+  <anchor x="497.51705346606013" y="561.2417573983154" name="dot"/>
+  <anchor x="512.4621027881627" y="1115.7030872483222" name="raccent"/>
+  <anchor x="228.50616566821313" y="1115.7030872483222" name="top"/>
+  <anchor x="513.956607720373" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="697.0334619161299" y="2.2969127516778527" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="204.08257213639024" y="0.0" type="line"/>
+      <point x="824.1145992414755" y="0.0" type="line"/>
+      <point x="824.1145992414755" y="38.9674389441917" type="line"/>
+      <point x="251.48008941579207" y="38.9674389441917" type="line"/>
+      <point x="251.48008941579207" y="1118.0" type="line"/>
+      <point x="204.08257213639024" y="1118.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="507.46707337507326" y="883.2524149362641" type="line"/>
+      <point x="547.1384908540443" y="883.2524149362641" type="line"/>
+      <point x="558.0253795927898" y="1170.3076726273591" type="line"/>
+      <point x="507.46707337507326" y="1170.3076726273591" type="line"/>
+    </contour>
+  </outline>
+</glyph>

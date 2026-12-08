@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzaltone" format="2">
+  <advance width="2439"/>
+  <unicode hex="02A3"/>
+  <anchor x="652" y="0" name="bottom"/>
+  <anchor x="938" y="1304" name="cross"/>
+  <anchor x="484" y="1304" name="top"/>
+  <anchor x="1220" y="1490" name="topbar"/>
+  <anchor x="1220" y="0" name="bottomr"/>
+  <anchor x="1338" y="1490" name="raccent"/>
+  <anchor x="652" y="0" name="cedilla"/>
+  <anchor x="1872" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1345" y="0" type="line"/>
+      <point x="2325" y="0" type="line"/>
+      <point x="2325" y="306" type="line"/>
+      <point x="1863" y="306" type="line"/>
+      <point x="1863" y="312" type="line"/>
+      <point x="2307" y="872" type="line"/>
+      <point x="2307" y="1118" type="line"/>
+      <point x="1138" y="1118" type="line"/>
+      <point x="1138" y="812" type="line"/>
+      <point x="1833" y="812" type="line"/>
+      <point x="1833" y="806" type="line"/>
+      <point x="1345" y="222" type="line"/>
+    </contour>
+    <component base="d"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>d</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

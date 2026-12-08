@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colontriangularmod" format="2">
+  <advance width="646"/>
+  <unicode hex="02D0"/>
+  <anchor x="322" y="1118" name="top"/>
+  <anchor x="322" y="0" name="bottom"/>
+  <anchor x="322" y="0" name="cedilla"/>
+  <anchor x="443" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="120" y="1082" type="line"/>
+      <point x="308" y="776" type="line"/>
+      <point x="334" y="776" type="line"/>
+      <point x="524" y="1082" type="line"/>
+    </contour>
+    <contour>
+      <point x="120" y="0" type="line"/>
+      <point x="524" y="0" type="line"/>
+      <point x="334" y="306" type="line"/>
+      <point x="308" y="306" type="line"/>
+    </contour>
+  </outline>
+</glyph>

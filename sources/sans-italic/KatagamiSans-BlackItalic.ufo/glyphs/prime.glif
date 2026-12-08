@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="prime" format="2">
+  <advance width="652"/>
+  <unicode hex="2032"/>
+  <outline>
+    <contour>
+      <point x="186.0" y="884" type="line"/>
+      <point x="454.0" y="884" type="line"/>
+      <point x="674.0" y="1490" type="line"/>
+      <point x="338.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

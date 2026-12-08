@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotereversed.ss08" format="2">
+  <advance width="434"/>
+  <outline>
+    <contour>
+      <point x="415.7861341490631" y="1102.0" type="line"/>
+      <point x="390.7801679742535" y="1552.0" type="line"/>
+      <point x="340.7801679742535" y="1552.0" type="line"/>
+      <point x="374.7861341490631" y="1102.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>quoteright.ss08</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

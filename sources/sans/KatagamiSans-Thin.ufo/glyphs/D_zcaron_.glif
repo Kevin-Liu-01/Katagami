@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dzcaron_" format="2">
+  <advance width="2493"/>
+  <unicode hex="01C5"/>
+  <anchor x="1900" y="0" name="bottom"/>
+  <anchor x="1915" y="558" name="cross"/>
+  <anchor x="1915" y="1557" name="top"/>
+  <anchor x="232" y="1490" name="topl"/>
+  <anchor x="2294" y="0" name="bottomr"/>
+  <anchor x="1900" y="0" name="cedilla"/>
+  <anchor x="1881" y="0" name="ogonek"/>
+  <outline>
+    <component base="D"/>
+    <component base="zcaron" xOffset="1394"/>
+  </outline>
+</glyph>

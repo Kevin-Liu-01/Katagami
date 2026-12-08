@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="interrobang" format="2">
+  <advance width="1038"/>
+  <unicode hex="203D"/>
+  <outline>
+    <contour>
+      <point x="390.65760136738686" y="418" type="line"/>
+      <point x="518.6576013673869" y="418" type="line"/>
+      <point x="519.6508949262214" y="424" type="line"/>
+      <point x="544.3176849706141" y="573"/>
+      <point x="556.1051909559839" y="614"/>
+      <point x="736.322279309117" y="718" type="curve" smooth="yes"/>
+      <point x="878.0628402063289" y="801"/>
+      <point x="998.57749420658" y="937"/>
+      <point x="1027.5485563392558" y="1112" type="curve" smooth="yes"/>
+      <point x="1073.8492800950662" y="1391.68"/>
+      <point x="981.2370290752845" y="1510.0"/>
+      <point x="671.4370290752845" y="1510" type="curve" smooth="yes"/>
+      <point x="379.00613476634146" y="1510.0"/>
+      <point x="229.21395127106396" y="1378.016"/>
+      <point x="174.5418498980905" y="1118" type="curve"/>
+      <point x="356.5418498980905" y="1118" type="line"/>
+      <point x="398.11481924892263" y="1294.3626315789475"/>
+      <point x="498.44028969684246" y="1358.0"/>
+      <point x="646.2735922514746" y="1358" type="curve" smooth="yes"/>
+      <point x="805.5402589181413" y="1358.0"/>
+      <point x="884.3185834729322" y="1297.8666666666668"/>
+      <point x="854.5418498980905" y="1118" type="curve" smooth="yes"/>
+      <point x="832.192744824312" y="983"/>
+      <point x="769.7832817800448" y="902"/>
+      <point x="639.2082698093052" y="820" type="curve" smooth="yes"/>
+      <point x="472.8256325296997" y="715"/>
+      <point x="414.66219570588976" y="563"/>
+      <point x="391.65089492622144" y="424" type="curve"/>
+    </contour>
+    <contour>
+      <point x="390.65760136738686" y="418" type="line"/>
+      <point x="518.6576013673869" y="418" type="line"/>
+      <point x="651.5753821039175" y="1088" type="line"/>
+      <point x="479.5753821039175" y="1088" type="line"/>
+    </contour>
+    <component base="period" xOffset="181.6618255727118"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

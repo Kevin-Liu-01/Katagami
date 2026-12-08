@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcedilla.smcp" format="2">
+  <advance width="1205"/>
+  <anchor x="551.2557637872168" y="19.77288590604027" name="bottom"/>
+  <anchor x="333.0750640926084" y="559.0" name="cross"/>
+  <anchor x="495.66832437457765" y="1098.2271140939597" name="top"/>
+  <anchor x="149.6365140308995" y="1098.2271140939597" name="topl"/>
+  <anchor x="551.2557637872168" y="19.77288590604027" name="cedilla"/>
+  <anchor x="879.9164993144453" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <component base="d.smcp"/>
+    <component base="commaaccent" xOffset="271.2557637872168" yOffset="19.77288590604027"/>
+  </outline>
+</glyph>

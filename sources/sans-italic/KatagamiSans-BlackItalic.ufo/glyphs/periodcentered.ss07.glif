@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="periodcentered.ss07" format="2">
+  <advance width="764"/>
+  <unicode hex="E2B1"/>
+  <anchor x="72.0" y="705" name="_centerr"/>
+  <outline>
+    <component base="period" xOffset="87.0" yOffset="526"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>period.ss07</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

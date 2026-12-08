@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ndotbelow.ss07" format="2">
+  <advance width="1196"/>
+  <unicode hex="E24D"/>
+  <anchor x="598" y="0" name="bottom"/>
+  <anchor x="998" y="0" name="bottomr"/>
+  <anchor x="198" y="0" name="lfthook"/>
+  <anchor x="600" y="1118" name="top"/>
+  <anchor x="244" y="1118" name="topr"/>
+  <outline>
+    <component base="n"/>
+    <component base="dotbelow" xOffset="412"/>
+  </outline>
+</glyph>

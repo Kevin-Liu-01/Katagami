@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0332" format="2">
+  <unicode hex="0332"/>
+  <anchor x="-467" y="0" name="_bottom"/>
+  <anchor x="-467" y="-166" name="bottom"/>
+  <outline>
+    <component base="underscore" xOffset="-934"/>
+  </outline>
+</glyph>

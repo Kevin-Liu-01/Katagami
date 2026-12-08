@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="largerighthook" format="2">
+  <advance width="1083"/>
+  <unicode hex="E10F"/>
+  <outline>
+    <contour>
+      <point x="384" y="-89" type="line"/>
+      <point x="491" y="-89" type="line" smooth="yes"/>
+      <point x="870.76" y="-89.0"/>
+      <point x="1019.0" y="49.039999999999964"/>
+      <point x="1019" y="412" type="curve" smooth="yes"/>
+      <point x="1019.0" y="777.88"/>
+      <point x="870.76" y="920.0"/>
+      <point x="494" y="920" type="curve" smooth="yes"/>
+      <point x="162.60000000000002" y="920.0"/>
+      <point x="64.0" y="754.568"/>
+      <point x="64" y="389" type="curve"/>
+      <point x="153" y="389" type="line"/>
+      <point x="153.0" y="620.96"/>
+      <point x="241.4" y="743.0"/>
+      <point x="491" y="743" type="curve" smooth="yes"/>
+      <point x="738.56" y="743.0"/>
+      <point x="829.0" y="654.6"/>
+      <point x="829" y="412" type="curve" smooth="yes"/>
+      <point x="829.0" y="172.0"/>
+      <point x="739.24" y="87.0"/>
+      <point x="491" y="87" type="curve" smooth="yes"/>
+      <point x="384" y="87" type="line"/>
+    </contour>
+  </outline>
+</glyph>

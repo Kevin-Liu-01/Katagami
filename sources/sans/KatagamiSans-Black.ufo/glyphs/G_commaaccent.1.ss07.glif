@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gcommaaccent.1.ss07" format="2">
+  <advance width="1482"/>
+  <anchor x="741" y="0" name="bottom"/>
+  <anchor x="1137" y="434" name="cross"/>
+  <anchor x="745" y="1490" name="top"/>
+  <anchor x="1373" y="998" name="topr"/>
+  <outline>
+    <component base="G.1"/>
+    <component base="commaaccent" xOffset="464"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>G.1</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>commaaccent.ss07</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

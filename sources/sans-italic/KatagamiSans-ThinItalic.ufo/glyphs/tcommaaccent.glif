@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcommaaccent" format="2">
+  <advance width="494"/>
+  <unicode hex="021B"/>
+  <anchor x="219.0" y="0" name="bottom"/>
+  <anchor x="219.0" y="0" name="cedilla"/>
+  <anchor x="362.0" y="4" name="lfthook"/>
+  <anchor x="335.0" y="1384" name="top"/>
+  <anchor x="277.0" y="1526" name="raccent"/>
+  <anchor x="272.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="t"/>
+    <component base="commaaccent.ss07" xOffset="52.0"/>
+  </outline>
+</glyph>

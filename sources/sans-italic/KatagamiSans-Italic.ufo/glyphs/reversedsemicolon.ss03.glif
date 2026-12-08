@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="reversedsemicolon.ss03" format="2">
+  <advance width="590"/>
+  <unicode hex="EE8A"/>
+  <outline>
+    <contour>
+      <point x="229.9314550556343" y="-305.0" type="curve"/>
+      <point x="290.3924575265621" y="-213.0" type="line"/>
+      <point x="184.27896464258504" y="-151.2667052538311"/>
+      <point x="143.16917107674846" y="-102.07699539379473"/>
+      <point x="169.7687584981802" y="66.0" type="curve" smooth="yes"/>
+      <point x="171.41754132173915" y="74.0"/>
+      <point x="170.0864434687943" y="73.0"/>
+      <point x="172.0730305864635" y="79.0" type="curve"/>
+      <point x="153.0730305864635" y="79.0" type="line"/>
+      <point x="145.63748712884325" y="31.695534111393044"/>
+      <point x="165.65223750271537" y="-17.0"/>
+      <point x="216.28763670375616" y="-17.0" type="curve" smooth="yes"/>
+      <point x="291.6343322672114" y="-17.0"/>
+      <point x="346.56135468116486" y="28.80983914315243"/>
+      <point x="361.6614554395338" y="114.0" type="curve" smooth="yes"/>
+      <point x="377.0399849202778" y="200.7609707491688"/>
+      <point x="338.16125107417906" y="250.0"/>
+      <point x="244.69076344003588" y="250.0" type="curve" smooth="yes"/>
+      <point x="142.34155584892153" y="250.0"/>
+      <point x="82.14881672371516" y="191.05908908251627"/>
+      <point x="60.782171380511045" y="60.0" type="curve" smooth="yes"/>
+      <point x="26.7343160949153" y="-149.297547161151"/>
+      <point x="104.58336257536277" y="-242.04062329255157"/>
+    </contour>
+    <contour>
+      <point x="425.7744632362169" y="809.0" type="line"/>
+      <point x="464.5891651194262" y="1041.0" type="line"/>
+      <point x="230.58916511942618" y="1041.0" type="line"/>
+      <point x="191.7744632362169" y="809.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>semicolon.ss03</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="g.subs" format="2">
+  <advance width="896"/>
+  <unicode hex="E0AD"/>
+  <anchor x="250.0" y="-533" name="bottom"/>
+  <anchor x="600.0" y="6" name="cross"/>
+  <anchor x="400.0" y="317" name="top"/>
+  <anchor x="738.0" y="317" name="topr"/>
+  <outline>
+    <component base="g.sups" xOffset="-199.0" yOffset="-1200"/>
+  </outline>
+</glyph>

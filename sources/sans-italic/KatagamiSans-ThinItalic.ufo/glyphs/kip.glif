@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kip" format="2">
+  <advance width="1240"/>
+  <unicode hex="20AD"/>
+  <outline>
+    <contour>
+      <point x="1208.0" y="802" type="line"/>
+      <point x="82.0" y="802" type="line"/>
+      <point x="76.0" y="754" type="line"/>
+      <point x="1202.0" y="754" type="line"/>
+    </contour>
+    <contour>
+      <point x="488.0" y="1490" type="line"/>
+      <point x="440.0" y="1490" type="line"/>
+      <point x="194.0" y="0" type="line"/>
+      <point x="240.0" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1300.0" y="1490" type="line"/>
+      <point x="1230.0" y="1490" type="line"/>
+      <point x="388.0" y="770" type="line"/>
+      <point x="362.0" y="770" type="line"/>
+      <point x="346.0" y="674" type="line"/>
+      <point x="472.0" y="780" type="line"/>
+      <point x="476.0" y="784" type="line"/>
+    </contour>
+    <contour>
+      <point x="1028.0" y="0" type="line"/>
+      <point x="1086.0" y="0" type="line"/>
+      <point x="482.0" y="816" type="line"/>
+      <point x="450.0" y="782" type="line"/>
+    </contour>
+  </outline>
+</glyph>

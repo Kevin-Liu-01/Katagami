@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrowheadrightabovecomb" format="2">
+  <unicode hex="0350"/>
+  <anchor x="-394.4581501019095" y="1118" name="_top"/>
+  <anchor x="-251.75497548267154" y="1980" name="top"/>
+  <outline>
+    <component base="arrowheadrightmod" xOffset="-862.0" yOffset="666"/>
+  </outline>
+</glyph>

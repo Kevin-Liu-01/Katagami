@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lmidtilde" format="2">
+  <advance width="576"/>
+  <unicode hex="026B"/>
+  <anchor x="364" y="0" name="bottom"/>
+  <anchor x="314" y="745" name="centerr"/>
+  <anchor x="292" y="768" name="cross"/>
+  <anchor x="452" y="1490" name="raccent"/>
+  <anchor x="288" y="870" name="top"/>
+  <anchor x="364" y="0" name="cedilla"/>
+  <anchor x="455" y="0" name="ogonek"/>
+  <outline>
+    <component base="l" xOffset="70"/>
+    <component base="_tildecross.cn" xOffset="-42"/>
+  </outline>
+</glyph>

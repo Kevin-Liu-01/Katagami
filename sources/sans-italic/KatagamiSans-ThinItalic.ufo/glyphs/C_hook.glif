@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Chook" format="2">
+  <advance width="1387"/>
+  <unicode hex="0187"/>
+  <anchor x="624.4581501019095" y="0" name="cedilla"/>
+  <anchor x="742.7921003238727" y="745" name="center"/>
+  <anchor x="871.1260505458358" y="1490" name="top"/>
+  <anchor x="1319.9802508096818" y="1024" name="topr"/>
+  <anchor x="698.4581501019095" y="0" name="bottom"/>
+  <anchor x="1086.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="C"/>
+    <component base="_part.top_r_hook_C" xOffset="1127.0"/>
+  </outline>
+</glyph>

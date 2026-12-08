@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eta.smcp" format="2">
+  <advance width="1198"/>
+  <anchor x="507.4143783590703" y="2.3136527109140546" name="bottom"/>
+  <anchor x="136.04107016755938" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="895.9739764668888" y="2.3136527109140546" name="cyrtic"/>
+  <anchor x="861.6013966342741" y="2.3136527109140546" name="lfthook"/>
+  <anchor x="895.9739764668888" y="2.3136527109140546" name="right"/>
+  <anchor x="301.92612935974336" y="1115.686347289086" name="tonos"/>
+  <anchor x="691.9801874602841" y="1115.686347289086" name="top"/>
+  <anchor x="740.145250726383" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="111.1918764153221" y="0.0" type="line"/>
+      <point x="158.62984172180717" y="0.0" type="line"/>
+      <point x="249.79190127787226" y="551.4557373145576" type="line"/>
+      <point x="946.5976739480706" y="551.4557373145576" type="line"/>
+      <point x="855.4356143920055" y="0.0" type="line"/>
+      <point x="901.3737964655955" y="0.0" type="line"/>
+      <point x="1086.7082294113102" y="1118.0" type="line"/>
+      <point x="1040.7670998694807" y="1118.0" type="line"/>
+      <point x="953.3411902952213" y="590.4556225690004" type="line"/>
+      <point x="256.5354174734057" y="590.4556225690004" type="line"/>
+      <point x="343.9613270476648" y="1118.0" type="line"/>
+      <point x="296.5263093610366" y="1118.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

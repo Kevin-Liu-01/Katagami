@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eacute" format="2">
+  <advance width="1301"/>
+  <unicode hex="00C9"/>
+  <anchor x="553.4581501019095" y="0" name="bottom"/>
+  <anchor x="555.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1099.4581501019095" y="0" name="ogonek"/>
+  <anchor x="250.12605054583588" y="1490" name="tonos"/>
+  <anchor x="877.9407524290452" y="1954" name="top"/>
+  <outline>
+    <component base="E"/>
+    <component base="acutecomb" xOffset="537.5842006477454" yOffset="372"/>
+  </outline>
+</glyph>

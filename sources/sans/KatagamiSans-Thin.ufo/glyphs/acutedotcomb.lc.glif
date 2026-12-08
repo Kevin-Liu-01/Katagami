@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedotcomb.lc" format="2">
+  <advance width="356"/>
+  <unicode hex="EECB"/>
+  <anchor x="102" y="1118" name="_top"/>
+  <anchor x="102" y="1844" name="mkmktop_acc"/>
+  <outline>
+    <contour>
+      <point x="40" y="1254" type="line"/>
+      <point x="88" y="1254" type="line"/>
+      <point x="316" y="1536" type="line"/>
+      <point x="258" y="1536" type="line"/>
+    </contour>
+    <component base="dotaccentcomb.ss07" xOffset="-80" yOffset="297"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ezhreversed" format="2">
+  <advance width="1225"/>
+  <unicode hex="01B9"/>
+  <anchor x="673.0" y="1118" name="top"/>
+  <anchor x="432.56297092471544" y="-392" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="430.99999999999994" y="-392" type="curve" smooth="yes"/>
+      <point x="744.2412334801761" y="-392.0"/>
+      <point x="899.3483700440529" y="-242.84"/>
+      <point x="940.0" y="0" type="curve"/>
+      <point x="894.0" y="0" type="line"/>
+      <point x="859.1515787847813" y="-211.20255281950682"/>
+      <point x="708.9687409863338" y="-346.0"/>
+      <point x="439.00000000000006" y="-346" type="curve" smooth="yes"/>
+      <point x="144.11910500091204" y="-346.0"/>
+      <point x="63.98624694334296" y="-219.87784949200005"/>
+      <point x="106.99999999999999" y="42" type="curve" smooth="yes"/>
+      <point x="154.84114285714284" y="327.88"/>
+      <point x="317.56114285714284" y="433.0"/>
+      <point x="646.0" y="433" type="curve" smooth="yes"/>
+      <point x="702.0" y="433" type="line"/>
+      <point x="709.0" y="478" type="line"/>
+      <point x="334.0" y="1071" type="line"/>
+      <point x="334.0" y="1072" type="line"/>
+      <point x="1055.0" y="1072" type="line"/>
+      <point x="1063.0" y="1118" type="line"/>
+      <point x="277.0" y="1118" type="line"/>
+      <point x="271.0" y="1080" type="line"/>
+      <point x="654.0" y="475" type="line"/>
+      <point x="653.0" y="474" type="line"/>
+      <point x="328.0625263157895" y="474.0"/>
+      <point x="112.68842105263154" y="354.47999999999996"/>
+      <point x="60.999999999999986" y="42" type="curve" smooth="yes"/>
+      <point x="11.626329113924044" y="-258.03999999999996"/>
+      <point x="104.106329113924" y="-392.0"/>
+    </contour>
+  </outline>
+</glyph>

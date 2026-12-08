@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.bottomr_descend" format="2">
+  <advance width="490"/>
+  <anchor x="239.0" y="0" name="_bottomr"/>
+  <outline>
+    <contour>
+      <point x="-4.0" y="-418" type="line"/>
+      <point x="170.00000000000003" y="-418" type="line"/>
+      <point x="239.0" y="0" type="line"/>
+      <point x="65.0" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

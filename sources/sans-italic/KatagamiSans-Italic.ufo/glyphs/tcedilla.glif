@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcedilla" format="2">
+  <advance width="672"/>
+  <unicode hex="0163"/>
+  <anchor x="285.0" y="0" name="bottom"/>
+  <anchor x="340.0" y="0" name="cedilla"/>
+  <anchor x="538.0" y="6" name="lfthook"/>
+  <anchor x="416.0" y="1384" name="top"/>
+  <anchor x="651.0" y="1562" name="raccent"/>
+  <anchor x="448.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="t"/>
+    <component base="cedillacomb" xOffset="167.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>cedilla</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>cedillacomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

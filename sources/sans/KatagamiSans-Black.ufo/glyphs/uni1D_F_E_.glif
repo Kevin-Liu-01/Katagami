@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DFE" format="2">
+  <unicode hex="1DFE"/>
+  <anchor x="-541" y="1118" name="_top"/>
+  <anchor x="-541" y="1948" name="top"/>
+  <outline>
+    <component base="arrowheadleftmod" xOffset="-1196" yOffset="606"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>12</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ecircumflexhookabove" format="2">
+  <advance width="1120"/>
+  <unicode hex="1EC3"/>
+  <anchor x="471.4581501019095" y="0" name="bottom"/>
+  <anchor x="475.4581501019095" y="0" name="cedilla"/>
+  <anchor x="894.2368375434514" y="198" name="ogonek"/>
+  <anchor x="656.5418498980905" y="1118" name="top"/>
+  <outline>
+    <component base="e"/>
+    <component base="circumflexhookcomb.cn" xOffset="131.13564647860676"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>circumflexhookcomb.cn</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

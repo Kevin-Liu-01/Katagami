@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotasubcomb" format="2">
+  <unicode hex="EEBB"/>
+  <outline>
+    <contour>
+      <point x="-658.0" y="-58" type="line"/>
+      <point x="-706.0" y="-352" type="line" smooth="yes"/>
+      <point x="-717.3227698541361" y="-426.7302810372987"/>
+      <point x="-689.7420071382899" y="-464.8566294974391"/>
+      <point x="-628.0" y="-466" type="curve" smooth="yes"/>
+      <point x="-615.0" y="-465"/>
+      <point x="-592.0" y="-463"/>
+      <point x="-582.0" y="-460" type="curve"/>
+      <point x="-586.0" y="-414" type="line"/>
+      <point x="-593.0" y="-417"/>
+      <point x="-612.0" y="-419"/>
+      <point x="-622.0" y="-418" type="curve" smooth="yes"/>
+      <point x="-650.1909848890025" y="-419.04411055144453"/>
+      <point x="-665.2774867621029" y="-393.5856386405878"/>
+      <point x="-658.0" y="-352" type="curve" smooth="yes"/>
+      <point x="-610.0" y="-58" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04FA" format="2">
+  <advance width="1320"/>
+  <unicode hex="04FA"/>
+  <anchor x="480" y="745" name="cross"/>
+  <anchor x="620" y="0" name="cyrtic"/>
+  <anchor x="758" y="1490" name="top"/>
+  <anchor x="642" y="-436" name="bottom"/>
+  <outline>
+    <component base="Ge-cy" xOffset="120"/>
+    <component base="crossbar.uc" xOffset="-30"/>
+    <component base="_part.cyrtic_hook" xOffset="130"/>
+  </outline>
+</glyph>

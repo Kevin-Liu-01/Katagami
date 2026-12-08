@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Umacrondieresis" format="2">
+  <advance width="1472"/>
+  <unicode hex="1E7A"/>
+  <anchor x="643.0" y="0" name="bottom"/>
+  <anchor x="1263.0" y="504" name="ogonek"/>
+  <anchor x="705.0" y="0" name="right"/>
+  <anchor x="1378.0" y="1490" name="rtophorn"/>
+  <anchor x="1001.0" y="2067" name="top"/>
+  <anchor x="643.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="U"/>
+    <component base="macrondieresiscomb.cn.ss07" xOffset="336.0"/>
+  </outline>
+</glyph>

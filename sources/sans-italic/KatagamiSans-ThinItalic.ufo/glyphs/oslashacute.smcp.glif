@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oslashacute.smcp" format="2">
+  <advance width="1125"/>
+  <anchor x="469.65300329764005" y="-2.1697272672530805" name="bottom"/>
+  <anchor x="562.5590604695699" y="554.5166200218329" name="center"/>
+  <anchor x="990.6952138880284" y="689.7652493632081" name="ogonek"/>
+  <anchor x="325.1894592498541" y="1111.2029673109187" name="tonos"/>
+  <anchor x="654.7178876451385" y="1111.2029673109187" name="top"/>
+  <anchor x="657.1919501196504" y="1126.1475672381425" name="tophorn"/>
+  <anchor x="470.3952220399936" y="2.3136527109140546" name="cedilla"/>
+  <outline>
+    <component base="oslash.smcp"/>
+    <component base="acutecomb" xOffset="484.176037747048" yOffset="-6.797032689081334"/>
+  </outline>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ejectsymbol" format="2">
+  <advance width="1768"/>
+  <unicode hex="23CF"/>
+  <outline>
+    <contour>
+      <point x="82.00000000000001" y="223" type="line"/>
+      <point x="1576.0" y="223" type="line"/>
+      <point x="1624.0" y="513" type="line"/>
+      <point x="130.0" y="513" type="line"/>
+    </contour>
+    <contour>
+      <point x="164.0" y="744" type="line"/>
+      <point x="1666.0" y="744" type="line"/>
+      <point x="1042.0" y="1512" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F98" format="2">
+  <advance width="1796"/>
+  <unicode hex="1F98"/>
+  <anchor x="951.0" y="0" name="bottom"/>
+  <anchor x="454.0" y="0" name="cedilla"/>
+  <anchor x="1471.0" y="0" name="cyrtic"/>
+  <anchor x="1425.0" y="0" name="lfthook"/>
+  <anchor x="1471.0" y="0" name="right"/>
+  <anchor x="676.0" y="1490" name="tonos"/>
+  <anchor x="1198.0" y="1490" name="top"/>
+  <anchor x="1184.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="H" xOffset="290.0"/>
+    <component base="uni1FBE" xOffset="835.0"/>
+    <component base="koronisaccentleft.cn" xOffset="38.0" yOffset="-59"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>H</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -219,6 +219,8 @@ tools/build.sh fetch          # only download and check the sources
 
 The build fetches Inter's sources at a pinned commit into `vendor/inter` and Noto's fonts at a pinned commit into `vendor/noto`. It checks every Noto file against the SHA-256 list in `tools/noto.sha256` and stops on a file that does not match. For the CJK companions it fetches the masters of IBM Plex Sans TC, JP and KR from each release's `sources.zip` into `vendor/plex`, IBM's static Plex Sans JP and TC at a pinned commit, for the `palt` and `vpal` values IBM adds when it exports them, and Frex Sans GB's release into `vendor/frex`, each file checked against the SHA-256 in `tools/build.sh`. The build compiles each Plex font once into `build/cjk-src`, which takes from a few minutes for KR to most of an hour for JP. A proportional member took about 4 minutes on an idle machine in November 2026, most of it in the script merge, and has taken 15 to 40 minutes on a busy one. The build prints how long each stage took, in lines that begin with `timing`. Mono takes a few minutes after Sans.
 
+Katagami Sans's editable sources are committed in [`sources/`](sources/README.md): the three UFO masters of its roman and the three of its Italic, with their designspaces and feature files. `tools/build_sans.py sans` writes them there from Inter's masters, fontmake compiles the fonts from them, and each release commits them with the fonts. `sources/README.md` gives the commands that compile them as they stand. The other members' masters are written into `build/`, which git ignores.
+
 `.venv/bin/python -B tools/check.py` checks the committed fonts against the numbers in this README and in SPEC.md, and tests the build's pure helpers. It builds nothing and takes a few seconds.
 
 After a build, these commands write the website into a checkout of its repository at `KATAGAMI_SITE`, or at `../Katagami-Website` beside this repository.
@@ -238,6 +240,7 @@ After a build, these commands write the website into a checkout of its repositor
 | Path | Contents |
 |---|---|
 | `fonts/` | the built fonts: a variable roman and Italic TTF per member and per CJK companion |
+| `sources/` | Katagami Sans's editable sources: the UFO masters and designspaces of its roman and Italic, which `tools/build_sans.py` writes and fontmake compiles |
 | `tools/build.sh` | fetches and checks the pinned sources, then builds every member or the one named |
 | `tools/kerf_build/profiles.py` | the parameters of Sans, Round, Text and Serif |
 | `tools/build_sans.py` | Inter's masters to a proportional member's, including Serif's serifs and contrast |
@@ -264,7 +267,7 @@ After a build, these commands write the website into a checkout of its repositor
 | `tools/confusables.py` | how alike the characters readers confuse are in each member, scored against IBM Plex Sans, and how densely each member sets |
 | `tools/serif_lab/` | the lab Katagami Serif's terminals were designed in: sheets from pickled masters, with no font build |
 | `tools/logo.py` | the mark: a square cut three times, whose leftover piece is the K |
-| `tools/check.py` | checks the fonts in `fonts/` against the numbers in this README and in SPEC.md and against the members' Google Fonts licenses, and tests the build's pure helpers |
+| `tools/check.py` | checks the fonts in `fonts/` against the numbers in this README and in SPEC.md, against the members' Google Fonts licenses and against the version of the masters in `sources/`, and tests the build's pure helpers |
 | `docs/` | the logo, the README pictures, a Google Fonts article for each family, a Google Fonts license for each member and Katagami Sans's METADATA.pb |
 | `AUTHORS.txt`, `CONTRIBUTORS.txt` | the copyright holders OFL.txt names as The Katagami Project Authors, and the people who contributed |
 | `SPEC.md` | every design decision and its numbers |

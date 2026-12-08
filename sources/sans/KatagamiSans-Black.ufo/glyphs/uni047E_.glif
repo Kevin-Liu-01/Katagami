@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni047E" format="2">
+  <advance width="2144"/>
+  <unicode hex="047E"/>
+  <anchor x="1072" y="1490" name="top"/>
+  <anchor x="1072" y="0" name="bottom"/>
+  <anchor x="1072" y="0" name="cedilla"/>
+  <anchor x="1658" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="584" y="1875" type="line"/>
+      <point x="1560" y="1875" type="line"/>
+      <point x="1560" y="2077" type="line"/>
+      <point x="584" y="2077" type="line"/>
+    </contour>
+    <contour>
+      <point x="584" y="1594" type="line"/>
+      <point x="788" y="1594" type="line"/>
+      <point x="788" y="1956" type="line"/>
+      <point x="584" y="1956" type="line"/>
+    </contour>
+    <contour>
+      <point x="970" y="1594" type="line"/>
+      <point x="1174" y="1594" type="line"/>
+      <point x="1174" y="1956" type="line"/>
+      <point x="970" y="1956" type="line"/>
+    </contour>
+    <contour>
+      <point x="1356" y="1594" type="line"/>
+      <point x="1560" y="1594" type="line"/>
+      <point x="1560" y="1956" type="line"/>
+      <point x="1356" y="1956" type="line"/>
+    </contour>
+    <component base="Omegacyrillic"/>
+  </outline>
+</glyph>

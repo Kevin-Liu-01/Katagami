@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gbreve.smcp" format="2">
+  <advance width="1152"/>
+  <anchor x="565.0387863033196" y="2.2969127516778527" name="bottom"/>
+  <anchor x="774.0303560236026" y="266.824285752894" name="cross"/>
+  <anchor x="565.0387863033196" y="1115.7030872483222" name="top"/>
+  <anchor x="963.7727022170172" y="767.4834380433314" name="topr"/>
+  <anchor x="565.0387863033196" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="805.6540803891718" y="2.2969127516778527" name="ogonek"/>
+  <outline>
+    <component base="g.smcp"/>
+    <component base="brevecomb" xOffset="213.67878630331973" yOffset="-2.296912751677837"/>
+  </outline>
+</glyph>

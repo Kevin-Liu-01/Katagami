@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="whiteSquare" format="2">
+  <advance width="1872"/>
+  <unicode hex="25A1"/>
+  <outline>
+    <contour>
+      <point x="98.0" y="0" type="line"/>
+      <point x="1588.0" y="0" type="line"/>
+      <point x="1836.0" y="1490" type="line"/>
+      <point x="346.0" y="1490" type="line"/>
+    </contour>
+    <contour>
+      <point x="154.0" y="46" type="line"/>
+      <point x="386.0" y="1442" type="line"/>
+      <point x="1782.0" y="1442" type="line"/>
+      <point x="1550.0" y="46" type="line"/>
+    </contour>
+  </outline>
+</glyph>

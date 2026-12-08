@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Endescendercyrillic" format="2">
+  <advance width="1514"/>
+  <unicode hex="04A2"/>
+  <anchor x="752" y="0" name="bottom"/>
+  <anchor x="255" y="0" name="cedilla"/>
+  <anchor x="1272" y="0" name="cyrtic"/>
+  <anchor x="1226" y="0" name="lfthook"/>
+  <anchor x="1272" y="0" name="right"/>
+  <anchor x="232" y="1490" name="tonos"/>
+  <anchor x="752" y="1490" name="top"/>
+  <anchor x="1176" y="0" name="ogonek"/>
+  <outline>
+    <component base="H"/>
+    <component base="_part.cyrtic" xOffset="1208"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>right</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>_part.cyrtic</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

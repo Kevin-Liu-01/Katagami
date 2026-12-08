@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresismacroncomb.uc.ss07" format="2">
+  <advance width="1211"/>
+  <unicode hex="E2D4"/>
+  <anchor x="889.0" y="2152.9" name="top"/>
+  <anchor x="754.0" y="1490" name="_top"/>
+  <outline>
+    <component base="dieresismacroncomb.lc" xOffset="62.0" yOffset="372"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>dieresismacroncomb.lc.ss07</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

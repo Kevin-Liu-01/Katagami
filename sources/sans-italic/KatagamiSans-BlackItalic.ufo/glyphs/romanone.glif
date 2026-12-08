@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="romanone" format="2">
+  <advance width="596"/>
+  <unicode hex="2160"/>
+  <anchor x="203.0" y="0" name="bottom"/>
+  <anchor x="333.0" y="788" name="cross"/>
+  <anchor x="407.0" y="0" name="ogonek"/>
+  <anchor x="433.0" y="0" name="right"/>
+  <anchor x="250.0" y="1490" name="tonos"/>
+  <anchor x="454.0" y="1490" name="top"/>
+  <outline>
+    <component base="I"/>
+  </outline>
+</glyph>

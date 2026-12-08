@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ygrave" format="2">
+  <advance width="1312"/>
+  <unicode hex="1EF2"/>
+  <anchor x="563.0" y="0" name="bottom"/>
+  <anchor x="635.0" y="438" name="cross"/>
+  <anchor x="587.0" y="0" name="ogonek"/>
+  <anchor x="220.0" y="1490" name="tonos"/>
+  <anchor x="879.0" y="1929" name="top"/>
+  <anchor x="563.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="Y"/>
+    <component base="gravecomb" xOffset="353.0" yOffset="372"/>
+  </outline>
+</glyph>

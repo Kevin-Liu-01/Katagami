@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lacute.smcp" format="2">
+  <advance width="950"/>
+  <anchor x="422.14049117433143" y="2.3136527109140546" name="bottom"/>
+  <anchor x="326.2484519125694" y="559.0" name="cross"/>
+  <anchor x="497.8685764956357" y="561.2416899890835" name="dot"/>
+  <anchor x="605.1744511255434" y="1115.686347289086" name="raccent"/>
+  <anchor x="320.40509951229427" y="1115.686347289086" name="top"/>
+  <anchor x="422.14049117433143" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="604.8994193900136" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <component base="l.smcp"/>
+    <component base="acutecomb" xOffset="155.40509951229424" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

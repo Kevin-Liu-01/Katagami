@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f.i.1" format="2">
+  <advance width="542"/>
+  <unicode hex="EE0F"/>
+  <anchor x="128.4581501019095" y="0" name="bottom"/>
+  <anchor x="255.59972563273868" y="768" name="cross"/>
+  <anchor x="482.3900839871268" y="1552" name="top"/>
+  <outline>
+    <contour>
+      <point x="105.4581501019095" y="0" type="line"/>
+      <point x="151.4581501019095" y="0" type="line"/>
+      <point x="366.67175451607346" y="1300" type="line" smooth="yes"/>
+      <point x="390.6691750677626" y="1444.9566666666667"/>
+      <point x="482.94702907528455" y="1510.0"/>
+      <point x="611.4370290752845" y="1510" type="curve" smooth="yes"/>
+      <point x="639.4370290752845" y="1510"/>
+      <point x="660.6092844429224" y="1505"/>
+      <point x="683.1193441046705" y="1496" type="curve"/>
+      <point x="704.4034968694576" y="1540" type="line"/>
+      <point x="679.058986134182" y="1550"/>
+      <point x="654.0522796930165" y="1556"/>
+      <point x="619.0522796930165" y="1556" type="curve" smooth="yes"/>
+      <point x="443.29227969301655" y="1556.0"/>
+      <point x="351.9075259628923" y="1488.68"/>
+      <point x="320.67175451607346" y="1300" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="306.9265992803586" y="1072" type="line"/>
+      <point x="602.9265992803586" y="1072" type="line"/>
+      <point x="610.5418498980905" y="1118" type="line"/>
+      <point x="314.5418498980905" y="1118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

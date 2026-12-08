@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorngrave" format="2">
+  <advance width="1280"/>
+  <unicode hex="1EDD"/>
+  <anchor x="547.0" y="0" name="bottom"/>
+  <anchor x="640.0" y="559" name="center"/>
+  <anchor x="1218.0" y="556" name="ogonek"/>
+  <anchor x="810.0" y="1582" name="top"/>
+  <anchor x="735.0" y="1132" name="tophorn"/>
+  <anchor x="547.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="ohorn"/>
+    <component base="gravecomb" xOffset="123.0"/>
+  </outline>
+</glyph>

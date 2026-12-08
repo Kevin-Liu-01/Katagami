@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pi" format="2">
+  <advance width="1122"/>
+  <unicode hex="03C0"/>
+  <anchor x="653.5418498980905" y="1118" name="top"/>
+  <anchor x="468.4581501019095" y="0" name="bottom"/>
+  <anchor x="468.4581501019095" y="0" name="cedilla"/>
+  <anchor x="781.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="972.0" y="-2" type="curve" smooth="yes"/>
+      <point x="979.0" y="0"/>
+      <point x="984.0" y="1"/>
+      <point x="990.0" y="3" type="curve"/>
+      <point x="985.9999999999999" y="47" type="line"/>
+      <point x="977.0000000000001" y="45"/>
+      <point x="985.9999999999999" y="47"/>
+      <point x="977.0000000000001" y="45" type="curve" smooth="yes"/>
+      <point x="860.0818339368267" y="17.111263140894454"/>
+      <point x="798.2468355525218" y="39.515248062744035"/>
+      <point x="821.0" y="175" type="curve" smooth="yes"/>
+      <point x="973.0" y="1094" type="line"/>
+      <point x="927.0" y="1094" type="line"/>
+      <point x="775.0" y="175" type="line" smooth="yes"/>
+      <point x="745.6569882665249" y="0.0705069735134316"/>
+      <point x="806.9242271092407" y="-36.68983633211608"/>
+    </contour>
+    <contour>
+      <point x="138.0" y="0" type="line"/>
+      <point x="184.0" y="0" type="line"/>
+      <point x="365.0" y="1094" type="line"/>
+      <point x="319.0" y="1094" type="line"/>
+    </contour>
+    <contour>
+      <point x="125.0" y="1072" type="line"/>
+      <point x="1159.0" y="1072" type="line"/>
+      <point x="1167.0" y="1118" type="line"/>
+      <point x="133.0" y="1118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

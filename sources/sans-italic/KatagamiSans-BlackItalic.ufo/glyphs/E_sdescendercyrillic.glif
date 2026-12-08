@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Esdescendercyrillic" format="2">
+  <advance width="1452"/>
+  <unicode hex="04AA"/>
+  <anchor x="647.4514436607441" y="6" name="cedilla"/>
+  <anchor x="774.7921003238727" y="745" name="center"/>
+  <anchor x="901.1260505458358" y="1490" name="top"/>
+  <anchor x="1449.067434544832" y="946" name="topr"/>
+  <anchor x="567.2519923952667" y="-412" name="bottom"/>
+  <outline>
+    <component base="C"/>
+    <component base="cedillacomb" xOffset="287.9932935588346" yOffset="6"/>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i.subs.ccmp" format="2">
+  <advance width="503"/>
+  <anchor x="255" y="-314" name="bottom"/>
+  <anchor x="248" y="40" name="cross"/>
+  <anchor x="393" y="-314" name="ogonek"/>
+  <anchor x="251" y="340" name="top"/>
+  <outline>
+    <component base="i.sups.ccmp" yOffset="-1200"/>
+  </outline>
+</glyph>

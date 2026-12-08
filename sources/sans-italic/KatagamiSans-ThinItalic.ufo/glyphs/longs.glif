@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="longs" format="2">
+  <advance width="542"/>
+  <unicode hex="017F"/>
+  <anchor x="128.4581501019095" y="0" name="bottom"/>
+  <anchor x="255.59972563273868" y="768" name="cross"/>
+  <anchor x="482.3900839871268" y="1552" name="top"/>
+  <anchor x="128.4581501019095" y="0" name="cedilla"/>
+  <anchor x="380.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="_part.f_base" xOffset="-96.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>_part.f_base</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

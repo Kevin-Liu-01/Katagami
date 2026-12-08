@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10058" format="2">
+  <advance width="2292"/>
+  <unicode hex="0409"/>
+  <anchor x="1455.0" y="1176" name="cross"/>
+  <anchor x="1299.1260505458358" y="1490" name="top"/>
+  <anchor x="1052.4581501019095" y="0" name="bottom"/>
+  <anchor x="1052.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1662.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="35.0" y="0" type="line"/>
+      <point x="60.0" y="0" type="line" smooth="yes"/>
+      <point x="291.2593905817174" y="0.0"/>
+      <point x="360.3793905817175" y="112.63999999999999"/>
+      <point x="465.0" y="537" type="curve" smooth="yes"/>
+      <point x="689.0" y="1444" type="line"/>
+      <point x="1412.0" y="1444" type="line"/>
+      <point x="1420.0" y="1490" type="line"/>
+      <point x="655.0" y="1490" type="line"/>
+      <point x="420.0" y="541" type="line" smooth="yes"/>
+      <point x="325.4384256321789" y="159.45504295774515"/>
+      <point x="253.37914159144884" y="46.0"/>
+      <point x="68.00000000000001" y="46" type="curve" smooth="yes"/>
+      <point x="43.0" y="46" type="line"/>
+    </contour>
+    <component base="Softsign-cy" xOffset="1010.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Softsign-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

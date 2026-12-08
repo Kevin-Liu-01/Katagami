@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etilde.smcp" format="2">
+  <advance width="990"/>
+  <anchor x="434.4249523145094" y="2.3136527109140546" name="bottom"/>
+  <anchor x="434.4249523145094" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="751.4895843704893" y="2.3136527109140546" name="ogonek"/>
+  <anchor x="301.9360555497464" y="1115.686347289086" name="tonos"/>
+  <anchor x="619.0006876057263" y="1115.686347289086" name="top"/>
+  <outline>
+    <component base="e.smcp"/>
+    <component base="tildecomb" xOffset="25.164127608152437" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

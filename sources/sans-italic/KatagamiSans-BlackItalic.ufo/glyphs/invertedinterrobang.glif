@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="invertedinterrobang" format="2">
+  <advance width="1230"/>
+  <unicode hex="2E18"/>
+  <outline>
+    <contour>
+      <point x="811.3960501619364" y="652.0" type="line"/>
+      <point x="507.39605016193633" y="652.0" type="line"/>
+      <point x="501.7673866618736" y="618.0" type="line" smooth="yes"/>
+      <point x="482.56371119107126" y="502.0"/>
+      <point x="417.9618734556701" y="444.0"/>
+      <point x="302.6978400143792" y="382.0" type="curve" smooth="yes"/>
+      <point x="145.95727911716722" y="299.0"/>
+      <point x="31.74019076403409" y="195.0"/>
+      <point x="2.4380307784132924" y="18.0" type="curve" smooth="yes"/>
+      <point x="-50.01449108511261" y="-298.8399999999999"/>
+      <point x="91.64297092471537" y="-392.0"/>
+      <point x="476.56297092471544" y="-392.0" type="curve" smooth="yes"/>
+      <point x="834.0409709247156" y="-392.0"/>
+      <point x="1013.4963056818801" y="-270.86400000000003"/>
+      <point x="1071.7221835432003" y="62.0" type="curve"/>
+      <point x="699.7221835432003" y="62.0" type="line"/>
+      <point x="685.0698256288523" y="-26.507719298245547"/>
+      <point x="626.5715459256353" y="-80.0"/>
+      <point x="530.2142359841148" y="-80.0" type="curve" smooth="yes"/>
+      <point x="441.1475693174482" y="-80.0"/>
+      <point x="400.16296074202427" y="-44.066666666666606"/>
+      <point x="414.4112050137517" y="42.0" type="curve" smooth="yes"/>
+      <point x="426.99292342565667" y="118.0"/>
+      <point x="482.4090929110892" y="193.0"/>
+      <point x="582.5276967494038" y="236.0" type="curve" smooth="yes"/>
+      <point x="709.7984366318601" y="292.0"/>
+      <point x="766.0356443084895" y="378.0"/>
+      <point x="805.7673866618736" y="618.0" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="809.3960501619364" y="652.0" type="line"/>
+      <point x="645.3960501619364" y="652.0" type="line"/>
+      <point x="556.9929234256567" y="118.0" type="line"/>
+      <point x="812.9929234256567" y="118.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="951.7564560153833" y="1118.0" type="line"/>
+      <point x="543.7564560153833" y="1118.0" type="line"/>
+      <point x="479.75645601538326" y="734.0" type="line"/>
+      <point x="887.7564560153833" y="734.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>interrobang</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

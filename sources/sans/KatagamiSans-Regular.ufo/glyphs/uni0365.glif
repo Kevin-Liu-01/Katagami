@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0365" format="2">
+  <unicode hex="0365"/>
+  <anchor x="-561" y="1118" name="_top"/>
+  <anchor x="-561" y="1959" name="top"/>
+  <outline>
+    <contour>
+      <point x="-492" y="1754" type="line"/>
+      <point x="-626" y="1754" type="line"/>
+      <point x="-626" y="1202" type="line"/>
+      <point x="-492" y="1202" type="line"/>
+    </contour>
+    <contour>
+      <point x="-638" y="1887" type="curve" smooth="yes"/>
+      <point x="-638.0" y="1844.5544444444445"/>
+      <point x="-612.2088888888889" y="1816.0"/>
+      <point x="-561" y="1816" type="curve" smooth="yes"/>
+      <point x="-508.87" y="1816.0"/>
+      <point x="-484.0" y="1844.5544444444445"/>
+      <point x="-484" y="1887" type="curve" smooth="yes"/>
+      <point x="-484.0" y="1929.56"/>
+      <point x="-508.84" y="1959.0"/>
+      <point x="-559" y="1959" type="curve" smooth="yes"/>
+      <point x="-612.24" y="1959.0"/>
+      <point x="-638.0" y="1929.56"/>
+    </contour>
+  </outline>
+</glyph>

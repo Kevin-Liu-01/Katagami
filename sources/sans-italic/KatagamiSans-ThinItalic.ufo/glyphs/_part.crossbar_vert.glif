@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.crossbar_vert" format="2">
+  <advance width="303"/>
+  <anchor x="181.0" y="745" name="_cross"/>
+  <outline>
+    <contour>
+      <point x="113.0" y="467" type="line"/>
+      <point x="159.0" y="467" type="line"/>
+      <point x="251.0" y="1021" type="line"/>
+      <point x="205.0" y="1021" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni047F.smcp" format="2">
+  <advance width="1283"/>
+  <anchor x="641.7367794243503" y="1115.7030872483222" name="top"/>
+  <anchor x="641.7367794243503" y="2.2969127516778527" name="bottom"/>
+  <anchor x="641.7367794243503" y="2.2969127516778527" name="cedilla"/>
+  <anchor x="901.0333851628305" y="2.2969127516778527" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="371" y="1360" type="line"/>
+      <point x="913" y="1360" type="line"/>
+      <point x="913" y="1383" type="line"/>
+      <point x="371" y="1383" type="line"/>
+    </contour>
+    <contour>
+      <point x="371" y="1222" type="line"/>
+      <point x="401" y="1222" type="line"/>
+      <point x="401" y="1369" type="line"/>
+      <point x="371" y="1369" type="line"/>
+    </contour>
+    <contour>
+      <point x="627" y="1222" type="line"/>
+      <point x="657" y="1222" type="line"/>
+      <point x="657" y="1369" type="line"/>
+      <point x="627" y="1369" type="line"/>
+    </contour>
+    <contour>
+      <point x="883" y="1222" type="line"/>
+      <point x="913" y="1222" type="line"/>
+      <point x="913" y="1369" type="line"/>
+      <point x="883" y="1369" type="line"/>
+    </contour>
+    <component base="omegacyrillic.smcp"/>
+  </outline>
+</glyph>

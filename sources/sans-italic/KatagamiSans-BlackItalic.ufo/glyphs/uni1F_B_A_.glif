@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FBA" format="2">
+  <advance width="1628"/>
+  <unicode hex="1FBA"/>
+  <anchor x="717.4581501019095" y="0" name="bottom"/>
+  <anchor x="1489.4581501019095" y="0" name="ogonek"/>
+  <anchor x="630.1260505458358" y="1490" name="tonos"/>
+  <anchor x="964.1260505458358" y="1490" name="top"/>
+  <anchor x="717.4581501019095" y="0" name="cedilla"/>
+  <outline>
+    <component base="A" xOffset="0.4581501019094958"/>
+    <component base="uni1FEF.tonos" xOffset="-365.6078039102107"/>
+  </outline>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="horncomb" format="2">
+  <unicode hex="031B"/>
+  <anchor x="-158" y="1118" name="_top"/>
+  <anchor x="-158" y="1274" name="top"/>
+  <outline>
+    <contour>
+      <point x="-108" y="1274" type="curve"/>
+      <point x="-154" y="1274" type="line"/>
+      <point x="-157" y="1139"/>
+      <point x="-169" y="1084"/>
+      <point x="-208" y="1016" type="curve"/>
+      <point x="-184" y="994" type="line"/>
+      <point x="-132" y="1041"/>
+      <point x="-112" y="1113"/>
+    </contour>
+  </outline>
+</glyph>

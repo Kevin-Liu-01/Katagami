@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kadescendercyrillic.smcp" format="2">
+  <advance width="1045"/>
+  <anchor x="915.231182018828" y="2.2969127516778527" name="cyrtic"/>
+  <anchor x="519.1873749831088" y="1115.7030872483222" name="top"/>
+  <anchor x="614.8356906445656" y="-236.82387640196387" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="204.08257213639024" y="0.0" type="line"/>
+      <point x="249.9407493356155" y="0.0" type="line"/>
+      <point x="249.9407493356155" y="552.2195724516914" type="line"/>
+      <point x="447.68550589352265" y="552.2195724516914" type="line"/>
+      <point x="890.806218293865" y="0.0" type="line"/>
+      <point x="948.8661832399945" y="0.0" type="line"/>
+      <point x="487.70105199326997" y="571.6976492490274" type="line"/>
+      <point x="931.7340768164003" y="1118.0" type="line"/>
+      <point x="873.6324131559462" y="1118.0" type="line"/>
+      <point x="447.69850747602186" y="591.187011395883" type="line"/>
+      <point x="249.9407493356155" y="591.187011395883" type="line"/>
+      <point x="249.9407493356155" y="1118.0" type="line"/>
+      <point x="204.08257213639024" y="1118.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="979.7306319535156" y="-239.12078915364174" type="line"/>
+      <point x="1025.5888091527409" y="-239.12078915364174" type="line"/>
+      <point x="1025.5888091527409" y="38.9674389441917" type="line"/>
+      <point x="899.0273656141616" y="38.9674389441917" type="line"/>
+      <point x="899.0273656141616" y="0.0" type="line"/>
+      <point x="979.7306319535156" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

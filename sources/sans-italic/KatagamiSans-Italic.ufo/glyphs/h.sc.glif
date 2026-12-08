@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="h.sc" format="2">
+  <advance width="1206"/>
+  <unicode hex="029C"/>
+  <anchor x="510.0" y="0" name="bottom"/>
+  <anchor x="955.0" y="0" name="cyrtic"/>
+  <anchor x="775.0" y="0" name="lfthook"/>
+  <anchor x="695.0" y="1118" name="top"/>
+  <anchor x="510.0" y="0" name="cedilla"/>
+  <anchor x="777.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="925.0" y="657" type="line"/>
+      <point x="312.0" y="657" type="line"/>
+      <point x="284.0" y="491" type="line"/>
+      <point x="897.0" y="491" type="line"/>
+    </contour>
+    <contour>
+      <point x="431.0" y="1118" type="line"/>
+      <point x="251.0" y="1118" type="line"/>
+      <point x="66.0" y="0" type="line"/>
+      <point x="246.0" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1140.0" y="1118" type="line"/>
+      <point x="960.0" y="1118" type="line"/>
+      <point x="775.0" y="0" type="line"/>
+      <point x="955.0" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.script</key>
+      <string>latin</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Small</string>
+    </dict>
+  </lib>
+</glyph>

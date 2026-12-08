@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Scedilla" format="2">
+  <advance width="1381"/>
+  <unicode hex="015E"/>
+  <anchor x="699" y="0" name="bottom"/>
+  <anchor x="695" y="0" name="cedilla"/>
+  <anchor x="692" y="1490" name="top"/>
+  <anchor x="1070" y="0" name="ogonek"/>
+  <outline>
+    <component base="S"/>
+    <component base="cedillacomb" xOffset="247"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>cedilla</string>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>cedillacomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

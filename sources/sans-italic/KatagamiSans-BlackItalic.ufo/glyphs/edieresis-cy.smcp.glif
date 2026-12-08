@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="edieresis-cy.smcp" format="2">
+  <advance width="1309"/>
+  <anchor x="545.5581128765539" y="0.0" name="bottom"/>
+  <anchor x="730.8909987825941" y="1118.0" name="top"/>
+  <anchor x="545.5581128765539" y="0.0" name="cedilla"/>
+  <anchor x="874.5488590604027" y="0.0" name="ogonek"/>
+  <outline>
+    <component base="ereversedcyrillic.smcp"/>
+    <component base="dieresiscomb.ss07" xOffset="-26.109001217405876"/>
+  </outline>
+</glyph>

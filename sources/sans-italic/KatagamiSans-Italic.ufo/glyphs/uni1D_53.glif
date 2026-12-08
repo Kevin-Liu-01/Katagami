@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1D53" format="2">
+  <advance width="744"/>
+  <unicode hex="1D53"/>
+  <anchor x="527.1260505458358" y="1490" name="top"/>
+  <anchor x="280.4581501019095" y="0" name="bottom"/>
+  <anchor x="280.4581501019095" y="0" name="cedilla"/>
+  <anchor x="455.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="176.69398594223213" y="1131" type="line"/>
+      <point x="162.8706483730311" y="983.3249938913539"/>
+      <point x="234.0245619131735" y="886.0"/>
+      <point x="418.13449895648586" y="886" type="curve" smooth="yes"/>
+      <point x="642.7177716837587" y="886.0"/>
+      <point x="734.0614819939506" y="990.04"/>
+      <point x="770.7790575747198" y="1204" type="curve" smooth="yes"/>
+      <point x="775.7455253688928" y="1234" type="line" smooth="yes"/>
+      <point x="812.7688872851879" y="1457.6399999999999"/>
+      <point x="758.4800243253787" y="1561.0"/>
+      <point x="527.8800243253787" y="1561" type="curve" smooth="yes"/>
+      <point x="335.8442461379463" y="1561.0"/>
+      <point x="241.32686043330537" y="1464.3957440500847"/>
+      <point x="203.02297169251455" y="1284" type="curve"/>
+      <point x="382.02297169251455" y="1284" type="line"/>
+      <point x="406.8824391086305" y="1385.2403832232058"/>
+      <point x="437.3021671743479" y="1426.0"/>
+      <point x="505.53091925160015" y="1426" type="curve" smooth="yes"/>
+      <point x="599.1710196047745" y="1426.0"/>
+      <point x="610.263810658512" y="1351.2530319031716"/>
+      <point x="589.9110742953653" y="1235" type="curve" smooth="yes"/>
+      <point x="583.9446065011923" y="1205" type="line" smooth="yes"/>
+      <point x="565.2845383514192" y="1099.0221923874076"/>
+      <point x="531.3283558314696" y="1021.0"/>
+      <point x="440.4836040302644" y="1021" type="curve" smooth="yes"/>
+      <point x="373.658172173866" y="1021.0"/>
+      <point x="351.20056564577084" y="1054.9302751985992"/>
+      <point x="356.69398594223213" y="1131" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

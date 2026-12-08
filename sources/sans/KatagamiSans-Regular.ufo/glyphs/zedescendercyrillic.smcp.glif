@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zedescendercyrillic.smcp" format="2">
+  <advance width="1035"/>
+  <anchor x="518.7791739110851" y="1110.5127516778523" name="top"/>
+  <anchor x="538.0265988018557" y="7.48724832214765" name="cedilla"/>
+  <anchor x="518.7791739110851" y="7.48724832214765" name="bottom"/>
+  <anchor x="744.5662735912797" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <component base="zecyrillic.smcp"/>
+    <component base="cedillacomb" xOffset="272.0265988018557" yOffset="7.48724832214765"/>
+  </outline>
+</glyph>

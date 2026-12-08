@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="elcyrillic" format="2">
+  <advance width="1132"/>
+  <unicode hex="043B"/>
+  <anchor x="568" y="0" name="bottom"/>
+  <anchor x="934" y="0" name="cyrtic"/>
+  <anchor x="600" y="1118" name="top"/>
+  <anchor x="568" y="0" name="cedilla"/>
+  <anchor x="749" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="10" y="0" type="line"/>
+      <point x="34" y="0" type="line" smooth="yes"/>
+      <point x="277.09226666666666" y="0.0"/>
+      <point x="285.2522666666667" y="109.48000000000002"/>
+      <point x="308" y="536" type="curve" smooth="yes"/>
+      <point x="337" y="1072" type="line"/>
+      <point x="888" y="1072" type="line"/>
+      <point x="888" y="0" type="line"/>
+      <point x="934" y="0" type="line"/>
+      <point x="934" y="1118" type="line"/>
+      <point x="294" y="1118" type="line"/>
+      <point x="262" y="538" type="line" smooth="yes"/>
+      <point x="239.83303062242248" y="137.93898123324396"/>
+      <point x="230.88321828998284" y="46.0"/>
+      <point x="34" y="46" type="curve" smooth="yes"/>
+      <point x="10" y="46" type="line"/>
+    </contour>
+  </outline>
+</glyph>

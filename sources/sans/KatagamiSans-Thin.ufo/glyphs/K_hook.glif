@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Khook" format="2">
+  <advance width="1342"/>
+  <unicode hex="0198"/>
+  <anchor x="778" y="1490" name="top"/>
+  <anchor x="778" y="0" name="bottom"/>
+  <anchor x="778" y="0" name="cedilla"/>
+  <anchor x="1106" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="232" y="0" type="line"/>
+      <point x="280" y="0" type="line"/>
+      <point x="280" y="486" type="line"/>
+      <point x="504" y="734" type="line"/>
+      <point x="1192" y="0" type="line"/>
+      <point x="1256" y="0" type="line"/>
+      <point x="536" y="768" type="line"/>
+      <point x="1100" y="1388" type="line" smooth="yes"/>
+      <point x="1163.8508176233727" y="1460.5085556062027"/>
+      <point x="1221.5636354169078" y="1470.0200270227756"/>
+      <point x="1292" y="1420" type="curve"/>
+      <point x="1324" y="1450" type="line"/>
+      <point x="1254.2931975331585" y="1526.2418151981078"/>
+      <point x="1142.5423121303272" y="1512.7235629316365"/>
+      <point x="1064" y="1420" type="curve"/>
+      <point x="286" y="562" type="line"/>
+      <point x="280" y="562" type="line"/>
+      <point x="280" y="1490" type="line"/>
+      <point x="232" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

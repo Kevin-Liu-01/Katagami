@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ge-cy" format="2">
+  <advance width="852"/>
+  <unicode hex="0433"/>
+  <anchor x="342.0" y="558" name="cross"/>
+  <anchor x="152.0" y="0" name="cyrtic"/>
+  <anchor x="587.0" y="1118" name="top"/>
+  <anchor x="412.4581501019095" y="0" name="bottom"/>
+  <anchor x="412.4581501019095" y="0" name="cedilla"/>
+  <anchor x="597.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="905.0" y="1118" type="line"/>
+      <point x="291.0" y="1118" type="line"/>
+      <point x="106.0" y="0" type="line"/>
+      <point x="152.0" y="0" type="line"/>
+      <point x="329.0" y="1072" type="line"/>
+      <point x="897.0" y="1072" type="line"/>
+    </contour>
+  </outline>
+</glyph>

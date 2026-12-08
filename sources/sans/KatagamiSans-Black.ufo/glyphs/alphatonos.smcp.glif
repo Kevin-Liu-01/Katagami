@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphatonos.smcp" format="2">
+  <advance width="1339"/>
+  <anchor x="666.4259898202783" y="19.77288590604027" name="bottom"/>
+  <anchor x="1225.195563082744" y="19.77288590604027" name="ogonek"/>
+  <anchor x="424.6785319580199" y="1098.2271140939597" name="tonos"/>
+  <anchor x="666.4259898202783" y="1098.2271140939597" name="top"/>
+  <anchor x="666.4259898202783" y="19.77288590604027" name="cedilla"/>
+  <outline>
+    <component base="alpha.smcp"/>
+    <component base="tonos.top" xOffset="294.42598982027835" yOffset="-19.7728859060403"/>
+  </outline>
+</glyph>

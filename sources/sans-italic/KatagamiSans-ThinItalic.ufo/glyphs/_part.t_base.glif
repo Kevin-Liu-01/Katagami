@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.t_base" format="2">
+  <advance width="713"/>
+  <anchor x="312.0" y="0" name="bottom"/>
+  <anchor x="312.0" y="0" name="cedilla"/>
+  <anchor x="455.0" y="4" name="lfthook"/>
+  <anchor x="428.0" y="1384" name="top"/>
+  <outline>
+    <contour>
+      <point x="405.0" y="1384" type="line"/>
+      <point x="211.0" y="213" type="line" smooth="yes"/>
+      <point x="179.7574054054054" y="19.29591351351354"/>
+      <point x="230.7574054054054" y="-48.02408648648649"/>
+      <point x="416.0" y="-5" type="curve" smooth="yes"/>
+      <point x="426.5950696053728" y="-5.0"/>
+      <point x="437.19013921074554" y="-5.0"/>
+      <point x="447.78520881611837" y="-5" type="curve"/>
+      <point x="455.2349105073779" y="40" type="line"/>
+      <point x="442.15660700491856" y="40.0"/>
+      <point x="429.07830350245933" y="40.0"/>
+      <point x="416.0" y="40" type="curve" smooth="yes"/>
+      <point x="283.9520338249146" y="6.169529327044245"/>
+      <point x="231.87875669529566" y="63.364768141543806"/>
+      <point x="257.0" y="213" type="curve" smooth="yes"/>
+      <point x="451.0" y="1384" type="line"/>
+    </contour>
+  </outline>
+</glyph>

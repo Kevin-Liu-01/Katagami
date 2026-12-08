@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.t_base" format="2">
+  <advance width="836"/>
+  <anchor x="464" y="0" name="bottom"/>
+  <anchor x="507" y="0" name="cedilla"/>
+  <anchor x="798" y="15" name="lfthook"/>
+  <anchor x="375" y="1384" name="top"/>
+  <outline>
+    <contour>
+      <point x="174" y="1384" type="line"/>
+      <point x="174" y="322" type="line" smooth="yes"/>
+      <point x="174.0" y="61.879999999999995"/>
+      <point x="261.04" y="-17.0"/>
+      <point x="553" y="-17" type="curve" smooth="yes"/>
+      <point x="626.6666666666666" y="-17.0"/>
+      <point x="700.3333333333334" y="-17.0"/>
+      <point x="774.0" y="-17" type="curve"/>
+      <point x="774.0" y="289" type="line"/>
+      <point x="733.3333333333334" y="289.0"/>
+      <point x="692.6666666666666" y="289.0"/>
+      <point x="652" y="289" type="curve" smooth="yes"/>
+      <point x="595.6266666666667" y="289.0"/>
+      <point x="576.0" y="308.62666666666667"/>
+      <point x="576" y="359" type="curve" smooth="yes"/>
+      <point x="576" y="1384" type="line"/>
+    </contour>
+  </outline>
+</glyph>

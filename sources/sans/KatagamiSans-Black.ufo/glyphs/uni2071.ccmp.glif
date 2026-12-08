@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2071.ccmp" format="2">
+  <advance width="724"/>
+  <unicode hex="E0F4"/>
+  <anchor x="365" y="1490" name="top"/>
+  <anchor x="365" y="0" name="bottom"/>
+  <anchor x="365" y="0" name="cedilla"/>
+  <anchor x="439" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="488" y="1374" type="line"/>
+      <point x="242" y="1374" type="line"/>
+      <point x="242" y="562" type="line"/>
+      <point x="488" y="562" type="line"/>
+    </contour>
+  </outline>
+</glyph>

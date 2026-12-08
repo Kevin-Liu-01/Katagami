@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numeralgreek" format="2">
+  <advance width="546"/>
+  <unicode hex="0374"/>
+  <anchor x="483.1260505458359" y="1490" name="top"/>
+  <anchor x="236.4581501019095" y="0" name="bottom"/>
+  <anchor x="236.4581501019095" y="0" name="cedilla"/>
+  <anchor x="300.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="primemod" xOffset="82.0"/>
+  </outline>
+</glyph>

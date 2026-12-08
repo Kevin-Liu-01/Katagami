@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.top_r_hook_g_sc" format="2">
+  <advance width="523"/>
+  <anchor x="232" y="763" name="_topr"/>
+  <outline>
+    <contour>
+      <point x="128" y="763" type="line"/>
+      <point x="232" y="763" type="line"/>
+      <point x="215" y="825" type="line" smooth="yes"/>
+      <point x="153.87668319475938" y="1046.3085608465608"/>
+      <point x="182.38816467624088" y="1096.0"/>
+      <point x="307" y="1096" type="curve" smooth="yes"/>
+      <point x="324" y="1096"/>
+      <point x="345" y="1095"/>
+      <point x="366" y="1092" type="curve"/>
+      <point x="366" y="1241" type="line"/>
+      <point x="346" y="1246"/>
+      <point x="305" y="1250"/>
+      <point x="261" y="1250" type="curve" smooth="yes"/>
+      <point x="35.19441860465116" y="1250.0"/>
+      <point x="-11.725581395348826" y="1151.4"/>
+      <point x="67" y="933" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

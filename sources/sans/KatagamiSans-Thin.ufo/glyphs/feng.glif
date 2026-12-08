@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="feng" format="2">
+  <advance width="1512"/>
+  <unicode hex="02A9"/>
+  <anchor x="914" y="0" name="bottom"/>
+  <anchor x="221" y="768" name="cross"/>
+  <anchor x="916" y="1118" name="top"/>
+  <anchor x="1314" y="0" name="bottomr"/>
+  <anchor x="514" y="0" name="lfthook"/>
+  <anchor x="560" y="1118" name="topr"/>
+  <anchor x="914" y="0" name="cedilla"/>
+  <anchor x="1091" y="0" name="ogonek"/>
+  <outline>
+    <component base="f"/>
+    <component base="eng" xOffset="316"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>f</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>eng</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

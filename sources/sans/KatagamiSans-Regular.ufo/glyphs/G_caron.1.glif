@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gcaron.1" format="2">
+  <advance width="1440"/>
+  <unicode hex="E009"/>
+  <anchor x="728" y="0" name="bottom"/>
+  <anchor x="1080" y="392" name="cross"/>
+  <anchor x="732" y="1930" name="top"/>
+  <anchor x="1302" y="1023" name="topr"/>
+  <outline>
+    <component base="G.1"/>
+    <component base="caroncomb" xOffset="309" yOffset="372"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>G.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

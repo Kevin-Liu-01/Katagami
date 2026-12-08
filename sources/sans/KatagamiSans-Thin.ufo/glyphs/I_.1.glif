@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="I.1" format="2">
+  <advance width="510"/>
+  <unicode hex="E00C"/>
+  <anchor x="255" y="0" name="bottom"/>
+  <anchor x="255" y="768" name="cross"/>
+  <anchor x="278" y="0" name="ogonek"/>
+  <anchor x="286" y="0" name="right"/>
+  <anchor x="232" y="1490" name="tonos"/>
+  <anchor x="255" y="1490" name="top"/>
+  <outline>
+    <contour>
+      <point x="278" y="1490" type="line"/>
+      <point x="232" y="1490" type="line"/>
+      <point x="232" y="0" type="line"/>
+      <point x="278" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

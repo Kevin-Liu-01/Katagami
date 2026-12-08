@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dasiapneumatacyrilliccmb" format="2">
+  <unicode hex="0485"/>
+  <anchor x="-447.4581501019095" y="1118" name="_top"/>
+  <anchor x="-357.0684362479606" y="1664" name="top"/>
+  <outline>
+    <contour>
+      <point x="-370.0" y="1312" type="line"/>
+      <point x="-274.0" y="1382" type="line"/>
+      <point x="-318.0" y="1484" type="line"/>
+      <point x="-286.0" y="1664" type="line"/>
+      <point x="-486.00000000000006" y="1664" type="line"/>
+      <point x="-512.0" y="1502" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>40</integer>
+    </dict>
+  </lib>
+</glyph>

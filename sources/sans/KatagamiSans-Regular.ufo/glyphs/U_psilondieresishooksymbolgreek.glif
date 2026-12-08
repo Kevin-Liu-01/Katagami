@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilondieresishooksymbolgreek" format="2">
+  <advance width="1375"/>
+  <unicode hex="03D4"/>
+  <anchor x="98" y="1490" name="tonos"/>
+  <anchor x="687" y="1910" name="top"/>
+  <anchor x="688" y="0" name="bottom"/>
+  <anchor x="688" y="0" name="cedilla"/>
+  <anchor x="1041" y="0" name="ogonek"/>
+  <outline>
+    <component base="Upsilonhooksymbol"/>
+    <component base="dieresiscomb" xOffset="82" yOffset="372"/>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kacute" format="2">
+  <advance width="1224"/>
+  <unicode hex="1E30"/>
+  <anchor x="662" y="0" name="bottom"/>
+  <anchor x="666" y="1929" name="top"/>
+  <anchor x="662" y="0" name="cedilla"/>
+  <anchor x="973" y="0" name="ogonek"/>
+  <outline>
+    <component base="K"/>
+    <component base="acutecomb" xOffset="450" yOffset="372"/>
+  </outline>
+</glyph>

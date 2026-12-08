@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1C8A" format="2">
+  <advance width="1156"/>
+  <unicode hex="1C8A"/>
+  <anchor x="518" y="1118" name="top"/>
+  <anchor x="518" y="0" name="bottom"/>
+  <anchor x="518" y="0" name="cedilla"/>
+  <anchor x="823" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="614" y="1072" type="line"/>
+      <point x="614" y="1118" type="line"/>
+      <point x="312" y="1118" type="line"/>
+      <point x="312" y="1072" type="line"/>
+    </contour>
+    <component base="hardsigncyrillic"/>
+  </outline>
+</glyph>

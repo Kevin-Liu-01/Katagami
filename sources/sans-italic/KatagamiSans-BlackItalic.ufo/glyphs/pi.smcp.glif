@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pi.smcp" format="2">
+  <advance width="1272"/>
+  <anchor x="725.316900607038" y="1098.2103741347237" name="top"/>
+  <anchor x="546.7855034454321" y="19.78962586527647" name="bottom"/>
+  <anchor x="546.7855034454321" y="19.78962586527647" name="cedilla"/>
+  <anchor x="838.4657460981753" y="19.78962586527647" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1263.6049355278562" y="1118.0000000000002" type="line"/>
+      <point x="192.66378600129744" y="1118.0000000000002" type="line"/>
+      <point x="7.3176676268717955" y="0.0" type="line"/>
+      <point x="398.6680462021725" y="0.0" type="line"/>
+      <point x="538.3561028572083" y="842.4709738158633" type="line"/>
+      <point x="827.3499306727289" y="842.4709738158633" type="line"/>
+      <point x="687.6618740176932" y="0.0" type="line"/>
+      <point x="1079.048997608193" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0243" format="2">
+  <advance width="1310"/>
+  <unicode hex="0243"/>
+  <anchor x="636" y="0" name="bottom"/>
+  <anchor x="294" y="390" name="cross"/>
+  <anchor x="618" y="1490" name="top"/>
+  <anchor x="230" y="1490" name="topl"/>
+  <anchor x="636" y="0" name="cedilla"/>
+  <anchor x="935" y="0" name="ogonek"/>
+  <outline>
+    <component base="B"/>
+    <component base="_part.crossbar_compact" xOffset="25" yOffset="-355"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>_part.crossbar_compact</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

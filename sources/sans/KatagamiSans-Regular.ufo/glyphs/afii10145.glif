@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10145" format="2">
+  <advance width="1479"/>
+  <unicode hex="040F"/>
+  <anchor x="1299" y="0" name="cyrtic"/>
+  <anchor x="739" y="0" name="cyrtic_center"/>
+  <anchor x="739" y="1490" name="top"/>
+  <anchor x="740" y="-320" name="bottom"/>
+  <outline>
+    <component base="Pe-cy.turn"/>
+    <component base="_part.cyrtic_center" xOffset="521"/>
+  </outline>
+</glyph>

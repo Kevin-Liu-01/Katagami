@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightArrow" format="2">
+  <advance width="1954"/>
+  <unicode hex="2192"/>
+  <outline>
+    <contour>
+      <point x="1008.0" y="0" type="line"/>
+      <point x="1768.0" y="652" type="line"/>
+      <point x="1224.0" y="1304" type="line"/>
+      <point x="1185.0" y="1272" type="line"/>
+      <point x="1558.0" y="824" type="line" smooth="yes"/>
+      <point x="1604.0" y="769"/>
+      <point x="1662.0" y="712"/>
+      <point x="1712.0" y="659" type="curve"/>
+      <point x="1714.0" y="668" type="line"/>
+      <point x="1654.0" y="672"/>
+      <point x="1586.0" y="675"/>
+      <point x="1526.0" y="675" type="curve" smooth="yes"/>
+      <point x="276.0" y="675" type="line"/>
+      <point x="268.0" y="629" type="line"/>
+      <point x="1518.0" y="629" type="line" smooth="yes"/>
+      <point x="1578.0" y="629"/>
+      <point x="1647.0" y="630"/>
+      <point x="1708.0" y="634" type="curve"/>
+      <point x="1709.0" y="643" type="line"/>
+      <point x="1642.0" y="590"/>
+      <point x="1566.0" y="534"/>
+      <point x="1501.0" y="479" type="curve" smooth="yes"/>
+      <point x="980.0000000000001" y="34" type="line"/>
+    </contour>
+  </outline>
+</glyph>

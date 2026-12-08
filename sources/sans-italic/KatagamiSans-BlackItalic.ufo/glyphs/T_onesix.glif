@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tonesix" format="2">
+  <advance width="1840"/>
+  <unicode hex="0184"/>
+  <anchor x="940.0" y="1237" name="cross"/>
+  <anchor x="1066.1260505458358" y="1490" name="top"/>
+  <anchor x="819.4581501019095" y="0" name="bottom"/>
+  <anchor x="819.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1339.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="379.0" y="891" type="line"/>
+      <point x="832.0069999999998" y="1490" type="line"/>
+      <point x="439.0" y="1490" type="line"/>
+      <point x="125.999" y="1045" type="line"/>
+    </contour>
+    <component base="Softsign-cy" xOffset="462.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Softsign-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

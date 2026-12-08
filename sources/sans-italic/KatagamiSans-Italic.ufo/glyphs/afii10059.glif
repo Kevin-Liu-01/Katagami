@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="afii10059" format="2">
+  <advance width="2303"/>
+  <unicode hex="040A"/>
+  <anchor x="1424.0" y="1179" name="cross"/>
+  <anchor x="1343.1260505458358" y="1490" name="top"/>
+  <anchor x="1096.4581501019095" y="0" name="bottom"/>
+  <anchor x="1096.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1702.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="87.0" y="0" type="line"/>
+      <point x="267.0" y="0" type="line"/>
+      <point x="389.0" y="736" type="line"/>
+      <point x="1271.0" y="736" type="line"/>
+      <point x="1297.0" y="896" type="line"/>
+      <point x="415.0" y="896" type="line"/>
+      <point x="514.0" y="1490" type="line"/>
+      <point x="334.0" y="1490" type="line"/>
+    </contour>
+    <component base="Softsign-cy" xOffset="974.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

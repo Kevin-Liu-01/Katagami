@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Udieresismacron.ss07" format="2">
+  <advance width="1472"/>
+  <unicode hex="E217"/>
+  <anchor x="643.0" y="0" name="bottom"/>
+  <anchor x="1263.0" y="504" name="ogonek"/>
+  <anchor x="705.0" y="0" name="right"/>
+  <anchor x="1378.0" y="1490" name="rtophorn"/>
+  <anchor x="988.0" y="2076" name="top"/>
+  <outline>
+    <component base="U"/>
+    <component base="dieresismacroncomb.uc" xOffset="154.0"/>
+  </outline>
+</glyph>

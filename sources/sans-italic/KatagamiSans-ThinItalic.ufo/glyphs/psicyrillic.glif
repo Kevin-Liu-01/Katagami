@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="psicyrillic" format="2">
+  <advance width="1486"/>
+  <unicode hex="0471"/>
+  <anchor x="897.1260505458358" y="1490" name="top"/>
+  <anchor x="581.2586988364321" y="-418" name="bottom"/>
+  <outline>
+    <component base="psi"/>
+  </outline>
+</glyph>

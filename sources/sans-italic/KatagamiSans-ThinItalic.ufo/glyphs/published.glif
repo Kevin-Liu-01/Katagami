@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="published" format="2">
+  <advance width="1873"/>
+  <unicode hex="2117"/>
+  <outline>
+    <contour>
+      <point x="693.0" y="350" type="line"/>
+      <point x="740.0" y="350" type="line"/>
+      <point x="861.0" y="1082" type="line"/>
+      <point x="1077.0" y="1082" type="line" smooth="yes"/>
+      <point x="1219.6697879656665" y="1082.0"/>
+      <point x="1278.860962864957" y="1013.3725508414026"/>
+      <point x="1259.0" y="892" type="curve" smooth="yes"/>
+      <point x="1238.0298132183966" y="770.593655474927"/>
+      <point x="1156.7463034700666" y="703.0"/>
+      <point x="1014.0" y="703" type="curve" smooth="yes"/>
+      <point x="783.0" y="703" type="line"/>
+      <point x="776.0" y="659" type="line"/>
+      <point x="1008.0" y="659" type="line" smooth="yes"/>
+      <point x="1195.0747043503575" y="659.0"/>
+      <point x="1278.1602995638648" y="728.5930626574676"/>
+      <point x="1306.0" y="892" type="curve" smooth="yes"/>
+      <point x="1332.747519485823" y="1054.9167095954685"/>
+      <point x="1272.5749974213265" y="1125.0"/>
+      <point x="1085.0" y="1125" type="curve" smooth="yes"/>
+      <point x="821.0" y="1125" type="line"/>
+    </contour>
+    <component base="circlewhite"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

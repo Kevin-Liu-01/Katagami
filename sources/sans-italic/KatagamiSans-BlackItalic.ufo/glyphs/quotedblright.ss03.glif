@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedblright.ss03" format="2">
+  <advance width="1369"/>
+  <unicode hex="EE8C"/>
+  <outline>
+    <component base="quoteright.ss03" xOffset="-6.0"/>
+    <component base="quoteright.ss03" xOffset="587.0"/>
+  </outline>
+</glyph>

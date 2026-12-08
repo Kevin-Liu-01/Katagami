@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA7B2" format="2">
+  <advance width="1138"/>
+  <unicode hex="A7B2"/>
+  <anchor x="666" y="1490" name="top"/>
+  <anchor x="666" y="-442" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="488" y="-442" type="curve" smooth="yes"/>
+      <point x="904.72" y="-442.0"/>
+      <point x="954.0" y="-306.32"/>
+      <point x="954" y="-18" type="curve" smooth="yes"/>
+      <point x="954" y="254" type="line"/>
+      <point x="552" y="254" type="line"/>
+      <point x="552" y="-126" type="line" smooth="yes"/>
+      <point x="552.0" y="-191.4"/>
+      <point x="551.15" y="-222.0"/>
+      <point x="482" y="-222" type="curve" smooth="yes"/>
+      <point x="432.24285714285713" y="-222.0"/>
+      <point x="393.96285714285716" y="-215.91"/>
+      <point x="396" y="-166" type="curve" smooth="yes"/>
+      <point x="396.0" y="-112.88659206349206"/>
+      <point x="441.68978571428573" y="-111.16244920634921"/>
+      <point x="494" y="-110" type="curve" smooth="yes"/>
+      <point x="1260" y="-110" type="line"/>
+      <point x="1260" y="134" type="line"/>
+      <point x="448" y="134" type="line" smooth="yes"/>
+      <point x="150.83750000000003" y="134.0"/>
+      <point x="72.0" y="56.48750000000001"/>
+      <point x="72" y="-152" type="curve" smooth="yes"/>
+      <point x="74.44268518518518" y="-364.5136111111111"/>
+      <point x="157.940949074074" y="-442.0"/>
+    </contour>
+    <component base="l.ss02" xOffset="450"/>
+  </outline>
+</glyph>

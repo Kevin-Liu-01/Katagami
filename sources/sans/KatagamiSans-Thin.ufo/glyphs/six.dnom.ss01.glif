@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.dnom.ss01" format="2">
+  <advance width="694"/>
+  <outline>
+    <contour>
+      <point x="353" y="-10" type="curve" smooth="yes"/>
+      <point x="528.1866666666667" y="-10.0"/>
+      <point x="594.0" y="68.15333333333334"/>
+      <point x="594" y="236" type="curve" smooth="yes"/>
+      <point x="594.0" y="406.5822222222222"/>
+      <point x="516.72" y="481.0"/>
+      <point x="357" y="481" type="curve" smooth="yes"/>
+      <point x="270" y="481"/>
+      <point x="190" y="435"/>
+      <point x="156" y="365" type="curve"/>
+      <point x="151" y="365" type="line"/>
+      <point x="152.0307848101266" y="609.2959999999999"/>
+      <point x="212.04261603375528" y="730.0"/>
+      <point x="362" y="730" type="curve" smooth="yes"/>
+      <point x="467.399752173191" y="730.0"/>
+      <point x="520.7718894100859" y="665.0986174272099"/>
+      <point x="531" y="571" type="curve"/>
+      <point x="583" y="571" type="line"/>
+      <point x="571.4226131354478" y="700.4562349399929"/>
+      <point x="508.33996045226274" y="778.0"/>
+      <point x="362" y="778" type="curve" smooth="yes"/>
+      <point x="150.32" y="778.0"/>
+      <point x="100.0" y="644.72"/>
+      <point x="100" y="350" type="curve" smooth="yes"/>
+      <point x="100" y="87"/>
+      <point x="223" y="-10"/>
+    </contour>
+    <contour>
+      <point x="353" y="37" type="curve" smooth="yes"/>
+      <point x="241.18550142630903" y="37.0"/>
+      <point x="183.32521263121532" y="94.86028879509371"/>
+      <point x="164" y="229" type="curve" smooth="yes"/>
+      <point x="147.50394204300454" y="343.44140207665595"/>
+      <point x="235.17237194751843" y="434.0"/>
+      <point x="349" y="434" type="curve" smooth="yes"/>
+      <point x="474.8" y="434.0"/>
+      <point x="542.0" y="364.4"/>
+      <point x="542" y="236" type="curve" smooth="yes"/>
+      <point x="542.0" y="107.70555555555555"/>
+      <point x="477.65" y="37.0"/>
+    </contour>
+  </outline>
+</glyph>

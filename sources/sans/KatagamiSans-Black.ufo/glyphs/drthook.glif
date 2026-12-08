@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="drthook" format="2">
+  <advance width="1322"/>
+  <unicode hex="0256"/>
+  <anchor x="652" y="0" name="bottom"/>
+  <anchor x="938" y="1304" name="cross"/>
+  <anchor x="484" y="1304" name="top"/>
+  <anchor x="1220" y="1490" name="topbar"/>
+  <anchor x="1220" y="0" name="bottomr"/>
+  <anchor x="1338" y="1490" name="raccent"/>
+  <anchor x="652" y="0" name="cedilla"/>
+  <anchor x="1163" y="0" name="ogonek"/>
+  <outline>
+    <component base="d"/>
+    <component base="_part.bottom_rthook_d" xOffset="690"/>
+  </outline>
+</glyph>

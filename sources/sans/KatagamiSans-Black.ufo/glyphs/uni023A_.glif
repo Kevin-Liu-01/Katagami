@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni023A" format="2">
+  <advance width="1628"/>
+  <unicode hex="023A"/>
+  <anchor x="810" y="0" name="bottom"/>
+  <anchor x="1582" y="0" name="ogonek"/>
+  <anchor x="476" y="1490" name="tonos"/>
+  <anchor x="810" y="1490" name="top"/>
+  <anchor x="810" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="1160" y="1678" type="line"/>
+      <point x="1082" y="1678" type="line"/>
+      <point x="518" y="-190" type="line"/>
+      <point x="596" y="-190" type="line"/>
+    </contour>
+    <component base="A"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>A</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

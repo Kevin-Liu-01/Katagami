@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="glottalstopreversedmod" format="2">
+  <advance width="1050"/>
+  <unicode hex="02C1"/>
+  <anchor x="680.1260505458358" y="1490" name="top"/>
+  <anchor x="433.4581501019095" y="0" name="bottom"/>
+  <anchor x="433.4581501019095" y="0" name="cedilla"/>
+  <anchor x="639.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1030.0" y="1528" type="line"/>
+      <point x="1062.4607290359697" y="1724.8586147987837"/>
+      <point x="980.8690967865655" y="1808.7687159959455"/>
+      <point x="742.0" y="1810" type="curve" smooth="yes"/>
+      <point x="447.85517673378075" y="1808.894192393736"/>
+      <point x="371.0151767337808" y="1704.1741923937361"/>
+      <point x="326.0" y="1428" type="curve" smooth="yes"/>
+      <point x="286.0" y="1172" type="line" smooth="yes"/>
+      <point x="241.57875598086125" y="921.0799999999999"/>
+      <point x="306.85875598086125" y="832.0"/>
+      <point x="582.0" y="832" type="curve" smooth="yes"/>
+      <point x="696.0" y="832" type="line"/>
+      <point x="728.0" y="1036" type="line"/>
+      <point x="664.0" y="1036" type="line" smooth="yes"/>
+      <point x="584.0" y="1036"/>
+      <point x="526.0" y="1065"/>
+      <point x="542.0" y="1158" type="curve" smooth="yes"/>
+      <point x="584.0" y="1416" type="line" smooth="yes"/>
+      <point x="603.1980647877583" y="1548.1278576569246"/>
+      <point x="617.6189991222327" y="1609.0162470691503"/>
+      <point x="704.0" y="1608" type="curve" smooth="yes"/>
+      <point x="768.6100346887863" y="1609.0768339114798"/>
+      <point x="785.4416524905672" y="1572.726459735854"/>
+      <point x="774.0" y="1528" type="curve"/>
+    </contour>
+    <contour>
+      <point x="480.0" y="1036" type="line"/>
+      <point x="416.0" y="654" type="line"/>
+      <point x="680.0" y="654" type="line"/>
+      <point x="744.0" y="1036" type="line"/>
+    </contour>
+  </outline>
+</glyph>

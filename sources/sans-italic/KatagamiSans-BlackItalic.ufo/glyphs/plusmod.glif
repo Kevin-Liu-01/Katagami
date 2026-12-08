@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plusmod" format="2">
+  <advance width="844"/>
+  <unicode hex="02D6"/>
+  <outline>
+    <contour>
+      <point x="558.0" y="674" type="line"/>
+      <point x="328.0" y="674" type="line"/>
+      <point x="226.0" y="62" type="line"/>
+      <point x="456.00000000000006" y="62" type="line"/>
+    </contour>
+    <contour>
+      <point x="134.0" y="480" type="line"/>
+      <point x="96.0" y="262" type="line"/>
+      <point x="652.0" y="262" type="line"/>
+      <point x="690.0" y="480" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="H" format="2">
+  <advance width="1536"/>
+  <unicode hex="0048"/>
+  <anchor x="768" y="0" name="bottom"/>
+  <anchor x="296" y="0" name="cedilla"/>
+  <anchor x="1440" y="0" name="cyrtic"/>
+  <anchor x="1036" y="0" name="lfthook"/>
+  <anchor x="1440" y="0" name="right"/>
+  <anchor x="96" y="1490" name="tonos"/>
+  <anchor x="768" y="1490" name="top"/>
+  <anchor x="1171" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="96" y="0" type="line"/>
+      <point x="500" y="0" type="line"/>
+      <point x="500" y="598" type="line"/>
+      <point x="1036" y="598" type="line"/>
+      <point x="1036" y="0" type="line"/>
+      <point x="1440" y="0" type="line"/>
+      <point x="1440" y="1490" type="line"/>
+      <point x="1036" y="1490" type="line"/>
+      <point x="1036" y="924" type="line"/>
+      <point x="500" y="924" type="line"/>
+      <point x="500" y="1490" type="line"/>
+      <point x="96" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

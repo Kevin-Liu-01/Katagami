@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="horncomb" format="2">
+  <unicode hex="031B"/>
+  <anchor x="-270.4581501019095" y="1118" name="_top"/>
+  <anchor x="-187.68368686569258" y="1618" name="top"/>
+  <outline>
+    <contour>
+      <point x="-6.0" y="1618" type="curve"/>
+      <point x="-300.0" y="1618" type="line"/>
+      <point x="-349.0" y="1306"/>
+      <point x="-378.0" y="1251"/>
+      <point x="-456.00000000000006" y="1096" type="curve"/>
+      <point x="-296.0" y="1012" type="line"/>
+      <point x="-89.99999999999999" y="1181"/>
+      <point x="-60.999999999999986" y="1283"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>18</integer>
+    </dict>
+  </lib>
+</glyph>

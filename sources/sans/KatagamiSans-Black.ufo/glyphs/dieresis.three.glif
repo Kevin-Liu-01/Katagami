@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis.three" format="2">
+  <advance width="1792"/>
+  <unicode hex="EE72"/>
+  <anchor x="896" y="1118" name="_top"/>
+  <anchor x="896" y="1586" name="top"/>
+  <outline>
+    <component base="dotaccentcomb.ss07" xScale="0.8" xOffset="166"/>
+    <component base="dotaccentcomb.ss07" xScale="0.8" xOffset="628"/>
+    <component base="dotaccentcomb.ss07" xScale="0.8" xOffset="1090"/>
+  </outline>
+</glyph>

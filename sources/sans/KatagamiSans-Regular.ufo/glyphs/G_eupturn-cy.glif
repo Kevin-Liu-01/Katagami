@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Geupturn-cy" format="2">
+  <advance width="1185"/>
+  <unicode hex="0490"/>
+  <anchor x="399" y="745" name="cross"/>
+  <anchor x="370" y="0" name="cyrtic"/>
+  <anchor x="636" y="1490" name="top"/>
+  <anchor x="634" y="0" name="bottom"/>
+  <anchor x="634" y="0" name="cedilla"/>
+  <anchor x="906" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="915" y="1490" type="line"/>
+      <point x="1087" y="1490" type="line"/>
+      <point x="1087" y="1792" type="line"/>
+      <point x="915" y="1792" type="line"/>
+    </contour>
+    <component base="Ge-cy"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

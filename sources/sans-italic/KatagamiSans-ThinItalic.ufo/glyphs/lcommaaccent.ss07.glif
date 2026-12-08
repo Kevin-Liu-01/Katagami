@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcommaaccent.ss07" format="2">
+  <advance width="442"/>
+  <anchor x="129.4581501019095" y="0" name="bottom"/>
+  <anchor x="151.4581501019095" y="0" name="bottomr"/>
+  <anchor x="274.7921003238727" y="745" name="centerr"/>
+  <anchor x="256.5997256327387" y="768" name="cross"/>
+  <anchor x="536.1260505458358" y="1490" name="raccent"/>
+  <anchor x="375.1260505458359" y="1490" name="top"/>
+  <outline>
+    <component base="l" xOffset="0.694833621774075" yOffset="0.012166114823116914"/>
+    <component base="commaaccent" xOffset="-58.0"/>
+  </outline>
+</glyph>

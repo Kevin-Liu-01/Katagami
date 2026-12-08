@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="klinebelow.smcp" format="2">
+  <advance width="1118"/>
+  <anchor x="478.9864708900626" y="7.503988281383869" name="bottom"/>
+  <anchor x="661.8314573256307" y="1110.4960117186163" name="top"/>
+  <anchor x="478.9864708900626" y="7.503988281383869" name="cedilla"/>
+  <anchor x="765.807443358621" y="7.503988281383869" name="ogonek"/>
+  <outline>
+    <component base="k.smcp"/>
+    <component base="macronsub" xOffset="82.9864708900626" yOffset="7.503988281383869"/>
+  </outline>
+</glyph>

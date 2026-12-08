@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f.1" format="2">
+  <advance width="602"/>
+  <unicode hex="EE0D"/>
+  <anchor x="158.4581501019095" y="0" name="bottom"/>
+  <anchor x="285.5997256327387" y="768" name="cross"/>
+  <anchor x="512.3900839871268" y="1552" name="top"/>
+  <outline>
+    <contour>
+      <point x="640.5418498980905" y="1118" type="line"/>
+      <point x="102.5418498980905" y="1118" type="line"/>
+      <point x="94.92659928035856" y="1072" type="line"/>
+      <point x="632.9265992803586" y="1072" type="line"/>
+    </contour>
+    <component base="_part.f_base" xOffset="-66.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

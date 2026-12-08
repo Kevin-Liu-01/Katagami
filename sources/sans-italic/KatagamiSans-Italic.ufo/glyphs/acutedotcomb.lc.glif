@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedotcomb.lc" format="2">
+  <advance width="530"/>
+  <unicode hex="EECB"/>
+  <anchor x="369.0" y="1826" name="top"/>
+  <anchor x="250.0" y="1118" name="_top"/>
+  <anchor x="387.0" y="1945" name="mkmktop_acc"/>
+  <outline>
+    <contour>
+      <point x="159.0" y="1239" type="line"/>
+      <point x="326.0" y="1239" type="line"/>
+      <point x="652.0" y="1536" type="line"/>
+      <point x="403.0" y="1536" type="line"/>
+    </contour>
+    <component base="dotaccentcomb.ss07" xOffset="-34.0" yOffset="336"/>
+  </outline>
+</glyph>

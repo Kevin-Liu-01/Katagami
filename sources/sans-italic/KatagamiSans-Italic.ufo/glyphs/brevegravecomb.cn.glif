@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevegravecomb.cn" format="2">
+  <advance width="778"/>
+  <anchor x="482.0" y="1118" name="_top"/>
+  <anchor x="610.0" y="1890" name="top"/>
+  <outline>
+    <contour>
+      <point x="503.0" y="1247" type="curve" smooth="yes"/>
+      <point x="706.1432887324386" y="1247.0"/>
+      <point x="812.0881136073461" y="1359.3080793680015"/>
+      <point x="840.0" y="1530" type="curve"/>
+      <point x="708.0" y="1530" type="line"/>
+      <point x="692.469538476577" y="1434.7465026563386"/>
+      <point x="627.4867840998027" y="1375.0"/>
+      <point x="524.0" y="1375" type="curve" smooth="yes"/>
+      <point x="420.76394550915217" y="1375.0"/>
+      <point x="376.46953847657693" y="1434.7465026563386"/>
+      <point x="392.0" y="1530" type="curve"/>
+      <point x="260.0" y="1530" type="line"/>
+      <point x="232.06050006672032" y="1360.213808097762"/>
+      <point x="300.2193644454083" y="1247.0"/>
+    </contour>
+    <contour>
+      <point x="636.0" y="1617" type="line"/>
+      <point x="543.0" y="1890" type="line"/>
+      <point x="345.0" y="1890" type="line"/>
+      <point x="491.0" y="1617" type="line"/>
+    </contour>
+  </outline>
+</glyph>

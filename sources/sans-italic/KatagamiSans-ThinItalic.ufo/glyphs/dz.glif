@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dz" format="2">
+  <advance width="2262"/>
+  <unicode hex="01F3"/>
+  <anchor x="1601.4581501019095" y="0" name="bottom"/>
+  <anchor x="1709.8344510735276" y="558" name="cross"/>
+  <anchor x="1802.5418498980905" y="1118" name="top"/>
+  <anchor x="1146.1260505458358" y="1490" name="topbar"/>
+  <anchor x="2011.4581501019095" y="0" name="bottomr"/>
+  <anchor x="1276.1260505458358" y="1490" name="raccent"/>
+  <anchor x="1601.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1616.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="d"/>
+    <component base="z" xOffset="1190.2657754107754"/>
+  </outline>
+</glyph>

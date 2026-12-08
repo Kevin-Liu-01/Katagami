@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F45" format="2">
+  <advance width="1116"/>
+  <unicode hex="1F45"/>
+  <anchor x="559" y="0" name="bottom"/>
+  <anchor x="559" y="559" name="center"/>
+  <anchor x="986" y="556" name="ogonek"/>
+  <anchor x="559" y="1118" name="top"/>
+  <anchor x="559" y="1134" name="tophorn"/>
+  <anchor x="559" y="0" name="cedilla"/>
+  <outline>
+    <component base="o"/>
+    <component base="dasiaoxia" xOffset="249"/>
+  </outline>
+</glyph>

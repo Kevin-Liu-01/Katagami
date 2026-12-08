@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nacute" format="2">
+  <advance width="1580"/>
+  <unicode hex="0143"/>
+  <anchor x="697.0" y="0" name="bottom"/>
+  <anchor x="139.0" y="0" name="lfthook"/>
+  <anchor x="1255.0" y="0" name="lfthook2"/>
+  <anchor x="1021.0" y="1929" name="top"/>
+  <anchor x="697.0" y="0" name="cedilla"/>
+  <anchor x="1032.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="N"/>
+    <component base="acutecomb" xOffset="779.0" yOffset="372"/>
+  </outline>
+</glyph>

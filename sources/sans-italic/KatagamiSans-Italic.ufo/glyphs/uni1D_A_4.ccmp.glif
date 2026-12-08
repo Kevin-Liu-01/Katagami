@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DA4.ccmp" format="2">
+  <advance width="468"/>
+  <anchor x="386.1260505458359" y="1490" name="top"/>
+  <anchor x="139.4581501019095" y="0" name="bottom"/>
+  <anchor x="139.4581501019095" y="0" name="cedilla"/>
+  <anchor x="252.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="142.16380695698786" y="1158" type="line"/>
+      <point x="519.1638069569879" y="1158" type="line"/>
+      <point x="542.6717545160734" y="1300" type="line"/>
+      <point x="165.67175451607346" y="1300" type="line"/>
+    </contour>
+    <component base="i.sups.ccmp" xOffset="32.0"/>
+  </outline>
+</glyph>

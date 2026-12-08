@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cstroke" format="2">
+  <advance width="1233"/>
+  <unicode hex="023C"/>
+  <anchor x="547.0" y="0" name="bottom"/>
+  <anchor x="547.0" y="0" name="cedilla"/>
+  <anchor x="640.0" y="559" name="center"/>
+  <anchor x="733.0" y="1118" name="top"/>
+  <anchor x="1200.0" y="707" name="topr"/>
+  <anchor x="860.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="115.00000000000003" y="-418" type="line"/>
+      <point x="247.00000000000003" y="-418" type="line"/>
+      <point x="1147.0" y="1490" type="line"/>
+      <point x="1013.0" y="1490" type="line"/>
+    </contour>
+    <component base="c"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

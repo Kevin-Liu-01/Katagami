@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eltail-cy" format="2">
+  <advance width="1535"/>
+  <unicode hex="04C5"/>
+  <anchor x="710.0" y="0" name="bottom"/>
+  <anchor x="1262.0" y="0" name="cyrtic"/>
+  <anchor x="1043.0" y="1490" name="top"/>
+  <anchor x="710.0" y="0" name="cedilla"/>
+  <anchor x="1165.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="afii10029"/>
+    <component base="_part.cyrtail" xOffset="1064.0"/>
+  </outline>
+</glyph>

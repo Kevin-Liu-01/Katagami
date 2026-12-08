@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonebarextralowmod.cn" format="2">
+  <advance width="744"/>
+  <unicode hex="02E9"/>
+  <outline>
+    <contour>
+      <point x="754.0" y="1458" type="line"/>
+      <point x="546.0" y="1458" type="line"/>
+      <point x="304.0" y="0" type="line"/>
+      <point x="514.0" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="492.0" y="166" type="line"/>
+      <point x="71.0" y="166" type="line"/>
+      <point x="44.0" y="0" type="line"/>
+      <point x="465.0" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

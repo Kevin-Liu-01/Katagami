@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightCornerDownArrow" format="2">
+  <advance width="1942"/>
+  <unicode hex="21B4"/>
+  <outline>
+    <contour>
+      <point x="1111.0" y="-24" type="line"/>
+      <point x="1735.0" y="526" type="line"/>
+      <point x="667.0" y="526" type="line"/>
+    </contour>
+    <contour>
+      <point x="1020.9999999999999" y="346" type="line"/>
+      <point x="1323.0" y="346" type="line"/>
+      <point x="1511.0" y="1486" type="line"/>
+      <point x="1209.0" y="1486" type="line"/>
+    </contour>
+    <contour>
+      <point x="309.0" y="1192" type="line"/>
+      <point x="1463.0" y="1192" type="line"/>
+      <point x="1513.0" y="1490" type="line"/>
+      <point x="359.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

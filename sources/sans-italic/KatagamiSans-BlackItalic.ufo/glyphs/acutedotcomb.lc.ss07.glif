@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedotcomb.lc.ss07" format="2">
+  <advance width="693"/>
+  <unicode hex="E2CA"/>
+  <anchor x="316.0" y="1118" name="_top"/>
+  <anchor x="477.0" y="2092" name="mkmktop_acc"/>
+  <outline>
+    <contour>
+      <point x="164.0" y="1216" type="line"/>
+      <point x="472.0" y="1216" type="line"/>
+      <point x="815.0" y="1536" type="line"/>
+      <point x="425.0" y="1536" type="line"/>
+    </contour>
+    <contour>
+      <point x="246.0" y="1804" type="curve" smooth="yes"/>
+      <point x="228.59181282621486" y="1702.814912052374"/>
+      <point x="287.406724878589" y="1644.0"/>
+      <point x="403.0" y="1644" type="curve" smooth="yes"/>
+      <point x="517.9760536203503" y="1644.0"/>
+      <point x="592.5917855289016" y="1702.8147533867404"/>
+      <point x="610.0" y="1804" type="curve" smooth="yes"/>
+      <point x="627.3386635799885" y="1908.0319814799313"/>
+      <point x="571.3706450599198" y="1964.0"/>
+      <point x="456.0" y="1964" type="curve" smooth="yes"/>
+      <point x="342.9183853424832" y="1964.0"/>
+      <point x="263.3386376308736" y="1908.0318257852416"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

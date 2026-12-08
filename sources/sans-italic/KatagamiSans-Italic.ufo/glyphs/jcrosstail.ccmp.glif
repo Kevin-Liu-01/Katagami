@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcrosstail.ccmp" format="2">
+  <advance width="710"/>
+  <unicode hex="E04F"/>
+  <anchor x="372.0" y="-460" name="bottom"/>
+  <anchor x="479.0" y="595" name="cross"/>
+  <anchor x="470.0" y="0" name="ogonek"/>
+  <anchor x="566.0" y="1118" name="top"/>
+  <outline>
+    <contour>
+      <point x="104.00000000000003" y="-418" type="curve" smooth="yes"/>
+      <point x="322.38100319047464" y="-419.19333881524847"/>
+      <point x="413.50100319047465" y="-313.7933388152485"/>
+      <point x="446.0" y="-98" type="curve" smooth="yes"/>
+      <point x="460.0" y="0" type="line"/>
+      <point x="288.0" y="0" type="line"/>
+      <point x="270.0" y="-116" type="line" smooth="yes"/>
+      <point x="259.36402815481625" y="-189.2700282668216"/>
+      <point x="216.07237831363858" y="-262.0"/>
+      <point x="128.0" y="-262" type="curve" smooth="yes"/>
+      <point x="60.194003383215716" y="-262.0"/>
+      <point x="29.237851232428994" y="-220.4303099689435"/>
+      <point x="38.0" y="-158" type="curve" smooth="yes"/>
+      <point x="47.82750865474479" y="-89.20743941678643"/>
+      <point x="97.84441790884665" y="-47.087936887016475"/>
+      <point x="173.99999999999997" y="-46" type="curve" smooth="yes"/>
+      <point x="670.0" y="-46" type="line"/>
+      <point x="696.0" y="116" type="line"/>
+      <point x="200.00000000000003" y="116" type="line" smooth="yes"/>
+      <point x="-3.2956949934068973" y="116.0"/>
+      <point x="-111.11532986604672" y="43.18674008600948"/>
+      <point x="-142.0" y="-154" type="curve" smooth="yes"/>
+      <point x="-171.53971300601165" y="-337.39238491232237"/>
+      <point x="-108.79220976176538" y="-419.17564756774453"/>
+    </contour>
+    <component base="idotless" xOffset="224.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

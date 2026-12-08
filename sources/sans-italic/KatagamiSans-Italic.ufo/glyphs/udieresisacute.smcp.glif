@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresisacute.smcp" format="2">
+  <advance width="1227"/>
+  <anchor x="522.9736688160901" y="7.48724832214765" name="bottom"/>
+  <anchor x="1015.2142018640475" y="382.812033692176" name="ogonek"/>
+  <anchor x="586.6382280701778" y="7.48724832214765" name="right"/>
+  <anchor x="995.0300157026252" y="1110.5127516778523" name="rtophorn"/>
+  <anchor x="705.5783567683429" y="1110.5127516778523" name="top"/>
+  <anchor x="522.9736688160901" y="7.48724832214765" name="cedilla"/>
+  <outline>
+    <component base="u.smcp" xOffset="0.32630316030428935" yOffset="-0.00026963692744175205"/>
+    <component base="dieresisacutecomb.lc.ss07" xOffset="12.882813923215158" yOffset="-3.987248322147707"/>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hdotbelow.ss07" format="2">
+  <advance width="1196"/>
+  <unicode hex="E23E"/>
+  <anchor x="505.0" y="0" name="bottom"/>
+  <anchor x="128.0" y="0" name="cedilla"/>
+  <anchor x="367.0" y="1304" name="cross"/>
+  <anchor x="859.0" y="0" name="lfthook"/>
+  <anchor x="375.0" y="1490" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="dotbelow" xOffset="412.0"/>
+  </outline>
+</glyph>

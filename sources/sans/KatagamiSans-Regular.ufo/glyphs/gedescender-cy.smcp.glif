@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gedescender-cy.smcp" format="2">
+  <advance width="976"/>
+  <anchor x="344.812064321427" y="559.0" name="cross"/>
+  <anchor x="323.34378271249045" y="7.48724832214765" name="cyrtic"/>
+  <anchor x="520.2597450565289" y="1110.5127516778523" name="top"/>
+  <anchor x="518.7791739110851" y="-229.40413494887616" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="872.8466591594973" y="1118.0" type="line"/>
+      <point x="163.97140308995088" y="1118.0" type="line"/>
+      <point x="163.97140308995088" y="0.0" type="line"/>
+      <point x="342.0619035178596" y="0.0" type="line"/>
+      <point x="342.0619035178596" y="979.3978127111391" type="line"/>
+      <point x="872.8466591594973" y="979.3978127111391" type="line"/>
+    </contour>
+    <contour>
+      <point x="279.455952434575" y="-236.8913832710238" type="line"/>
+      <point x="450.10512210748675" y="-236.8913832710238" type="line"/>
+      <point x="450.9224369839345" y="137.8619017161389" type="line"/>
+      <point x="223.9345344804288" y="137.8619017161389" type="line"/>
+      <point x="223.9345344804288" y="0.0" type="line"/>
+      <point x="279.455952434575" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

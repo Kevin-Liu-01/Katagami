@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kahookcyrillic" format="2">
+  <advance width="1444"/>
+  <unicode hex="04C3"/>
+  <anchor x="900.1260505458358" y="1490" name="top"/>
+  <anchor x="587.9007752188256" y="-396" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="563.0" y="536" type="line"/>
+      <point x="755.0" y="536" type="line" smooth="yes"/>
+      <point x="945.9649528391466" y="534.7836627207697"/>
+      <point x="992.0449528391466" y="456.7036627207697"/>
+      <point x="947.0" y="212" type="curve" smooth="yes"/>
+      <point x="904.3107692307692" y="-25.840000000000032"/>
+      <point x="808.0052307692308" y="-102.0"/>
+      <point x="649.0" y="-102" type="curve"/>
+      <point x="603.0" y="-396" type="line"/>
+      <point x="1024.8844556962024" y="-396.0"/>
+      <point x="1263.841518987342" y="-243.04000000000002"/>
+      <point x="1343.0" y="238" type="curve" smooth="yes"/>
+      <point x="1408.7078505678678" y="667.5346527862478"/>
+      <point x="1278.7878505678677" y="803.2146527862477"/>
+      <point x="799.0" y="802" type="curve" smooth="yes"/>
+      <point x="607.0" y="802" type="line"/>
+    </contour>
+    <contour>
+      <point x="3.0" y="0" type="line"/>
+      <point x="393.0" y="0" type="line"/>
+      <point x="483.0" y="536" type="line"/>
+      <point x="745.0" y="536" type="line"/>
+      <point x="1523.0" y="1490" type="line"/>
+      <point x="1055.0" y="1490" type="line"/>
+      <point x="603.0" y="902" type="line"/>
+      <point x="545.0" y="902" type="line"/>
+      <point x="641.0" y="1490" type="line"/>
+      <point x="251.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

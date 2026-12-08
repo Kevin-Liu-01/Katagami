@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pageup" format="2">
+  <advance width="1245"/>
+  <unicode hex="21DE"/>
+  <outline>
+    <contour>
+      <point x="279.0" y="1113" type="line"/>
+      <point x="1152.0" y="1113" type="line"/>
+      <point x="788.0" y="1550" type="line"/>
+    </contour>
+    <contour>
+      <point x="262.0" y="363" type="line"/>
+      <point x="920.0" y="363" type="line"/>
+      <point x="947.0" y="515" type="line"/>
+      <point x="287.0" y="515" type="line"/>
+    </contour>
+    <contour>
+      <point x="449.0" y="0" type="line"/>
+      <point x="614.0" y="0" type="line"/>
+      <point x="819.0" y="1249" type="line"/>
+      <point x="657.0" y="1249" type="line"/>
+    </contour>
+    <contour>
+      <point x="317.0" y="688" type="line"/>
+      <point x="975.0" y="688" type="line"/>
+      <point x="1000.0" y="840" type="line"/>
+      <point x="340.0" y="840" type="line"/>
+    </contour>
+  </outline>
+</glyph>

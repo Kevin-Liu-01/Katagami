@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="qhook" format="2">
+  <advance width="1254"/>
+  <unicode hex="02A0"/>
+  <anchor x="845.4242477629045" y="-417" name="bottom"/>
+  <anchor x="885.6392240133753" y="-162" name="cross"/>
+  <anchor x="717" y="1118" name="top"/>
+  <anchor x="1180.5418498980905" y="1118" name="topr"/>
+  <outline>
+    <component base="q"/>
+    <component base="_part.top_r_hook" xOffset="753.0162652513492" yOffset="-16.5"/>
+  </outline>
+</glyph>

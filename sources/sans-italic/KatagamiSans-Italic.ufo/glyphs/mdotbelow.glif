@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mdotbelow" format="2">
+  <advance width="1794"/>
+  <unicode hex="1E43"/>
+  <anchor x="803.4581501019095" y="0" name="bottom"/>
+  <anchor x="1363.4581501019095" y="0" name="lfthook"/>
+  <anchor x="988.5418498980905" y="1118" name="top"/>
+  <anchor x="803.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1247.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="m"/>
+    <component base="dotbelow.ss07" xOffset="647.3270043660063"/>
+  </outline>
+</glyph>

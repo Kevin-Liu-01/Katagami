@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn" format="2">
+  <advance width="1210"/>
+  <unicode hex="00DE"/>
+  <anchor x="629" y="1490" name="top"/>
+  <anchor x="629" y="0" name="bottom"/>
+  <anchor x="629" y="0" name="cedilla"/>
+  <anchor x="880" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="210" y="1490" type="line"/>
+      <point x="210" y="0" type="line"/>
+      <point x="256" y="0" type="line"/>
+      <point x="256" y="1490" type="line"/>
+    </contour>
+    <contour>
+      <point x="236" y="1132" type="line"/>
+      <point x="236" y="1086" type="line"/>
+      <point x="614" y="1086" type="line" smooth="yes"/>
+      <point x="904.06125" y="1086.0"/>
+      <point x="1002.0" y="1000.72"/>
+      <point x="1002" y="745" type="curve" smooth="yes"/>
+      <point x="1002.0" y="489.675"/>
+      <point x="906.15" y="408.0"/>
+      <point x="614" y="408" type="curve" smooth="yes"/>
+      <point x="236" y="408" type="line"/>
+      <point x="236" y="362" type="line"/>
+      <point x="614" y="362" type="line" smooth="yes"/>
+      <point x="944.32" y="362.0"/>
+      <point x="1048.0" y="452.88000000000005"/>
+      <point x="1048" y="745" type="curve" smooth="yes"/>
+      <point x="1048.0" y="1036.6399999999999"/>
+      <point x="940.48" y="1132.0"/>
+      <point x="614" y="1132" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

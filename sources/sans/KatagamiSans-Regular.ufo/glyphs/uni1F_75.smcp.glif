@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1F75.smcp" format="2">
+  <advance width="1226"/>
+  <anchor x="612.0551560740507" y="7.48724832214765" name="bottom"/>
+  <anchor x="254.49722444934912" y="8.2275338948696" name="cedilla"/>
+  <anchor x="1042.9013593982252" y="7.48724832214765" name="cyrtic"/>
+  <anchor x="902.2471005810548" y="7.48724832214765" name="lfthook"/>
+  <anchor x="1042.9013593982252" y="7.48724832214765" name="right"/>
+  <anchor x="182.68952389532" y="1110.5127516778523" name="tonos"/>
+  <anchor x="612.0551560740507" y="1110.5127516778523" name="top"/>
+  <anchor x="871.155106526733" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <component base="eta.smcp"/>
+    <component base="oxia" xOffset="388.0551560740507" yOffset="-7.487248322147707"/>
+  </outline>
+</glyph>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="enghecyrillic.smcp" format="2">
+  <advance width="1673"/>
+  <anchor x="636.0266088914914" y="19.77288590604027" name="bottom"/>
+  <anchor x="294.3954708346471" y="19.77288590604027" name="cedilla"/>
+  <anchor x="1122.4167037520833" y="19.77288590604027" name="cyrtic"/>
+  <anchor x="830.0036110085131" y="19.77288590604027" name="lfthook"/>
+  <anchor x="1122.4167037520833" y="19.77288590604027" name="right"/>
+  <anchor x="149.6365140308995" y="1098.2271140939597" name="tonos"/>
+  <anchor x="636.0266088914914" y="1098.2271140939597" name="top"/>
+  <anchor x="1271.5184292599433" y="19.77288590604027" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1601.7830202243144" y="1118.0" type="line"/>
+      <point x="706.5014978617361" y="1118.0" type="line"/>
+      <point x="1057.7559854664783" y="842.4971285978108" type="line"/>
+      <point x="1601.7830202243144" y="842.4971285978108" type="line"/>
+    </contour>
+    <contour>
+      <point x="100.20429926579884" y="0.0" type="line"/>
+      <point x="491.4818215395703" y="0.0" type="line"/>
+      <point x="491.4818215395703" y="432.82928084320525" type="line"/>
+      <point x="780.5713962434124" y="432.82928084320525" type="line"/>
+      <point x="780.5713962434124" y="0.0" type="line"/>
+      <point x="1171.848918517184" y="0.0" type="line"/>
+      <point x="1171.848918517184" y="1118.0" type="line"/>
+      <point x="780.5713962434124" y="1118.0" type="line"/>
+      <point x="780.5713962434124" y="708.3321522453944" type="line"/>
+      <point x="491.4818215395703" y="708.3321522453944" type="line"/>
+      <point x="491.4818215395703" y="1118.0" type="line"/>
+      <point x="100.20429926579884" y="1118.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FD2" format="2">
+  <advance width="472"/>
+  <unicode hex="1FD2"/>
+  <anchor x="313.5418498980905" y="1118" name="top"/>
+  <anchor x="128.4581501019095" y="0" name="bottom"/>
+  <anchor x="128.4581501019095" y="0" name="cedilla"/>
+  <anchor x="277.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota" xOffset="-0.25005424819867256" yOffset="0.009799894975344614"/>
+    <component base="dialytikavaria" xOffset="-377.0"/>
+  </outline>
+</glyph>

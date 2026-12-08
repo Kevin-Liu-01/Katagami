@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="diamondblack_x" format="2">
+  <advance width="2188"/>
+  <unicode hex="2756"/>
+  <outline>
+    <contour>
+      <point x="1644.0" y="1292" type="line"/>
+      <point x="1292.0" y="1722" type="line"/>
+      <point x="788.0" y="1292" type="line"/>
+      <point x="1150.0" y="866" type="line"/>
+    </contour>
+    <contour>
+      <point x="2100.0" y="744" type="line"/>
+      <point x="1746.0" y="1170" type="line"/>
+      <point x="1250.0" y="744" type="line"/>
+      <point x="1602.0" y="314" type="line"/>
+    </contour>
+    <contour>
+      <point x="1006.0" y="744" type="line"/>
+      <point x="646.0" y="1170" type="line"/>
+      <point x="146.0" y="744" type="line"/>
+      <point x="504.0" y="314" type="line"/>
+    </contour>
+    <contour>
+      <point x="1460.0" y="192" type="line"/>
+      <point x="1108.0" y="622" type="line"/>
+      <point x="606.0" y="192" type="line"/>
+      <point x="966.0" y="-232" type="line"/>
+    </contour>
+  </outline>
+</glyph>

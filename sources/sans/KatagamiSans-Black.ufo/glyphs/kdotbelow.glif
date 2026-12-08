@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kdotbelow" format="2">
+  <advance width="1242"/>
+  <unicode hex="1E33"/>
+  <anchor x="628" y="0" name="bottom"/>
+  <anchor x="303" y="1490" name="top"/>
+  <anchor x="628" y="0" name="cedilla"/>
+  <anchor x="1020" y="0" name="ogonek"/>
+  <outline>
+    <component base="k"/>
+    <component base="dotbelow.ss07" xOffset="293"/>
+  </outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tonefive" format="2">
+  <advance width="1168"/>
+  <unicode hex="01BC"/>
+  <anchor x="729.1260505458358" y="1490" name="top"/>
+  <anchor x="482.4581501019095" y="0" name="bottom"/>
+  <anchor x="482.4581501019095" y="0" name="cedilla"/>
+  <anchor x="750.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="515.0" y="1490" type="line"/>
+      <point x="283.0" y="1490" type="line"/>
+      <point x="275.0" y="1444" type="line"/>
+      <point x="507.0" y="1444" type="line"/>
+    </contour>
+    <component base="five" xOffset="41.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>five</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

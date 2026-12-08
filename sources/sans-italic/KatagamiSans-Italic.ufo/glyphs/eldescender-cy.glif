@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eldescender-cy" format="2">
+  <advance width="1209"/>
+  <unicode hex="052F"/>
+  <anchor x="487.0" y="0" name="bottom"/>
+  <anchor x="928.0" y="0" name="cyrtic"/>
+  <anchor x="716" y="1118" name="top"/>
+  <anchor x="487.0" y="0" name="cedilla"/>
+  <anchor x="845.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="elcyrillic"/>
+    <component base="_part.cyrtic" xOffset="855.0"/>
+  </outline>
+</glyph>

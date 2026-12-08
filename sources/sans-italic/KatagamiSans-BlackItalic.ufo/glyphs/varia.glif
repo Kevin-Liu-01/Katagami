@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="varia" format="2">
+  <advance width="822"/>
+  <unicode hex="1FEF"/>
+  <anchor x="542.0" y="1118" name="_top"/>
+  <outline>
+    <contour>
+      <point x="681.0" y="1256" type="line"/>
+      <point x="703.0" y="1582" type="line"/>
+      <point x="367.0" y="1582" type="line"/>
+      <point x="457.0" y="1256" type="line"/>
+    </contour>
+  </outline>
+</glyph>

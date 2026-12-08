@@ -20,7 +20,7 @@ Camber and Berkeley Mono are commercial fonts. Katagami contains none of their o
 2. **Square curves, straight cuts.** Bowls are superellipses, not circles. Terminals are cut horizontally. Dots and punctuation are square.
 3. **Round letters as wide as straight ones.** In Inter, O is wider than H. In Katagami, rounds are condensed so O, H, o and n read as the same width.
 4. **Every glyph distinct.** In every member the capital I has serifs and the l a tail, so I, l, 1 and | read apart in an interface as they do in code. In the mono, i, l, 1, I and | are distinguished by shape, not only by position. 0 and O differ by a centre bar in 0.
-5. **Reproducible.** The fonts are generated from Inter's pinned sources by deterministic scripts. Every number below is a constant in the build code.
+5. **Reproducible.** The fonts are generated from Inter's pinned sources by deterministic scripts. Every number below is a constant in the build code. Katagami Sans's masters, the UFO files fontmake compiles its fonts from, are committed in `sources/` as its editable sources for Google Fonts. A build from unchanged code writes them again byte for byte, so each release's commit of them shows what its code changed in Katagami Sans.
 
 ## Metrics
 

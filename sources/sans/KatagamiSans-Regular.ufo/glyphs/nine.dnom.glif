@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine.dnom" format="2">
+  <advance width="708"/>
+  <unicode hex="E0BD"/>
+  <outline>
+    <contour>
+      <point x="352" y="822" type="curve" smooth="yes"/>
+      <point x="160.67999999999998" y="822.0"/>
+      <point x="78.0" y="745.6800000000001"/>
+      <point x="78" y="558" type="curve" smooth="yes"/>
+      <point x="78.0" y="380.6933333333333"/>
+      <point x="145.56888888888886" y="319.0"/>
+      <point x="323" y="319" type="curve" smooth="yes"/>
+      <point x="386.8669957509239" y="319.0"/>
+      <point x="457.598647321552" y="346.2140176713727"/>
+      <point x="482" y="394" type="curve"/>
+      <point x="446" y="394" type="line"/>
+      <point x="188" y="0" type="line"/>
+      <point x="350" y="0" type="line"/>
+      <point x="518" y="256" type="line" smooth="yes"/>
+      <point x="604" y="387"/>
+      <point x="630" y="469"/>
+      <point x="630" y="552" type="curve" smooth="yes"/>
+      <point x="630.0" y="749.9"/>
+      <point x="543.9" y="822.0"/>
+    </contour>
+    <contour>
+      <point x="352" y="693" type="curve" smooth="yes"/>
+      <point x="438.6430555555556" y="693.0"/>
+      <point x="479.0" y="650.1722222222222"/>
+      <point x="479" y="557" type="curve" smooth="yes"/>
+      <point x="479.0" y="466.18055555555554"/>
+      <point x="438.6430555555556" y="425.0"/>
+      <point x="352" y="425" type="curve" smooth="yes"/>
+      <point x="267.73333333333335" y="425.0"/>
+      <point x="228.0" y="465.56111111111113"/>
+      <point x="228" y="560" type="curve" smooth="yes"/>
+      <point x="228.0" y="649.9555555555555"/>
+      <point x="267.73333333333335" y="693.0"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="babygamma.smcp" format="2">
+  <advance width="1542"/>
+  <anchor x="866.5418498980905" y="1118" name="top"/>
+  <anchor x="681.4581501019095" y="0" name="bottom"/>
+  <anchor x="681.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1058.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="babygamma" xOffset="31.0"/>
+  </outline>
+</glyph>

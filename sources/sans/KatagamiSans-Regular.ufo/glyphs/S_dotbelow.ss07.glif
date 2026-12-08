@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sdotbelow.ss07" format="2">
+  <advance width="1332"/>
+  <unicode hex="E20E"/>
+  <anchor x="667" y="0" name="bottom"/>
+  <anchor x="667" y="0" name="cedilla"/>
+  <anchor x="665" y="1490" name="top"/>
+  <outline>
+    <component base="S"/>
+    <component base="dotbelow" xOffset="423"/>
+  </outline>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Q" format="2">
+  <advance width="1455"/>
+  <unicode hex="0051"/>
+  <anchor x="704.2" y="0" name="bottom"/>
+  <anchor x="704.2" y="745" name="center"/>
+  <anchor x="1258.6000000000001" y="744" name="ogonek"/>
+  <anchor x="272.2" y="1490" name="tonos"/>
+  <anchor x="704.2" y="1490" name="top"/>
+  <anchor x="704.2" y="1510" name="tophorn"/>
+  <anchor x="704.2" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="752.0725664422368" y="466" type="line"/>
+      <point x="986.7780979573113" y="122.03577825805718" type="line"/>
+      <point x="995.2245057863432" y="109.65745007518922" type="line"/>
+      <point x="1165.5793881047628" y="-140" type="line"/>
+      <point x="1223.3333260321565" y="-140" type="line"/>
+      <point x="1036.0827189079664" y="134.41566832314123" type="line"/>
+      <point x="1027.6367709038618" y="146.79320077424643" type="line"/>
+      <point x="809.8224335577631" y="466" type="line"/>
+    </contour>
+    <component base="O"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>O</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

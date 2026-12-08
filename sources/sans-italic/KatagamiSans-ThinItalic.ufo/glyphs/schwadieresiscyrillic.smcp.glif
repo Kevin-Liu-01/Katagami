@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwadieresiscyrillic.smcp" format="2">
+  <advance width="1220"/>
+  <anchor x="519.3700583008495" y="2.3136527109140546" name="bottom"/>
+  <anchor x="703.9358674020632" y="1115.686347289086" name="top"/>
+  <anchor x="519.3700583008495" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="799.1764204389169" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <component base="schwacyrillic.smcp"/>
+    <component base="dieresiscomb" xOffset="12.935867402063232" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

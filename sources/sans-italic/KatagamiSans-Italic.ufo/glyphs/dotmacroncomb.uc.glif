@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotmacroncomb.uc" format="2">
+  <advance width="495"/>
+  <unicode hex="E122"/>
+  <anchor x="449.0" y="1780.9" name="top"/>
+  <anchor x="314.0" y="1118" name="_top"/>
+  <outline>
+    <component base="dotmacron.lc"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>dotmacron.lc</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

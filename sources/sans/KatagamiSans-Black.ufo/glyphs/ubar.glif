@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ubar" format="2">
+  <advance width="1486"/>
+  <unicode hex="0289"/>
+  <anchor x="759" y="0" name="bottom"/>
+  <anchor x="1306" y="0" name="ogonek"/>
+  <anchor x="904" y="1118" name="rtophorn"/>
+  <anchor x="744" y="1118" name="top"/>
+  <anchor x="759" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="1466" y="726" type="line"/>
+      <point x="20" y="726" type="line"/>
+      <point x="20" y="583" type="line"/>
+      <point x="1466" y="583" type="line"/>
+    </contour>
+    <component base="u" xOffset="78"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

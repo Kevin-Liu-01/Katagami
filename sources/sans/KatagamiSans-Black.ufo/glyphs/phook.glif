@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="phook" format="2">
+  <advance width="1292"/>
+  <unicode hex="01A5"/>
+  <anchor x="301" y="-402" name="bottom"/>
+  <anchor x="295" y="-162" name="cross"/>
+  <anchor x="712" y="1118" name="top"/>
+  <anchor x="494" y="1118" name="topr"/>
+  <outline>
+    <component base="p"/>
+    <component base="_part.top_r_hook" xOffset="-4"/>
+  </outline>
+</glyph>

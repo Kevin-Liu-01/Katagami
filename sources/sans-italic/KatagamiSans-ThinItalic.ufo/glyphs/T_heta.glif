@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Theta" format="2">
+  <advance width="1530"/>
+  <unicode hex="0398"/>
+  <anchor x="674.0" y="0" name="bottom"/>
+  <anchor x="798.0" y="745" name="center"/>
+  <anchor x="1429.0" y="926" name="ogonek"/>
+  <anchor x="433.0" y="1490" name="tonos"/>
+  <anchor x="921.0" y="1490" name="top"/>
+  <anchor x="924.0" y="1510" name="tophorn"/>
+  <anchor x="674.0" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="1191.0" y="768" type="line"/>
+      <point x="409.0" y="768" type="line"/>
+      <point x="402.0" y="722" type="line"/>
+      <point x="1184.0" y="722" type="line"/>
+    </contour>
+    <component base="O" xOffset="1.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

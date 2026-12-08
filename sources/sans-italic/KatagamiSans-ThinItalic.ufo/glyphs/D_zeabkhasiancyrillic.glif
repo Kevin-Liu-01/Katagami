@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dzeabkhasiancyrillic" format="2">
+  <advance width="1225"/>
+  <unicode hex="04E0"/>
+  <anchor x="783.0" y="1490" name="top"/>
+  <anchor x="542.4581501019095" y="0" name="bottom"/>
+  <anchor x="542.4581501019095" y="0" name="cedilla"/>
+  <anchor x="808.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="three"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>three.1</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

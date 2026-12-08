@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccentcomb" format="2">
+  <unicode hex="0307"/>
+  <anchor x="341.0" y="1118" name="_top"/>
+  <anchor x="403.0" y="1490" name="top"/>
+  <outline>
+    <contour>
+      <point x="272.0" y="1294" type="line"/>
+      <point x="468.0" y="1294" type="line"/>
+      <point x="501.0" y="1490" type="line"/>
+      <point x="305.0" y="1490" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>495</integer>
+    </dict>
+  </lib>
+</glyph>

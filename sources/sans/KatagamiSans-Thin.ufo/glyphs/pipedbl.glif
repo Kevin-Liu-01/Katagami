@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pipedbl" format="2">
+  <advance width="660"/>
+  <unicode hex="01C1"/>
+  <anchor x="250" y="1490" name="top"/>
+  <anchor x="250" y="0" name="bottom"/>
+  <anchor x="250" y="0" name="cedilla"/>
+  <anchor x="346" y="0" name="ogonek"/>
+  <outline>
+    <component base="pipe" xOffset="-78"/>
+    <component base="pipe" xOffset="194"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>pipe</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>pipe</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

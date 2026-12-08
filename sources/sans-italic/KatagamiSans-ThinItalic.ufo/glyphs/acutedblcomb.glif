@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutedblcomb" format="2">
+  <advance width="863"/>
+  <unicode hex="EEA7"/>
+  <anchor x="436.5418498980905" y="1118" name="_top"/>
+  <anchor x="509.21782861948896" y="1557" name="top"/>
+  <outline>
+    <contour>
+      <point x="346.71484553208415" y="1283.0" type="line"/>
+      <point x="542.4356572389779" y="1557.0" type="line"/>
+      <point x="490.4356572389779" y="1557.0" type="line"/>
+      <point x="300.71484553208415" y="1283.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="620.7148455320842" y="1283.0" type="line"/>
+      <point x="848.4356572389779" y="1557.0" type="line"/>
+      <point x="792.4356572389779" y="1557.0" type="line"/>
+      <point x="574.7148455320842" y="1283.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>dblgravecmb</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Mark</string>
+    </dict>
+  </lib>
+</glyph>

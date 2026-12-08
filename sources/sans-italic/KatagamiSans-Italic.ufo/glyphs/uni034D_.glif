@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni034D" format="2">
+  <unicode hex="034D"/>
+  <anchor x="-671.5418498980905" y="0" name="_bottom"/>
+  <anchor x="-762.924857310874" y="-552" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-395.0" y="-280" type="line"/>
+      <point x="-1042.0" y="-280" type="line"/>
+      <point x="-1056.0" y="-380" type="line"/>
+      <point x="-409.0" y="-380" type="line"/>
+    </contour>
+    <contour>
+      <point x="-837.0" y="-552" type="line"/>
+      <point x="-1055.0" y="-275" type="line"/>
+      <point x="-1134.0" y="-329" type="line"/>
+      <point x="-961.0" y="-552" type="line"/>
+    </contour>
+    <contour>
+      <point x="-890.0" y="-110" type="line"/>
+      <point x="-1134.0" y="-329" type="line"/>
+      <point x="-1071.0" y="-383" type="line"/>
+      <point x="-765.0" y="-110" type="line"/>
+    </contour>
+    <contour>
+      <point x="-568.0" y="-552" type="line"/>
+      <point x="-318.0" y="-329" type="line"/>
+      <point x="-382.0" y="-275" type="line"/>
+      <point x="-695.0" y="-552" type="line"/>
+    </contour>
+    <contour>
+      <point x="-621.0" y="-110" type="line"/>
+      <point x="-402.0" y="-383" type="line"/>
+      <point x="-318.0" y="-329" type="line"/>
+      <point x="-496.0" y="-110" type="line"/>
+    </contour>
+  </outline>
+</glyph>

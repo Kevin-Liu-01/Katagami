@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni036F" format="2">
+  <unicode hex="036F"/>
+  <anchor x="-619.4581501019095" y="1118" name="_top"/>
+  <anchor x="-512.8446414536621" y="1762" name="top"/>
+  <outline>
+    <contour>
+      <point x="-596.0" y="1762" type="line"/>
+      <point x="-782.0" y="1762" type="line"/>
+      <point x="-678.0" y="1490" type="line"/>
+      <point x="-884.0" y="1202" type="line"/>
+      <point x="-698.0" y="1202" type="line"/>
+      <point x="-582.0" y="1362" type="line"/>
+      <point x="-514.0" y="1202" type="line"/>
+      <point x="-328.0" y="1202" type="line"/>
+      <point x="-441.99999999999994" y="1490" type="line"/>
+      <point x="-243.99999999999997" y="1762" type="line"/>
+      <point x="-428.0" y="1762" type="line"/>
+      <point x="-538.0" y="1618" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>44</integer>
+    </dict>
+  </lib>
+</glyph>

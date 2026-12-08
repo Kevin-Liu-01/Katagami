@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0369" format="2">
+  <unicode hex="0369"/>
+  <anchor x="-692" y="1170" name="_marktop"/>
+  <anchor x="-692" y="2018" name="_mkmktop"/>
+  <outline>
+    <contour>
+      <point x="-610" y="1338" type="line"/>
+      <point x="-584" y="1202" type="line"/>
+      <point x="-424" y="1202" type="line"/>
+      <point x="-424" y="1990" type="line"/>
+      <point x="-610" y="1990" type="line"/>
+    </contour>
+    <contour>
+      <point x="-736" y="1192" type="curve" smooth="yes"/>
+      <point x="-600.8788583749974" y="1193.080969133"/>
+      <point x="-545.5280153857099" y="1317.8955749934787"/>
+      <point x="-520" y="1470" type="curve"/>
+      <point x="-520" y="1474" type="line"/>
+      <point x="-545.3431337579618" y="1639.7863333333335"/>
+      <point x="-597.946742156169" y="1760.0"/>
+      <point x="-736" y="1760" type="curve" smooth="yes"/>
+      <point x="-900.3355555555556" y="1760.0"/>
+      <point x="-958.0" y="1676.8733333333334"/>
+      <point x="-958" y="1480" type="curve" smooth="yes"/>
+      <point x="-958" y="1472" type="line" smooth="yes"/>
+      <point x="-958.0" y="1282.2511264367815"/>
+      <point x="-900.3355555555556" y="1193.1333486590038"/>
+    </contour>
+    <contour>
+      <point x="-686" y="1336" type="curve" smooth="yes"/>
+      <point x="-759.4166666666666" y="1334.9511904761905"/>
+      <point x="-776.0" y="1388.017857142857"/>
+      <point x="-776" y="1472" type="curve" smooth="yes"/>
+      <point x="-776" y="1480" type="line" smooth="yes"/>
+      <point x="-776.0" y="1570.1041666666667"/>
+      <point x="-756.9291666666667" y="1624.0"/>
+      <point x="-686" y="1624" type="curve" smooth="yes"/>
+      <point x="-612.35863997114" y="1624.0"/>
+      <point x="-588.0" y="1582.002344877345"/>
+      <point x="-588" y="1478" type="curve" smooth="yes"/>
+      <point x="-588" y="1470" type="line" smooth="yes"/>
+      <point x="-588.0" y="1380.135346215781"/>
+      <point x="-612.7305555555556" y="1334.9381239935587"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>44</integer>
+    </dict>
+  </lib>
+</glyph>

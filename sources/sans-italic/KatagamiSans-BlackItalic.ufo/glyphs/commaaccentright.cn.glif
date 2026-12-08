@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccentright.cn" format="2">
+  <advance width="512"/>
+  <anchor x="280.0" y="1490" name="_raccent"/>
+  <outline>
+    <contour>
+      <point x="230.0" y="1182" type="line"/>
+      <point x="446.0" y="1182" type="line"/>
+      <point x="564.0" y="1570" type="line"/>
+      <point x="294.0" y="1570" type="line"/>
+    </contour>
+  </outline>
+</glyph>

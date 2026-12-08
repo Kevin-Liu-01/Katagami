@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0528" format="2">
+  <advance width="1536"/>
+  <unicode hex="0528"/>
+  <anchor x="659" y="1490" name="top"/>
+  <anchor x="659" y="-441" name="bottom"/>
+  <outline>
+    <component base="afii10031"/>
+    <component base="_part.bottom_lfthook_uc" xOffset="-250"/>
+  </outline>
+</glyph>

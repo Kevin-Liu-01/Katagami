@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oogonekmacron" format="2">
+  <advance width="1411"/>
+  <unicode hex="01EC"/>
+  <anchor x="614.4581501019095" y="0" name="bottom"/>
+  <anchor x="737.7921003238727" y="745" name="center"/>
+  <anchor x="1293.6265513974004" y="744" name="ogonek"/>
+  <anchor x="427.1260505458359" y="1490" name="tonos"/>
+  <anchor x="914.9294516493769" y="1815" name="top"/>
+  <anchor x="864.4370290752845" y="1510" name="tophorn"/>
+  <anchor x="614.4581501019095" y="0" name="cedilla"/>
+  <outline>
+    <component base="Oogonek"/>
+    <component base="macroncomb" xOffset="368.1218263405109" yOffset="372.0"/>
+  </outline>
+</glyph>

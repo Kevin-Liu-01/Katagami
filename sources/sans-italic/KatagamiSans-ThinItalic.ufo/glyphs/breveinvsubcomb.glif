@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinvsubcomb" format="2">
+  <advance width="724"/>
+  <unicode hex="EEAC"/>
+  <anchor x="269.0" y="0" name="_bottom"/>
+  <outline>
+    <component base="breveinvcomb" xOffset="-275.0" yOffset="-1664"/>
+  </outline>
+</glyph>

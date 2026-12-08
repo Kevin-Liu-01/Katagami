@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotlessbar" format="2">
+  <advance width="448"/>
+  <unicode hex="025F"/>
+  <anchor x="418.0" y="0" name="_right"/>
+  <anchor x="33.0" y="-442" name="bottom"/>
+  <anchor x="238.0" y="628" name="cross"/>
+  <anchor x="320.0" y="1118" name="top"/>
+  <outline>
+    <component base="jdotless"/>
+    <component base="crossbar" xOffset="-217.0" yOffset="-117"/>
+  </outline>
+</glyph>

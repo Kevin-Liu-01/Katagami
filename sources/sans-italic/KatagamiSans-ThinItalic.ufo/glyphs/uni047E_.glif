@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni047E" format="2">
+  <advance width="1620"/>
+  <unicode hex="047E"/>
+  <anchor x="964.1260505458358" y="1490" name="top"/>
+  <anchor x="717.4581501019095" y="0" name="bottom"/>
+  <anchor x="717.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1064.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="715.1888907521649" y="1732" type="line"/>
+      <point x="1293.1888907521648" y="1732" type="line"/>
+      <point x="1296.996516061031" y="1755" type="line"/>
+      <point x="718.9965160610309" y="1755" type="line"/>
+    </contour>
+    <contour>
+      <point x="692.3431388989691" y="1594" type="line"/>
+      <point x="722.3431388989691" y="1594" type="line"/>
+      <point x="746.6788310904168" y="1741" type="line"/>
+      <point x="716.6788310904168" y="1741" type="line"/>
+    </contour>
+    <contour>
+      <point x="966.3431388989691" y="1594" type="line"/>
+      <point x="996.3431388989691" y="1594" type="line"/>
+      <point x="1020.6788310904168" y="1741" type="line"/>
+      <point x="990.6788310904168" y="1741" type="line"/>
+    </contour>
+    <contour>
+      <point x="1240.343138898969" y="1594" type="line"/>
+      <point x="1270.343138898969" y="1594" type="line"/>
+      <point x="1294.6788310904167" y="1741" type="line"/>
+      <point x="1264.6788310904167" y="1741" type="line"/>
+    </contour>
+    <component base="Omegacyrillic"/>
+  </outline>
+</glyph>

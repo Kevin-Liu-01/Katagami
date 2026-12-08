@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semisoftsign-cy" format="2">
+  <advance width="1368"/>
+  <unicode hex="048D"/>
+  <anchor x="818.1260505458358" y="1490" name="top"/>
+  <anchor x="571.4581501019095" y="0" name="bottom"/>
+  <anchor x="571.4581501019095" y="0" name="cedilla"/>
+  <anchor x="957.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="77.0" y="896" type="line"/>
+      <point x="1061.0" y="896" type="line"/>
+      <point x="1097.0" y="1118" type="line"/>
+      <point x="113.0" y="1118" type="line"/>
+    </contour>
+    <contour>
+      <point x="300.0" y="1118" type="line"/>
+      <point x="702.0" y="1118" type="line"/>
+      <point x="746.0" y="1384" type="line"/>
+      <point x="344.0" y="1384" type="line"/>
+    </contour>
+    <component base="softsigncyrillic" xOffset="106.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>softsigncyrillic</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PCP</string>
+    </dict>
+  </lib>
+</glyph>

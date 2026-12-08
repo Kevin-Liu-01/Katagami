@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uogonek" format="2">
+  <advance width="1330"/>
+  <unicode hex="0173"/>
+  <anchor x="681" y="0" name="bottom"/>
+  <anchor x="1228" y="0" name="ogonek"/>
+  <anchor x="826" y="1118" name="rtophorn"/>
+  <anchor x="666" y="1118" name="top"/>
+  <anchor x="681" y="0" name="cedilla"/>
+  <outline>
+    <component base="u"/>
+    <component base="ogonekcomb" xOffset="698"/>
+  </outline>
+</glyph>

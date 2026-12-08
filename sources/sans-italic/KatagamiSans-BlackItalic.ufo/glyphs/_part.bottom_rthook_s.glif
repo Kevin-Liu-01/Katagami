@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part.bottom_rthook_s" format="2">
+  <advance width="748"/>
+  <anchor x="31.0" y="360" name="_rthook"/>
+  <outline>
+    <contour>
+      <point x="319.993" y="-441" type="curve" smooth="yes"/>
+      <point x="392.993" y="-441"/>
+      <point x="460.0" y="-433"/>
+      <point x="522.0" y="-417" type="curve"/>
+      <point x="567.0" y="-144" type="line"/>
+      <point x="526.0" y="-149"/>
+      <point x="474.0" y="-153"/>
+      <point x="435.0" y="-153" type="curve" smooth="yes"/>
+      <point x="332.7607423164319" y="-153.0"/>
+      <point x="302.5745270573061" y="-133.46774306762453"/>
+      <point x="313.0" y="-73" type="curve" smooth="yes"/>
+      <point x="385.0" y="360" type="line"/>
+      <point x="31.0" y="360" type="line"/>
+      <point x="-41.0" y="-73" type="line" smooth="yes"/>
+      <point x="-87.85219238240555" y="-352.9704178948624"/>
+      <point x="-1.2589954096664542" y="-441.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

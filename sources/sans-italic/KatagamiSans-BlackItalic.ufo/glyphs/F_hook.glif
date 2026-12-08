@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Fhook" format="2">
+  <advance width="1222"/>
+  <unicode hex="0191"/>
+  <anchor x="210.4581501019095" y="0" name="bottom"/>
+  <anchor x="251.84538172001794" y="250" name="cross"/>
+  <anchor x="3.458150101909496" y="0" name="lfthook"/>
+  <anchor x="789.1260505458358" y="1490" name="top"/>
+  <anchor x="210.4581501019095" y="0" name="cedilla"/>
+  <anchor x="818.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="F" xOffset="0.28846277507875584"/>
+    <component base="_part.bottom_lfthook_uc" xOffset="-248.5173213026804"/>
+  </outline>
+</glyph>

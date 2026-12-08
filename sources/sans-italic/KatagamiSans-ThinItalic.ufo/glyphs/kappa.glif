@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kappa" format="2">
+  <advance width="1025"/>
+  <unicode hex="03BA"/>
+  <anchor x="668.5418498980905" y="1118" name="top"/>
+  <anchor x="483.4581501019095" y="0" name="bottom"/>
+  <anchor x="483.4581501019095" y="0" name="cedilla"/>
+  <anchor x="710.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="kgreenlandic"/>
+  </outline>
+</glyph>

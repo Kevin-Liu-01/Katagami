@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="copyright" format="2">
+  <advance width="1873"/>
+  <unicode hex="00A9"/>
+  <outline>
+    <contour>
+      <point x="542.0" y="744" type="curve" smooth="yes"/>
+      <point x="492.82722689075626" y="443.92"/>
+      <point x="602.3072268907563" y="312.0"/>
+      <point x="903.0" y="312" type="curve" smooth="yes"/>
+      <point x="1154.0313402061856" y="312.0"/>
+      <point x="1287.7374020618556" y="443.984"/>
+      <point x="1351.0" y="652" type="curve"/>
+      <point x="1175.0" y="652" type="line"/>
+      <point x="1136.5026691999103" y="547.9531599997574"/>
+      <point x="1056.3160306674647" y="482.0"/>
+      <point x="931.0" y="482" type="curve" smooth="yes"/>
+      <point x="751.2675221929185" y="482.0"/>
+      <point x="680.3651029765261" y="564.9558304831789"/>
+      <point x="710.0" y="744" type="curve" smooth="yes"/>
+      <point x="739.6872223253868" y="924.5972691461023"/>
+      <point x="837.9328120600627" y="1008.0"/>
+      <point x="1018.0" y="1008" type="curve" smooth="yes"/>
+      <point x="1146.4102240005295" y="1008.0"/>
+      <point x="1217.8341064208776" y="941.1058660832839"/>
+      <point x="1222.0" y="838" type="curve"/>
+      <point x="1398.0" y="838" type="line"/>
+      <point x="1402.2884974093265" y="1044.92"/>
+      <point x="1301.6416580310881" y="1176.0"/>
+      <point x="1046.0" y="1176" type="curve" smooth="yes"/>
+      <point x="745.3364016736402" y="1176.0"/>
+      <point x="592.3364016736401" y="1044.76"/>
+    </contour>
+    <component base="circlewhite"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

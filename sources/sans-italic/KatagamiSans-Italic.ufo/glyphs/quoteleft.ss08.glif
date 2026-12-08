@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quoteleft.ss08" format="2">
+  <advance width="510"/>
+  <outline>
+    <contour>
+      <point x="589.389343720771" y="1576.0" type="line"/>
+      <point x="451.38934372077097" y="1576.0" type="line"/>
+      <point x="201.38934372077094" y="1009.0" type="line"/>
+      <point x="407.38934372077097" y="1009.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

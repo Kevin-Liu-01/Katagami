@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="philatin" format="2">
+  <advance width="1054"/>
+  <unicode hex="0278"/>
+  <anchor x="528" y="1490" name="top"/>
+  <anchor x="528" y="-396" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="152" y="544" type="line" smooth="yes"/>
+      <point x="150.74153846153845" y="151.35999999999996"/>
+      <point x="266.34153846153845" y="-20.0"/>
+      <point x="526" y="-20" type="curve" smooth="yes"/>
+      <point x="789.6493375394322" y="-20.0"/>
+      <point x="905.2493375394322" y="147.96000000000004"/>
+      <point x="904" y="544" type="curve" smooth="yes"/>
+      <point x="904" y="568" type="line" smooth="yes"/>
+      <point x="904.0" y="963.36"/>
+      <point x="789.0799999999999" y="1132.0"/>
+      <point x="526" y="1132" type="curve" smooth="yes"/>
+      <point x="266.34338658146964" y="1132.0"/>
+      <point x="150.74338658146965" y="961.3199999999999"/>
+      <point x="152" y="568" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="198" y="568" type="line" smooth="yes"/>
+      <point x="198.0" y="947.7422222222223"/>
+      <point x="286.8" y="1083.3422222222223"/>
+      <point x="526" y="1086" type="curve" smooth="yes"/>
+      <point x="768.0" y="1086.0"/>
+      <point x="858.0" y="948.5999999999999"/>
+      <point x="858" y="568" type="curve" smooth="yes"/>
+      <point x="858" y="544" type="line" smooth="yes"/>
+      <point x="858.0" y="162.79999999999995"/>
+      <point x="767.4" y="26.0"/>
+      <point x="526" y="26" type="curve" smooth="yes"/>
+      <point x="287.4" y="28.665921787709497"/>
+      <point x="198.0" y="164.26592178770954"/>
+      <point x="198" y="544" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="504" y="-396" type="line"/>
+      <point x="550" y="-396" type="line"/>
+      <point x="550" y="1490" type="line"/>
+      <point x="504" y="1490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

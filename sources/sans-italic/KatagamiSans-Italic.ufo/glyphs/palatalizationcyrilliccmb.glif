@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="palatalizationcyrilliccmb" format="2">
+  <unicode hex="0484"/>
+  <anchor x="-442.4581501019095" y="1118" name="_top"/>
+  <anchor x="-369.94772030698346" y="1556" name="top"/>
+  <outline>
+    <contour>
+      <point x="-770.0" y="1438" type="line"/>
+      <point x="-794.0" y="1304" type="line"/>
+      <point x="-750.0" y="1304" type="line" smooth="yes"/>
+      <point x="-516.0" y="1304"/>
+      <point x="-368.0" y="1422"/>
+      <point x="-253.0" y="1422" type="curve" smooth="yes"/>
+      <point x="-183.10302680006055" y="1422.0"/>
+      <point x="-150.29550586761428" y="1392.7392380872777"/>
+      <point x="-164.0" y="1320" type="curve" smooth="yes"/>
+      <point x="-167.0" y="1304" type="line"/>
+      <point x="-30.000000000000014" y="1304" type="line"/>
+      <point x="-23.0" y="1342" type="line" smooth="yes"/>
+      <point x="6.199805562267414" y="1500.3527917030656"/>
+      <point x="-50.97198378389811" y="1556.0"/>
+      <point x="-225.00000000000003" y="1556" type="curve" smooth="yes"/>
+      <point x="-383.0" y="1556"/>
+      <point x="-513.0" y="1438"/>
+      <point x="-730.0" y="1438" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

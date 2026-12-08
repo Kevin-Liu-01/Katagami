@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0525.smcp" format="2">
+  <advance width="1272"/>
+  <anchor x="786.8375473203956" y="1098.2103741347237" name="top"/>
+  <anchor x="569.9638366744182" y="-211.81751470265849" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="1263.6049355278562" y="1118.0000000000002" type="line"/>
+      <point x="192.66378600129744" y="1118.0000000000002" type="line"/>
+      <point x="7.3176676268717955" y="0.0" type="line"/>
+      <point x="398.6680462021725" y="0.0" type="line"/>
+      <point x="538.3561028572083" y="842.4709738158633" type="line"/>
+      <point x="827.3499306727289" y="842.4709738158633" type="line"/>
+      <point x="687.6618740176932" y="0.0" type="line"/>
+      <point x="1079.048997608193" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="768.0096344057773" y="-231.60714056793495" type="line"/>
+      <point x="1144.4319870884078" y="-231.60714056793495" type="line"/>
+      <point x="1246.7910241856546" y="256.71094601299194" type="line"/>
+      <point x="779.6873752956701" y="256.71094601299194" type="line"/>
+      <point x="736.8358586460627" y="0.0" type="line"/>
+      <point x="806.3695670623416" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

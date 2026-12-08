@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightHookArrow" format="2">
+  <advance width="2398"/>
+  <unicode hex="21AA"/>
+  <outline>
+    <contour>
+      <point x="1292.0" y="-136" type="line"/>
+      <point x="2211.0" y="652" type="line"/>
+      <point x="1553.0" y="1438" type="line"/>
+      <point x="1313.0" y="1234" type="line"/>
+      <point x="1523.0" y="982" type="line" smooth="yes"/>
+      <point x="1616.0" y="870"/>
+      <point x="1800.0" y="731"/>
+      <point x="1871.0" y="674" type="curve"/>
+      <point x="1882.0" y="746" type="line"/>
+      <point x="1811.0" y="762"/>
+      <point x="1624.0" y="802"/>
+      <point x="1510.0" y="802" type="curve" smooth="yes"/>
+      <point x="754.0" y="802" type="line" smooth="yes"/>
+      <point x="594.5266165413534" y="802.0"/>
+      <point x="547.6066165413533" y="858.44"/>
+      <point x="574.0" y="1018" type="curve" smooth="yes"/>
+      <point x="599.1936842105264" y="1177.56"/>
+      <point x="665.1536842105263" y="1234.0"/>
+      <point x="825.0" y="1234" type="curve" smooth="yes"/>
+      <point x="935.0" y="1234" type="line"/>
+      <point x="985.0" y="1536" type="line"/>
+      <point x="875.0" y="1536" type="line" smooth="yes"/>
+      <point x="491.3431578947368" y="1536.0"/>
+      <point x="317.2631578947369" y="1390.48"/>
+      <point x="256.0" y="1018" type="curve" smooth="yes"/>
+      <point x="193.51157894736843" y="645.52"/>
+      <point x="319.3115789473684" y="500.0"/>
+      <point x="704.0" y="500" type="curve" smooth="yes"/>
+      <point x="1460.0" y="500" type="line" smooth="yes"/>
+      <point x="1574.0" y="500"/>
+      <point x="1774.0" y="540"/>
+      <point x="1851.0" y="556" type="curve"/>
+      <point x="1863.0" y="627" type="line"/>
+      <point x="1774.0" y="571"/>
+      <point x="1527.0" y="419"/>
+      <point x="1413.0" y="321" type="curve" smooth="yes"/>
+      <point x="1121.0" y="70" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DB6" format="2">
+  <advance width="993"/>
+  <unicode hex="1DB6"/>
+  <anchor x="648.1260505458358" y="1490" name="top"/>
+  <anchor x="401.4581501019095" y="0" name="bottom"/>
+  <anchor x="401.4581501019095" y="0" name="cedilla"/>
+  <anchor x="701.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="88.19733916281484" y="1128" type="line"/>
+      <point x="1088.1973391628148" y="1128" type="line"/>
+      <point x="1125.28029869264" y="1352" type="line"/>
+      <point x="125.28029869264003" y="1352" type="line"/>
+    </contour>
+    <component base="u.sups"/>
+  </outline>
+</glyph>

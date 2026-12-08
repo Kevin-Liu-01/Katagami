@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iishortcyrillic.smcp" format="2">
+  <advance width="1254"/>
+  <anchor x="534.3146582280732" y="2.3136527109140546" name="bottom"/>
+  <anchor x="951.2689961976166" y="2.3136527109140546" name="cyrtic"/>
+  <anchor x="951.2689961976166" y="2.3136527109140546" name="lfthook"/>
+  <anchor x="117.36032025852965" y="2.3136527109140546" name="lfthook2"/>
+  <anchor x="718.880467329287" y="1115.686347289086" name="top"/>
+  <anchor x="534.3146582280732" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="784.9790505080543" y="2.3136527109140546" name="ogonek"/>
+  <outline>
+    <component base="iicyrillic.smcp"/>
+    <component base="brevecomb" xOffset="274.880467329287" yOffset="-2.3136527109140843"/>
+  </outline>
+</glyph>

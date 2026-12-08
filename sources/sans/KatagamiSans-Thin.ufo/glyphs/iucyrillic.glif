@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iucyrillic" format="2">
+  <advance width="1668"/>
+  <unicode hex="044E"/>
+  <anchor x="1076" y="0" name="bottom"/>
+  <anchor x="1076" y="559" name="center"/>
+  <anchor x="1538" y="556" name="ogonek"/>
+  <anchor x="1076" y="1118" name="top"/>
+  <anchor x="1076" y="1134" name="tophorn"/>
+  <anchor x="1076" y="0" name="cedilla"/>
+  <outline>
+    <contour>
+      <point x="198" y="0" type="line"/>
+      <point x="244" y="0" type="line"/>
+      <point x="244" y="1118" type="line"/>
+      <point x="198" y="1118" type="line"/>
+    </contour>
+    <contour>
+      <point x="228" y="536" type="line"/>
+      <point x="638" y="536" type="line"/>
+      <point x="638" y="582" type="line"/>
+      <point x="228" y="582" type="line"/>
+    </contour>
+    <component base="o" xOffset="482"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>o</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+    </dict>
+  </lib>
+</glyph>

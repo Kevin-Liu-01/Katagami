@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabovecomb" format="2">
+  <unicode hex="0309"/>
+  <anchor x="314" y="1118" name="_top"/>
+  <outline>
+    <contour>
+      <point x="413" y="1256" type="line"/>
+      <point x="471" y="1320" type="line" smooth="yes"/>
+      <point x="559" y="1418"/>
+      <point x="552" y="1582"/>
+      <point x="277" y="1582" type="curve" smooth="yes"/>
+      <point x="100" y="1582" type="line"/>
+      <point x="100" y="1399" type="line"/>
+      <point x="277" y="1399" type="line" smooth="yes"/>
+      <point x="282.11728395061726" y="1399.0"/>
+      <point x="283.07037037037037" y="1396.1407407407407"/>
+      <point x="281" y="1392" type="curve" smooth="yes"/>
+      <point x="199" y="1256" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>621</integer>
+    </dict>
+  </lib>
+</glyph>

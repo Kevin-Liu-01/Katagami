@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FD1" format="2">
+  <advance width="565"/>
+  <unicode hex="1FD1"/>
+  <anchor x="404.0" y="1491" name="top"/>
+  <anchor x="164.4581501019095" y="0" name="bottom"/>
+  <anchor x="164.4581501019095" y="0" name="cedilla"/>
+  <anchor x="334.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <component base="iota"/>
+    <component base="macroncomb" xOffset="-239.0"/>
+  </outline>
+</glyph>

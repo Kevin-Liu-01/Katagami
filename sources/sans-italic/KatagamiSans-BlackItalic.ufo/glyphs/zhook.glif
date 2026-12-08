@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zhook" format="2">
+  <advance width="1208"/>
+  <unicode hex="0225"/>
+  <anchor x="741.5418498980905" y="1118" name="top"/>
+  <anchor x="507.45566786606906" y="-296" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="715.998" y="-296" type="line"/>
+      <point x="1041.998" y="-296" type="line"/>
+      <point x="1067.0" y="-142" type="line" smooth="yes"/>
+      <point x="1123.6224829268297" y="196.51999999999998"/>
+      <point x="1049.4990829268295" y="306.0"/>
+      <point x="762.0" y="306" type="curve" smooth="yes"/>
+      <point x="590.0" y="306" type="line"/>
+      <point x="591.0" y="312" type="line"/>
+      <point x="1127.0" y="872" type="line"/>
+      <point x="1168.0" y="1118" type="line"/>
+      <point x="222.0" y="1118" type="line"/>
+      <point x="171.0" y="812" type="line"/>
+      <point x="643.0" y="812" type="line"/>
+      <point x="642.0" y="806" type="line"/>
+      <point x="57.99999999999999" y="222" type="line"/>
+      <point x="21.0" y="0" type="line"/>
+      <point x="631.0" y="0" type="line" smooth="yes"/>
+      <point x="730.5704201781566" y="0.0"/>
+      <point x="759.1723156334472" y="-36.17298542874971"/>
+      <point x="741.0" y="-142" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance width="1590"/>
+  <unicode hex="0126"/>
+  <anchor x="798" y="0" name="bottom"/>
+  <anchor x="315" y="1" name="cedilla"/>
+  <anchor x="1380" y="0" name="cyrtic"/>
+  <anchor x="1190" y="0" name="lfthook"/>
+  <anchor x="1380" y="0" name="right"/>
+  <anchor x="218" y="1490" name="tonos"/>
+  <anchor x="798" y="1490" name="top"/>
+  <anchor x="1213" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1492" y="1176" type="line"/>
+      <point x="98" y="1176" type="line"/>
+      <point x="98" y="1024" type="line"/>
+      <point x="1492" y="1024" type="line"/>
+    </contour>
+    <component base="H" xOffset="38"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+    </dict>
+  </lib>
+</glyph>

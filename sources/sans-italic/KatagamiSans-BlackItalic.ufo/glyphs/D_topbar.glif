@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dtopbar" format="2">
+  <advance width="1428"/>
+  <unicode hex="018B"/>
+  <anchor x="871.1260505458358" y="1490" name="top"/>
+  <anchor x="624.4581501019095" y="0" name="bottom"/>
+  <anchor x="624.4581501019095" y="0" name="cedilla"/>
+  <anchor x="978.4581501019095" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="1214.0" y="0" type="line"/>
+      <point x="1464.0" y="1502" type="line"/>
+      <point x="416.0" y="1502" type="line"/>
+      <point x="364.0" y="1184" type="line"/>
+      <point x="1022.0" y="1184" type="line"/>
+      <point x="990.0" y="990" type="line"/>
+      <point x="824.0" y="990" type="line" smooth="yes"/>
+      <point x="356.58358145470015" y="988.7568712272731"/>
+      <point x="174.18358145470012" y="863.9568712272732"/>
+      <point x="116.0" y="500" type="curve" smooth="yes"/>
+      <point x="54.53761092150171" y="132.48000000000002"/>
+      <point x="192.13761092150173" y="0.0"/>
+      <point x="658.0" y="0" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="876.0" y="312" type="line"/>
+      <point x="710.0" y="312" type="line" smooth="yes"/>
+      <point x="524.9582705376304" y="310.75810919823914"/>
+      <point x="483.3198814212689" y="359.9145407939435"/>
+      <point x="506.0" y="504" type="curve" smooth="yes"/>
+      <point x="529.4994378291992" y="635.8579567082841"/>
+      <point x="588.6076546404184" y="681.2339615330584"/>
+      <point x="770.0" y="680" type="curve" smooth="yes"/>
+      <point x="936.0" y="680" type="line"/>
+    </contour>
+  </outline>
+</glyph>

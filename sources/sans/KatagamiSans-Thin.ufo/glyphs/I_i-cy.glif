@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ii-cy" format="2">
+  <advance width="1580"/>
+  <unicode hex="0418"/>
+  <anchor x="790" y="0" name="bottom"/>
+  <anchor x="1348" y="0" name="lfthook"/>
+  <anchor x="232" y="0" name="lfthook2"/>
+  <anchor x="790" y="1490" name="top"/>
+  <anchor x="1348" y="0" name="cyrtic"/>
+  <anchor x="790" y="0" name="cedilla"/>
+  <anchor x="1125" y="0" name="ogonek"/>
+  <outline>
+    <component base="N" xScale="-1" xOffset="1580"/>
+  </outline>
+</glyph>

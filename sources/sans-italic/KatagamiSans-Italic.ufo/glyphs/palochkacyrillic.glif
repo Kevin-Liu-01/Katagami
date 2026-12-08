@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="palochkacyrillic" format="2">
+  <advance width="550"/>
+  <unicode hex="04C0"/>
+  <anchor x="182.0" y="0" name="bottom"/>
+  <anchor x="309.0" y="769" name="cross"/>
+  <anchor x="277.0" y="0" name="ogonek"/>
+  <anchor x="293.0" y="0" name="right"/>
+  <anchor x="334.0" y="1490" name="tonos"/>
+  <anchor x="429.0" y="1490" name="top"/>
+  <anchor x="182.0" y="0" name="cedilla"/>
+  <outline>
+    <component base="I"/>
+  </outline>
+</glyph>

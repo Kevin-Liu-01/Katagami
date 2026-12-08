@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldot.ss02.ss07" format="2">
+  <advance width="571"/>
+  <unicode hex="E27D"/>
+  <anchor x="201.0" y="0" name="bottom"/>
+  <anchor x="274.0" y="745" name="centerr"/>
+  <anchor x="256.0" y="768" name="cross"/>
+  <anchor x="536.0" y="1490" name="raccent"/>
+  <anchor x="375.0" y="1490" name="top"/>
+  <outline>
+    <component base="l"/>
+    <component base="periodcentered" xOffset="156.0" yOffset="48"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>l.ss02</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

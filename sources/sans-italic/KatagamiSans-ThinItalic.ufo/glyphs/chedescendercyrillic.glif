@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chedescendercyrillic" format="2">
+  <advance width="1157"/>
+  <unicode hex="04B7"/>
+  <anchor x="552.0" y="425" name="cross"/>
+  <anchor x="856.0" y="0" name="cyrtic"/>
+  <anchor x="667.0" y="1118" name="top"/>
+  <anchor x="498.4824936307307" y="-320" name="bottom"/>
+  <outline>
+    <component base="checyrillic"/>
+    <component base="_part.cyrtic" xOffset="853.0"/>
+  </outline>
+</glyph>

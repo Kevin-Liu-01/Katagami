@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcommaaccent.smcp" format="2">
+  <advance width="972"/>
+  <anchor x="517.4244513130039" y="7.48724832214765" name="bottom"/>
+  <anchor x="349.67574053421015" y="559.0" name="cross"/>
+  <anchor x="510.56200405387153" y="597.4948497815412" name="dot"/>
+  <anchor x="519.7119337327147" y="1110.5127516778523" name="raccent"/>
+  <anchor x="255.12646718616278" y="1110.5127516778523" name="top"/>
+  <anchor x="517.4244513130039" y="7.48724832214765" name="cedilla"/>
+  <anchor x="719.48539838746" y="7.48724832214765" name="ogonek"/>
+  <outline>
+    <component base="l.smcp"/>
+    <component base="commaaccent.ss07" xOffset="251.42445131300394" yOffset="7.48724832214765"/>
+  </outline>
+</glyph>

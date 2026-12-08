@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzhecyrillic" format="2">
+  <advance width="1301"/>
+  <unicode hex="045F"/>
+  <anchor x="1104.0" y="0" name="cyrtic"/>
+  <anchor x="558.0" y="0" name="cyrtic_center"/>
+  <anchor x="742.5418498980905" y="1118" name="top"/>
+  <anchor x="504.4824936307307" y="-320" name="bottom"/>
+  <outline>
+    <component base="pecyrillicturn"/>
+    <component base="_part.cyrtic_center" xOffset="318.0"/>
+  </outline>
+</glyph>
