@@ -38,6 +38,8 @@ EXPECT = {
     "cjk/KatagamiCJKTC[wght].ttf": (15052, 14325, CJK, 9), "cjk/KatagamiCJKTC-Italic[wght].ttf": (15053, 14325, CJK, 9),
     "cjk/KatagamiCJKJP[wght].ttf": (12582, 7540, CJK, 9), "cjk/KatagamiCJKJP-Italic[wght].ttf": (12583, 7540, CJK, 9),
     "cjk/KatagamiCJKKR[wght].ttf": (12578, 12245, CJK, 9), "cjk/KatagamiCJKKR-Italic[wght].ttf": (12579, 12245, CJK, 9),
+    # Katagami Sans for Google Fonts: Latin, Greek and Cyrillic, without the merged scripts (tools/build.sh)
+    "googlefonts/KatagamiSans[wght].ttf": (3747, 2962, WIDE, 9), "googlefonts/KatagamiSans-Italic[wght].ttf": (3748, 2962, WIDE, 9),
 }
 
 

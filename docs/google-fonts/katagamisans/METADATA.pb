@@ -10,7 +10,7 @@ fonts {
   filename: "KatagamiSans[wght].ttf"
   post_script_name: "KatagamiSans-Regular"
   full_name: "Katagami Sans Regular"
-  copyright: "Copyright 2026 The Katagami Project Authors (https://github.com/Kevin-Liu-01/Katagami). Derived from Inter, Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter). Merged scripts: Copyright 2022 The Noto Project Authors (https://github.com/notofonts)."
+  copyright: "Copyright 2026 The Katagami Project Authors (https://github.com/Kevin-Liu-01/Katagami). Derived from Inter, Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)."
 }
 fonts {
   name: "Katagami Sans"
@@ -19,43 +19,15 @@ fonts {
   filename: "KatagamiSans-Italic[wght].ttf"
   post_script_name: "KatagamiSans-Italic"
   full_name: "Katagami Sans Italic"
-  copyright: "Copyright 2026 The Katagami Project Authors (https://github.com/Kevin-Liu-01/Katagami). Derived from Inter, Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter). Merged scripts: Copyright 2022 The Noto Project Authors (https://github.com/notofonts)."
+  copyright: "Copyright 2026 The Katagami Project Authors (https://github.com/Kevin-Liu-01/Katagami). Derived from Inter, Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)."
 }
-subsets: "arabic"
-subsets: "armenian"
-subsets: "bengali"
-subsets: "canadian-aboriginal"
-subsets: "coptic"
 subsets: "cyrillic"
 subsets: "cyrillic-ext"
-subsets: "devanagari"
-subsets: "ethiopic"
-subsets: "georgian"
 subsets: "greek"
 subsets: "greek-ext"
-subsets: "gujarati"
-subsets: "gurmukhi"
-subsets: "hanifi-rohingya"
-subsets: "hebrew"
-subsets: "kannada"
-subsets: "khmer"
-subsets: "lao"
 subsets: "latin"
 subsets: "latin-ext"
-subsets: "malayalam"
 subsets: "menu"
-subsets: "myanmar"
-subsets: "nko"
-subsets: "ol-chiki"
-subsets: "oriya"
-subsets: "sinhala"
-subsets: "tamil"
-subsets: "telugu"
-subsets: "thaana"
-subsets: "thai"
-subsets: "tibetan"
-subsets: "tifinagh"
-subsets: "vai"
 subsets: "vietnamese"
 axes {
   tag: "wght"
@@ -65,11 +37,11 @@ axes {
 source {
   repository_url: "https://github.com/Kevin-Liu-01/Katagami"
   files {
-    source_file: "fonts/sans/KatagamiSans[wght].ttf"
+    source_file: "fonts/googlefonts/KatagamiSans[wght].ttf"
     dest_file: "KatagamiSans[wght].ttf"
   }
   files {
-    source_file: "fonts/sans/KatagamiSans-Italic[wght].ttf"
+    source_file: "fonts/googlefonts/KatagamiSans-Italic[wght].ttf"
     dest_file: "KatagamiSans-Italic[wght].ttf"
   }
   files {
