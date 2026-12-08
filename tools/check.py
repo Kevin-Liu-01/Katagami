@@ -507,6 +507,31 @@ class SmallCaps(unittest.TestCase):
                     if gaps:
                         self.fail(f"fonts/{name}: {len(gaps)} letters have no small capital: {', '.join(gaps[:12])}")
 
+    def test_dotless_i_and_j_take_the_small_capitals_of_i_and_j(self):
+        """ı and ȷ have small capitals of their own glyph, which are i's and j's point for point at the
+        lowest, default and highest weight. In Katagami Serif's Italic, j's takes J's terminal and then
+        the roman's drawing, so ȷ's must too."""
+        from fontTools.pens.recordingPen import DecomposingRecordingPen
+        for key in MEMBERS:
+            for name in (roman(key), italic(key)):
+                with self.subTest(font=name), TTFont(ROOT / "fonts" / name) as font:
+                    gsub, smcp = font["GSUB"].table, {}
+                    for rec in gsub.FeatureList.FeatureRecord:
+                        if rec.FeatureTag == "smcp":
+                            for i in rec.Feature.LookupListIndex:
+                                for st in gsub.LookupList.Lookup[i].SubTable:
+                                    mapping = getattr(getattr(st, "ExtSubTable", st), "mapping", None) or {}
+                                    smcp.update({k: v for k, v in mapping.items() if v.endswith(".smcp")})  # not i.smcp.TRK
+                    cmap = font.getBestCmap()
+                    for w in EXPECT[name][2]:
+                        gs = font.getGlyphSet(location={"wght": w})
+                        for dotless, dotted in ((0x0131, 0x0069), (0x0237, 0x006A)):
+                            a, b = smcp[cmap[dotless]], smcp[cmap[dotted]]
+                            pa, pb = DecomposingRecordingPen(gs), DecomposingRecordingPen(gs)
+                            gs[a].draw(pa)
+                            gs[b].draw(pb)
+                            self.assertEqual((gs[a].width, pa.value), (gs[b].width, pb.value), f"fonts/{name}: {a} is not {b} at {w}")
+
 
 class Clipping(unittest.TestCase):
     """tools/finish.py: each member's Windows clipping box holds every glyph at every master."""

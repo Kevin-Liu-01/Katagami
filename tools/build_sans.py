@@ -2761,7 +2761,8 @@ def _facet(pts, term, beak: float = 0.0, cap: float = math.inf) -> bool:
 
 def small_cap_terminals(fonts, plan: dict) -> dict:
     """The terminals of each drawn small capital: its capital's, where the small capital
-    keeps the capital's contours point for point (small_caps copies them in order)."""
+    keeps the capital's contours point for point (small_caps copies them in order). ȷ's
+    are J's, as j's are, so the Italic takes both from the roman alike (SMALL_CAP_AS)."""
     ref = fonts["Regular"]
     cmap = {u: g.name for g in ref for u in g.unicodes}
     out = {}
@@ -2771,7 +2772,8 @@ def small_cap_terminals(fonts, plan: dict) -> dict:
         lc = g.name[: -len(".smcp")]
         if lc not in ref or not ref[lc].unicodes:
             continue
-        up = chr(ref[lc].unicodes[0]).upper()
+        u = ref[lc].unicodes[0]
+        up = chr(SMALL_CAP_AS.get(u, u)).upper()
         cap = cmap.get(ord(up)) if len(up) == 1 else None
         if cap in plan and [len(c.points) for c in ref[cap].contours] == [len(c.points) for c in g.contours]:
             out[g.name] = plan[cap]
