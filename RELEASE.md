@@ -6,10 +6,10 @@ A release changes two repositories and publishes a GitHub release. This list giv
 
 1. Get the owner's approval on a proof for every glyph that changes.
 2. Set `VERSION` in `tools/kerf_build/fontops.py`. Version 1.6 is `(1, 600)`. Commit it with the release's code. The 1.5 message was "Code: version 1.500, and the site's Serif page names the block tops of a and c".
-3. Build the members whose outlines changed with `tools/build.sh <member>`, or with `tools/build.sh <member>-roman` for the roman alone. Every file carries the version, so run `tools/finish.py sans round text serif mono` for the members that were not rebuilt. It writes the version into their head and name tables and leaves their outlines alone.
+3. Build the members whose outlines changed with `tools/build.sh <member>`, or with `tools/build.sh <member>-roman` for the roman alone. `tools/build.sh sans` also writes Katagami Sans for Google Fonts into `fonts/googlefonts/`. Every file carries the version, so run `tools/finish.py sans round text serif mono` for the members that were not rebuilt, and `tools/finish.py sans --googlefonts` when Sans was not. It writes the version into their head and name tables and leaves their outlines alone.
 4. Build the CJK companions with `tools/build.sh cjk`, because `tools/build_cjk.py` writes the version into their files. Their Plex sources compile once into `build/cjk-src`, and later builds reuse them.
-5. Run `tools/qa.sh all` and `tools/qa.sh cjk`. They need fontbakery, which `requirements-dev.txt` installs. The reports land in `build/qa/`.
-6. Update the table in `tools/check.py` to the new glyph and character counts, and run `.venv/bin/python -B tools/check.py`.
+5. Run `tools/qa.sh all`, `tools/qa.sh cjk` and `tools/qa.sh googlefonts`. They need fontbakery, which `requirements-dev.txt` installs. The reports land in `build/qa/`.
+6. Update the table in `tools/check.py` to the new glyph and character counts, those of `fonts/googlefonts/` too, and run `.venv/bin/python -B tools/check.py`.
 7. Update README.md and SPEC.md. The README's Status section names the version and says what it added, and its Building section names the version `requirements.lock` built. SPEC's Coverage heading names the version, and its Quality checks section records the fontbakery run.
 8. Commit the fonts with README.md and SPEC.md, and with Katagami Sans's masters in `sources/` when Sans was rebuilt. `tools/check.py` stops when a master's version is not the fonts'. The 1.5 message was "Fonts: Katagami 1.5, whose Serif a, c and g have Geist Serif's tops". Push after the owner agrees. The site's footer and its download table link to commits on GitHub, so the fonts must be on GitHub before the site is built.
 

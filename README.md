@@ -92,7 +92,7 @@ This is the word settings in twelve languages, all set from the one stylesheet i
   <img src="docs/readme/scripts-light.png" alt="The name of a language in each of the 31 scripts and the four CJK companions, set in Katagami Sans">
 </picture>
 
-- **Drawn:** Latin, Greek and Cyrillic.
+- **Drawn:** Latin, Greek and Cyrillic. The files of Katagami Sans for Google Fonts set these three alone, and the files of the GitHub release add the merged scripts.
 - **Merged:** Arabic, Hebrew, Devanagari, Bengali, Gurmukhi, Gujarati, Odia, Tamil, Telugu, Kannada, Malayalam, Sinhala, Thai, Lao, Myanmar, Khmer, Georgian, Armenian, Ethiopic, Tifinagh, Ol Chiki, Coptic, Tibetan, Hanifi Rohingya, N'Ko, Thaana, Vai and Canadian Aboriginal syllabics, merged from Noto and scaled to Katagami's x-height. Tibetan comes from Noto Serif Tibetan, the only Noto Tibetan. Each proportional member maps 8,361 characters.
 - **Companions:** Katagami CJK SC (7,949 characters), TC (14,325), JP (7,540) and KR (12,245), built from Frex Sans GB and IBM Plex Sans TC, JP and KR. The web stylesheet assigns them to Sans, Round, Text and Serif.
 
@@ -221,6 +221,8 @@ The build fetches Inter's sources at a pinned commit into `vendor/inter` and Not
 
 Katagami Sans's editable sources are committed in [`sources/`](sources/README.md): the three UFO masters of its roman and the three of its Italic, with their designspaces and feature files. `tools/build_sans.py sans` writes them there from Inter's masters, fontmake compiles the fonts from them, and each release commits them with the fonts. `sources/README.md` gives the commands that compile them as they stand. The other members' masters are written into `build/`, which git ignores.
 
+`tools/build.sh sans` also writes Katagami Sans for Google Fonts into `fonts/googlefonts/`: its roman and Italic in Latin, Greek and Cyrillic, without the 28 merged scripts. They are the files `docs/google-fonts/katagamisans/METADATA.pb` names. The build copies each core fontmake compiles there before the script merge, and `tools/finish.py sans --googlefonts` finishes them as `tools/finish.py sans` finishes `fonts/sans/`, so both pairs have the same names, STAT, version, style bits, line spacing and outlines, and each pair's Windows clipping box covers its own glyphs. Each release commits them with the other fonts. `tools/qa.sh googlefonts` checks them with the METADATA.pb beside them. A member gets these files when it has a METADATA.pb in `docs/google-fonts/`, and only Katagami Sans has one.
+
 `.venv/bin/python -B tools/check.py` checks the committed fonts against the numbers in this README and in SPEC.md, and tests the build's pure helpers. It builds nothing and takes a few seconds.
 
 After a build, these commands write the website into a checkout of its repository at `KATAGAMI_SITE`, or at `../Katagami-Website` beside this repository.
@@ -240,13 +242,14 @@ After a build, these commands write the website into a checkout of its repositor
 | Path | Contents |
 |---|---|
 | `fonts/` | the built fonts: a variable roman and Italic TTF per member and per CJK companion |
+| `fonts/googlefonts/` | Katagami Sans for Google Fonts: its roman and Italic in Latin, Greek and Cyrillic, without the merged scripts |
 | `sources/` | Katagami Sans's editable sources: the UFO masters and designspaces of its roman and Italic, which `tools/build_sans.py` writes and fontmake compiles |
 | `tools/build.sh` | fetches and checks the pinned sources, then builds every member or the one named |
 | `tools/kerf_build/profiles.py` | the parameters of Sans, Round, Text and Serif |
 | `tools/build_sans.py` | Inter's masters to a proportional member's, including Serif's serifs and contrast |
 | `tools/build_mono.py` | Katagami Sans's masters to Katagami Mono's |
 | `tools/build_world.py` | merges the 28 scripts into a member's roman or Italic and restores its metrics and feature labels |
-| `tools/finish.py` | names, STAT, style bits, version, line metrics and the gasp and prep tables of the built fonts |
+| `tools/finish.py` | names, STAT, style bits, version, line metrics and the gasp and prep tables of the built fonts, and with `--googlefonts` of the files in `fonts/googlefonts/` |
 | `tools/build_cjk.py` | the Katagami CJK SC, TC, JP and KR companions and their Italics |
 | `tools/kerf_build/slant.py` | slants a compiled font for an Italic: outlines, variations, anchors and placements |
 | `tools/kerf_build/outline.py` | point-preserving transforms: squaring, emboldening, stroke measurement, rounded corners |
@@ -261,13 +264,13 @@ After a build, these commands write the website into a checkout of its repositor
 | `tools/seo/typefaces.json` | facts about the typefaces the comparison pages name, each with its sources |
 | `tools/og.mjs`, `tools/readme.mjs` | the social cards and the README pictures |
 | `tools/stills.mjs`, `tools/readme_shrink.py` | the website's stills, and the README pictures reduced in size |
-| `tools/qa.sh` | fontbakery's Google Fonts profile on the built fonts, one member at a time, with the member's article, license and METADATA.pb beside them |
+| `tools/qa.sh` | fontbakery's Google Fonts profile on the built fonts, one member at a time, with the member's article and license beside them; `googlefonts` checks the files in `fonts/googlefonts/` with the METADATA.pb too |
 | `tools/npm_package.py` | the npm packages `@katagami/fonts` and `@katagami/cjk`, from the site's web fonts, in `build/npm` |
 | `tools/proof.py` | comparison proof sheets, written to `build/proofs/` |
 | `tools/confusables.py` | how alike the characters readers confuse are in each member, scored against IBM Plex Sans, and how densely each member sets |
 | `tools/serif_lab/` | the lab Katagami Serif's terminals were designed in: sheets from pickled masters, with no font build |
 | `tools/logo.py` | the mark: a square cut three times, whose leftover piece is the K |
-| `tools/check.py` | checks the fonts in `fonts/` against the numbers in this README and in SPEC.md, against the members' Google Fonts licenses and against the version of the masters in `sources/`, and tests the build's pure helpers |
+| `tools/check.py` | checks the fonts in `fonts/` against the numbers in this README and in SPEC.md, against the members' Google Fonts licenses and METADATA.pb and against the version of the masters in `sources/`, and tests the build's pure helpers |
 | `docs/` | the logo, the README pictures, a Google Fonts article for each family, a Google Fonts license for each member and Katagami Sans's METADATA.pb |
 | `AUTHORS.txt`, `CONTRIBUTORS.txt` | the copyright holders OFL.txt names as The Katagami Project Authors, and the people who contributed |
 | `SPEC.md` | every design decision and its numbers |

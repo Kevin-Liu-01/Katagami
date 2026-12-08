@@ -30,6 +30,7 @@ KATAGAMI_SITE=/absolute/path/to/Katagami-Website .venv/bin/python tools/build_si
 - fontTools reads any committed font in a second or two. Use it to answer a question about a file in `fonts/` without building.
 - `tools/confusables.py` scores how alike the characters readers confuse are (I l 1, O 0, g q and 88 more pairs) in each member against IBM Plex Sans in a few seconds, from `fonts/` or from a core build named with `--font member=path`. Plex is read from `build/ref/plex/`.
 - `tools/build_sans.py <key>` and fontmake on its designspace, without the script merge, build a member's Latin core in two or three minutes. The full build adds the merge, the Italic, `finish.py` and the CJK companions.
+- fontmake on the two designspaces in `sources/` and `tools/finish.py sans --googlefonts` write Katagami Sans for Google Fonts into `fonts/googlefonts/` in about two minutes, as `sources/README.md` shows. It is the Latin, Greek and Cyrillic core with no merge.
 
 ## Worktrees
 
