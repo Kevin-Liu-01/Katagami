@@ -19,6 +19,7 @@ from .outline import IDENTITY, XMap, embolden_x, scale_contours_x
 ROOT = Path(__file__).resolve().parents[2]
 INTER_UFO = ROOT / "build" / "ufo"
 INTER_ITALIC_UFO = ROOT / "build" / "ufo-italic"
+SOURCES = ROOT / "sources"
 MASTERS = {"Thin": 100, "Regular": 400, "Black": 900}
 VERSION = (1, 920)  # major, minor: "Version 1.920", released as 1.9.2
 VENDOR = "KATA"  # OS/2 achVendID and the vendor in each unique ID (name 3)
@@ -30,6 +31,15 @@ ITALIC_STYLES = {"Thin": "Thin Italic", "Regular": "Italic", "Black": "Black Ita
 def italic_style(style: str) -> str:
     """Thin -> Thin Italic, Regular -> Italic, Bold -> Bold Italic."""
     return "Italic" if style == "Regular" else f"{style} Italic"
+
+
+def masters_dir(key: str, italic: bool = False) -> Path:
+    """The folder a proportional member's masters, designspace and features are written to and compiled
+    from: sources/<key> for a member whose masters are committed there (Katagami Sans, for Google Fonts),
+    build/<key> for the others. tools/build.sh reads the same rule: the folder sources/<key> exists.
+    Katagami Mono's masters stay in build/mono, beside the instances it is fitted from."""
+    name = f"{key}-italic" if italic else key
+    return (SOURCES if (SOURCES / key).is_dir() else ROOT / "build") / name
 
 
 def load_inter_masters(italic: bool = False) -> dict[str, ufoLib2.Font]:

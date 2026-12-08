@@ -51,7 +51,7 @@ from kerf_build.boxdraw import draw_box_glyphs  # noqa: E402
 from kerf_build.terminal import draw_terminal_glyphs  # noqa: E402
 from kerf_build.fontops import (  # noqa: E402
     FILTERS_KEY, ITALIC_MATCH, ROOT, assign_categories, combining_double_acute, composites_to_flatten, decompose, design_distances, dot_size,
-    dotted_circle_anchors, draw_dotted_circle, erase_open_corners, italic_style, patch_disambiguation, promote_alternates, reflow_composites, romanize,
+    dotted_circle_anchors, draw_dotted_circle, erase_open_corners, italic_style, masters_dir, patch_disambiguation, promote_alternates, reflow_composites, romanize,
     set_names, shear, slant_tangent, snapshot,
 )
 from kerf_build.outline import XMap, embolden_x, polygon_area, straighten_runs  # noqa: E402
@@ -61,9 +61,9 @@ from kerf_build.missing import complete_anchors, patch_ccmp, unseat_marks  # noq
 from fontTools.pens.recordingPen import DecomposingRecordingPen  # noqa: E402
 
 FAMILY = "Katagami Mono"
-SANS = ROOT / "build" / "sans"
+SANS = masters_dir("sans")  # sources/sans, where Katagami Sans's masters are committed
 OUT = ROOT / "build" / "mono"
-SANS_ITALIC = ROOT / "build" / "sans-italic"
+SANS_ITALIC = masters_dir("sans", italic=True)
 OUT_ITALIC = ROOT / "build" / "mono-italic"
 FEATURES = ROOT / "vendor" / "inter" / "src" / "features"
 # Katagami Sans's promotions Mono gives back: it keeps Inter's G, without a spur, as it has since
@@ -75,7 +75,7 @@ SANS_SOURCES = [ROOT / "tools" / "build_sans.py", *(ROOT / "tools" / "kerf_build
 
 
 def require_sans(italic: bool) -> None:
-    """Stop unless Katagami Sans's masters are in build/ and newer than the code that makes them."""
+    """Stop unless Katagami Sans's masters are in their folder and newer than the code that makes them."""
     for space in [SANS / "KatagamiSans.designspace"] + ([SANS_ITALIC / "KatagamiSans-Italic.designspace"] if italic else []):
         target = "sans-italic" if space.parent == SANS_ITALIC else "sans-roman"
         if not space.exists():
@@ -138,7 +138,7 @@ SPACER = "kerf.spacer"
 
 def interpolate_bold(italic: bool, out: Path, sans: Path | None = None) -> Path:
     """Katagami Sans at design weight 740, as a UFO with the masters' point structure, in `out`,
-    from the masters in `sans` (Sans's own build folder unless given)."""
+    from the masters in `sans` (Sans's own masters folder unless given)."""
     sans = sans or (SANS_ITALIC if italic else SANS)
     src = sans / ("KatagamiSans-Italic.designspace" if italic else "KatagamiSans.designspace")
     done = subprocess.run(

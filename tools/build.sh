@@ -138,19 +138,22 @@ wants() { [[ "$which" == all || "$which" == "$1" || "$which" == "$1-$2" ]]; }
 # run CMD...: the command, then how long it took, for the timing table (rg '^timing' on the log)
 run() { local t=$SECONDS; "$@"; echo "timing  $((SECONDS - t)) s  $*"; }
 
-# proportional KEY STEM: Inter's masters into the member, fontmake, then the script merge
+# proportional KEY STEM: Inter's masters into the member, fontmake, then the script merge.
+# A member's masters go to sources/KEY when that folder exists (Katagami Sans's, committed for
+# Google Fonts) and to build/KEY otherwise, as fontops.masters_dir says; the compiled core stays in build/.
 proportional() {
-  local key=$1 stem=$2
-  mkdir -p "fonts/$key"
+  local key=$1 stem=$2 masters=build
+  [[ -d "sources/$key" ]] && masters=sources
+  mkdir -p "fonts/$key" "build/$key" "build/$key-italic"
   if wants "$key" roman; then
     run $PY tools/build_sans.py "$key"
-    run .venv/bin/fontmake -m "build/$key/$stem.designspace" -o variable \
+    run .venv/bin/fontmake -m "$masters/$key/$stem.designspace" -o variable \
       --output-path "build/$key/$stem-core[wght].ttf" --flatten-components
     run $PY tools/build_world.py "$key"
   fi
   if wants "$key" italic; then
     run $PY tools/build_sans.py "$key" --italic
-    run .venv/bin/fontmake -m "build/$key-italic/$stem-Italic.designspace" -o variable \
+    run .venv/bin/fontmake -m "$masters/$key-italic/$stem-Italic.designspace" -o variable \
       --output-path "build/$key-italic/$stem-Italic-core[wght].ttf" --flatten-components
     run $PY tools/build_world.py "$key" --italic
   fi

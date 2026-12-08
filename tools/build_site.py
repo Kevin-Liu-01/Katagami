@@ -25,12 +25,12 @@ The site lives in its own repo, Katagami-Website, checked out next to this one
 Run after tools/build.sh, then commit and push Katagami-Website; Vercel deploys it.
 After editing only a page fragment, `tools/build_site.py --pages` rewraps the pages.
 After a change to the Curves plate's data, `tools/build_site.py --data` writes data.js and glyphs.js alone.
-`tools/build_site.py --letters` writes hero-letters.js alone, from the Regular masters in build/.
+`tools/build_site.py --letters` writes hero-letters.js alone, from the Regular masters in sources/sans and build/.
 After a change to the download table's links, `tools/build_site.py --downloads` writes the full zip and the language
 packages (build/release, for the GitHub release) and files.json alone. The site holds no zip: it redirects
 /download/Katagami-<version>.zip to the release's copy.
-The full build and --data stop before writing data.js when build/, where the hero and the Curves
-plate read their glyphs, no longer draws them as fonts/ ships them.
+The full build and --data stop before writing data.js when the members' masters, where the hero
+and the Curves plate read their glyphs, no longer draw them as fonts/ ships them.
 """
 
 from __future__ import annotations
@@ -65,7 +65,7 @@ from fontTools.unicodedata import script as script_code
 sys.path.insert(0, str(Path(__file__).parent))
 from build_world import SCRIPTS  # noqa: E402
 from kerf_build.cjk import latin_chars  # noqa: E402
-from kerf_build.fontops import VERSION as _VERSION  # noqa: E402
+from kerf_build.fontops import VERSION as _VERSION, masters_dir  # noqa: E402
 from kerf_build.sitepath import PUBLIC, SITE, require_site  # noqa: E402
 from kerf_build.timing import stage  # noqa: E402
 
@@ -82,19 +82,20 @@ VERSION = f"{_VERSION[0]}." + ".".join(f"{_VERSION[1]:03d}".rstrip("0") or "0")
 ZIP = f"Katagami-{VERSION}.zip"
 SCRIPT_COUNT = 3 + len(SCRIPTS)  # Latin, Greek and Cyrillic drawn, the rest merged
 OUTLINE_CHARS = {"K": "K", "a": "a", "t": "t", "g": "g", "m": "m", "i": "i"}
-KERF_UFO = ROOT / "build/sans/KatagamiSans-Regular.ufo"
+KERF_UFO = masters_dir("sans") / "KatagamiSans-Regular.ufo"  # committed in sources/sans
 MONO_UFO = ROOT / "build/mono/KatagamiMono-Regular.ufo"
-ROUND_UFO = ROOT / "build/round/KatagamiRound-Regular.ufo"
-TEXT_UFO = ROOT / "build/text/KatagamiText-Regular.ufo"
-SERIF_UFO = ROOT / "build/serif/KatagamiSerif-Regular.ufo"
+ROUND_UFO = masters_dir("round") / "KatagamiRound-Regular.ufo"
+TEXT_UFO = masters_dir("text") / "KatagamiText-Regular.ufo"
+SERIF_UFO = masters_dir("serif") / "KatagamiSerif-Regular.ufo"
 INTER_UFO = ROOT / "build/ufo/Inter-Regular.ufo"
 # the Curves plate draws and measures o and n in Inter and in each member, in this order
 CURVE_SOURCES = {"inter": INTER_UFO, "sans": KERF_UFO, "round": ROUND_UFO, "text": TEXT_UFO, "serif": SERIF_UFO, "mono": MONO_UFO}
-# Git ignores build/, so a release can change a glyph the site draws and leave build/ as it was.
-# Before data.js is written, stale_masters compares these glyphs in every master of each member in
-# build/ with the shipped font at the master's weight. DRIFT is how far an outline may lie from the
-# font's, in font units. Fontmake's curve conversion allows 0.001 em (2.05 units), TrueType rounds
-# each point to a whole unit, and in 1.2 each outline lies 0.1 to 2.2 units from the font's.
+# Git ignores build/, so a release can change a glyph the site draws and leave the masters there as
+# they were. Before data.js is written, stale_masters compares these glyphs in every master of each
+# member (in sources/sans, and in build/ for the others) with the shipped font at the master's
+# weight. DRIFT is how far an outline may lie from the font's, in font units. Fontmake's curve
+# conversion allows 0.001 em (2.05 units), TrueType rounds each point to a whole unit, and in 1.2
+# each outline lies 0.1 to 2.2 units from the font's.
 CHECKED = [*OUTLINE_CHARS.values(), "o", "n"]
 MASTERS = {key: {"Thin": 100, "Regular": 400, **({"Bold": 700} if key == "mono" else {"Black": 900})} for key in FONTS}
 DRIFT = 2.5
@@ -422,13 +423,13 @@ def hero_letters(skip: set = frozenset()) -> dict:
 
 
 def write_letters() -> None:
-    # A letter whose outline in build/ lies within LETTER_DRIFT of the font's, about a pixel at the
-    # hero's scale, is drawn from build/. One that lies farther, or has another advance, is left out.
+    # A letter whose outline in the masters lies within LETTER_DRIFT of the font's, about a pixel at the
+    # hero's scale, is drawn from the masters. One that lies farther, or has another advance, is left out.
     skip = set()
     for key, gname, _, far, built_adv, ships_adv in master_drift(LETTER_CHARS):
         if far > LETTER_DRIFT or built_adv != ships_adv:
             skip.add(gname)
-            print(f"left out {gname}: {FAMILY[key]} in build/ lies {far:.1f} units from the font's, advance {built_adv} and {ships_adv}")
+            print(f"left out {gname}: {FAMILY[key]}'s master lies {far:.1f} units from the font's, advance {built_adv} and {ships_adv}")
     letters = hero_letters(skip)
     (PUBLIC / "hero-letters.js").write_text("window.KERF_LETTERS = " + json.dumps(letters, ensure_ascii=False, separators=(",", ":")) + ";\n")
     joins = Counter(v[0] for v in letters["glyphs"].values())
@@ -635,9 +636,9 @@ def drift(a: list, b: list) -> float:
 
 
 def master_drift(codepoints: list | None = None):
-    """Each glyph in CHECKED, or each character in `codepoints`, as a master in build/ draws it beside the
+    """Each glyph in CHECKED, or each character in `codepoints`, as a member's master draws it beside the
     shipped font at the master's weight: (member, glyph, weight, how far the outlines lie apart in font
-    units, the advance in build/, the font's). A character is looked up in each file's own cmap, since the
+    units, the master's advance, the font's). A character is looked up in each file's own cmap, since the
     shipped fonts carry production names. The hero draws the Regular masters, so its letters are read in
     those alone."""
     for key, path in FONTS.items():
@@ -645,7 +646,7 @@ def master_drift(codepoints: list | None = None):
         stem = path.name.removesuffix("[wght].ttf")
         ships_cmap = font.getBestCmap()
         for style, wght in (MASTERS[key] if codepoints is None else {"Regular": 400}).items():
-            ufo = ufoLib2.Font.open(ROOT / "build" / key / f"{stem}-{style}.ufo")
+            ufo = ufoLib2.Font.open(masters_dir(key) / f"{stem}-{style}.ufo")
             shipped = font.getGlyphSet(location={"wght": wght})
             if codepoints is None:
                 pairs = [(gname, gname) for gname in CHECKED]
@@ -658,14 +659,14 @@ def master_drift(codepoints: list | None = None):
 
 
 def stale_masters() -> list[tuple]:
-    """Each glyph in CHECKED that a master in build/ draws otherwise than the shipped font does at the
+    """Each glyph in CHECKED that a member's master draws otherwise than the shipped font does at the
     master's weight, as (member, what differs): an outline more than DRIFT from the font's, or another advance."""
     stale = []
     for key, gname, wght, far, built_adv, ships_adv in master_drift():
         if far:
-            stale.append((key, f"{FAMILY[key]} {gname} at {wght}: the outline in build/ lies {far:.1f} units from the font's"))
+            stale.append((key, f"{FAMILY[key]} {gname} at {wght}: the outline in the master lies {far:.1f} units from the font's"))
         if built_adv != ships_adv:
-            stale.append((key, f"{FAMILY[key]} {gname} at {wght}: the advance is {built_adv} in build/ and {ships_adv} in the font"))
+            stale.append((key, f"{FAMILY[key]} {gname} at {wght}: the advance is {built_adv} in the master and {ships_adv} in the font"))
     return stale
 
 
@@ -1401,10 +1402,10 @@ def write_data() -> None:
     stale = stale_masters()
     if stale:
         members = [key for key in FONTS if key in {k for k, _ in stale}]
-        sys.exit("build/ no longer draws what fonts/ ships, and the site reads these glyphs from build/:\n  "
-                 + "\n  ".join(line for _, line in stale) + "\nRebuild build/ ("
+        sys.exit("The masters no longer draw what fonts/ ships, and the site reads these glyphs from them:\n  "
+                 + "\n  ".join(line for _, line in stale) + "\nRebuild them ("
                  + ", ".join(f"tools/build.sh {key}-roman" for key in members) + "), then run tools/build_site.py again.")
-    print(f"build/ draws {' '.join(CHECKED)} as fonts/ ships them, in every master of every member")
+    print(f"The masters draw {' '.join(CHECKED)} as fonts/ ships them, in every master of every member")
     core, tables = split_data(site_data())
     (PUBLIC / "data.js").write_text("window.KERF = " + json.dumps(core, separators=(",", ":")) + ";\n")
     (PUBLIC / "glyphs.js").write_text(TABLES_JS.replace("__TABLES__", json.dumps(tables, separators=(",", ":"))))

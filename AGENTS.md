@@ -26,14 +26,14 @@ KATAGAMI_SITE=/absolute/path/to/Katagami-Website .venv/bin/python tools/build_si
 - `tools/serif_lab/prep.py roman` pickles Katagami Serif's masters once, in a minute or two. `tools/serif_lab/sheets.py` then draws proof sheets of Serif's terminals in a few seconds each, with no font build. Both need `build/ufo`, which `tools/build.sh` makes on its first run.
 - `tools/proof.py sans` draws a comparison sheet of a built member into `build/proofs/`. It also takes `mono`, `family`, `round`, `text` and `detail`. `tools/proof.py serif` draws Katagami Serif before and after a change beside Geist Serif, and its docstring names the files it needs.
 - `tools/build_world.py serif --only Devanagari,Thai` merges only the scripts you name into a member that fontmake has already built.
-- `tools/build_site.py --pages` rewrites only the site's page records and `content/site.json`. `--downloads` writes only the full zip and the language packages, both into `build/release` for the GitHub release, and `files.json`. `--first` writes only the first-paint font scripts. `--data` writes only `data.js` and `glyphs.js`, and it needs the masters in `build/` and Inter's in `build/ufo`.
+- `tools/build_site.py --pages` rewrites only the site's page records and `content/site.json`. `--downloads` writes only the full zip and the language packages, both into `build/release` for the GitHub release, and `files.json`. `--first` writes only the first-paint font scripts. `--data` writes only `data.js` and `glyphs.js`, and it needs the members' masters, Katagami Sans's in `sources/` and the others' in `build/`, and Inter's in `build/ufo`.
 - fontTools reads any committed font in a second or two. Use it to answer a question about a file in `fonts/` without building.
 - `tools/confusables.py` scores how alike the characters readers confuse are (I l 1, O 0, g q and 88 more pairs) in each member against IBM Plex Sans in a few seconds, from `fonts/` or from a core build named with `--font member=path`. Plex is read from `build/ref/plex/`.
 - `tools/build_sans.py <key>` and fontmake on its designspace, without the script merge, build a member's Latin core in two or three minutes. The full build adds the merge, the Italic, `finish.py` and the CJK companions.
 
 ## Worktrees
 
-A fresh worktree has no `.venv`, no `build/`, no `vendor/` and no `tools/node_modules`, because git ignores all four. To read fonts or run a check there, use the main checkout's interpreter with `-B`, for example `~/repos/Katagami/.venv/bin/python -B tools/check.py`. The `-B` flag keeps Python from writing `__pycache__` folders. A build needs its own `vendor/` and `build/`, and `tools/build_site.py --data` and its full run read the masters in `build/`. Run those in a checkout that has the folders, or link that checkout's folders into the worktree.
+A fresh worktree has no `.venv`, no `build/`, no `vendor/` and no `tools/node_modules`, because git ignores all four. To read fonts or run a check there, use the main checkout's interpreter with `-B`, for example `~/repos/Katagami/.venv/bin/python -B tools/check.py`. The `-B` flag keeps Python from writing `__pycache__` folders. A build needs its own `vendor/` and `build/`, and `tools/build_site.py --data` and its full run read the masters of Round, Text, Serif and Mono in `build/`. Katagami Sans's masters are committed in `sources/`, so every worktree has them. Run those in a checkout that has the folders, or link that checkout's folders into the worktree.
 
 ## Settled design
 
@@ -53,6 +53,7 @@ Any change to a glyph needs the owner's approval on a proof before it ships. Dra
 
 - A commit message starts with `Code:`, `Fonts:` or `Docs:` and then says what is now true in one sentence. An example is "Code: the script merge compares the core's axis map with the merged font's at avar's precision".
 - Code goes in its own commits, apart from the built fonts.
+- A build of Katagami Sans writes its masters into `sources/`, which git tracks. They go in the fonts commit, and `tools/check.py` fails when a master's version is not the fonts'. A build from unchanged code writes them byte for byte, so a diff there after a code change is that change's effect.
 - A fonts commit carries the lines of README.md and SPEC.md that state its numbers, because `tools/check.py` reads all three.
 - SPEC.md changes in the same series as the code whose numbers it records.
 - Do not push, tag or publish without the owner's word.

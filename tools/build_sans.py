@@ -9,6 +9,10 @@ roman. Every glyph whose design then differs from the roman's takes the
 roman's (`romanize`), and the masters are slanted again at the end about the
 member's own half x-height.
 
+The masters, their designspace and their features go to sources/<key> when
+that folder exists, as it does for Katagami Sans, whose masters are committed
+there for Google Fonts, and to build/<key> otherwise (fontops.masters_dir).
+
 Inter -> profile, in order (each step only where the profile asks for it):
   1. Inter alternates promoted to the default (square punctuation, profile picks)
   2. quarter arcs squared or rounded (planned on Regular)
@@ -38,7 +42,7 @@ from fontTools.pens.transformPen import TransformPen
 sys.path.insert(0, str(Path(__file__).parent))
 from kerf_build.fontops import (  # noqa: E402
     ITALIC_MATCH, MASTERS, ROOT, assign_categories, cap_stem, combining_double_acute, decompose, decompose_transformed, design_distances,
-    dot_size, dotted_circle_anchors, draw_dotted_circle, erase_open_corners, italic_style, load_inter_masters, patch_disambiguation, promote_alternates,
+    dot_size, dotted_circle_anchors, draw_dotted_circle, erase_open_corners, italic_style, load_inter_masters, masters_dir, patch_disambiguation, promote_alternates,
     even_tabular, reflow_composites, resize_glyph, respace, romanize, set_names, shear, slant_tangent, snapshot, stem, swap_glyph_outlines,
     tabular_classes,
 )
@@ -3123,7 +3127,7 @@ def build(p: Profile, italic: bool = False) -> Path:
     # roman's, since Inter Italic sets a few brackets a unit or 16 units off the others
     even_tabular(fonts, tabular_classes(load_inter_masters()["Regular"]))
 
-    out = ROOT / "build" / (f"{p.key}-italic" if italic else p.key)
+    out = masters_dir(p.key, italic)  # sources/sans for Katagami Sans, whose masters are committed
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
@@ -3145,8 +3149,11 @@ def build(p: Profile, italic: bool = False) -> Path:
             f.save(path, overwrite=True)
             paths[style] = path
     if italic:
-        # which glyphs took the roman's drawing, and how far every glyph was from it
-        (out / "romanized.json").write_text(json.dumps(
+        # which glyphs took the roman's drawing, and how far every glyph was from it: a record of the
+        # build, kept in build/ beside the compiled core, since it is not a source
+        report = ROOT / "build" / f"{p.key}-italic"
+        report.mkdir(parents=True, exist_ok=True)
+        (report / "romanized.json").write_text(json.dumps(
             {"limit": ITALIC_MATCH, "replaced": replaced,
              "distances": {name: (None if math.isinf(d) else round(d, 1)) for name, d in distances.items()}}, indent=0))
     return write_designspace(p, out, paths, italic)

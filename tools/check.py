@@ -3,18 +3,20 @@
 
     .venv/bin/python -B tools/check.py
 
-It reads fonts/, README.md, SPEC.md and the members' Google Fonts licenses in
-docs/google-fonts/, tests a few pure helpers of the build
-code, and writes nothing. It builds nothing and takes about twenty seconds.
+It reads fonts/, README.md, SPEC.md, the members' Google Fonts licenses in
+docs/google-fonts/ and the version of each master in sources/, tests a few pure
+helpers of the build code, and writes nothing. It builds nothing and takes about twenty seconds.
 """
 
 from __future__ import annotations
 
+import plistlib
 import re
 import sys
 import unittest
 from pathlib import Path
 
+from fontTools.designspaceLib import DesignSpaceDocument
 from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -140,6 +142,31 @@ def licenses() -> list[str]:
                     bad.append(f"{path.relative_to(ROOT)}: the first line is not name 0 of fonts/{name}")
         if rest != body:
             bad.append(f"{path.relative_to(ROOT)}: after the first line it differs from OFL.txt")
+    return bad
+
+
+# the designspaces committed in sources/, which Google Fonts reads as Katagami Sans's editable sources
+SOURCES = ("sans/KatagamiSans.designspace", "sans-italic/KatagamiSans-Italic.designspace")
+
+
+def sources() -> list[str]:
+    """Each designspace in sources/: it is one SOURCES names, its masters are there, and each master
+    carries the fonts' version, so a release that rebuilt the fonts also committed the masters they
+    were compiled from (sources/README.md)."""
+    bad = []
+    found = {p.relative_to(ROOT / "sources").as_posix() for p in (ROOT / "sources").glob("*/*.designspace")}
+    bad += [f"sources/{name}: it is in sources/ or in SOURCES, and not in both" for name in sorted(found ^ set(SOURCES))]
+    for name in sorted(found & set(SOURCES)):
+        for master in DesignSpaceDocument.fromfile(ROOT / "sources" / name).sources:
+            info = Path(master.path) / "fontinfo.plist"
+            where = info.relative_to(ROOT).as_posix()
+            if not info.exists():
+                bad.append(f"{where}: missing, and sources/{name} names its master")
+                continue
+            plist = plistlib.loads(info.read_bytes())
+            got = (plist.get("versionMajor"), plist.get("versionMinor"))
+            if got != VERSION:
+                bad.append(f"{where}: version {got}, where kerf_build/fontops.py and the fonts have {VERSION}")
     return bad
 
 
@@ -432,7 +459,7 @@ class Clipping(unittest.TestCase):
                     self.assertLessEqual(-bottom, os2.usWinDescent, name)
 
 def main() -> int:
-    bad = fonts() + documents() + tabular() + licenses()
+    bad = fonts() + documents() + tabular() + licenses() + sources()
     for line in bad:
         print("FAIL", line, flush=True)
     print(f"fonts and documents: {len(EXPECT)} files checked, {len(bad)} mismatches", flush=True)
