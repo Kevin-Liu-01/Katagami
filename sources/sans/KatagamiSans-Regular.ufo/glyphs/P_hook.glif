@@ -10,6 +10,6 @@
   <anchor x="1194" y="0" name="ogonek"/>
   <outline>
     <component base="P" xOffset="280"/>
-    <component base="_part.top_left_hook" xOffset="-68"/>
+    <component base="_part.top_left_hook" xOffset="-66"/>
   </outline>
 </glyph>

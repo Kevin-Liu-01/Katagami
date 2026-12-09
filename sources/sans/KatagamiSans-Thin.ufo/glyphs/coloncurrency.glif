@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="coloncurrency" format="2">
-  <advance width="1480"/>
+  <advance width="1389"/>
   <unicode hex="20A1"/>
-  <anchor x="766" y="0" name="cedilla"/>
-  <anchor x="760" y="745" name="center"/>
-  <anchor x="766" y="1490" name="top"/>
-  <anchor x="1336" y="1024" name="topr"/>
+  <anchor x="719" y="0" name="cedilla"/>
+  <anchor x="713" y="745" name="center"/>
+  <anchor x="719" y="1490" name="top"/>
+  <anchor x="1245" y="1024" name="topr"/>
   <outline>
     <contour>
-      <point x="1184" y="1676" type="line"/>
-      <point x="1134" y="1676" type="line"/>
-      <point x="558" y="-186" type="line"/>
-      <point x="608" y="-186" type="line"/>
+      <point x="1128.5957257656858" y="1676" type="line"/>
+      <point x="1078.5957257656858" y="1676" type="line"/>
+      <point x="502.59572576568576" y="-186" type="line"/>
+      <point x="552.5957257656858" y="-186" type="line"/>
     </contour>
     <contour>
-      <point x="922" y="1676" type="line"/>
-      <point x="872" y="1676" type="line"/>
-      <point x="296" y="-186" type="line"/>
-      <point x="346" y="-186" type="line"/>
+      <point x="886.6730699557139" y="1676" type="line"/>
+      <point x="836.6730699557139" y="1676" type="line"/>
+      <point x="260.6730699557139" y="-186" type="line"/>
+      <point x="310.6730699557139" y="-186" type="line"/>
     </contour>
     <component base="C"/>
   </outline>

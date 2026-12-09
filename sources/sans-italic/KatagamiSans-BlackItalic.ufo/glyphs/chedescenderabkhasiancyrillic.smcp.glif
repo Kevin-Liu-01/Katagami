@@ -8,6 +8,6 @@
   <anchor x="1057.044985009164" y="19.78962586527647" name="ogonek"/>
   <outline>
     <component base="cheabkhasiancyrillic.smcp"/>
-    <component base="cedillacomb" xOffset="306.58907372939956" yOffset="19.78962586527647"/>
+    <component base="cedillacomb" xOffset="305.13092362749006" yOffset="19.78962586527647"/>
   </outline>
 </glyph>

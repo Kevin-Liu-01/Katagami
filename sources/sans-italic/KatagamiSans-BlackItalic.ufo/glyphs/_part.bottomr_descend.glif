@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.bottomr_descend" format="2">
   <advance width="584"/>
-  <anchor x="389.0" y="0" name="_bottomr"/>
+  <anchor x="389.4581501019095" y="0" name="_bottomr"/>
   <outline>
     <contour>
-      <point x="-60.0" y="-418" type="line"/>
-      <point x="320.0" y="-418" type="line"/>
-      <point x="389.0" y="0" type="line"/>
-      <point x="9.0" y="0" type="line"/>
+      <point x="-59.74130116356784" y="-418" type="line"/>
+      <point x="320.25869883643213" y="-418" type="line"/>
+      <point x="389.4581501019095" y="0" type="line"/>
+      <point x="9.458150101909496" y="0" type="line"/>
     </contour>
   </outline>
   <lib>

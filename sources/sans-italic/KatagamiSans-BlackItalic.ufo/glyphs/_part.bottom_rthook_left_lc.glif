@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.bottom_rthook_left_lc" format="2">
-  <advance width="877"/>
-  <anchor x="658.0" y="0" name="_bottomr"/>
+  <advance width="876"/>
+  <anchor x="657.4581501019095" y="0" name="_bottomr"/>
   <outline>
     <contour>
-      <point x="-33.0" y="-417" type="line"/>
-      <point x="23.0" y="-433"/>
-      <point x="88.0" y="-441"/>
-      <point x="161.0" y="-441" type="curve" smooth="yes"/>
-      <point x="482.4910354640505" y="-441.0"/>
-      <point x="599.1477618982802" y="-352.97069109564274"/>
-      <point x="646.0" y="-73" type="curve" smooth="yes"/>
-      <point x="658.0" y="0" type="line"/>
-      <point x="256.0" y="0" type="line"/>
-      <point x="248.0" y="-49" type="line" smooth="yes"/>
-      <point x="237.62609955553586" y="-111.24340266678485"/>
-      <point x="210.99120355571313" y="-129.0"/>
-      <point x="130.0" y="-129" type="curve" smooth="yes"/>
-      <point x="91.00000000000001" y="-129"/>
-      <point x="54.999999999999986" y="-125"/>
-      <point x="15.999999999999986" y="-120" type="curve"/>
+      <point x="-33.57575223709543" y="-417" type="line"/>
+      <point x="22.775464939345653" y="-433"/>
+      <point x="87.45107352756617" y="-441"/>
+      <point x="160.45107352756617" y="-441" type="curve" smooth="yes"/>
+      <point x="482.1266290831217" y="-441.0"/>
+      <point x="599.02158637616" y="-352.9866666666667"/>
+      <point x="645.3730784694218" y="-73" type="curve" smooth="yes"/>
+      <point x="657.4581501019095" y="0" type="line"/>
+      <point x="255.4581501019095" y="0" type="line"/>
+      <point x="247.34625270476022" y="-49" type="line" smooth="yes"/>
+      <point x="237.04175174810942" y="-111.24444444444445"/>
+      <point x="210.13233858696555" y="-129.0"/>
+      <point x="129.10233858696552" y="-129" type="curve" smooth="yes"/>
+      <point x="90.10233858696553" y="-129"/>
+      <point x="54.76453429285526" y="-125"/>
+      <point x="15.592278925217428" y="-120" type="curve"/>
     </contour>
   </outline>
   <lib>

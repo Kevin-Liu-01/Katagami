@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.bottom_rthook_uc" format="2">
-  <advance width="877"/>
-  <anchor x="438.0" y="0" name="_bottomr"/>
+  <advance width="876"/>
+  <anchor x="437.4581501019095" y="0" name="_bottomr"/>
   <outline>
     <contour>
-      <point x="384.99999999999994" y="-441" type="curve" smooth="yes"/>
-      <point x="457.99999999999994" y="-441"/>
-      <point x="525.0" y="-433"/>
-      <point x="587.0" y="-417" type="curve"/>
-      <point x="633.0" y="-136" type="line"/>
-      <point x="593.0" y="-141"/>
-      <point x="556.0" y="-145"/>
-      <point x="517.0" y="-145" type="curve" smooth="yes"/>
-      <point x="436.27089680550137" y="-145.0"/>
-      <point x="416.64090747440804" y="-127.15455515355157"/>
-      <point x="427.0" y="-65" type="curve" smooth="yes"/>
-      <point x="475.0" y="224" type="line"/>
-      <point x="71.0" y="224" type="line"/>
-      <point x="22.0" y="-73" type="line" smooth="yes"/>
-      <point x="-24.85219275138398" y="-352.9704200997335"/>
-      <point x="63.177387148882644" y="-441.0"/>
+      <point x="384.45107352756617" y="-441" type="curve" smooth="yes"/>
+      <point x="457.45107352756617" y="-441"/>
+      <point x="524.7754649393456" y="-433"/>
+      <point x="586.4242477629045" y="-417" type="curve"/>
+      <point x="632.9434961016585" y="-136" type="line"/>
+      <point x="592.1157514692964" y="-141"/>
+      <point x="555.4535557634066" y="-145"/>
+      <point x="516.4535557634066" y="-145" type="curve" smooth="yes"/>
+      <point x="435.75911131896214" y="-145.0"/>
+      <point x="416.4076843846814" y="-127.15555555555555"/>
+      <point x="426.6974698812013" y="-65" type="curve" smooth="yes"/>
+      <point x="474.5411096317347" y="224" type="line"/>
+      <point x="70.54110963173467" y="224" type="line"/>
+      <point x="21.373078469421827" y="-73" type="line" smooth="yes"/>
+      <point x="-24.978413623840027" y="-352.9866666666667"/>
+      <point x="62.77551797201056" y="-441.0"/>
     </contour>
   </outline>
   <lib>

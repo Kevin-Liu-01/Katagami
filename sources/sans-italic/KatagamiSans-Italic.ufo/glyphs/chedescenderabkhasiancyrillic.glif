@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="chedescenderabkhasiancyrillic" format="2">
-  <advance width="1462"/>
+  <advance width="1413"/>
   <unicode hex="04BF"/>
-  <anchor x="779" y="0" name="bottom"/>
-  <anchor x="780.4581501019095" y="0" name="cedilla"/>
-  <anchor x="1294.5008709847423" y="260" name="ogonek"/>
-  <anchor x="965" y="1118" name="top"/>
+  <anchor x="754.4581501019095" y="0" name="bottom"/>
+  <anchor x="755.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1246.5008709847423" y="260" name="ogonek"/>
+  <anchor x="941" y="1118" name="top"/>
   <outline>
     <component base="cheabkhasiancyrillic"/>
-    <component base="cedillacomb" xOffset="607.7660537829345"/>
+    <component base="cedillacomb" xOffset="579.7660537829345"/>
   </outline>
 </glyph>

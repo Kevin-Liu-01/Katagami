@@ -11,7 +11,7 @@
   <anchor x="614.4581501019095" y="0" name="cedilla"/>
   <outline>
     <component base="O" xOffset="1.739581638148934"/>
-    <component base="_part.Oslash" xOffset="130.29210032387266"/>
+    <component base="_part.Oslash" xOffset="131.0"/>
   </outline>
   <lib>
     <dict>

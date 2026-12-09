@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ij.smcp" format="2">
-  <advance width="1382"/>
+  <advance width="1575"/>
   <anchor x="227.01166073600288" y="2.2969127516778527" name="bottom"/>
   <anchor x="1105.0333084095312" y="662.8680927886131" name="cross"/>
   <anchor x="244.19846745642087" y="2.2969127516778527" name="ogonek"/>
@@ -10,6 +10,6 @@
   <anchor x="227.01166073600288" y="2.2969127516778527" name="cedilla"/>
   <outline>
     <component base="i.smcp"/>
-    <component base="j.smcp" xOffset="454"/>
+    <component base="j.smcp" xOffset="647"/>
   </outline>
 </glyph>

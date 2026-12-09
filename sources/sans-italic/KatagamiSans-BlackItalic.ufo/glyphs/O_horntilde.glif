@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ohorntilde" format="2">
-  <advance width="1628"/>
+  <advance width="1523"/>
   <unicode hex="1EE0"/>
-  <anchor x="701.4581501019095" y="0" name="bottom"/>
-  <anchor x="824.7921003238727" y="745" name="center"/>
-  <anchor x="1548.6265513974004" y="744" name="ogonek"/>
-  <anchor x="362.1260505458359" y="1490" name="tonos"/>
-  <anchor x="1024.954165311376" y="1942" name="top"/>
-  <anchor x="951.4370290752845" y="1510" name="tophorn"/>
-  <anchor x="701.4581501019095" y="0" name="cedilla"/>
+  <anchor x="649.4581501019095" y="0" name="bottom"/>
+  <anchor x="772.7921003238727" y="745" name="center"/>
+  <anchor x="1443.6265513974004" y="744" name="ogonek"/>
+  <anchor x="352.1260505458359" y="1490" name="tonos"/>
+  <anchor x="972.954165311376" y="1942" name="top"/>
+  <anchor x="899.4370290752845" y="1510" name="tophorn"/>
+  <anchor x="649.4581501019095" y="0" name="cedilla"/>
   <outline>
     <component base="Ohorn"/>
-    <component base="tildecomb" xOffset="343.1251795610936" yOffset="372.0"/>
+    <component base="tildecomb" xOffset="291.1251795610936" yOffset="372.0"/>
   </outline>
 </glyph>

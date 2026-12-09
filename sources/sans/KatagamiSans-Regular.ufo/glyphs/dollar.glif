@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dollar" format="2">
-  <advance width="1314"/>
+  <advance width="1332"/>
   <unicode hex="0024"/>
-  <anchor x="658" y="0" name="bottom"/>
-  <anchor x="658" y="0" name="cedilla"/>
-  <anchor x="656" y="1490" name="top"/>
+  <anchor x="667" y="0" name="bottom"/>
+  <anchor x="667" y="0" name="cedilla"/>
+  <anchor x="665" y="1490" name="top"/>
   <outline>
     <contour>
-      <point x="597" y="-218" type="line"/>
-      <point x="717" y="-218" type="line"/>
-      <point x="717" y="1708" type="line"/>
-      <point x="597" y="1708" type="line"/>
+      <point x="605.9554137331235" y="-218" type="line"/>
+      <point x="725.9554137331235" y="-218" type="line"/>
+      <point x="725.9554137331235" y="1708" type="line"/>
+      <point x="605.9554137331235" y="1708" type="line"/>
     </contour>
     <component base="S"/>
   </outline>

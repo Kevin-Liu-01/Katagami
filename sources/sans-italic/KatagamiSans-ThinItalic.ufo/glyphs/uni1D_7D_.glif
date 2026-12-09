@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1D7D" format="2">
-  <advance width="1191"/>
+  <advance width="1158"/>
   <unicode hex="1D7D"/>
-  <anchor x="700.5418498980905" y="1118" name="top"/>
-  <anchor x="446.25869883643213" y="-418" name="bottom"/>
+  <anchor x="684.5418498980905" y="1118" name="top"/>
+  <anchor x="430.25869883643213" y="-418" name="bottom"/>
   <outline>
     <contour>
       <point x="152.19237469113403" y="536" type="line"/>
-      <point x="1057.192374691134" y="536" type="line"/>
-      <point x="1064.807625308866" y="582" type="line"/>
+      <point x="1024.450111710891" y="536" type="line"/>
+      <point x="1032.0653623286228" y="582" type="line"/>
       <point x="159.80762530886597" y="582" type="line"/>
     </contour>
     <component base="p"/>

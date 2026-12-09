@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="cheabkhasiancyrillic" format="2">
-  <advance width="1310"/>
+  <advance width="1258"/>
   <unicode hex="04BD"/>
-  <anchor x="728" y="0" name="bottom"/>
-  <anchor x="732" y="0" name="cedilla"/>
-  <anchor x="1142" y="198" name="ogonek"/>
-  <anchor x="728" y="1118" name="top"/>
+  <anchor x="702" y="0" name="bottom"/>
+  <anchor x="706" y="0" name="cedilla"/>
+  <anchor x="1092" y="198" name="ogonek"/>
+  <anchor x="702" y="1118" name="top"/>
   <outline>
     <contour>
-      <point x="278" y="558" type="curve"/>
-      <point x="278" y="604" type="line"/>
+      <point x="277.43" y="558" type="curve"/>
+      <point x="277.43" y="604" type="line"/>
       <point x="113.74266666666665" y="604.0"/>
       <point x="56.0" y="658.9486666666667"/>
-      <point x="56" y="806" type="curve"/>
-      <point x="10" y="806" type="line"/>
+      <point x="56.0" y="806" type="curve"/>
+      <point x="10.0" y="806" type="line"/>
       <point x="10.0" y="629.4159999999999"/>
       <point x="84.12800000000001" y="558.0"/>
     </contour>

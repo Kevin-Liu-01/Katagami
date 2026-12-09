@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uniA7C7" format="2">
-  <advance width="1479"/>
+  <advance width="1443"/>
   <unicode hex="A7C7"/>
-  <anchor x="785.1260505458358" y="1490" name="top"/>
-  <anchor x="538.4581501019095" y="0" name="bottom"/>
-  <anchor x="538.4581501019095" y="0" name="cedilla"/>
-  <anchor x="1005.4581501019095" y="0" name="ogonek"/>
+  <anchor x="770.1260505458358" y="1490" name="top"/>
+  <anchor x="523.4581501019095" y="0" name="bottom"/>
+  <anchor x="523.4581501019095" y="0" name="cedilla"/>
+  <anchor x="977.4581501019095" y="0" name="ogonek"/>
   <outline>
     <contour>
       <point x="-136.7359665587091" y="621" type="line"/>
-      <point x="752.2640334412908" y="621" type="line"/>
-      <point x="793.3201672064545" y="869" type="line"/>
+      <point x="734.3202102532227" y="621" type="line"/>
+      <point x="775.3763440183864" y="869" type="line"/>
       <point x="-95.67983279354551" y="869" type="line"/>
     </contour>
     <component base="D"/>

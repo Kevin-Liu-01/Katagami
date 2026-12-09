@@ -2,15 +2,15 @@
 <glyph name="ascript" format="2">
   <advance width="1322"/>
   <unicode hex="0251"/>
-  <anchor x="563.0" y="0" name="bottom"/>
-  <anchor x="1127.0" y="0" name="bottomr"/>
-  <anchor x="1127.0" y="0" name="ogonek"/>
-  <anchor x="759.0" y="1118" name="top"/>
-  <anchor x="1312.0" y="1118" name="topr"/>
-  <anchor x="1050.0" y="564" name="rhotichook"/>
-  <anchor x="563.0" y="0" name="cedilla"/>
+  <anchor x="563.4581501019095" y="0" name="bottom"/>
+  <anchor x="1127.4581501019095" y="0" name="bottomr"/>
+  <anchor x="1127.4581501019095" y="0" name="ogonek"/>
+  <anchor x="762.5418498980905" y="1118" name="top"/>
+  <anchor x="1312.5418498980905" y="1118" name="topr"/>
+  <anchor x="1050.8277446323623" y="564" name="rhotichook"/>
+  <anchor x="563.4581501019095" y="0" name="cedilla"/>
   <outline>
-    <component base="a" xOffset="55.68476242119884" yOffset="2.0"/>
+    <component base="a.1"/>
   </outline>
   <lib>
     <dict>
@@ -22,7 +22,7 @@
           <key>index</key>
           <integer>0</integer>
           <key>name</key>
-          <string>a</string>
+          <string>a.1</string>
         </dict>
       </array>
     </dict>

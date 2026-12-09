@@ -10,6 +10,6 @@
   <anchor x="272.4581501019095" y="0" name="ogonek"/>
   <outline>
     <component base="t"/>
-    <component base="commaaccentright.cn" xOffset="-139.0" yOffset="36"/>
+    <component base="commaaccentright.cn" xOffset="-5.2334112894109275" yOffset="36"/>
   </outline>
 </glyph>

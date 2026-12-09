@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Zbar" format="2">
-  <advance width="1423"/>
+  <advance width="1422"/>
   <unicode hex="01B5"/>
-  <anchor x="620.0" y="0" name="bottom"/>
-  <anchor x="1226.0" y="0" name="bottomr"/>
-  <anchor x="741.0" y="745" name="cross"/>
-  <anchor x="871.0" y="1490" name="top"/>
-  <anchor x="620.0" y="0" name="cedilla"/>
-  <anchor x="984.4581501019095" y="0" name="ogonek"/>
+  <anchor x="619.4581501019095" y="0" name="bottom"/>
+  <anchor x="1225.4581501019095" y="0" name="bottomr"/>
+  <anchor x="740.7921003238727" y="745" name="cross"/>
+  <anchor x="870.1260505458358" y="1490" name="top"/>
+  <anchor x="619.4581501019095" y="0" name="cedilla"/>
+  <anchor x="983.4581501019095" y="0" name="ogonek"/>
   <outline>
-    <component base="Z" xOffset="0.7078996761273402"/>
-    <component base="crossbar.uc" xOffset="201.0"/>
+    <component base="Z"/>
+    <component base="crossbar.uc" xOffset="200.29210032387266"/>
   </outline>
 </glyph>

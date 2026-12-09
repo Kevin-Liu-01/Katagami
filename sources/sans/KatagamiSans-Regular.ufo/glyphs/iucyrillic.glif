@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="iucyrillic" format="2">
-  <advance width="1726"/>
+  <advance width="1659"/>
   <unicode hex="044E"/>
-  <anchor x="1111" y="0" name="bottom"/>
-  <anchor x="1111" y="559" name="center"/>
-  <anchor x="1622" y="552" name="ogonek"/>
-  <anchor x="1111" y="1118" name="top"/>
-  <anchor x="1111" y="1132" name="tophorn"/>
-  <anchor x="1111" y="0" name="cedilla"/>
+  <anchor x="1078" y="0" name="bottom"/>
+  <anchor x="1077" y="559" name="center"/>
+  <anchor x="1555" y="552" name="ogonek"/>
+  <anchor x="1078" y="1118" name="top"/>
+  <anchor x="1077" y="1132" name="tophorn"/>
+  <anchor x="1077" y="0" name="cedilla"/>
   <outline>
     <contour>
-      <point x="158" y="0" type="line"/>
-      <point x="328" y="0" type="line"/>
-      <point x="328" y="1118" type="line"/>
-      <point x="158" y="1118" type="line"/>
+      <point x="158.0" y="0" type="line"/>
+      <point x="328.0" y="0" type="line"/>
+      <point x="328.0" y="1118" type="line"/>
+      <point x="158.0" y="1118" type="line"/>
     </contour>
     <contour>
-      <point x="288" y="478" type="line"/>
-      <point x="696" y="478" type="line"/>
-      <point x="696" y="638" type="line"/>
-      <point x="288" y="638" type="line"/>
+      <point x="288.0" y="478" type="line"/>
+      <point x="689.8070588235295" y="478" type="line"/>
+      <point x="689.8070588235295" y="638" type="line"/>
+      <point x="288.0" y="638" type="line"/>
     </contour>
     <component base="o" xOffset="498"/>
   </outline>

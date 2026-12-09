@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="oe.smcp" format="2">
-  <advance width="1547"/>
-  <anchor x="966.81985575257" y="7.503988281383869" name="bottom"/>
-  <anchor x="966.81985575257" y="7.503988281383869" name="cedilla"/>
-  <anchor x="1305.8603569164977" y="7.503988281383869" name="ogonek"/>
-  <anchor x="809.8840779212323" y="1110.4960117186163" name="tonos"/>
-  <anchor x="1149.6648421881382" y="1110.4960117186163" name="top"/>
+  <advance width="1568"/>
+  <anchor x="977.5226908103314" y="7.503988281383869" name="bottom"/>
+  <anchor x="977.5226908103314" y="7.503988281383869" name="cedilla"/>
+  <anchor x="1327.6671385189293" y="7.503988281383869" name="ogonek"/>
+  <anchor x="809.9773884894248" y="1110.4960117186163" name="tonos"/>
+  <anchor x="1160.8620993010009" y="1110.4960117186163" name="top"/>
   <outline>
     <contour>
       <point x="531.7834002032124" y="0.0" type="curve" smooth="yes"/>

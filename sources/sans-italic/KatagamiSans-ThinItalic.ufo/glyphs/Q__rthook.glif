@@ -6,7 +6,7 @@
   <anchor x="979.1260505458358" y="1490" name="top"/>
   <anchor x="663.2586988364321" y="-418" name="bottom"/>
   <outline>
-    <component base="_part.q_big" xOffset="0.37639811774670306"/>
+    <component base="_part.q_big"/>
     <component base="_part.bottom_rthook" xOffset="1182.3584244691708"/>
   </outline>
 </glyph>

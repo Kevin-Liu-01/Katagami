@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="iucyrillic" format="2">
-  <advance width="1819"/>
+  <advance width="1756"/>
   <unicode hex="044E"/>
-  <anchor x="1086.0" y="0" name="bottom"/>
-  <anchor x="1179.0" y="559" name="center"/>
-  <anchor x="1757.0" y="556" name="ogonek"/>
-  <anchor x="1272.0" y="1118" name="top"/>
-  <anchor x="1274.0" y="1132" name="tophorn"/>
-  <anchor x="1086.0" y="0" name="cedilla"/>
+  <anchor x="1054.4581501019095" y="0" name="bottom"/>
+  <anchor x="1148.0" y="559" name="center"/>
+  <anchor x="1694.5033532205828" y="556" name="ogonek"/>
+  <anchor x="1240.5418498980905" y="1118" name="top"/>
+  <anchor x="1242.8595348687045" y="1132" name="tophorn"/>
+  <anchor x="1054.4581501019095" y="0" name="cedilla"/>
   <outline>
     <contour>
       <point x="10.0" y="0" type="line"/>
@@ -17,8 +17,8 @@
     </contour>
     <contour>
       <point x="361.0" y="411" type="line"/>
-      <point x="665.0" y="411" type="line"/>
-      <point x="715.0" y="711" type="line"/>
+      <point x="659.712515005415" y="411" type="line"/>
+      <point x="709.6945952568359" y="711" type="line"/>
       <point x="411.0" y="711" type="line"/>
     </contour>
     <component base="o" xOffset="539.0"/>

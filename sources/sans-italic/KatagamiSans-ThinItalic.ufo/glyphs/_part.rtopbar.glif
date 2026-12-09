@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.rtopbar" format="2">
   <advance width="943"/>
-  <anchor x="969.0" y="1490" name="_topbar"/>
+  <anchor x="969.1260505458358" y="1490" name="_topbar"/>
   <outline>
     <contour>
-      <point x="938.0" y="1444" type="line"/>
-      <point x="969.0" y="1490" type="line"/>
-      <point x="282.0" y="1490" type="line" name="hr00"/>
-      <point x="275.0" y="1444" type="line"/>
+      <point x="937.510799928104" y="1444" type="line"/>
+      <point x="969.1260505458358" y="1490" type="line"/>
+      <point x="282.1260505458359" y="1490" type="line" name="hr00"/>
+      <point x="274.51079992810395" y="1444" type="line"/>
     </contour>
   </outline>
   <lib>

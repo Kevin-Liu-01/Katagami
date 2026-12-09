@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ohornhookabove.smcp" format="2">
-  <advance width="1216"/>
-  <anchor x="516.3811383154047" y="2.3136527109140546" name="bottom"/>
-  <anchor x="609.0376578641922" y="559.0" name="center"/>
-  <anchor x="1080.5397855681024" y="694.2486293413752" name="ogonek"/>
-  <anchor x="336.2987091923581" y="1115.686347289086" name="tonos"/>
-  <anchor x="700.9469474166184" y="1115.686347289086" name="top"/>
-  <anchor x="703.1886374057019" y="1130.6309472163098" name="tophorn"/>
-  <anchor x="516.3811383154047" y="2.3136527109140546" name="cedilla"/>
+  <advance width="1125"/>
+  <anchor x="470.3952220399936" y="2.3136527109140546" name="bottom"/>
+  <anchor x="563.3012792119234" y="559.0" name="center"/>
+  <anchor x="991.437432630382" y="694.2486293413752" name="ogonek"/>
+  <anchor x="325.9316779922077" y="1115.686347289086" name="tonos"/>
+  <anchor x="655.460106387492" y="1115.686347289086" name="top"/>
+  <anchor x="657.934168862004" y="1130.6309472163098" name="tophorn"/>
+  <anchor x="470.3952220399936" y="2.3136527109140546" name="cedilla"/>
   <outline>
     <component base="ohorn.smcp"/>
-    <component base="hookabovecomb" xOffset="341.2713388283979" yOffset="5.686347289085916"/>
+    <component base="hookabovecomb" xOffset="296.24264790118104" yOffset="5.686347289085916"/>
   </outline>
 </glyph>

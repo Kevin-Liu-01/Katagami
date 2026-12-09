@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ohorn" format="2">
-  <advance width="1280"/>
+  <advance width="1220"/>
   <unicode hex="01A1"/>
-  <anchor x="640" y="0" name="bottom"/>
-  <anchor x="640" y="559" name="center"/>
-  <anchor x="1218" y="556" name="ogonek"/>
-  <anchor x="640" y="1118" name="top"/>
-  <anchor x="640" y="1132" name="tophorn"/>
-  <anchor x="640" y="0" name="cedilla"/>
+  <anchor x="610" y="0" name="bottom"/>
+  <anchor x="610" y="559" name="center"/>
+  <anchor x="1158" y="556" name="ogonek"/>
+  <anchor x="610" y="1118" name="top"/>
+  <anchor x="610" y="1132" name="tophorn"/>
+  <anchor x="610" y="0" name="cedilla"/>
   <outline>
     <contour>
-      <point x="640" y="942" type="line"/>
-      <point x="750" y="942"/>
-      <point x="890" y="942"/>
-      <point x="1000" y="942" type="curve" smooth="yes"/>
-      <point x="1203.848888888889" y="942.0"/>
-      <point x="1300.0" y="1026.5466666666666"/>
-      <point x="1300" y="1206" type="curve" smooth="yes"/>
-      <point x="1300" y="1366" type="line"/>
-      <point x="1000" y="1366" type="line"/>
-      <point x="1000" y="1174" type="line" smooth="yes"/>
-      <point x="1000.0" y="1137.2444444444445"/>
-      <point x="977.8688888888889" y="1118.0"/>
-      <point x="936" y="1118" type="curve" smooth="yes"/>
-      <point x="883" y="1118"/>
-      <point x="709" y="1132"/>
-      <point x="640" y="1132" type="curve"/>
+      <point x="609.8399999999999" y="942" type="line"/>
+      <point x="714.1002076124566" y="942"/>
+      <point x="846.7950173010379" y="942"/>
+      <point x="951.0552249134946" y="942" type="curve" smooth="yes"/>
+      <point x="1144.2672928873508" y="942.0"/>
+      <point x="1239.6799999999998" y="1026.5466666666666"/>
+      <point x="1239.6799999999998" y="1206" type="curve" smooth="yes"/>
+      <point x="1239.6799999999998" y="1366" type="line"/>
+      <point x="951.0552249134946" y="1366" type="line"/>
+      <point x="951.0552249134946" y="1174" type="line" smooth="yes"/>
+      <point x="951.0552249134946" y="1137.2444444444445"/>
+      <point x="930.0789136485965" y="1118.0"/>
+      <point x="890.3947404844289" y="1118" type="curve" smooth="yes"/>
+      <point x="840.1602768166089" y="1118"/>
+      <point x="675.2395847750864" y="1132"/>
+      <point x="609.8399999999999" y="1132" type="curve"/>
     </contour>
     <component base="o"/>
   </outline>

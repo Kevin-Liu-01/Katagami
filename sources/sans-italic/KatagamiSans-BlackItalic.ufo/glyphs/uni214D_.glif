@@ -9,7 +9,7 @@
   <anchor x="1558.306014057768" y="-13" name="cedilla"/>
   <anchor x="1124.9862169844912" y="124" name="rthook"/>
   <outline>
-    <component base="_part.A_frac" xOffset="-0.1429473671357755"/>
+    <component base="_part.A_frac"/>
     <component base="fraction" xOffset="896.2921003238727"/>
     <component base="s.subs" xOffset="1246.8302268682025" yOffset="301"/>
   </outline>

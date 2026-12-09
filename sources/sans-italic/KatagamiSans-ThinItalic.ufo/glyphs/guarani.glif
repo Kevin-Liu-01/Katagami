@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="guarani" format="2">
-  <advance width="1512"/>
+  <advance width="1420"/>
   <unicode hex="20B2"/>
-  <anchor x="663.4581501019095" y="0" name="bottom"/>
-  <anchor x="1026.062470073151" y="354" name="cross"/>
-  <anchor x="910.1260505458358" y="1490" name="top"/>
-  <anchor x="1412.9802508096818" y="1024" name="topr"/>
+  <anchor x="616.4581501019095" y="0" name="bottom"/>
+  <anchor x="956.0624700731511" y="354" name="cross"/>
+  <anchor x="863.1260505458358" y="1490" name="top"/>
+  <anchor x="1321.9802508096818" y="1024" name="topr"/>
   <outline>
     <contour>
-      <point x="618.6660497780368" y="-186" type="line"/>
-      <point x="664.6660497780368" y="-186" type="line"/>
-      <point x="972.9181508697086" y="1676" type="line"/>
-      <point x="926.9181508697086" y="1676" type="line"/>
+      <point x="571.2013419316261" y="-186" type="line"/>
+      <point x="617.2013419316261" y="-186" type="line"/>
+      <point x="925.4534430232978" y="1676" type="line"/>
+      <point x="879.4534430232978" y="1676" type="line"/>
     </contour>
     <component base="G"/>
   </outline>

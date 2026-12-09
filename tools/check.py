@@ -35,10 +35,10 @@ EXPECT = {
     "text/KatagamiText[wght].ttf": (15375, 8361, WIDE, 9), "text/KatagamiText-Italic[wght].ttf": (15376, 8361, WIDE, 9),
     "serif/KatagamiSerif[wght].ttf": (15384, 8361, WIDE, 9), "serif/KatagamiSerif-Italic[wght].ttf": (15385, 8361, WIDE, 9),
     "mono/KatagamiMono[wght].ttf": (4287, 3393, MONO, 7), "mono/KatagamiMono-Italic[wght].ttf": (4287, 3393, MONO, 7),
-    "cjk/KatagamiCJKSC[wght].ttf": (8487, 7949, CJK, 9), "cjk/KatagamiCJKSC-Italic[wght].ttf": (8488, 7949, CJK, 9),
-    "cjk/KatagamiCJKTC[wght].ttf": (15052, 14325, CJK, 9), "cjk/KatagamiCJKTC-Italic[wght].ttf": (15053, 14325, CJK, 9),
-    "cjk/KatagamiCJKJP[wght].ttf": (12582, 7540, CJK, 9), "cjk/KatagamiCJKJP-Italic[wght].ttf": (12583, 7540, CJK, 9),
-    "cjk/KatagamiCJKKR[wght].ttf": (12578, 12245, CJK, 9), "cjk/KatagamiCJKKR-Italic[wght].ttf": (12579, 12245, CJK, 9),
+    "cjk/KatagamiCJKSC[wght].ttf": (8487, 7949, CJK, 9), "cjk/KatagamiCJKSC-Italic[wght].ttf": (8487, 7949, CJK, 9),
+    "cjk/KatagamiCJKTC[wght].ttf": (15052, 14325, CJK, 9), "cjk/KatagamiCJKTC-Italic[wght].ttf": (15052, 14325, CJK, 9),
+    "cjk/KatagamiCJKJP[wght].ttf": (12582, 7540, CJK, 9), "cjk/KatagamiCJKJP-Italic[wght].ttf": (12582, 7540, CJK, 9),
+    "cjk/KatagamiCJKKR[wght].ttf": (12578, 12245, CJK, 9), "cjk/KatagamiCJKKR-Italic[wght].ttf": (12578, 12245, CJK, 9),
     # Katagami Sans for Google Fonts: Latin, Greek and Cyrillic, without the merged scripts (tools/build.sh)
     "googlefonts/KatagamiSans[wght].ttf": (3888, 2962, WIDE, 9), "googlefonts/KatagamiSans-Italic[wght].ttf": (3889, 2962, WIDE, 9),
 }

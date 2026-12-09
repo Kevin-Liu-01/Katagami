@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="IJ" format="2">
-  <advance width="1816"/>
+  <advance width="2258"/>
   <unicode hex="0132"/>
   <anchor x="296" y="0" name="bottom"/>
   <anchor x="1516" y="884" name="cross"/>
@@ -11,6 +11,6 @@
   <anchor x="296" y="0" name="cedilla"/>
   <outline>
     <component base="I"/>
-    <component base="J" xOffset="596"/>
+    <component base="J" xOffset="1038"/>
   </outline>
 </glyph>

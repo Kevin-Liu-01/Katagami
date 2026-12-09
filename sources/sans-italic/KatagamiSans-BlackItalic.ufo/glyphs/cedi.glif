@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="cedi" format="2">
-  <advance width="1532"/>
+  <advance width="1452"/>
   <unicode hex="20B5"/>
-  <anchor x="689.0" y="6" name="cedilla"/>
-  <anchor x="816.0" y="745" name="center"/>
-  <anchor x="943.0" y="1490" name="top"/>
-  <anchor x="1529.0" y="946" name="topr"/>
+  <anchor x="647.4514436607441" y="6" name="cedilla"/>
+  <anchor x="774.7921003238727" y="745" name="center"/>
+  <anchor x="901.1260505458358" y="1490" name="top"/>
+  <anchor x="1449.067434544832" y="946" name="topr"/>
   <outline>
     <contour>
-      <point x="628.0" y="-186" type="line"/>
-      <point x="748.0" y="-186" type="line"/>
-      <point x="1056.0" y="1676" type="line"/>
-      <point x="936.0" y="1676" type="line"/>
+      <point x="585.0765000501215" y="-186" type="line"/>
+      <point x="705.0765000501215" y="-186" type="line"/>
+      <point x="1013.0765000501215" y="1676" type="line"/>
+      <point x="893.0765000501215" y="1676" type="line"/>
     </contour>
     <component base="C"/>
   </outline>

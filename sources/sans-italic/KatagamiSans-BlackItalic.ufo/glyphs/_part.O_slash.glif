@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.Oslash" format="2">
-  <advance width="1331"/>
-  <anchor x="696.0" y="745" name="_center"/>
+  <advance width="1330"/>
+  <anchor x="695.7921003238727" y="745" name="_center"/>
   <outline>
     <contour>
-      <point x="96.99999999999999" y="-78" type="line"/>
-      <point x="1439.0" y="1454" type="line"/>
-      <point x="1295.0" y="1566" type="line"/>
-      <point x="-47.0" y="32" type="line"/>
+      <point x="96.54533383705966" y="-78" type="line"/>
+      <point x="1438.1662891928283" y="1454" type="line"/>
+      <point x="1294.7077689577409" y="1566" type="line"/>
+      <point x="-47.244284250972626" y="32" type="line"/>
     </contour>
   </outline>
 </glyph>

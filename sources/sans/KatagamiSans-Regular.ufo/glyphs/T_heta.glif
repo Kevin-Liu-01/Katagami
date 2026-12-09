@@ -1,20 +1,20 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Theta" format="2">
-  <advance width="1566"/>
+  <advance width="1452"/>
   <unicode hex="0398"/>
-  <anchor x="784" y="0" name="bottom"/>
-  <anchor x="784" y="745" name="center"/>
-  <anchor x="1444" y="744" name="ogonek"/>
-  <anchor x="262" y="1490" name="tonos"/>
-  <anchor x="784" y="1490" name="top"/>
-  <anchor x="784" y="1510" name="tophorn"/>
-  <anchor x="784" y="0" name="cedilla"/>
+  <anchor x="727" y="0" name="bottom"/>
+  <anchor x="727" y="745" name="center"/>
+  <anchor x="1330" y="744" name="ogonek"/>
+  <anchor x="250" y="1490" name="tonos"/>
+  <anchor x="727" y="1490" name="top"/>
+  <anchor x="727" y="1510" name="tophorn"/>
+  <anchor x="727" y="0" name="cedilla"/>
   <outline>
     <contour>
-      <point x="1097" y="825" type="line"/>
-      <point x="469" y="825" type="line"/>
-      <point x="469" y="665" type="line"/>
-      <point x="1097" y="665" type="line"/>
+      <point x="1012.7753403933433" y="825" type="line"/>
+      <point x="439.02465960665654" y="825" type="line"/>
+      <point x="439.02465960665654" y="665" type="line"/>
+      <point x="1012.7753403933433" y="665" type="line"/>
     </contour>
     <component base="O"/>
   </outline>

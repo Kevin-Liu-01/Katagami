@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ohorngrave.smcp" format="2">
-  <advance width="1254"/>
-  <anchor x="538.2075191283033" y="7.503988281383869" name="bottom"/>
-  <anchor x="630.0001438975763" y="559.0" name="center"/>
-  <anchor x="1128.1972122017758" y="681.8836750943493" name="ogonek"/>
-  <anchor x="328.7130609855269" y="1110.4960117186163" name="tonos"/>
-  <anchor x="721.0525055638714" y="1110.4960117186163" name="top"/>
-  <anchor x="723.2732948728053" y="1125.3012737781764" name="tophorn"/>
-  <anchor x="538.2075191283033" y="7.503988281383869" name="cedilla"/>
+  <advance width="1166"/>
+  <anchor x="494.130884565692" y="7.503988281383869" name="bottom"/>
+  <anchor x="586.1707203625157" y="559.0" name="center"/>
+  <anchor x="1042.5289485094195" y="681.8836750943493" name="ogonek"/>
+  <anchor x="319.18295121500535" y="1110.4960117186163" name="tonos"/>
+  <anchor x="677.4702930563614" y="1110.4960117186163" name="top"/>
+  <anchor x="679.1810251934866" y="1125.3012737781764" name="tophorn"/>
+  <anchor x="494.130884565692" y="7.503988281383869" name="cedilla"/>
   <outline>
     <component base="ohorn.smcp"/>
-    <component base="gravecomb" xOffset="169.70128838743034" yOffset="8.496011718616273"/>
+    <component base="gravecomb" xOffset="131.25283457005034" yOffset="0.49601171861627336"/>
   </outline>
 </glyph>

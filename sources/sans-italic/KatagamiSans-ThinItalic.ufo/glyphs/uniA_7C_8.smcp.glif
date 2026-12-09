@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uniA7C8.smcp" format="2">
-  <advance width="1164"/>
-  <anchor x="695.8105261909963" y="1115.686347289086" name="top"/>
-  <anchor x="511.492871839859" y="2.3136527109140546" name="bottom"/>
-  <anchor x="511.492871839859" y="2.3136527109140546" name="cedilla"/>
-  <anchor x="760.320460628135" y="2.3136527109140546" name="ogonek"/>
+  <advance width="1133"/>
+  <anchor x="680.8659262637725" y="1115.686347289086" name="top"/>
+  <anchor x="496.54827191263524" y="2.3136527109140546" name="bottom"/>
+  <anchor x="496.54827191263524" y="2.3136527109140546" name="cedilla"/>
+  <anchor x="735.6618707482158" y="2.3136527109140546" name="ogonek"/>
   <outline>
     <contour>
       <point x="179.92672468947202" y="539.5000573727785" type="line"/>
-      <point x="267.7124478728836" y="539.5000573727785" type="line"/>
-      <point x="274.1688370093047" y="578.4999426272215" type="line"/>
+      <point x="265.5817636884919" y="539.5000573727785" type="line"/>
+      <point x="272.03815282491297" y="578.4999426272215" type="line"/>
       <point x="186.38311382589316" y="578.4999426272215" type="line"/>
     </contour>
     <contour>

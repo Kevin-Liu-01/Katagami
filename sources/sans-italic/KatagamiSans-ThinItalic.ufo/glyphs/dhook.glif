@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dhook" format="2">
-  <advance width="1191"/>
+  <advance width="1190"/>
   <unicode hex="0257"/>
-  <anchor x="508.0" y="0" name="bottom"/>
-  <anchor x="900.0" y="0" name="bottomr"/>
-  <anchor x="900.0" y="0" name="ogonek"/>
-  <anchor x="672.0" y="1118" name="top"/>
-  <anchor x="1085.0" y="1118" name="topr"/>
-  <anchor x="508.0" y="0" name="cedilla"/>
+  <anchor x="507.4581501019095" y="0" name="bottom"/>
+  <anchor x="899.4581501019095" y="0" name="bottomr"/>
+  <anchor x="899.4581501019095" y="0" name="ogonek"/>
+  <anchor x="674.5418498980905" y="1118" name="top"/>
+  <anchor x="1084.5418498980905" y="1118" name="topr"/>
+  <anchor x="507.4581501019095" y="0" name="cedilla"/>
   <outline>
-    <component base="a" xOffset="67.51879969485049"/>
-    <component base="_part.top_r_hook" xOffset="749.0"/>
+    <component base="a.1"/>
+    <component base="_part.top_r_hook" xOffset="748.3339502219632"/>
   </outline>
   <lib>
     <dict>
@@ -22,7 +22,7 @@
           <key>index</key>
           <integer>0</integer>
           <key>name</key>
-          <string>a</string>
+          <string>a.1</string>
         </dict>
       </array>
     </dict>

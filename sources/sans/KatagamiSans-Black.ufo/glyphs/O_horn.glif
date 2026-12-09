@@ -1,32 +1,32 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ohorn" format="2">
-  <advance width="1628"/>
+  <advance width="1523"/>
   <unicode hex="01A0"/>
-  <anchor x="794" y="0" name="bottom"/>
-  <anchor x="794" y="745" name="center"/>
-  <anchor x="1518" y="744" name="ogonek"/>
-  <anchor x="208" y="1490" name="tonos"/>
-  <anchor x="794" y="1490" name="top"/>
-  <anchor x="794" y="1510" name="tophorn"/>
-  <anchor x="794" y="0" name="cedilla"/>
+  <anchor x="742" y="0" name="bottom"/>
+  <anchor x="742" y="745" name="center"/>
+  <anchor x="1413" y="744" name="ogonek"/>
+  <anchor x="198" y="1490" name="tonos"/>
+  <anchor x="742" y="1490" name="top"/>
+  <anchor x="742" y="1510" name="tophorn"/>
+  <anchor x="742" y="0" name="cedilla"/>
   <outline>
     <contour>
-      <point x="814" y="1270" type="line"/>
-      <point x="969" y="1270"/>
-      <point x="1125" y="1266"/>
-      <point x="1280" y="1266" type="curve" smooth="yes"/>
-      <point x="1448.225" y="1266.0"/>
-      <point x="1538.0" y="1311.675"/>
-      <point x="1538" y="1490" type="curve" smooth="yes"/>
-      <point x="1538" y="1698" type="line"/>
-      <point x="1190" y="1698" type="line"/>
-      <point x="1190" y="1522" type="line" smooth="yes"/>
-      <point x="1190.0" y="1500.7525"/>
-      <point x="1179.2475" y="1490.0"/>
-      <point x="1158" y="1490" type="curve" smooth="yes"/>
-      <point x="987" y="1490"/>
-      <point x="929" y="1510"/>
-      <point x="814" y="1510" type="curve"/>
+      <point x="760.2552486187844" y="1270" type="line"/>
+      <point x="904.0584254143645" y="1270"/>
+      <point x="1048.7893646408838" y="1266"/>
+      <point x="1192.592541436464" y="1266" type="curve" smooth="yes"/>
+      <point x="1348.6653763812153" y="1266.0"/>
+      <point x="1433.3999999999999" y="1311.675"/>
+      <point x="1433.3999999999999" y="1490" type="curve" smooth="yes"/>
+      <point x="1433.3999999999999" y="1698" type="line"/>
+      <point x="1109.0939226519336" y="1698" type="line"/>
+      <point x="1109.0939226519336" y="1522" type="line" smooth="yes"/>
+      <point x="1109.0939226519336" y="1500.7525"/>
+      <point x="1099.1181571132595" y="1490.0"/>
+      <point x="1079.4055248618783" y="1490" type="curve" smooth="yes"/>
+      <point x="920.7581491712706" y="1490"/>
+      <point x="866.9479281767955" y="1510"/>
+      <point x="760.2552486187844" y="1510" type="curve"/>
     </contour>
     <component base="O"/>
   </outline>

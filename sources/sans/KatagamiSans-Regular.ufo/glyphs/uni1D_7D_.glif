@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1D7D" format="2">
-  <advance width="1254"/>
+  <advance width="1222"/>
   <unicode hex="1D7D"/>
-  <anchor x="573" y="1118" name="top"/>
-  <anchor x="573" y="-418" name="bottom"/>
+  <anchor x="559" y="1118" name="top"/>
+  <anchor x="559" y="-418" name="bottom"/>
   <outline>
     <contour>
-      <point x="-4" y="482" type="line"/>
-      <point x="1150" y="482" type="line"/>
-      <point x="1150" y="636" type="line"/>
-      <point x="-4" y="636" type="line"/>
+      <point x="-4.0" y="482" type="line"/>
+      <point x="1117.52" y="482" type="line"/>
+      <point x="1117.52" y="636" type="line"/>
+      <point x="-4.0" y="636" type="line"/>
     </contour>
     <component base="p"/>
   </outline>

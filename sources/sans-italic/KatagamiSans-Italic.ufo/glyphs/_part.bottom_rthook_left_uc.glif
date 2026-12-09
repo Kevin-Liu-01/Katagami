@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.bottom_rthook_left_uc" format="2">
   <advance width="651"/>
-  <anchor x="430.0" y="0" name="_bottomr"/>
+  <anchor x="430.4581501019095" y="0" name="_bottomr"/>
   <outline>
     <contour>
-      <point x="-34.0" y="-418" type="line"/>
-      <point x="-15.0" y="-423"/>
-      <point x="24.0" y="-427"/>
-      <point x="68.0" y="-427" type="curve" smooth="yes"/>
-      <point x="281.30360937142507" y="-427.0"/>
-      <point x="367.90154739928875" y="-366.1667377490214"/>
-      <point x="400.99999999999994" y="-171" type="curve" smooth="yes"/>
-      <point x="430.0" y="0" type="line"/>
-      <point x="240.0" y="0" type="line"/>
-      <point x="213.00000000000003" y="-163" type="line" smooth="yes"/>
-      <point x="200.45784435552696" y="-238.25293386683802"/>
-      <point x="161.39333022245364" y="-264.0"/>
-      <point x="50.0" y="-264" type="curve" smooth="yes"/>
-      <point x="35.0" y="-264"/>
-      <point x="13.0" y="-263"/>
-      <point x="-8.0" y="-259" type="curve"/>
+      <point x="-33.74130116356784" y="-418" type="line"/>
+      <point x="-14.569045795930009" y="-423"/>
+      <point x="25.768758498180233" y="-427"/>
+      <point x="68.76875849818023" y="-427" type="curve" smooth="yes"/>
+      <point x="287.49764738706915" y="-427.0"/>
+      <point x="370.430109363005" y="-362.59999999999997"/>
+      <point x="402.1492836751233" y="-171" type="curve" smooth="yes"/>
+      <point x="430.4581501019095" y="0" type="line"/>
+      <point x="240.4581501019095" y="0" type="line"/>
+      <point x="213.47367508690277" y="-163" type="line" smooth="yes"/>
+      <point x="201.45629457101717" y="-235.5911111111111"/>
+      <point x="165.68101129096476" y="-264.0"/>
+      <point x="50.753233513186956" y="-264" type="curve" smooth="yes"/>
+      <point x="35.753233513186956" y="-264"/>
+      <point x="13.918782439659395" y="-263"/>
+      <point x="-7.419021854450875" y="-259" type="curve"/>
     </contour>
   </outline>
   <lib>

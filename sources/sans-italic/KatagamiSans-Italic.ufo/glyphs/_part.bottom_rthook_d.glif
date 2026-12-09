@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="_part.bottom_rthook_d" format="2">
-  <advance width="651"/>
-  <anchor x="214.0" y="0" name="_bottomr"/>
+  <advance width="650"/>
+  <anchor x="215.4581501019095" y="0" name="_bottomr"/>
   <outline>
     <contour>
-      <point x="253.00000000000003" y="-427" type="curve" smooth="yes"/>
-      <point x="297.0" y="-427"/>
-      <point x="339.0" y="-423"/>
-      <point x="360.0" y="-418" type="curve"/>
-      <point x="385.0" y="-268" type="line"/>
-      <point x="363.0" y="-271"/>
-      <point x="342.0" y="-272"/>
-      <point x="325.0" y="-272" type="curve" smooth="yes"/>
-      <point x="211.63452862193958" y="-272.0"/>
-      <point x="173.45784435552702" y="-246.25293386683802"/>
-      <point x="186.0" y="-171" type="curve" smooth="yes"/>
-      <point x="247.0" y="193" type="line"/>
-      <point x="68.00000000000001" y="193" type="line"/>
-      <point x="8.000000000000014" y="-171" type="line" smooth="yes"/>
-      <point x="-24.027200683444704" y="-365.4508612923429"/>
-      <point x="38.95331334299516" y="-427.0"/>
+      <point x="254.76875849818023" y="-427" type="curve" smooth="yes"/>
+      <point x="298.7687584981802" y="-427"/>
+      <point x="339.43095420406996" y="-423"/>
+      <point x="360.25869883643213" y="-418" type="curve"/>
+      <point x="385.0910378072972" y="-268" type="line"/>
+      <point x="364.59439102787996" y="-271"/>
+      <point x="342.4288421014075" y="-272"/>
+      <point x="326.4288421014075" y="-272" type="curve" smooth="yes"/>
+      <point x="209.4910643236297" y="-272.0"/>
+      <point x="174.9849325011805" y="-244.4788888888889"/>
+      <point x="187.14928367512329" y="-171" type="curve" smooth="yes"/>
+      <point x="247.4090929110892" y="193" type="line"/>
+      <point x="69.40909291108922" y="193" type="line"/>
+      <point x="9.1492836751233" y="-171" type="line" smooth="yes"/>
+      <point x="-22.569890636995012" y="-362.59999999999997"/>
+      <point x="37.60875849818024" y="-427.0"/>
     </contour>
   </outline>
   <lib>

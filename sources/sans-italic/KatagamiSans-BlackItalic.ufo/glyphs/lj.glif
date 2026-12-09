@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lj" format="2">
-  <advance width="1212"/>
+  <advance width="1297"/>
   <unicode hex="01C9"/>
   <anchor x="691.0" y="-398" name="bottom"/>
   <anchor x="411.0" y="0" name="bottomr"/>
@@ -10,6 +10,6 @@
   <anchor x="1081.0" y="1600" name="top"/>
   <outline>
     <component base="l"/>
-    <component base="j" xOffset="606.0"/>
+    <component base="j" xOffset="691.0"/>
   </outline>
 </glyph>

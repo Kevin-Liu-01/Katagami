@@ -12,6 +12,6 @@
   <anchor x="840.4581501019095" y="0" name="ogonek"/>
   <outline>
     <component base="T" xOffset="-0.6815747630300848"/>
-    <component base="_part.bottom_rthook_uc" xOffset="543.6023385869655"/>
+    <component base="_part.bottom_rthook_uc" xOffset="544.0"/>
   </outline>
 </glyph>

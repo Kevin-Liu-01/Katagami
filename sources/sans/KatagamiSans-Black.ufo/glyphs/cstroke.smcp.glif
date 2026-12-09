@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="cstroke.smcp" format="2">
-  <advance width="1268"/>
-  <anchor x="644.7121462997162" y="24.115654610152696" name="cedilla"/>
-  <anchor x="647.6073254357912" y="559.0" name="center"/>
-  <anchor x="650.5025045718661" y="1098.2271140939597" name="top"/>
-  <anchor x="1139.787778568533" y="704.4827515877663" name="topr"/>
-  <anchor x="636.0266088914914" y="-117.74812305751993" name="bottom"/>
+  <advance width="1212"/>
+  <anchor x="615.7603549389667" y="24.115654610152696" name="cedilla"/>
+  <anchor x="618.6555340750416" y="559.0" name="center"/>
+  <anchor x="621.5507132111165" y="1098.2271140939597" name="top"/>
+  <anchor x="1083.3317854150714" y="704.4827515877663" name="topr"/>
+  <anchor x="607.7986123147606" y="-117.74812305751993" name="bottom"/>
   <outline>
     <contour>
-      <point x="306.0041752463833" y="-137.5210089635602" type="line"/>
-      <point x="558.3407024916964" y="-137.5210089635602" type="line"/>
-      <point x="997.9642606928193" y="1254.0734193955227" type="line"/>
-      <point x="744.0742933125197" y="1254.0734193955227" type="line"/>
+      <point x="276.76962192494193" y="-137.5210089635602" type="line"/>
+      <point x="529.1061491702552" y="-137.5210089635602" type="line"/>
+      <point x="968.7297073713779" y="1254.0734193955227" type="line"/>
+      <point x="714.8397399910783" y="1254.0734193955227" type="line"/>
     </contour>
     <contour>
       <point x="620.5663523048512" y="-14.475895680374759" type="curve" smooth="yes"/>

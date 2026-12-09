@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ohorndotbelow" format="2">
-  <advance width="1222"/>
+  <advance width="1155"/>
   <unicode hex="1EE3"/>
-  <anchor x="613" y="0" name="bottom"/>
-  <anchor x="613" y="559" name="center"/>
-  <anchor x="1124" y="552" name="ogonek"/>
-  <anchor x="614" y="1118" name="top"/>
-  <anchor x="613" y="1132" name="tophorn"/>
-  <anchor x="613" y="0" name="cedilla"/>
+  <anchor x="579" y="0" name="bottom"/>
+  <anchor x="579" y="559" name="center"/>
+  <anchor x="1057" y="552" name="ogonek"/>
+  <anchor x="580" y="1118" name="top"/>
+  <anchor x="579" y="1132" name="tophorn"/>
+  <anchor x="579" y="0" name="cedilla"/>
   <outline>
     <component base="ohorn"/>
-    <component base="dotbelow.ss07" xOffset="365"/>
+    <component base="dotbelow.ss07" xOffset="331"/>
   </outline>
 </glyph>

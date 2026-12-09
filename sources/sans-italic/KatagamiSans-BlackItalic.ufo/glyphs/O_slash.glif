@@ -11,6 +11,6 @@
   <anchor x="649.4581501019095" y="0" name="cedilla"/>
   <outline>
     <component base="O" xOffset="1.4942724062183288"/>
-    <component base="_part.Oslash" xOffset="76.46100247092784"/>
+    <component base="_part.Oslash" xOffset="77.0"/>
   </outline>
 </glyph>

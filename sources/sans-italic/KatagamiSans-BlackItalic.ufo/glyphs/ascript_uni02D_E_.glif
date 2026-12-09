@@ -2,15 +2,15 @@
 <glyph name="ascript_uni02DE" format="2">
   <advance width="1722"/>
   <unicode hex="E10A"/>
-  <anchor x="563.0" y="0" name="bottom_1"/>
-  <anchor x="1127.0" y="0" name="bottomr_1"/>
-  <anchor x="1127.0" y="0" name="ogonek_1"/>
-  <anchor x="759.0" y="1118" name="top_1"/>
-  <anchor x="1312.0" y="1118" name="topr_1"/>
-  <anchor x="1050.0" y="564" name="rhotichook_1"/>
+  <anchor x="563.4581501019095" y="0" name="bottom_1"/>
+  <anchor x="1127.4581501019095" y="0" name="bottomr_1"/>
+  <anchor x="1127.4581501019095" y="0" name="ogonek_1"/>
+  <anchor x="762.5418498980905" y="1118" name="top_1"/>
+  <anchor x="1312.5418498980905" y="1118" name="topr_1"/>
+  <anchor x="1050.8277446323623" y="564" name="rhotichook_1"/>
   <outline>
     <component base="ascript"/>
-    <component base="rhotichookmod" xOffset="1084.0" yOffset="-88"/>
+    <component base="rhotichookmod" xOffset="1085.9304533525055" yOffset="-88.0"/>
   </outline>
   <lib>
     <dict>

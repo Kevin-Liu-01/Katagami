@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ascript_uni02DE" format="2">
-  <advance width="1557"/>
+  <advance width="1554"/>
   <unicode hex="E10A"/>
-  <anchor x="528.0" y="0" name="bottom_1"/>
-  <anchor x="1006.0" y="0" name="bottomr_1"/>
-  <anchor x="1006.0" y="0" name="ogonek_1"/>
-  <anchor x="720.0" y="1118" name="top_1"/>
-  <anchor x="1191.0" y="1118" name="topr_1"/>
-  <anchor x="1052.0" y="558" name="rhotichook_1"/>
+  <anchor x="521.4581501019095" y="0" name="bottom_1"/>
+  <anchor x="1003.4581501019095" y="0" name="bottomr_1"/>
+  <anchor x="1003.4581501019095" y="0" name="ogonek_1"/>
+  <anchor x="707.5418498980905" y="1118" name="top_1"/>
+  <anchor x="1188.5418498980905" y="1118" name="topr_1"/>
+  <anchor x="1049.8344510735276" y="558" name="rhotichook_1"/>
   <outline>
     <component base="ascript"/>
-    <component base="rhotichookmod" xOffset="1043.0" yOffset="-83"/>
+    <component base="rhotichookmod" xOffset="1041.610656279229" yOffset="-83.0"/>
   </outline>
   <lib>
     <dict>

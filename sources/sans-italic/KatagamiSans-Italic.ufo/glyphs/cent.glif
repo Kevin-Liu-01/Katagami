@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="cent" format="2">
-  <advance width="1171"/>
+  <advance width="1124"/>
   <unicode hex="00A2"/>
-  <anchor x="552.0" y="190" name="bottom"/>
-  <anchor x="552.0" y="190" name="cedilla"/>
-  <anchor x="645.0" y="749" name="center"/>
-  <anchor x="738.0" y="1308" name="top"/>
-  <anchor x="1139.0" y="1008" name="topr"/>
+  <anchor x="526.9124461316719" y="190" name="bottom"/>
+  <anchor x="526.9124461316719" y="190" name="cedilla"/>
+  <anchor x="620.4542960297624" y="749" name="center"/>
+  <anchor x="712.9961459278529" y="1308" name="top"/>
+  <anchor x="1092.3314679861228" y="1008" name="topr"/>
   <outline>
     <contour>
-      <point x="451.0" y="0" type="line"/>
-      <point x="569.0" y="0" type="line"/>
-      <point x="816.0" y="1490" type="line"/>
-      <point x="698.0" y="1490" type="line"/>
+      <point x="426.71040633140865" y="0" type="line"/>
+      <point x="544.7104063314086" y="0" type="line"/>
+      <point x="791.7104063314086" y="1490" type="line"/>
+      <point x="673.7104063314086" y="1490" type="line"/>
     </contour>
     <component base="c" xOffset="32.0" yOffset="190"/>
   </outline>

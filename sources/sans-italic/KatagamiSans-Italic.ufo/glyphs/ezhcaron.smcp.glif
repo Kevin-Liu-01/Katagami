@@ -4,7 +4,7 @@
   <anchor x="658.9403656868601" y="1110.5127516778523" name="top"/>
   <anchor x="416.4898611400859" y="-318.2384036755101" name="bottom"/>
   <outline>
-    <component base="ezh.smcp" xOffset="-1.3459798539758214" yOffset="-0.004943343667150657"/>
+    <component base="ezh.smcp"/>
     <component base="caroncomb" xOffset="143.03692316560503" yOffset="-7.487248322147707"/>
   </outline>
 </glyph>

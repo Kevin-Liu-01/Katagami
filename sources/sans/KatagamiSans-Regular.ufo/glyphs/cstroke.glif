@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="cstroke" format="2">
-  <advance width="1170"/>
+  <advance width="1124"/>
   <unicode hex="023C"/>
-  <anchor x="613" y="0" name="bottom"/>
-  <anchor x="613" y="0" name="cedilla"/>
-  <anchor x="613" y="559" name="center"/>
-  <anchor x="614" y="1118" name="top"/>
-  <anchor x="1066" y="823" name="topr"/>
-  <anchor x="877" y="0" name="ogonek"/>
+  <anchor x="590" y="0" name="bottom"/>
+  <anchor x="589" y="0" name="cedilla"/>
+  <anchor x="589" y="559" name="center"/>
+  <anchor x="589" y="1118" name="top"/>
+  <anchor x="1020" y="823" name="topr"/>
+  <anchor x="840" y="0" name="ogonek"/>
   <outline>
     <contour>
-      <point x="180.598" y="-418" type="line"/>
-      <point x="319.402" y="-418" type="line"/>
-      <point x="1033.402" y="1490" type="line"/>
-      <point x="894.598" y="1490" type="line"/>
+      <point x="156.79259369096025" y="-418" type="line"/>
+      <point x="295.5965936909602" y="-418" type="line"/>
+      <point x="1009.5965936909603" y="1490" type="line"/>
+      <point x="870.7925936909602" y="1490" type="line"/>
     </contour>
     <component base="c"/>
   </outline>

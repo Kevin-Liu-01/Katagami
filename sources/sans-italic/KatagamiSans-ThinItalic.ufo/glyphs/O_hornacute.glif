@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ohornacute" format="2">
-  <advance width="1530"/>
+  <advance width="1411"/>
   <unicode hex="1EDA"/>
-  <anchor x="673.4581501019095" y="0" name="bottom"/>
-  <anchor x="796.7921003238727" y="745" name="center"/>
-  <anchor x="1412.6265513974004" y="744" name="ogonek"/>
-  <anchor x="440.1260505458359" y="1490" name="tonos"/>
-  <anchor x="996.8020292672343" y="1929" name="top"/>
-  <anchor x="923.4370290752845" y="1510" name="tophorn"/>
-  <anchor x="673.4581501019095" y="0" name="cedilla"/>
+  <anchor x="614.4581501019095" y="0" name="bottom"/>
+  <anchor x="737.7921003238727" y="745" name="center"/>
+  <anchor x="1293.6265513974004" y="744" name="ogonek"/>
+  <anchor x="427.1260505458359" y="1490" name="tonos"/>
+  <anchor x="936.8020292672343" y="1929" name="top"/>
+  <anchor x="864.4370290752845" y="1510" name="tophorn"/>
+  <anchor x="614.4581501019095" y="0" name="cedilla"/>
   <outline>
     <component base="Ohorn"/>
-    <component base="acutecomb" xOffset="763.1218263405109" yOffset="372.0"/>
+    <component base="acutecomb" xOffset="696.1218263405109" yOffset="372.0"/>
   </outline>
 </glyph>

@@ -6,6 +6,6 @@
   <anchor x="537.2586988364321" y="-418" name="bottom"/>
   <outline>
     <component base="R" xOffset="0.4581501019094958"/>
-    <component base="_part.bottom_rthook_uc" xOffset="167.60233858696552"/>
+    <component base="_part.bottom_rthook_uc" xOffset="168.0"/>
   </outline>
 </glyph>

@@ -2,14 +2,14 @@
 <glyph name="Bhook" format="2">
   <advance width="1848"/>
   <unicode hex="0181"/>
-  <anchor x="1051.4581501019095" y="0" name="bottom"/>
-  <anchor x="788.9216348086777" y="480" name="cross"/>
-  <anchor x="1300.1260505458358" y="1490" name="top"/>
-  <anchor x="730.1260505458358" y="1490" name="topl"/>
-  <anchor x="1051.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1051.0" y="0" name="bottom"/>
+  <anchor x="789.0" y="480" name="cross"/>
+  <anchor x="1300.0" y="1490" name="top"/>
+  <anchor x="730.0" y="1490" name="topl"/>
+  <anchor x="1051.0" y="0" name="cedilla"/>
   <anchor x="1355.4581501019095" y="0" name="ogonek"/>
   <outline>
-    <component base="B" xOffset="480.23603143086814"/>
-    <component base="_part.top_left_hook" xOffset="-86.48708796923358"/>
+    <component base="B" xOffset="480.0"/>
+    <component base="_part.top_left_hook" xOffset="-85.33209955607367"/>
   </outline>
 </glyph>

@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0246" format="2">
-  <advance width="1255"/>
+  <advance width="1282"/>
   <unicode hex="0246"/>
-  <anchor x="633" y="0" name="bottom"/>
-  <anchor x="635" y="0" name="cedilla"/>
-  <anchor x="1166" y="0" name="ogonek"/>
+  <anchor x="646" y="0" name="bottom"/>
+  <anchor x="648" y="0" name="cedilla"/>
+  <anchor x="1193" y="0" name="ogonek"/>
   <anchor x="96" y="1490" name="tonos"/>
-  <anchor x="633" y="1490" name="top"/>
+  <anchor x="646" y="1490" name="top"/>
   <outline>
     <contour>
-      <point x="322" y="-190" type="line"/>
-      <point x="488" y="-190" type="line"/>
-      <point x="1026" y="1678" type="line"/>
-      <point x="862" y="1678" type="line"/>
+      <point x="336.4661452513967" y="-190" type="line"/>
+      <point x="502.4661452513967" y="-190" type="line"/>
+      <point x="1040.4661452513967" y="1678" type="line"/>
+      <point x="876.4661452513967" y="1678" type="line"/>
     </contour>
     <component base="E"/>
   </outline>

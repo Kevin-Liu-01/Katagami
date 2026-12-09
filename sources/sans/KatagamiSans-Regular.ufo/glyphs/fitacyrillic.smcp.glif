@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="fitacyrillic.smcp" format="2">
-  <advance width="1258"/>
-  <anchor x="629.8220098193775" y="7.48724832214765" name="bottom"/>
-  <anchor x="629.8220098193775" y="559.0" name="center"/>
-  <anchor x="1118.4104878158641" y="558.2597144272779" name="ogonek"/>
-  <anchor x="243.39294085851986" y="1110.5127516778523" name="tonos"/>
-  <anchor x="629.8220098193775" y="1110.5127516778523" name="top"/>
-  <anchor x="629.8220098193775" y="1125.3184631322913" name="tophorn"/>
-  <anchor x="629.8220098193775" y="7.48724832214765" name="cedilla"/>
+  <advance width="1174"/>
+  <anchor x="587.6257321742264" y="7.48724832214765" name="bottom"/>
+  <anchor x="587.6257321742264" y="559.0" name="center"/>
+  <anchor x="1034.0179325255617" y="558.2597144272779" name="ogonek"/>
+  <anchor x="234.50951398585647" y="1110.5127516778523" name="tonos"/>
+  <anchor x="587.6257321742264" y="1110.5127516778523" name="top"/>
+  <anchor x="587.6257321742264" y="1125.3184631322913" name="tophorn"/>
+  <anchor x="587.6257321742264" y="7.48724832214765" name="cedilla"/>
   <outline>
     <contour>
-      <point x="1024.6052015674968" y="624.9698085671816" type="line"/>
-      <point x="229.11653348948244" y="624.9698085671816" type="line"/>
-      <point x="229.11653348948244" y="491.5496202873744" type="line"/>
-      <point x="1024.6052015674968" y="491.5496202873744" type="line"/>
+      <point x="949.7848411184269" y="624.9698085671816" type="line"/>
+      <point x="219.7799756898549" y="624.9698085671816" type="line"/>
+      <point x="219.7799756898549" y="491.5496202873744" type="line"/>
+      <point x="949.7848411184269" y="491.5496202873744" type="line"/>
     </contour>
     <contour>
       <point x="587.477675059682" y="-14.805711454438988" type="curve" smooth="yes"/>

@@ -1,22 +1,22 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni03F4" format="2">
-  <advance width="1530"/>
+  <advance width="1408"/>
   <unicode hex="03F4"/>
-  <anchor x="673.4581501019095" y="0" name="bottom"/>
-  <anchor x="796.7921003238727" y="745" name="center"/>
-  <anchor x="1412.6265513974004" y="744" name="ogonek"/>
-  <anchor x="440.1260505458359" y="1490" name="tonos"/>
-  <anchor x="920.1260505458358" y="1490" name="top"/>
-  <anchor x="923.4370290752845" y="1510" name="tophorn"/>
-  <anchor x="673.4581501019095" y="0" name="cedilla"/>
+  <anchor x="611.4581501019095" y="0" name="bottom"/>
+  <anchor x="735.7921003238727" y="745" name="center"/>
+  <anchor x="1308.7564560153833" y="926" name="ogonek"/>
+  <anchor x="418.1260505458359" y="1490" name="tonos"/>
+  <anchor x="859.1260505458358" y="1490" name="top"/>
+  <anchor x="862.4370290752845" y="1510" name="tophorn"/>
+  <anchor x="611.4581501019095" y="0" name="cedilla"/>
   <outline>
     <contour>
-      <point x="1386.5997256327387" y="768" type="line"/>
-      <point x="212.59972563273868" y="768" type="line"/>
-      <point x="204.98447501500672" y="722" type="line"/>
-      <point x="1378.9844750150066" y="722" type="line"/>
+      <point x="1270.2447035695839" y="768" type="line"/>
+      <point x="209.49547865863815" y="768" type="line"/>
+      <point x="201.53259379131012" y="722" type="line"/>
+      <point x="1262.2818187022558" y="722" type="line"/>
     </contour>
-    <component base="O" xOffset="1.739581638148934"/>
+    <component base="O"/>
   </outline>
   <lib>
     <dict>

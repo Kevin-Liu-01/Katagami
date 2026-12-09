@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Cstroke" format="2">
-  <advance width="1496"/>
+  <advance width="1411"/>
   <unicode hex="023B"/>
-  <anchor x="687.6371119107127" y="-11" name="cedilla"/>
-  <anchor x="811.7921003238727" y="745" name="center"/>
-  <anchor x="937.1260505458358" y="1490" name="top"/>
-  <anchor x="1460.4836040302644" y="1021" name="topr"/>
-  <anchor x="629.0038540721471" y="-190" name="bottom"/>
+  <anchor x="642.6371119107127" y="-11" name="cedilla"/>
+  <anchor x="766.7921003238727" y="745" name="center"/>
+  <anchor x="892.1260505458358" y="1490" name="top"/>
+  <anchor x="1375.4836040302644" y="1021" name="topr"/>
+  <anchor x="586.0038540721471" y="-190" name="bottom"/>
   <outline>
     <contour>
-      <point x="214.00385407214708" y="-190" type="line"/>
-      <point x="380.0038540721471" y="-190" type="line"/>
-      <point x="1351.2492487226534" y="1678" type="line"/>
-      <point x="1185.2492487226534" y="1678" type="line"/>
+      <point x="171.40836868572444" y="-190" type="line"/>
+      <point x="337.40836868572444" y="-190" type="line"/>
+      <point x="1308.6537633362307" y="1678" type="line"/>
+      <point x="1142.653763336231" y="1678" type="line"/>
     </contour>
     <component base="C" xOffset="9.340852208267279"/>
   </outline>

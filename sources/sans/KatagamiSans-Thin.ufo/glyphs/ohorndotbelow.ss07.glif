@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ohorndotbelow.ss07" format="2">
-  <advance width="1186"/>
+  <advance width="1116"/>
   <unicode hex="E253"/>
-  <anchor x="594" y="0" name="bottom"/>
-  <anchor x="594" y="559" name="center"/>
-  <anchor x="1056" y="556" name="ogonek"/>
-  <anchor x="594" y="1118" name="top"/>
-  <anchor x="594" y="1134" name="tophorn"/>
+  <anchor x="559" y="0" name="bottom"/>
+  <anchor x="559" y="559" name="center"/>
+  <anchor x="986" y="556" name="ogonek"/>
+  <anchor x="559" y="1118" name="top"/>
+  <anchor x="559" y="1134" name="tophorn"/>
   <outline>
     <component base="ohorn"/>
-    <component base="dotbelow" xOffset="408"/>
+    <component base="dotbelow" xOffset="373"/>
   </outline>
 </glyph>

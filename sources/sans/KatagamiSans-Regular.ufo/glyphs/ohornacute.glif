@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ohornacute" format="2">
-  <advance width="1222"/>
+  <advance width="1155"/>
   <unicode hex="1EDB"/>
-  <anchor x="613" y="0" name="bottom"/>
-  <anchor x="613" y="559" name="center"/>
-  <anchor x="1124" y="552" name="ogonek"/>
-  <anchor x="613" y="1558" name="top"/>
-  <anchor x="613" y="1132" name="tophorn"/>
-  <anchor x="613" y="0" name="cedilla"/>
+  <anchor x="579" y="0" name="bottom"/>
+  <anchor x="579" y="559" name="center"/>
+  <anchor x="1057" y="552" name="ogonek"/>
+  <anchor x="579" y="1558" name="top"/>
+  <anchor x="579" y="1132" name="tophorn"/>
+  <anchor x="579" y="0" name="cedilla"/>
   <outline>
     <component base="ohorn"/>
-    <component base="acutecomb" xOffset="366"/>
+    <component base="acutecomb" xOffset="326"/>
   </outline>
 </glyph>

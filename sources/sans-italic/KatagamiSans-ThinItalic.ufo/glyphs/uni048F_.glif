@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni048F" format="2">
-  <advance width="1244"/>
+  <advance width="1211"/>
   <unicode hex="048F"/>
-  <anchor x="52.0" y="-418" name="bottom"/>
-  <anchor x="95.0" y="-162" name="cross"/>
-  <anchor x="713.0" y="1118" name="top"/>
-  <anchor x="329.0" y="1118" name="topr"/>
+  <anchor x="51.25869883643216" y="-418" name="bottom"/>
+  <anchor x="93.63922401337521" y="-162" name="cross"/>
+  <anchor x="696.5418498980905" y="1118" name="top"/>
+  <anchor x="327.5418498980905" y="1118" name="topr"/>
   <outline>
     <contour>
-      <point x="718.0" y="258" type="line"/>
-      <point x="686.0" y="226" type="line"/>
-      <point x="924.0" y="-48" type="line"/>
-      <point x="955.9999999999999" y="-14" type="line"/>
+      <point x="696.0738501020611" y="258" type="line"/>
+      <point x="665.0866381909309" y="226" type="line"/>
+      <point x="892.3391520212028" y="-48" type="line"/>
+      <point x="923.3389220368593" y="-14" type="line"/>
     </contour>
     <component base="p" xOffset="-8.0"/>
   </outline>

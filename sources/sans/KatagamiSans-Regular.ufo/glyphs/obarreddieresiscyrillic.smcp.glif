@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="obarreddieresiscyrillic.smcp" format="2">
-  <advance width="1258"/>
-  <anchor x="629.8220098193775" y="7.48724832214765" name="bottom"/>
-  <anchor x="629.8220098193775" y="559.0" name="center"/>
-  <anchor x="1118.4104878158641" y="558.2597144272779" name="ogonek"/>
-  <anchor x="243.39294085851986" y="1110.5127516778523" name="tonos"/>
-  <anchor x="629.8220098193775" y="1110.5127516778523" name="top"/>
-  <anchor x="629.8220098193775" y="1125.3184631322913" name="tophorn"/>
-  <anchor x="629.8220098193775" y="7.48724832214765" name="cedilla"/>
+  <advance width="1174"/>
+  <anchor x="587.6257321742264" y="7.48724832214765" name="bottom"/>
+  <anchor x="587.6257321742264" y="559.0" name="center"/>
+  <anchor x="1034.0179325255617" y="558.2597144272779" name="ogonek"/>
+  <anchor x="234.50951398585647" y="1110.5127516778523" name="tonos"/>
+  <anchor x="587.6257321742264" y="1110.5127516778523" name="top"/>
+  <anchor x="587.6257321742264" y="1125.3184631322913" name="tophorn"/>
+  <anchor x="587.6257321742264" y="7.48724832214765" name="cedilla"/>
   <outline>
     <component base="fitacyrillic.smcp"/>
-    <component base="dieresiscomb" xOffset="24.822009819377513" yOffset="-7.487248322147707"/>
+    <component base="dieresiscomb" xOffset="-17.374267825773586" yOffset="-7.487248322147707"/>
   </outline>
 </glyph>

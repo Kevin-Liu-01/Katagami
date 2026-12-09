@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni047A" format="2">
-  <advance width="1588"/>
+  <advance width="1483"/>
   <unicode hex="047A"/>
-  <anchor x="794" y="1490" name="top"/>
-  <anchor x="794" y="-275" name="bottom"/>
+  <anchor x="742" y="1490" name="top"/>
+  <anchor x="742" y="-275" name="bottom"/>
   <outline>
     <contour>
-      <point x="592" y="1126" type="line"/>
-      <point x="996" y="1126" type="line"/>
-      <point x="996" y="1765" type="line"/>
-      <point x="592" y="1765" type="line"/>
+      <point x="539.6999999999999" y="1126" type="line"/>
+      <point x="943.6999999999999" y="1126" type="line"/>
+      <point x="943.6999999999999" y="1765" type="line"/>
+      <point x="539.6999999999999" y="1765" type="line"/>
     </contour>
     <contour>
-      <point x="592" y="-275" type="line"/>
-      <point x="996" y="-275" type="line"/>
-      <point x="996" y="364" type="line"/>
-      <point x="592" y="364" type="line"/>
+      <point x="539.6999999999999" y="-275" type="line"/>
+      <point x="943.6999999999999" y="-275" type="line"/>
+      <point x="943.6999999999999" y="364" type="line"/>
+      <point x="539.6999999999999" y="364" type="line"/>
     </contour>
     <component base="O"/>
   </outline>

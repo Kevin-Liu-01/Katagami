@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="cheabkhasiancyrillic" format="2">
-  <advance width="1310"/>
+  <advance width="1258"/>
   <unicode hex="04BD"/>
-  <anchor x="635.4581501019095" y="0" name="bottom"/>
-  <anchor x="639.4581501019095" y="0" name="cedilla"/>
-  <anchor x="1082.2368375434514" y="198" name="ogonek"/>
-  <anchor x="820.5418498980905" y="1118" name="top"/>
+  <anchor x="609.4581501019095" y="0" name="bottom"/>
+  <anchor x="613.4581501019095" y="0" name="cedilla"/>
+  <anchor x="1032.2368375434514" y="198" name="ogonek"/>
+  <anchor x="794.5418498980905" y="1118" name="top"/>
   <outline>
     <contour>
-      <point x="277.8344510735276" y="558" type="curve"/>
-      <point x="285.4497016912595" y="604" type="line"/>
+      <point x="277.2644510735276" y="558" type="curve"/>
+      <point x="284.8797016912595" y="604" type="line"/>
       <point x="121.19236835792617" y="604.0"/>
       <point x="72.5463944690178" y="658.9486666666667"/>
       <point x="96.89058483869115" y="806" type="curve"/>
