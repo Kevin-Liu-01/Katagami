@@ -21,7 +21,8 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from kerf_build.fontops import VERSION, assign_categories, cap_stem, even_tabular, patch_disambiguation  # noqa: E402
+from kerf_build.fontops import VERSION, _side_by_side, assign_categories, cap_stem, even_tabular, follow_base, patch_disambiguation  # noqa: E402
+from kerf_build.outline import XMap  # noqa: E402
 from kerf_build.outline import inside_out, polygon_area, sound  # noqa: E402
 from kerf_build.timing import _TOTALS, stage  # noqa: E402
 
@@ -277,6 +278,38 @@ class Promotions(unittest.TestCase):
             c.points.append(ufoLib2.objects.Point(x, y, "line"))
         g.appendContour(c)
         self.assertEqual(cap_stem(f), 190)
+
+
+class Parts(unittest.TestCase):
+    """kerf_build/fontops.py: a part drawn on a base follows the base, and letters set side by side follow each other."""
+
+    def test_a_bar_spans_the_base_and_a_horn_keeps_its_width(self):
+        from ufoLib2.objects import Contour, Glyph, Point
+        g = Glyph("Theta")
+        bar = [(200, 700), (800, 700), (800, 780), (200, 780)]  # wider than tall, inside the base's ink
+        horn = [(900, 900), (980, 900), (980, 1300), (900, 1300)]  # taller than wide, past the base's right edge
+        arm = [(-300, 1400), (-50, 1400), (-50, 1490), (-300, 1490)]  # wider than tall, left of the base
+        for pts in (bar, horn, arm):
+            g.contours.append(Contour(points=[Point(x, y, "line") for x, y in pts]))
+        follow_base(g, XMap(100, 100, 0.9), (100, 900), 0)  # the base narrowed about its left edge
+        xs = lambda i: [p.x for p in g.contours[i].points]  # noqa: E731
+        self.assertEqual(xs(0), [190.0, 730.0, 730.0, 190.0])  # mapped point by point, as the base's outline was
+        self.assertEqual(xs(1), [820.0, 900.0, 900.0, 820.0])  # moved whole with the base's right edge
+        self.assertEqual(xs(2), [-300, -50, -50, -300])  # with the base's left edge, which did not move
+
+    def test_side_by_side_finds_letters_set_after_each_other(self):
+        import ufoLib2
+        from ufoLib2.objects import Component
+        f = ufoLib2.Font()
+        for name, width in (("I", 550), ("J", 1169), ("acutecomb", 0)):
+            f.newGlyph(name).width = width
+        ij = f.newGlyph("IJ")
+        ij.unicodes, ij.width = [0x0132], 1719
+        ij.components += [Component("I"), Component("J", (1, 0, 0, 1, 550, 0))]
+        iacute = f.newGlyph("Iacute")
+        iacute.unicodes, iacute.width = [0x00CD], 550
+        iacute.components += [Component("I"), Component("acutecomb", (1, 0, 0, 1, 100, 400))]
+        self.assertEqual(_side_by_side(f), ["IJ"])
 
 
 class MonoG(unittest.TestCase):

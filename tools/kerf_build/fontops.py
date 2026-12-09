@@ -21,7 +21,7 @@ INTER_UFO = ROOT / "build" / "ufo"
 INTER_ITALIC_UFO = ROOT / "build" / "ufo-italic"
 SOURCES = ROOT / "sources"
 MASTERS = {"Thin": 100, "Regular": 400, "Black": 900}
-VERSION = (1, 930)  # major, minor: "Version 1.930", released as 1.9.3
+VERSION = (2, 0)  # major, minor: "Version 2.000", released as 2.0
 VENDOR = "KATA"  # OS/2 achVendID and the vendor in each unique ID (name 3)
 # The style name of each master in an Italic. The masters keep the roman keys
 # (Thin, Regular, Black) inside the build, so every transform reads them alike.
@@ -217,22 +217,44 @@ def decompose(font, names: list[str]) -> None:
         rec.replay(SegmentToPointPen(g.getPointPen()))
 
 
-def snapshot(font) -> dict[str, tuple[float, float]]:
-    """Advance and ink centre of every glyph, taken before any transform."""
+def snapshot(font) -> dict[str, tuple]:
+    """Advance, ink centre and ink span (left, right) of every glyph, taken before any transform."""
     out = {}
     for g in font:
         b = g.getBounds(font)
-        out[g.name] = (g.width, 0 if b is None else (b.xMin + b.xMax) / 2)
+        out[g.name] = (g.width, 0 if b is None else (b.xMin + b.xMax) / 2, (0, 0) if b is None else (b.xMin, b.xMax))
     return out
 
 
-def reflow_composites(font, maps: dict[str, XMap], before: dict[str, tuple[float, float]]) -> None:
+def follow_base(g, m: XMap, span: tuple[float, float], dx: float) -> None:
+    """Move the parts a glyph draws on its first component as that component's outline moved
+    under the map m. The component's ink spanned `span` before, and the glyph sets it at dx.
+    Each point moves as the base's outline moved at the nearest point of the base's ink: a
+    bar inside the base (Θ's) is mapped point by point, so it spans the base as before, and a
+    part outside it (Ъ's arm, Œ's O) moves with the edge it meets. A part taller than wide (a
+    stroke through ¢, ư's horn) moves whole, as the base moved where it stands, so it keeps
+    its width."""
+    lo, hi = span[0] + dx, span[1] + dx
+    move = lambda x: m(min(max(x, lo), hi)) - min(max(x, lo), hi)  # noqa: E731
+    for c in g.contours:
+        xs, ys = [p.x for p in c.points], [p.y for p in c.points]
+        if max(ys) - min(ys) > max(xs) - min(xs):
+            d = move((min(xs) + max(xs)) / 2)
+            for p in c.points:
+                p.x += d
+        else:
+            for p in c.points:
+                p.x += move(p.x)
+
+
+def reflow_composites(font, maps: dict[str, XMap], before: dict[str, tuple]) -> None:
     """Re-seat components and advances after base glyphs changed width.
 
     `maps` holds glyphs whose outlines were remapped and how; `before` is a
     snapshot from before any change. A composite takes the map of its first
     component; every other component is moved so its centre lands where the
-    map sends it.
+    map sends it. A glyph that draws a part of its own on its first component
+    (Θ's bar, ư's horn, Ъ's arm) moves that part with its base (`follow_base`).
     """
     resolved: dict[str, XMap] = dict(maps)
 
@@ -244,15 +266,17 @@ def reflow_composites(font, maps: dict[str, XMap], before: dict[str, tuple[float
         if name in resolved:
             return resolved[name]
         g = font[name]
-        if g.contours or not g.components or name in stack:
+        if not g.components or name in stack:
             resolved[name] = IDENTITY
             return IDENTITY
         base = g.components[0]
         base_map = visit(base.baseGlyph, stack + (name,))
-        if base_map is IDENTITY or base.transformation[0] != 1:
+        if base_map is IDENTITY or tuple(base.transformation)[:4] != (1, 0, 0, 1):
             resolved[name] = IDENTITY
             return IDENTITY
         m = base_map.shifted(base.transformation[4])
+        if g.contours:
+            follow_base(g, m, before[base.baseGlyph][2], base.transformation[4])
         for comp in g.components[1:]:
             visit(comp.baseGlyph, stack + (name,))
             t = list(comp.transformation)
@@ -269,7 +293,7 @@ def reflow_composites(font, maps: dict[str, XMap], before: dict[str, tuple[float
         return m
 
     for g in list(font):
-        if g.components and not g.contours:
+        if g.components:
             visit(g.name)
 
 
@@ -300,6 +324,7 @@ def promote_alternates(fonts: dict, fea_files, features_dir: Path) -> None:
     to_default = {b: a for a, b in pairs}
     to_alternate = {a: b for a, b in pairs}
     for f in fonts.values():
+        side_by_side = _side_by_side(f)
         for a, b in pairs:
             swap_glyph_outlines(f, a, b)
         for name in swap:
@@ -320,6 +345,38 @@ def promote_alternates(fonts: dict, fea_files, features_dir: Path) -> None:
                     comp.baseGlyph = to_default[comp.baseGlyph]
                 elif g.name in BORROWED_PARTS and comp.baseGlyph in to_alternate:
                     comp.baseGlyph = to_alternate[comp.baseGlyph]
+        # a letter set from letters side by side (Ĳ is I then J, ǉ is l then j) sets each after
+        # the advance of the one before, so J follows the serif I as it followed the plain one
+        for name in side_by_side:
+            g = f[name]
+            x = 0
+            for comp in g.components:
+                t = list(comp.transformation)
+                t[4] = x
+                comp.transformation = tuple(t)
+                x += f[comp.baseGlyph].width
+            g.width = x
+
+
+def _side_by_side(font) -> list[str]:
+    """Letters set from other letters side by side, each at the advance of the ones before it
+    and none moved up or down: Ĳ (I and J) and ǉ (l and j)."""
+    import unicodedata
+
+    out = []
+    for g in font:
+        if g.contours or len(g.components) < 2 or not g.unicodes or unicodedata.category(chr(g.unicodes[0]))[0] != "L":
+            continue
+        x = 0
+        for comp in g.components:
+            part = font[comp.baseGlyph]
+            if tuple(comp.transformation) != (1, 0, 0, 1, x, 0) or not part.width:
+                break
+            x += part.width
+        else:
+            if x == g.width:
+                out.append(g.name)
+    return out
 
 
 DISAMBIGUATION_FEA = ("ss02-disambiguation.fea", "ss04-disambiguation.fea")

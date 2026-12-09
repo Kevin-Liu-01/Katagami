@@ -31,6 +31,9 @@ import sys
 import unicodedata
 from pathlib import Path
 
+import numpy as np
+import pathops
+
 from ufoLib2.objects import Component, Contour, Point
 
 from fontTools.designspaceLib import AxisDescriptor, DesignSpaceDocument, InstanceDescriptor, SourceDescriptor
@@ -48,7 +51,7 @@ from kerf_build.fontops import (  # noqa: E402
 )
 from kerf_build.outline import (  # noqa: E402
     XMap,
-    apply_squaring, embolden_x, embolden_y, handles, keep_stroke, plan_corners, plan_squaring, round_corners, straighten_runs,
+    apply_squaring, embolden_x, embolden_y, handles, inside_out, keep_stroke, plan_corners, plan_squaring, round_corners, straighten_runs,
 )
 from kerf_build.missing import add_missing, complete_anchors, declare_scripts, dot_marks, soft_dotted_modifiers, patch_ccmp, turned_small_f, unseat_marks  # noqa: E402
 from kerf_build.profiles import PROFILES, Profile  # noqa: E402
@@ -325,7 +328,11 @@ def lower_xheight(fonts, k: float) -> None:
 
     Everything above the x-height (ascenders, dots, overshoots) moves down by
     the same amount, so curves that cross the x-height stay whole; descenders
-    stay. Accents on a lowered letter move down with its top anchor.
+    stay. Every other part of a composite on a lowered letter moves as the
+    letter's outline does at the part's centre: an accent above it (ấ's
+    stacked accent and ľ's caron, whose glyphs Inter gives an advance, as well
+    as a plain acute) moves down with the x-height, and a mark below it (a
+    cedilla, an ogonek, a dot below) stays at its foot, which does not move.
     """
     if k == 1:
         return
@@ -339,29 +346,34 @@ def lower_xheight(fonts, k: float) -> None:
     for f in fonts.values():
         decompose(f, caps)
     lower = lowercase_names(ref)
+    # a composite on a lowered letter (į is ı with an ogonek, under a dot): its other parts move
+    lowered = set(lower)
+    while grown := {g.name for g in ref if g.components and not g.contours and g.name not in lowered
+                    and g.components[0].baseGlyph in lowered}:
+        lowered |= grown
+    letter = lambda g: bool(g.unicodes) and unicodedata.category(chr(g.unicodes[0]))[0] == "L"  # noqa: E731
     for f in fonts.values():
         xh = f.info.xHeight
         drop = (1 - k) * xh
         y_of = lambda y: y * k if 0 <= y <= xh else (y - drop if y > xh else y)  # noqa: E731
-        moved: dict[str, float] = {}
         for name in lower:
             g = f[name]
             for c in g.contours:
                 for pt in c.points:
                     pt.y = y_of(pt.y)
             for a in g.anchors:
-                old = a.y
                 a.y = y_of(a.y)
-                if a.name == "top":
-                    moved[name] = a.y - old
         for g in f:
-            if not g.components or g.contours or g.components[0].baseGlyph not in moved:
+            if not g.components or g.contours or g.components[0].baseGlyph not in lowered:
                 continue
             for comp in g.components[1:]:
+                part = f[comp.baseGlyph]
+                if comp.baseGlyph in lowered or letter(part) or (b := part.getBounds(f)) is None:
+                    continue  # a letter set beside it (ǉ's j) is lowered as a letter
                 t = list(comp.transformation)
-                if f[comp.baseGlyph].width == 0 and t[5] >= 0:
-                    t[5] += moved[g.components[0].baseGlyph]
-                    comp.transformation = tuple(t)
+                y = (b.yMin + b.yMax) / 2 * t[3] + t[5]
+                t[5] += y_of(y) - y
+                comp.transformation = tuple(t)
         f.info.xHeight = round(xh * k)
 
 
@@ -641,6 +653,81 @@ def square_two(fonts, share: float) -> None:
             apply_squaring(f[name], plan, share, share, 1.0)
 
 
+ATTACHED_NAMES = {"_ogonek", "_cedilla"}  # the anchors of marks drawn joined to their letter
+ATTACH_STEP, ATTACH_MOST = 2, 30  # units: how far at a time, and at most, such a mark moves into its letter
+
+
+def seat_attached_marks(fonts) -> None:
+    """An ogonek or a cedilla that runs beside its letter's stroke (Ǫ's ogonek, drawn to hug
+    Inter's round O, beside the squarer O of Sans and Round at Thin) leaves no sliver of white
+    between them: in each master where the letter has a hole its letter and mark lack, slits
+    included, the mark moves straight away from the letter's ink centre, out of the counter its
+    end reached into, or else toward it, ATTACH_STEP at a time and at most ATTACH_MOST, to the
+    nearest place where it has none and still joins the letter."""
+    for f in fonts.values():
+        for g in f:
+            if g.contours or len(g.components) < 2:
+                continue
+            base = g.components[0]
+            bb = f[base.baseGlyph].getBounds(f)
+            if bb is None:
+                continue
+            for c in g.components[1:]:
+                mark = f[c.baseGlyph]
+                if not ATTACHED_NAMES & {a.name for a in mark.anchors} or tuple(c.transformation)[:4] != (1, 0, 0, 1):
+                    continue
+                pieces, holes = shape(f, f[base.baseGlyph], 0)
+                want = holes + shape(f, mark, 0)[1]
+                if shape(f, g, 0)[1] <= want:
+                    continue
+                mb = mark.getBounds(f)
+                t0 = tuple(c.transformation)
+                vx = (mb.xMin + mb.xMax) / 2 + t0[4] - ((bb.xMin + bb.xMax) / 2 + base.transformation[4])
+                vy = (mb.yMin + mb.yMax) / 2 + t0[5] - ((bb.yMin + bb.yMax) / 2 + base.transformation[5])
+                d = math.hypot(vx, vy) or 1.0
+                for way in (1, -1):
+                    for step in range(ATTACH_STEP, ATTACH_MOST + 1, ATTACH_STEP):
+                        c.transformation = (1, 0, 0, 1, t0[4] + way * step * vx / d, t0[5] + way * step * vy / d)
+                        now = shape(f, g, 0)
+                        if now[1] <= want and now[0] <= pieces:
+                            break
+                    else:
+                        continue
+                    break
+                else:
+                    c.transformation = t0
+
+
+PART_MEET = 4  # units: a part this close to its base's edge meets it
+PART_OVERLAP = 2  # units: how far it then runs into the base
+
+
+def meet_parts(fonts) -> None:
+    """A part Inter sets beside its letter's stem (the hook of Ɓ, Ɗ and Ƥ) meets the stem.
+    Inter's Thin leaves it 2 units short, a hairline of white at display sizes, and its Regular
+    sets it edge to edge; in every master the part moves to run PART_OVERLAP into the stem."""
+    for f in fonts.values():
+        for g in f:
+            if g.contours or len(g.components) < 2 or tuple(g.components[0].transformation)[:4] != (1, 0, 0, 1):
+                continue
+            base = g.components[0]
+            bb = f[base.baseGlyph].getBounds(f)
+            if bb is None:
+                continue
+            left = bb.xMin + base.transformation[4]
+            for c in g.components[1:]:
+                if not c.baseGlyph.startswith("_part.") or tuple(c.transformation)[:4] != (1, 0, 0, 1):
+                    continue
+                pb = f[c.baseGlyph].getBounds(f)
+                if pb is None:
+                    continue
+                gap = left - (pb.xMax + c.transformation[4])
+                if -PART_OVERLAP < gap < PART_MEET and pb.xMin + c.transformation[4] < left:
+                    t = list(c.transformation)
+                    t[4] += gap + PART_OVERLAP
+                    c.transformation = tuple(t)
+
+
 def straighten_q(fonts) -> None:
     """Q's tail is straight: the two points where each side of the tail crosses
     the bowl go back onto the line between the tail's ends, which the width
@@ -659,7 +746,8 @@ SMALL_CAP_FLAT = (0x044D, 0x0454)  # э and є, whose openings close at Black wh
 # so these small capitals are their base's small capital with the parts set apart. A "scaled" part is
 # the capital's, scaled and placed as the capital's outline is but not emboldened, so it keeps the
 # capital's room ("full" keeps its size, "thick" its thickness; "middle" centres it in the white it
-# crosses near its top, "cross" the white at its own centre, "clip" keeps it 0.3 stem off the walls, and "retract" ends a bar that would leave less than
+# crosses near its top, "cross" the white at its own centre, "float" sizes it to span the share of that
+# white the capital's bar spans of the capital's, "clip" keeps it 0.3 stem off the walls, and "retract" ends a bar that would leave less than
 # that each side at the stem it crosses); any other part is the lowercase's,
 # at its own size, and keeps its place against the base: x against the ink's left, right or centre
 # or after the advance, y as drawn or centred. A "fit" part shrinks to under 0.45 of the white it
@@ -673,6 +761,8 @@ SMALL_CAP_PARTS = {
     0x047F: ("center", "keep"),  # ѿ: Ѡ and ѿ's т
     0x048B: ("right", "keep"),  # ҋ: Й and ҋ's tail
     0x0479: ("after", "keep"),  # ѹ: О and ѹ's у, as Ѹ is О and у
+    0x03B8: ("scaled", "thick", "cross", "float"),  # θ: O and Θ's bar, floating in the counter as the capital's does
+    0x03D1: ("scaled", "thick", "cross", "float"),  # ϑ, whose small capital is θ's
     0x0298: ("center", "center", "fit"),  # ʘ: O and ʘ's dot; ʘ has no capital
     0x037D: ("center", "center", "fit"),  # ͽ: Ͻ and ͽ's dot, set back from the mouth where Black's terminals curl in
     0x01F0: ("center", "keep"),  # ǰ: J and ǰ's caron; ǰ has no capital
@@ -693,6 +783,14 @@ SMALL_CAP_OPEN = {
     0x0250: (1.14, 0.45, 1),
     0x0447: (1.12, 0.6, 1),
 }
+# Any other small capital whose shape at Black, or at a weight between Regular and Black, is not
+# Regular's (a hook closes onto its stem, a loop fills, Serif's beaks close an opening) is drawn at
+# Black by the first of these (wide, share, up) that keeps Regular's shape, as in SMALL_CAP_OPEN
+# but at the full x-height: the horizontals are lightened first, then the letter widened.
+SMALL_CAP_LADDER = ((1.0, 1.0, 0.5), (1.04, 0.75, 0.5), (1.06, 0.6, 0.25), (1.1, 0.45, 0.0), (1.14, 0.3, 0.0), (1.18, 0.2, 0.0))
+SHAPE_STEPS = (0.25, 0.5, 0.75, 1.0)  # where between Regular and Black a small capital's shape is checked
+SHAPE_SPECK = 4  # square units: a piece or hole smaller than this does not count, as the glyph check counts
+SHAPE_SLIT = 8  # units: a hole narrower than this (twice its area over its outline's length) is a slit, as good as closed
 # ʕ, ʖ, ʡ and ʢ are drawn at the cap height and have no capital: each small capital is the letter redrawn
 SMALL_CAP_SELF = (0x0295, 0x0296, 0x02A1, 0x02A2)
 # case pairs newer than Python's Unicode data: Unicode 18 gives ɷ the capital U+A7DD
@@ -762,6 +860,84 @@ def _gap(a: list[tuple[float, float]], b: list[tuple[float, float]]) -> float:
     return min(math.dist(p, q) for p in a for q in b)
 
 
+def _left_marks(font, g, names) -> tuple | None:
+    """For a composite set from a letter in `names` moved right to make room for marks on its
+    left (Ἐ, Ί), the letter's component, those marks and the letter's other parts, or None."""
+    if g.contours or len(g.components) < 2:
+        return None
+    base = g.components[0]
+    if base.baseGlyph not in names or tuple(base.transformation)[:4] != (1, 0, 0, 1) or base.transformation[4] <= 0:
+        return None
+    b = font[base.baseGlyph].getBounds(font)
+    if b is None:
+        return None
+    middle = (b.xMin + b.xMax) / 2 + base.transformation[4]  # Ὕ's breathing stands over Y's left arm, past its edge
+    high = b.yMin + 0.6 * (b.yMax - b.yMin) + base.transformation[5]
+    left, rest = [], []
+    for c in g.components[1:]:
+        cb = font[c.baseGlyph].getBounds(font)
+        # a breathing or accent stands left of the letter's middle and above most of it; ł's slash crosses its stem
+        breathing = cb is not None and (cb.xMin + cb.xMax) / 2 * c.transformation[0] + c.transformation[4] < middle \
+            and cb.yMin * c.transformation[3] + c.transformation[5] > high
+        (left if breathing else rest).append(c)
+    return (base, left, rest) if left else None
+
+
+def _placed_path(font, comp, shift: float = 0.0) -> pathops.Path:
+    path = pathops.Path()
+    rec = DecomposingRecordingPen(font)
+    font[comp.baseGlyph].draw(rec)
+    t = comp.transformation
+    rec.replay(TransformPen(path.getPen(), (t[0], t[1], t[2], t[3], t[4] + shift, t[5])))
+    return path
+
+
+def _mark_gap(font, base, marks, shift: float = 0.0) -> float:
+    """The least white between a letter's component, moved right by `shift`, and marks: 0 where
+    their ink overlaps (a bar across a stem, which sampled outlines would not show)."""
+    ink = _placed_path(font, base, shift)
+    for m in marks:
+        try:
+            if pathops.op(ink, _placed_path(font, m), pathops.PathOp.INTERSECTION).area > 1:
+                return 0.0
+        except pathops.PathOpsError:
+            return 0.0
+    a = np.array([p for c in _contour_points(font, font[base.baseGlyph], base.transformation) for p in c])
+    b = np.array([p for m in marks for c in _contour_points(font, font[m.baseGlyph], m.transformation) for p in c])
+    if not len(a) or not len(b):
+        return math.inf
+    a = a + (shift, 0)
+    return float(np.sqrt(((a[:, None, :] - b[None, :, :]) ** 2).sum(-1)).min())
+
+
+def clear_left_marks(font, names, want: dict[str, float]) -> None:
+    """A capital set after marks on its left (the breathings and tonos of Greek, Ἐ and Ί)
+    whose serifs now reach toward them moves right, with its other parts, until it keeps
+    `want`, the white it left them before any serif step, as Text sets it. The advance grows
+    with it."""
+    for g in font:
+        found = _left_marks(font, g, names)
+        if not found or want.get(g.name, 0) < 1:  # a mark that met its letter before the serifs is not one beside it
+            continue
+        base, left, rest = found
+        lo, hi = 0.0, 0.0
+        while hi < 512 and _mark_gap(font, base, left, hi) < want[g.name]:
+            lo, hi = hi, hi + 64
+        if hi == 0:
+            continue
+        while hi - lo > 1:
+            mid = (lo + hi) / 2
+            lo, hi = (mid, hi) if _mark_gap(font, base, left, mid) < want[g.name] else (lo, mid)
+        shift = math.ceil(hi)
+        for c in [base, *rest]:
+            t = list(c.transformation)
+            t[4] += shift
+            c.transformation = tuple(t)
+        for a in g.anchors:
+            a.x += shift
+        g.width += shift
+
+
 def _spans(font, glyph, x: float, y: float):
     """The nearest ink left, right, below and above (x, y), each None where there is none."""
     xs, ys = [], []
@@ -812,11 +988,12 @@ def _widest_white(font, glyph, x: float, y: float) -> tuple[float, float, float]
     return best
 
 
-def fit_part(font, base, part, rule, gap: float) -> None:
+def fit_part(font, base, part, rule, gap: float, share: float | None = None) -> None:
     """Seat a small capital's bar or stroke in the white of its base: "middle" and "cross" centre it
     across the white it crosses, "clip" keeps its far end and top `gap` off the walls of
     the counter its left end sits in, and "retract" ends a bar at the wall it crosses
-    when the counter beyond leaves it less than `gap` above, below or after it."""
+    when the counter beyond leaves it less than `gap` above, below or after it; "float" sizes a
+    centred bar to `share` of the white it crosses (or `gap` off both walls without one)."""
     b = part.getBounds(font)
     cy = (b.yMin + b.yMax) / 2
     points = [p for c in part.contours for p in c.points]
@@ -825,6 +1002,14 @@ def fit_part(font, base, part, rule, gap: float) -> None:
         (x0, x1), _ = _room(font, base, (b.xMin + b.xMax) / 2, y)
         for p in points:
             p.x += (x0 + x1 - b.xMin - b.xMax) / 2
+    if "float" in rule:  # after "cross": the bar, centred, spans `share` of the white it crosses
+        b = part.getBounds(font)
+        mid = (b.xMin + b.xMax) / 2
+        (x0, x1), _ = _room(font, base, mid, cy)
+        want = share * (x1 - x0) / 2 if share else (x1 - x0) / 2 - gap
+        if 0 < want:
+            for p in points:
+                p.x = mid + (p.x - mid) * want / ((b.xMax - b.xMin) / 2)
     if "clip" in rule:
         (x0, x1), (y0, y1) = _room(font, base, b.xMin + 0.25 * (b.xMax - b.xMin), cy)
         down = max(min(0, y1 - gap - b.yMax), y0 + gap - b.yMin)
@@ -861,6 +1046,103 @@ def clear_horns(f, letters: dict[str, tuple[str, str]]) -> None:
             t = list(c.transformation)
             t[4], t[5] = t[4] - shift, t[5] + lift
             c.transformation = tuple(t)
+
+
+class _Polyline(BasePen):
+    """Each contour as a list of points, curves sampled."""
+
+    def __init__(self):
+        super().__init__(None)
+        self.contours, self.cur = [], None
+
+    def _moveTo(self, p):
+        self.cur = [p]
+        self.contours.append(self.cur)
+
+    def _lineTo(self, p):
+        self.cur.append(p)
+
+    def _curveToOne(self, a, b, c):
+        p0 = self.cur[-1]
+        for k in range(1, 9):
+            t = k / 8
+            u = 1 - t
+            self.cur.append(tuple(u ** 3 * p0[i] + 3 * u * u * t * a[i] + 3 * u * t * t * b[i] + t ** 3 * c[i] for i in (0, 1)))
+
+    def _qCurveToOne(self, a, b):
+        p0 = self.cur[-1]
+        for k in range(1, 9):
+            t = k / 8
+            u = 1 - t
+            self.cur.append(tuple(u * u * p0[i] + 2 * u * t * a[i] + t * t * b[i] for i in (0, 1)))
+
+
+def _inside(pt, poly) -> bool:
+    x, y = pt
+    hit = False
+    for (x0, y0), (x1, y1) in zip(poly, poly[1:] + poly[:1]):
+        if (y0 > y) != (y1 > y) and x < x0 + (y - y0) * (x1 - x0) / (y1 - y0):
+            hit = not hit
+    return hit
+
+
+def shape(font, g, slit: float = None) -> tuple[int, int]:
+    """The shape g fills as drawn, by the nonzero rule, overlaps removed: its pieces and its
+    holes. A counter wound the wrong way fills, as it renders. Specks are left out, and a hole
+    narrower than SHAPE_SLIT counts as closed, as the glyph check counts a slit."""
+    path = pathops.Path()
+    rec = DecomposingRecordingPen(font)
+    g.draw(rec)
+    rec.replay(path.getPen())
+    try:
+        drawn = pathops.simplify(path, fix_winding=False)
+    except pathops.PathOpsError:
+        return (-1, -1)
+    rings = []
+    for c in drawn.contours:
+        pen = _Polyline()
+        c.draw(pen)
+        if pen.contours and len(pen.contours[0]) > 2:
+            rings.append((abs(c.area), pen.contours[0]))
+    pieces = holes = 0
+    for i, (area, ring) in enumerate(rings):
+        if area < SHAPE_SPECK:
+            continue
+        depth = sum(_inside(ring[0], other) for j, (_, other) in enumerate(rings) if j != i)
+        if depth % 2 == 0:
+            pieces += 1
+            continue
+        edge = sum(math.dist(a, b) for a, b in zip(ring, ring[1:] + ring[:1]))
+        if 2 * area / edge >= (SHAPE_SLIT if slit is None else slit):
+            holes += 1
+    return pieces, holes
+
+
+def keeps_shape(regular, black, name: str, glyph=None) -> bool:
+    """Whether a glyph has Regular's shape at Black and at SHAPE_STEPS of the way there.
+    `glyph`, drawn in `black`, stands in for black's glyph of that name."""
+    r, b = regular[name], glyph if glyph is not None else black[name]
+    want = shape(regular, r)
+    if shape(black, b) != want:
+        return False
+    rp = [[(p.x, p.y) for p in c.points] for c in r.contours]
+    bp = [[(p.x, p.y) for p in c.points] for c in b.contours]
+    if r.components or b.components or [len(c) for c in rp] != [len(c) for c in bp]:
+        return True
+    probe = black.newGlyph("_shape_probe")
+    try:
+        for t in SHAPE_STEPS[:-1]:
+            probe.clearContours()
+            for c, cr, cb in zip(b.contours, rp, bp):
+                nc = copy.deepcopy(c)
+                for q, (x0, y0), (x1, y1) in zip(nc.points, cr, cb):
+                    q.x, q.y = x0 + t * (x1 - x0), y0 + t * (y1 - y0)
+                probe.appendContour(nc)
+            if shape(black, probe) != want:
+                return False
+    finally:
+        del black["_shape_probe"]
+    return True
 
 
 def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
@@ -1024,7 +1306,8 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
                     del f[f"{lc}.smcp"]
     flat = {cmap[u] for u in SMALL_CAP_FLAT if u in cmap}
     opened = {cmap[u]: v for u, v in SMALL_CAP_OPEN.items() if u in cmap}
-    for style, f in fonts.items():
+    def measures(f):
+        """A master's x-height and cap height, the emboldening across and up, the scale and the tracking."""
         upm, xh, cap = f.info.unitsPerEm, f.info.xHeight, f.info.capHeight
         # Katagami Serif's stems as they stood before its serifs: the bounds of ı take in the
         # serifs, which would embolden its small capitals by three times as much
@@ -1032,35 +1315,48 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
         uc_stem = f.lib.get(SERIF_CAP_STEM_KEY, cap_stem(f))
         dx = lc_stem - uc_stem * xh / cap
         dy = 0.4 * dx  # less on horizontals, or Black's bars close the counters of E and S
-        k = (xh - dy) / cap
-        track = SMALL_CAP_TRACK * upm
-        for lc in drawn + redrawn:
-            src = f[pairs[lc]]
-            g = f.newGlyph(f"{lc}.smcp")
-            pen = DecomposingRecordingPen(f, reverseFlipped=True)  # И is N mirrored; emboldening needs its contours the right way round
-            src.draw(pen)
-            pen.replay(g.getPen())
-            kk, ddy = (xh / cap, 0) if lc in flat else (k, dy)
+        return xh, cap, dx, dy, (xh - dy) / cap, SMALL_CAP_TRACK * upm
+
+    def draw(f, style, lc, opening=None):
+        """lc's small capital from its capital; at Black, opened as SMALL_CAP_OPEN says or by
+        `opening` (wide, share, up), which keeps the x-height as it lightens the horizontals."""
+        xh, cap, dx, dy, k, track = measures(f)
+        src = f[pairs[lc]]
+        g = f[f"{lc}.smcp"] if f"{lc}.smcp" in f else f.newGlyph(f"{lc}.smcp")
+        g.clear()
+        g.lib.pop(SERIFS_KEY, None)
+        pen = DecomposingRecordingPen(f, reverseFlipped=True)  # И is N mirrored; emboldening needs its contours the right way round
+        src.draw(pen)
+        pen.replay(g.getPen())
+        kk, ddy = (xh / cap, 0) if lc in flat else (k, dy)
+        if opening:
+            wide, share, up = opening
+            kk = (xh - ddy * up) / cap
+        else:
             wide, share, up = opened.get(lc, (1, 1, 1)) if style == "Black" else (1, 1, 1)
-            kx, ddx, ddy = kk * wide, dx * share, ddy * up
-            for c in g.contours:
-                for pt in c.points:
-                    pt.x, pt.y = pt.x * kx, pt.y * kk
-            embolden_x(g, ddx)
-            embolden_y(g, ddy)
-            for c in g.contours:
-                for pt in c.points:
-                    pt.x, pt.y = pt.x + ddx / 2 + track / 2, pt.y + ddy / 2
-            for a in src.anchors:
-                g.appendAnchor({"name": a.name, "x": a.x * kx + ddx / 2 + track / 2, "y": a.y * kk + ddy / 2})
-            g.width = round(src.width * kx + ddx + track)
-            serifs = _drawn_serifs(f, src)[0]
-            if serifs:
-                g.lib[SERIFS_KEY] = [i for i, _ in serifs]
-                seat_brackets(f, g, {i for i, flipped in serifs if flipped})
-            drawn_from = f[src.components[0].baseGlyph] if src.components and not src.contours else src
-            if drawn_from.unicodes and chr(drawn_from.unicodes[0]) in LEG_FEET:
-                fold_leg_wings(g, g.lib.get(SERIFS_KEY, []))
+        kx, ddx, ddy = kk * wide, dx * share, ddy * up
+        for c in g.contours:
+            for pt in c.points:
+                pt.x, pt.y = pt.x * kx, pt.y * kk
+        embolden_x(g, ddx)
+        embolden_y(g, ddy)
+        for c in g.contours:
+            for pt in c.points:
+                pt.x, pt.y = pt.x + ddx / 2 + track / 2, pt.y + ddy / 2
+        for a in src.anchors:
+            g.appendAnchor({"name": a.name, "x": a.x * kx + ddx / 2 + track / 2, "y": a.y * kk + ddy / 2})
+        g.width = round(src.width * kx + ddx + track)
+        serifs = _drawn_serifs(f, src)[0]
+        if serifs:
+            g.lib[SERIFS_KEY] = [i for i, _ in serifs]
+            seat_brackets(f, g, {i for i, flipped in serifs if flipped})
+        drawn_from = f[src.components[0].baseGlyph] if src.components and not src.contours else src
+        if drawn_from.unicodes and chr(drawn_from.unicodes[0]) in LEG_FEET:
+            fold_leg_wings(g, g.lib.get(SERIFS_KEY, []))
+    for style, f in fonts.items():
+        xh, cap, dx, dy, k, track = measures(f)
+        for lc in drawn + redrawn:
+            draw(f, style, lc)
         for lc in compound:
             src = f[pairs[lc]]
             g = f.newGlyph(f"{lc}.smcp")
@@ -1146,7 +1442,12 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
                         e = abs(area.value) / math.hypot(pb.xMax - pb.xMin, pb.yMax - pb.yMin) * (1 - k)
                         embolden_x(drawn_piece, e)
                         embolden_y(drawn_piece, e)
-                    fit_part(f, sc, drawn_piece, rule, 0.3 * lc_stem)
+                    # a floating bar spans the share of its counter the capital's spans of the capital's
+                    float_share = None
+                    if "float" in rule:
+                        (c0, c1), _ = _room(f, f[base], pcx, pcy)
+                        float_share = (pb.xMax - pb.xMin) / (c1 - c0) if c1 > c0 else None
+                    fit_part(f, sc, drawn_piece, rule, 0.3 * f.lib.get(SERIF_STEM_KEY, stem(f)), float_share)
                     for contour in drawn_piece.contours:
                         contour.drawPoints(g.getPointPen())
                     del f["_smcp_drawn"]
@@ -1162,6 +1463,20 @@ def small_caps(fonts, capitals: set[str] | None = None) -> list[str]:
             for a in f[src].anchors:
                 g.appendAnchor({"name": a.name, "x": a.x + round(track / 2), "y": a.y})
     settle_facing_serifs(fonts, [f"{lc}.smcp" for lc in drawn + redrawn])
+    if "Black" in fonts and "Regular" in fonts:
+        # a small capital whose counters or openings Black's emboldening closes is drawn open
+        # enough at Black, by the first step of SMALL_CAP_LADDER that keeps Regular's shape
+        # there and on the way to it, its facing serifs settled as the others' are
+        black = fonts["Black"]
+        for lc in drawn + redrawn:
+            name = f"{lc}.smcp"
+            if keeps_shape(fonts["Regular"], black, name):
+                continue
+            for opening in SMALL_CAP_LADDER:
+                draw(black, "Black", lc, opening)
+                settle_facing_serifs(fonts, [name], only="Black")
+                if keeps_shape(fonts["Regular"], black, name):
+                    break
     made = drawn + redrawn + compound + built + list(parted) + list(lowered)
     if capitals is not None:
         return [f"{lc}.smcp" for lc in made]
@@ -1665,11 +1980,19 @@ def add_contrast(fonts, amounts: dict) -> None:
     toward Thin, Black toward Regular), so vertical stems keep their width and
     horizontal strokes take part of the lighter master's. A neighbouring master
     keeps the joins of diagonals close to where they were. A dot keeps its shape
-    and moves with its centre. Thin is unchanged."""
+    and moves with its centre. A component moves as its centre does, which for a
+    part Inter scales in one master and not the next (the acute over ấ's
+    circumflex is 0.8 of its size at Black) is not as its offset does. Thin is
+    unchanged."""
     order = [s for s in ("Thin", "Regular", "Black") if s in fonts]
     lighter = {heavy: fonts[light] for light, heavy in zip(order, order[1:])}
+    def middle(f, name) -> float:
+        b = f[name].getBounds(f)
+        return 0.0 if b is None else (b.yMin + b.yMax) / 2
+    # each component as the height its centre is placed at, and the centre in its own glyph
     snap = {style: {g.name: ([[pt.y for pt in c.points] for c in g.contours], [a.y for a in g.anchors],
-                             [c.transformation[5] for c in g.components]) for g in f} for style, f in fonts.items()}
+                             [(c.transformation[3] * middle(f, c.baseGlyph) + c.transformation[5], middle(f, c.baseGlyph))
+                              for c in g.components]) for g in f} for style, f in fonts.items()}
     dots = _dots(fonts["Regular"])
     for style, f in fonts.items():
         amount = amounts.get(style, 0.0)
@@ -1691,9 +2014,12 @@ def add_contrast(fonts, amounts: dict) -> None:
                     pt.y += amount * (y - pt.y)
             for an, y in zip(g.anchors, ays):
                 an.y += amount * (y - an.y)
-            for comp, y in zip(g.components, cys):
+            for comp, (light_at, light_mid), (at, mid) in zip(g.components, cys, snap[style][g.name][2]):
+                # the placed centre moves `amount` of the way to the lighter master's, and the
+                # component's own glyph moves its centre `amount` of the way too
                 xx, xy, yx, yy, dx, dy = comp.transformation
-                comp.transformation = (xx, xy, yx, yy, dx, dy + amount * (y - dy))
+                own = mid + amount * (light_mid - mid)
+                comp.transformation = (xx, xy, yx, yy, dx, at + amount * (light_at - at) - yy * own)
 
 
 # Thick and thin strokes, as a broad pen draws them: in the letters of THIN_LETTERS the
@@ -2153,7 +2479,7 @@ def _arm_nodes(xe, lo, hi, side, way, w, length, tip):
     return nodes if (side > 0) == (way < 0) else nodes[::-1]
 
 
-def cut_serifs(fonts, plan: dict, reach: float, depth: float, head_drop: float, beak: float) -> None:
+def cut_serifs(fonts, plan: dict, reach: float, depth: float, head_drop: float, beak: float, breathing: dict) -> None:
     """Cut wedge serifs onto the ends plan_serifs found.
 
     A serif runs out along its line `reach` of the stroke's width at Regular to
@@ -2176,7 +2502,9 @@ def cut_serifs(fonts, plan: dict, reach: float, depth: float, head_drop: float, 
     parts = serif_parts(fonts["Regular"])
     black = fonts.get("Black", fonts["Regular"])
     legs = _leg_feet(fonts, plan, reach, depth * crossbar(black) * SERIF_DEPTH_SCALE[-1], gap)
-    for style, f in fonts.items():
+    stops = {}  # (glyph, serif, side): whether Regular stops that side short of other ink on its line
+    regular_parts = {}  # the shape at Regular of each glyph that draws a part of its own on a letter
+    for style, f in sorted(fonts.items(), key=lambda item: item[0] != "Regular"):  # Regular first: it decides
         sw = stem(f)
         f.lib[SERIF_STEM_KEY], f.lib[SERIF_CAP_STEM_KEY] = sw, cap_stem(f)  # the small capitals' stems
         k = (sw / sw_ref) ** SERIF_REACH_POWER[sw > sw_ref]
@@ -2216,45 +2544,79 @@ def cut_serifs(fonts, plan: dict, reach: float, depth: float, head_drop: float, 
                     elif s2[4]:
                         s2[4] = min(s2[4], max(0, room))
             # a serif that does not run SERIF_CLEAR into other ink on its line stops SERIF_CLEAR short of it
-            # (the foot of ß, the arm of a narrowed k)
-            for sp in spans:
-                if sp[6]:
-                    continue
-                band = [sp[2] + (-u if sp[3] else u) * t for u in (0.1, 0.5, 0.9)]
-                lines = [_ink_runs(f, g, yb) for yb in band]
-                for side in (4, 5):
-                    if not sp[side]:
+            # (the foot of ß, the arm of a narrowed k). A master whose own choice gives the letter
+            # another shape than Regular's takes Regular's choice where that keeps Regular's shape: ß's
+            # foot serif stops short of its bowl at Black too, where joining it closed the white between
+            # the bowl and the stem into a slit on the way there, and Ҵ's top serif still joins the bar it
+            # meets at Black, where stopping short of it left a hole
+            def stop_short(spans, follow: bool) -> dict:
+                chosen = {}
+                for si, sp in enumerate(spans):
+                    if sp[6]:
                         continue
-                    if side == 4:
-                        tip = sp[0] - sp[4]
-                        edges = [max(near) for yb, line in zip(band, lines)
-                                 if (near := [b for a, b in line if b < _side_x(sp[9], yb) - 1])]
-                        if edges and not all(e >= tip + ink_clear for e in edges):
+                    band = [sp[2] + (-u if sp[3] else u) * t for u in (0.1, 0.5, 0.9)]
+                    lines = [_ink_runs(f, g, yb) for yb in band]
+                    for side in (4, 5):
+                        if not sp[side]:
+                            continue
+                        if side == 4:
+                            tip = sp[0] - sp[4]
+                            edges = [max(near) for yb, line in zip(band, lines)
+                                     if (near := [b for a, b in line if b < _side_x(sp[9], yb) - 1])]
+                            own = not all(e >= tip + ink_clear for e in edges)
+                        else:
+                            tip = sp[1] + sp[5]
+                            edges = [min(near) for yb, line in zip(band, lines)
+                                     if (near := [a for a, b in line if a > _side_x(sp[10], yb) + 1])]
+                            own = not all(e <= tip - ink_clear for e in edges)
+                        short = bool(edges) and (stops.get((name, si, side), own) if follow else own)
+                        if short and side == 4:
                             sp[4] = min(sp[4], max(0.0, sp[0] - max(edges) - ink_clear))
-                    else:
-                        tip = sp[1] + sp[5]
-                        edges = [min(near) for yb, line in zip(band, lines)
-                                 if (near := [a for a, b in line if a > _side_x(sp[10], yb) + 1])]
-                        if edges and not all(e <= tip - ink_clear for e in edges):
+                        elif short:
                             sp[5] = min(sp[5], max(0.0, min(edges) - sp[1] - ink_clear))
-            shapes = []
-            for x0, x1, y, top, ol, orr, head, corner, o, lside, rside, has_l, has_r in spans:
-                if head:
-                    d = head_drop * (sw_ref * k if HEAD_BY_REACH else sw)
-                    yq = y - d * (x1 - x0) / (ol + x1 - x0)
-                    corner.y = yq
-                    tip, e, low = x0 - ol, SERIF_TIP * t, yq - t
-                    bottom = y - d - e
-                    shapes.append([(_side_x(lside, low), low, True), (_side_x(rside, low), low, True), (x1, y, True), (tip, y - d, True),
-                                   (tip, bottom, True), (tip + 0.5 * (x0 - tip), bottom, False),
-                                   (_side_x(lside, low + 0.55 * (bottom - low)), low + 0.55 * (bottom - low), False)])
-                else:
-                    shapes.append(_serif_nodes(y, -1 if top else 1, lside, rside, ol, orr, t, has_l, has_r, fine))
-            length = beak * sw_ref * k
-            for ci, i, j, side, way in arms:
-                pts = g.contours[ci].points
-                lo, hi = sorted((pts[i].y, pts[j].y))
-                shapes.append(_arm_nodes(pts[i].x, lo, hi, side, way, ARM_WIDTH * sw, length, ARM_TIP * sw))
+                        chosen[(name, si, side)] = short
+                return chosen
+
+            def serif_shapes(spans) -> list:
+                shapes = []
+                for x0, x1, y, top, ol, orr, head, corner, o, lside, rside, has_l, has_r in spans:
+                    if head:
+                        d = head_drop * (sw_ref * k if HEAD_BY_REACH else sw)
+                        yq = y - d * (x1 - x0) / (ol + x1 - x0)
+                        corner.y = yq
+                        tip, e, low = x0 - ol, SERIF_TIP * t, yq - t
+                        bottom = y - d - e
+                        shapes.append([(_side_x(lside, low), low, True), (_side_x(rside, low), low, True), (x1, y, True), (tip, y - d, True),
+                                       (tip, bottom, True), (tip + 0.5 * (x0 - tip), bottom, False),
+                                       (_side_x(lside, low + 0.55 * (bottom - low)), low + 0.55 * (bottom - low), False)])
+                    else:
+                        shapes.append(_serif_nodes(y, -1 if top else 1, lside, rside, ol, orr, t, has_l, has_r, fine))
+                length = beak * sw_ref * k
+                for ci, i, j, side, way in arms:
+                    pts = g.contours[ci].points
+                    lo, hi = sorted((pts[i].y, pts[j].y))
+                    shapes.append(_arm_nodes(pts[i].x, lo, hi, side, way, ARM_WIDTH * sw, length, ARM_TIP * sw))
+                return shapes
+
+            def keeps(shapes) -> bool:
+                """Whether the letter cut with these serifs has Regular's shape here and on the way."""
+                probe = f.newGlyph("_serif_probe")
+                g.drawPoints(probe.getPointPen())
+                for nodes in shapes:
+                    probe.appendContour(_contour(nodes))
+                out = keeps_shape(fonts["Regular"], f, name, probe)
+                del f["_serif_probe"]
+                return out
+
+            theirs = [list(sp) for sp in spans]
+            mine = stop_short(spans, False)
+            shapes = serif_shapes(spans)
+            if style == "Regular":
+                stops.update(mine)
+            elif stop_short(theirs, True) != mine and not keeps(shapes):
+                other = serif_shapes(theirs)
+                if keeps(other):
+                    spans, shapes = theirs, other
             first = len(g.contours)
             for nodes in shapes:
                 g.appendContour(_contour(nodes))
@@ -2275,7 +2637,20 @@ def cut_serifs(fonts, plan: dict, reach: float, depth: float, head_drop: float, 
                     an.x += dl
                 g.width = round(g.width + dl + dr)
                 widened[name] = XMap(0, dl, 1)
+        drawn_parts = {g.name: [[(q.x, q.y) for q in c.points] for c in g.contours] for g in f if g.contours and g.components}
         reflow_composites(f, widened, before)
+        # a part a glyph draws on a letter whose serifs moved it right (Ҵ's bar over Ц, Ᵽ's on P) moves with
+        # it, unless that gives the glyph another shape than Regular's here: then it stays as drawn
+        if style == "Regular":
+            regular_parts.update({name: shape(f, f[name], 0) for name in drawn_parts})
+        for name, was in drawn_parts.items():
+            g = f[name]
+            if was != [[(q.x, q.y) for q in c.points] for c in g.contours] and name in regular_parts \
+                    and shape(f, g, 0) != regular_parts[name]:
+                for c, pts in zip(g.contours, was):
+                    for q, (x, y) in zip(c.points, pts):
+                        q.x, q.y = x, y
+        clear_left_marks(f, plan, breathing.get(style, {}))
         flag_overlaps(f)
 
 
@@ -2394,7 +2769,7 @@ def seat_brackets(font, g, reversed_serifs: set = frozenset()) -> None:
     del font["_smcp_body"]
 
 
-def settle_facing_serifs(fonts, names: list[str]) -> None:
+def settle_facing_serifs(fonts, names: list[str], only: str | None = None) -> None:
     """Two serifs that face each other on one line and stand less than SERIF_HAIR
     apart in a master (a small capital, scaled and emboldened after its capital's
     serifs were cut), or overlap there while Regular keeps them apart, take
@@ -2421,7 +2796,9 @@ def settle_facing_serifs(fonts, names: list[str]) -> None:
                  and not any(rb[i][1] < rb[m][0] and rb[m][1] < rb[j][0] for m in serifs if m not in (i, j))]
         for i, j in pairs:
             joined = rb[j][0] - rb[i][1] <= 0
-            for f in fonts.values():
+            for style, f in fonts.items():
+                if only and style != only:
+                    continue
                 g = f[name]
                 (l0, l1, _, _), (r0, r1, _, _) = box(g.contours[i]), box(g.contours[j])
                 white = r0 - l1
@@ -2499,6 +2876,7 @@ TERMINAL_REF = 1.0  # stems: a terminal cut shorter than this (the superiors) is
 TERMINAL_SYMBOLS = set("?¿&§$¢€£@‽")  # symbols drawn with the letters' curved strokes
 LEVEL_FACE_ANGLE = 6  # degrees: a cut further from level than this (Inter's a.2, £, §) ends plain
 FACETS_KEY = "com.kerf.facets"
+FACET_TWIST = 20  # square units: a face that turns more of its contour inside out than this is not cut
 FACET_PREV, FACET_NEXT = "facet:prev", "facet:next"  # a facet's foot, its outer corner the point before it or after it
 FACET = 1.0  # the face's height, as a share of the cut's length, where the curve reaches that far
 FACET_REACH = 0.8  # where it does not, the face stops at this share of the farthest the outer edge stands from the cut
@@ -2759,6 +3137,15 @@ def _facet(pts, term, beak: float = 0.0, cap: float = math.inf) -> bool:
     return True
 
 
+def _facet_sound(contour, term, beak: float, cap: float) -> bool:
+    """Whether `_facet` can cut the term on a copy of the contour without turning any of
+    it inside out (FACET_TWIST square units more than before)."""
+    pts = copy.deepcopy(contour.points)
+    if not _facet(pts, term, beak, cap):
+        return False
+    return inside_out(_flat(Contour(points=pts))) <= inside_out(_flat(contour)) + FACET_TWIST
+
+
 def small_cap_terminals(fonts, plan: dict) -> dict:
     """The terminals of each drawn small capital: its capital's, where the small capital
     keeps the capital's contours point for point (small_caps copies them in order). ȷ's
@@ -2847,7 +3234,9 @@ def cut_terminals(fonts, plan: dict) -> None:
     trimmed along itself, the inner corner stays, and no other point moves. A
     terminal takes a facet only where every master can cut it. The facet adds a point, so this runs
     after the stem serifs, whose plan holds point numbers, and each contour's later
-    terminals are cut first, so the earlier numbers stay valid."""
+    terminals are cut first, so the earlier numbers stay valid. A face that would turn
+    its stroke inside out in a master (the a of æ, whose cut keeps Inter's slope, so the
+    face ran back across the stroke) is not cut."""
     ref = fonts["Regular"]
     def beak(name):
         base = serif_base(ref[name])
@@ -2856,7 +3245,7 @@ def cut_terminals(fonts, plan: dict) -> None:
         return 0.0 if (ch.upper() if name.endswith(".smcp") else ch) in BEAKLESS or ch in BEAKLESS else BEAK
     # a beak is at most BEAK of the Regular stem long, so Black's wide cuts do not run theirs into the bowls
     cap = ref.lib.get(SERIF_STEM_KEY) or stem(ref)
-    kept = {name: [term for term in terms if all(_facet(copy.deepcopy(f[name].contours[term[1]].points), term, beak(name), cap)
+    kept = {name: [term for term in terms if all(_facet_sound(f[name].contours[term[1]], term, beak(name), cap)
                                                  for f in fonts.values())] for name, terms in plan.items()}
     for f in fonts.values():
         # which glyphs took facets, so an Italic can take the roman's design where the two differ (build pops it)
@@ -2992,6 +3381,42 @@ def lift_ascenders(fonts, lift: float) -> None:
                     comp.transformation = tuple(t)
 
 
+CARON_STEMS = ("tcaron",)  # letters whose comma caron stands right of a stem that ends below it
+
+
+def clear_caron_stem(fonts) -> None:
+    """ť's caron stands right of the t's stem in every master, as Regular has it. Inter's Thin
+    sets it over the stem's top instead, so on the way to Regular it ran into the stem's corner
+    (at 200 in Sans). Where a master's caron starts left of Regular's white beside the stem,
+    scaled down with a lighter master's stem, it moves right to it, and the advance keeps its
+    right sidebearing where the caron now passes the ink's right edge."""
+    ref = fonts["Regular"]
+    for name in CARON_STEMS:
+        if name not in ref or len(ref[name].components) != 2:
+            continue
+        def measure(f):
+            base, caron = f[name].components
+            xh = f.info.xHeight
+            stem_right = max(x for c in _contour_points(f, f[base.baseGlyph]) for x, y in c if y > xh + 10) + base.transformation[4]
+            cb = f[caron.baseGlyph].getBounds(f)
+            return stem_right, cb.xMin + caron.transformation[4]
+        right, left = measure(ref)
+        white = left - right
+        if white <= 0:
+            continue
+        for f in fonts.values():
+            g = f[name]
+            stem_right, caron_left = measure(f)
+            want = stem_right + white * min(1.0, stem(f) / stem(ref))
+            if caron_left >= want:
+                continue
+            edge = g.getBounds(f).xMax
+            t = list(g.components[1].transformation)
+            t[4] += want - caron_left
+            g.components[1].transformation = tuple(t)
+            g.width = round(g.width + max(0.0, g.getBounds(f).xMax - edge))
+
+
 def set_space(fonts, width: int | None) -> None:
     if width is None:
         return
@@ -3052,13 +3477,22 @@ def letters_and_figures(font) -> set[str]:
 def adjust_widths(fonts, widths: dict[str, float], condense: float = 1.0) -> None:
     """Scale glyphs' ink horizontally, stems kept: each glyph in `widths` and its
     stylistic alternates by its factor (Sans's G and the spurless G of cv10 alike),
-    and every letter and figure by `condense` as well."""
+    and every letter and figure by `condense` as well. A letter that draws a part
+    of its own on a letter that is scaled (Θ's bar on O, Ъ's arm on Ь) is not
+    scaled itself: its part follows its base (`reflow_composites`), unless
+    `widths` names it (Q's tail is scaled with Q)."""
+    ref = fonts["Regular"]
     scales = dict(widths)
-    for alt, base in stylistic_alternates(fonts["Regular"], set(widths)).items():
+    for alt, base in stylistic_alternates(ref, set(widths)).items():
         scales.setdefault(alt, widths[base])
+    named = set(scales)
     if condense != 1:
-        for name in letters_and_figures(fonts["Regular"]):
+        for name in letters_and_figures(ref):
             scales[name] = scales.get(name, 1.0) * condense
+    for g in ref:
+        if (g.name in scales and g.name not in named and g.contours and g.components
+                and tuple(g.components[0].transformation)[:4] == (1, 0, 0, 1) and g.components[0].baseGlyph in scales):
+            del scales[g.name]
     for f in fonts.values():
         old = snapshot(f)
         sw = stem(f)
@@ -3149,21 +3583,27 @@ def transform(p: Profile, italic: bool = False) -> tuple[dict, dict]:
         two_storey_g(fonts)
     if p.serif_reach:
         plan = plan_serifs(fonts)
+        # the white each breathing on the left of a capital (Ἐ, Ὕ) keeps from it, as Text sets it
+        breathing = {style: {g.name: _mark_gap(f, found[0], found[1]) for g in f if (found := _left_marks(f, g, plan))}
+                     for style, f in fonts.items()}
         fit_serifs(fonts, plan, p.serif_reach, SERIF_FIT)
         plan = plan_serifs(fonts)  # the same ends, where the narrowed letters now have them
         terminals = plan_terminals(fonts, plan)
         strokes = plan_thin_strokes(fonts)  # before the contrast, which tapers the diagonals' inner edges
         add_contrast(fonts, dict(p.serif_contrast))
         thin_strokes(fonts, strokes)
-        cut_serifs(fonts, plan, p.serif_reach, p.serif_depth, p.serif_head, p.serif_beak)
+        cut_serifs(fonts, plan, p.serif_reach, p.serif_depth, p.serif_head, p.serif_beak, breathing)
         taper_bars(fonts)
     straighten_q(fonts)
+    meet_parts(fonts)
+    seat_attached_marks(fonts)
     small_caps(fonts)  # and ⅎ, which is drawn from F's small capital
     if p.serif_reach:
         # after the serifs (a facet adds a point, and their plan holds point numbers) and after the
         # small capitals, so each takes its own facets on its own curve, not its capital's re-emboldened
         terminals = block_terminals(fonts, terminals)
         cut_terminals(fonts, terminals | small_cap_terminals(fonts, terminals))
+    clear_caron_stem(fonts)
     respace(fonts, p.spacing)
     set_space(fonts, p.space_width)
     if not italic:
@@ -3172,6 +3612,42 @@ def transform(p: Profile, italic: bool = False) -> tuple[dict, dict]:
         for f in fonts.values():
             combining_double_acute(f)
     return fonts, soften_vertices(fonts, p.corner_radius)
+
+
+ACCENT_ANCHORS = {"_top", "_bottom"}  # a part that attaches by one of these is an accent above or below its letter
+
+
+def follow_replaced(italic, roman, replaced: set[str]) -> set[str]:
+    """The Italic glyphs that take the roman's drawing, grown by the composites built on them:
+    a composite set from other parts than the roman's (Inter Italic sets ɗ and ɑ on its a,
+    the roman on a.1, a single-storey a, so once a takes the roman's two storeys they would
+    draw it too), and a letter whose base takes the roman's drawing and that sets a part
+    with an advance of its own on it (ɑ˞'s hook, a bar or a caron; not an accent set above or
+    below), which the roman seats on its own base, and an unencoded part that only such glyphs
+    use. Their outlines matched the roman's only while their parts were the Italic's."""
+    out = set(replaced)
+    shape = lambda g: (tuple(c.baseGlyph for c in g.components), len(g.contours))  # noqa: E731
+    users: dict[str, set[str]] = {}
+    for g in italic:
+        for c in g.components:
+            users.setdefault(c.baseGlyph, set()).add(g.name)
+    grown = True
+    while grown:
+        grown = False
+        for g in italic:
+            if g.name in out or g.name not in roman:
+                continue
+            uses = [c.baseGlyph for c in g.components]
+            differs = bool(uses) and any(u in out for u in uses) and shape(g) != shape(roman[g.name])
+            hooked = bool(uses) and uses[0] in out and any(italic[u].width and not ACCENT_ANCHORS & {a.name for a in italic[u].anchors}
+                                                           for u in uses[1:])
+            # an unencoded part that only letters taking the roman's drawing use (ogonek.O, shaped to hug
+            # the O of Ǫ) is the roman's too, so they are not assembled from parts of both drawings
+            part = not g.unicodes and bool(users.get(g.name)) and users[g.name] <= out
+            if differs or hooked or part:
+                out.add(g.name)
+                grown = True
+    return out
 
 
 def build(p: Profile, italic: bool = False) -> Path:
@@ -3187,8 +3663,10 @@ def build(p: Profile, italic: bool = False) -> Path:
         # and where the Italic's own drawing takes terminal facets the roman's does not (or the other
         # way round: Inter Italic's J ends in a curve the facets can cut, the roman's in a straight stub)
         faceted = set(fonts["Regular"].lib.get(FACETS_KEY, [])) ^ set(roman["Regular"].lib.get(FACETS_KEY, []))
-        replaced = sorted(name for name, d in distances.items() if d > ITALIC_MATCH or name in faceted)
+        replaced = sorted(follow_replaced(fonts["Regular"], roman["Regular"],
+                                          {name for name, d in distances.items() if d > ITALIC_MATCH or name in faceted}))
         romanize(fonts, roman, replaced)
+        seat_attached_marks(fonts)  # a roman Ǫ over the Italic's own O seats its ogonek again
         for f in fonts.values():
             f["notequal"].width = f["equal"].width  # ≠ takes the roman's a unit narrower than the Italic's other math signs
         corners = {name: plan for name, plan in corners.items() if name in roman["Regular"] and name not in replaced}

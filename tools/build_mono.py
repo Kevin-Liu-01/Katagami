@@ -54,9 +54,9 @@ from kerf_build.fontops import (  # noqa: E402
     dotted_circle_anchors, draw_dotted_circle, erase_open_corners, italic_style, masters_dir, patch_disambiguation, promote_alternates, reflow_composites, romanize,
     set_names, shear, slant_tangent, snapshot,
 )
-from kerf_build.outline import XMap, embolden_x, polygon_area, straighten_runs  # noqa: E402
+from kerf_build.outline import XMap, embolden_x, inside_out, polygon_area, straighten_runs  # noqa: E402
 from kerf_build.profiles import SANS as SANS_PROFILE  # noqa: E402
-from build_sans import SWAPPED_LABELS, small_caps  # noqa: E402
+from build_sans import SWAPPED_LABELS, _flat, keeps_shape, small_caps  # noqa: E402
 from kerf_build.missing import complete_anchors, patch_ccmp, unseat_marks  # noqa: E402
 from fontTools.pens.recordingPen import DecomposingRecordingPen  # noqa: E402
 
@@ -66,6 +66,10 @@ OUT = ROOT / "build" / "mono"
 SANS_ITALIC = masters_dir("sans", italic=True)
 OUT_ITALIC = ROOT / "build" / "mono-italic"
 FEATURES = ROOT / "vendor" / "inter" / "src" / "features"
+# A glyph fitted to the cell takes back part of the stem weight its narrowing removed. Where that fuses
+# its parts or closes a counter at Bold, or at a weight on the way (Ⅷ, ‰, the breathing of Ἂ, Θ's bar,
+# the letter inside Ⓦ), it takes back this much less, the first share that keeps Regular's shape.
+BOLD_WEIGHT = (0.75, 0.5, 0.25, 0.0)
 # Katagami Sans's promotions Mono gives back: it keeps Inter's G, without a spur, as it has since
 # 0.1, and cv10 sets the spur (SPEC.md, Katagami Mono)
 SANS_ONLY = ("cv10-g-spur.fea",)
@@ -509,6 +513,43 @@ def caron_splits(ref, flatten: list[str]) -> dict[str, int]:
     return counts
 
 
+def untwist(font, drawn: dict[str, list]) -> None:
+    """Undo the twists fitting puts in the cut ends of strokes. A straight cut that now runs the
+    other way from Katagami Sans's Regular (the end of ɺ's tail inside its stem at Bold) has
+    its two ends swapped back, where crossed they turned the tail inside out and cut a crack
+    into the stem. A handle that now reaches past either end of its curve across (the top of
+    the tail of ł beyond its slanted cut) is drawn back to that end, where it looped the curve
+    over the cut into a spur. A contour keeps a repair only where it turns less of the contour
+    inside out. `drawn` holds each fitted glyph's points before fitting."""
+    for name, before in drawn.items():
+        g = font[name]
+        if [len(c.points) for c in g.contours] != [len(c) for c in before]:
+            continue
+        for c, was in zip(g.contours, before):
+            pts = c.points
+            n = len(pts)
+            fitted = [(q.x, q.y) for q in pts]
+            on = [i for i, q in enumerate(pts) if q.type is not None]
+            for i, j in zip(on, on[1:] + on[:1]):
+                a, b = pts[i], pts[j]
+                if pts[j].type == "line" and (j - i) % n == 1:
+                    (x0, y0), (x1, y1) = was[i], was[j]
+                    if (b.x - a.x) * (x1 - x0) + (b.y - a.y) * (y1 - y0) < 0:
+                        a.x, a.y, b.x, b.y = b.x, b.y, a.x, a.y
+                    continue
+                lo, hi = sorted((a.x, b.x))
+                k = (i + 1) % n
+                while k != j:
+                    if pts[k].x < lo - 1 or pts[k].x > hi + 1:
+                        pts[k].x = min(max(pts[k].x, lo), hi)
+                    k = (k + 1) % n
+            if [(q.x, q.y) for q in pts] != fitted:
+                twisted = inside_out(_flat(Contour(points=[Point(x, y, q.type) for (x, y), q in zip(fitted, pts)])))
+                if inside_out(_flat(c)) >= twisted - 1:
+                    for q, (x, y) in zip(pts, fitted):
+                        q.x, q.y = x, y
+
+
 def split_carons(font, counts: dict[str, int]) -> None:
     """ď, ľ, ť and Ľ as two components again, the fitted letter and the fitted
     caron, so a reader of the font can tell the caron is not an apostrophe."""
@@ -579,6 +620,8 @@ def fit(italic: bool, work: Path) -> tuple[dict, dict]:
     measures = {}
     regular_stem = ink_width(fonts["Regular"], "idotless")
     dotted_anchors = dotted_circle_anchors(fonts["Regular"])
+    drawn = {name: [[(q.x, q.y) for q in c.points] for c in fonts["Regular"][name].contours] for name in scales}
+    fitted = ufoLib2.Font()  # Regular's glyphs as fitted, before slabs, bars and repairs: what Bold is held to
 
     for style, f in fonts.items():
         f.kerning.clear()
@@ -600,11 +643,32 @@ def fit(italic: bool, work: Path) -> tuple[dict, dict]:
                 b0 = g.getBounds(f)
                 if stretch_arms(f, g, share, at * height, *left_share):
                     origin = (b0.xMin + b0.xMax) / 2
+            if style == "Bold":
+                drawn_as = (copy.deepcopy(g.contours), copy.deepcopy(g.anchors), g.width)
             maps[name] = fit_to_cell(f, g, k, stem, origin)
+            if style == "Regular" and not g.components:
+                kept = fitted.newGlyph(name)
+                for c in g.contours:
+                    kept.appendContour(copy.deepcopy(c))
+            if style == "Bold" and name in fitted and not keeps_shape(fitted, f, name):
+                # the stem weight put back fuses its parts or closes a counter at Bold (Ⅷ, ‰, Ἂ, Θ, Ⓦ):
+                # it takes back less of it, the first share of BOLD_WEIGHT that keeps Regular's shape
+                for share in BOLD_WEIGHT:
+                    g.clearContours()
+                    g.clearAnchors()
+                    for c in copy.deepcopy(drawn_as[0]):
+                        g.appendContour(c)
+                    for a in copy.deepcopy(drawn_as[1]):
+                        g.appendAnchor(a)
+                    g.width = drawn_as[2]
+                    maps[name] = fit_to_cell(f, g, k, stem * share, origin)
+                    if keeps_shape(fitted, f, name):
+                        break
         draw_slabs(f, stem, bar)
         bar_zero(f, stem)
         for c in f["Q"].contours:  # fitting bends Q's tail where it crosses the bowl; straighten it again
             straighten_runs(c)
+        untwist(f, drawn)
         reflow_composites(f, maps, old)
         keep_marks_in_cell(f)
         for g in f:
