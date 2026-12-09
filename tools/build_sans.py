@@ -3489,9 +3489,12 @@ def adjust_widths(fonts, widths: dict[str, float], condense: float = 1.0) -> Non
     if condense != 1:
         for name in letters_and_figures(ref):
             scales[name] = scales.get(name, 1.0) * condense
+    # tested against every glyph scaled before any is left out, so Ᲊ, Ъ with a part of its own,
+    # follows Ъ as Ъ follows Ь
+    scaled = set(scales)
     for g in ref:
         if (g.name in scales and g.name not in named and g.contours and g.components
-                and tuple(g.components[0].transformation)[:4] == (1, 0, 0, 1) and g.components[0].baseGlyph in scales):
+                and tuple(g.components[0].transformation)[:4] == (1, 0, 0, 1) and g.components[0].baseGlyph in scaled):
             del scales[g.name]
     for f in fonts.values():
         old = snapshot(f)
