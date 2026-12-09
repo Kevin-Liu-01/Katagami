@@ -394,7 +394,8 @@ class Timing(unittest.TestCase):
 
 
 class SiteHelpers(unittest.TestCase):
-    """tools/build_site.py: the code point runs the web stylesheet and the glyph tables are written from."""
+    """tools/build_site.py: the code point runs the web stylesheet and the glyph tables are written from, and
+    the tests that keep a web font slice or a zip on a rerun only when it was made from the fonts now."""
 
     @classmethod
     def setUpClass(cls):
@@ -435,6 +436,49 @@ class SiteHelpers(unittest.TestCase):
             end += gap + length
         self.assertEqual(cps, [c[0] for c in chars])
         self.assertEqual(self.site.cmap_runs([], ["a"]), {"runs": [], "kinds": []})
+
+    def test_a_slice_is_kept_only_when_cut_from_the_fonts_now(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            new, old, copy, out = (Path(tmp) / name for name in ("new.ttf", "old.ttf", "copy.ttf", "KatagamiSans.woff2"))
+            new.write_bytes(b"2.0")
+            old.write_bytes(b"1.9.3")
+            copy.write_bytes(b"2.0")
+            key = self.site.slice_key(new, [0x41])
+            self.assertEqual(self.site.slice_key(copy, [0x41]), key)  # the bytes count, not the path or the time
+            self.assertNotEqual(self.site.slice_key(old, [0x41]), key)
+            self.assertNotEqual(self.site.slice_key(new, [0x41, 0x42]), key)
+            out.write_bytes(b"cut from 2.0")
+            record = {}
+            self.assertFalse(self.site.made_from(out, key, record))  # nothing says what it was cut from
+            record[out.name] = [key, self.site.digest(out)]
+            self.assertTrue(self.site.made_from(out, key, record))
+            self.assertFalse(self.site.made_from(out, self.site.slice_key(old, [0x41]), record))
+            # a new checkout of the site writes the last release's slice after the fonts, under the same name
+            out.write_bytes(b"cut from 1.9.3")
+            self.assertFalse(self.site.made_from(out, key, record))
+            out.unlink()
+            self.assertFalse(self.site.made_from(out, key, record))
+
+    def test_a_zip_is_kept_only_when_its_comment_names_its_files(self):
+        import tempfile
+        import zipfile
+        with tempfile.TemporaryDirectory() as tmp:
+            font, zpath = Path(tmp) / "KatagamiSans[wght].ttf", Path(tmp) / "Katagami.zip"
+            font.write_bytes(b"2.0")
+            key = self.site.files_key([font])
+            self.assertFalse(self.site.zip_holds(zpath, key))  # no zip
+            zpath.write_bytes(b"half a zip")
+            self.assertFalse(self.site.zip_holds(zpath, key))
+            with zipfile.ZipFile(zpath, "w") as z:
+                z.writestr("KatagamiSans[wght].ttf", b"1.9.3")
+                z.comment = b"0123456789abcdef"
+            self.assertFalse(self.site.zip_holds(zpath, key))
+            with zipfile.ZipFile(zpath, "w") as z:
+                z.writestr("KatagamiSans[wght].ttf", b"2.0")
+                z.comment = key.encode()
+            self.assertTrue(self.site.zip_holds(zpath, key))
+            self.assertNotEqual(self.site.files_key([font], "another cut"), key)
 
 
 class DottedCircle(unittest.TestCase):

@@ -29,6 +29,8 @@ After a change to the Curves plate's data, `tools/build_site.py --data` writes d
 After a change to the download table's links, `tools/build_site.py --downloads` writes the full zip and the language
 packages (build/release, for the GitHub release) and files.json alone. The site holds no zip: it redirects
 /download/Katagami-<version>.zip to the release's copy.
+A rerun keeps a web font slice, a first-paint script or a zip only when it was made from the bytes in
+fonts/ now, whatever the files' times say. build/web-fonts.json records what each slice was cut from.
 The full build and --data stop before writing data.js when the members' masters, where the hero
 and the Curves plate read their glyphs, no longer draw them as fonts/ ships them.
 """
@@ -683,14 +685,53 @@ def unicode_range(unicodes, avoid=frozenset()) -> str:
     return ",".join(f"U+{a:X}" if a == b else f"U+{a:X}-{b:X}" for a, b in runs)
 
 
-def fresh(src: Path, out: Path) -> bool:
-    """True when `out` was written after `src`, so a rerun can keep it."""
-    return out.exists() and out.stat().st_mtime > src.stat().st_mtime
+# A rerun keeps a file it made only when the file was made from the bytes in fonts/ now. A file's time
+# cannot say so: a new checkout of the site gives the last release's web fonts the time of the checkout,
+# which is later than the new fonts'. So each file names what it was made from: a first-paint script in
+# its first line, a zip in its comment, and a web font slice in SLICES, which also holds the slice's own
+# digest, since a new checkout of the site can hold another slice under the same name.
+SLICES = ROOT / "build" / "web-fonts.json"
+
+
+def digest(path: Path) -> str:
+    """The SHA-256 of a file's bytes."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+@functools.lru_cache(maxsize=None)
+def source_digest(path: Path) -> str:
+    """The digest of a font or the license, read once a run, since nothing writes them while this runs."""
+    return digest(path)
+
+
+def slice_key(src: Path, unicodes: list[int]) -> str:
+    """What a web font slice is cut from: its font's bytes, the characters it keeps and the code that cuts it."""
+    import inspect
+    return hashlib.sha256(repr((source_digest(src), unicodes, inspect.getsource(woff2_slice))).encode()).hexdigest()
+
+
+def made_from(out: Path, key: str, record: dict) -> bool:
+    """True when `record` says `out` was cut from what `key` names and `out` holds the bytes it was cut
+    with, so a rerun can keep it."""
+    made = record.get(out.name)
+    return made is not None and made[0] == key and out.exists() and made[1] == digest(out)
+
+
+def read_record(path: Path) -> dict:
+    try:
+        return json.loads(path.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def write_record(path: Path, record: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    part = path.with_suffix(".part")
+    part.write_text(json.dumps(record, indent=0, sort_keys=True) + "\n")
+    part.replace(path)
 
 
 def woff2_slice(src: Path, unicodes, out: Path) -> None:
-    if fresh(src, out):
-        return
     opts = subset.Options()
     opts.flavor = "woff2"
     opts.layout_features = ["*"]
@@ -759,9 +800,17 @@ def web_fonts() -> list[list]:
             faces.append([FAMILY[key], f"{name}-Italic.woff2", "100 900", css, "italic"])
     # each slice is cut from its own copy of its font, so the slices are cut side by side, and a
     # face's file is stamped once it exists. The faces keep their order, the order of katagami.css.
-    with ProcessPoolExecutor(max_workers=JOBS) as pool:
-        for job in [pool.submit(woff2_slice, *job) for job in jobs]:
-            job.result()  # a worker's error stops the run here
+    record = read_record(SLICES)
+    keyed = [(job, slice_key(job[0], job[1])) for job in jobs]
+    todo = [(job, key) for job, key in keyed if not made_from(job[2], key, record)]
+    try:
+        with ProcessPoolExecutor(max_workers=JOBS) as pool:
+            for (_, _, out), key, cutting in [(job, key, pool.submit(woff2_slice, *job)) for job, key in todo]:
+                cutting.result()  # a worker's error stops the run here
+                record[out.name] = [key, digest(out)]
+    finally:
+        write_record(SLICES, {out.name: record[out.name] for _, _, out in jobs if out.name in record})
+    print(f"web fonts: {len(todo)} slices cut, {len(jobs) - len(todo)} kept as cut from these fonts already")
     for face in faces:
         face[1] = stamped(face[1])
     return faces
@@ -877,8 +926,10 @@ def first_fonts() -> None:
     for name, parts in FIRST.items():
         out = PUBLIC / "fonts" / name
         sources = [p for _, keys in parts for k in keys for p in (cjk if k == "cjk" else [FONTS[k]]) if p.exists()]
-        key = hashlib.sha256(repr([(sorted(sets[kind]) if kind != "rows" else [rows_text(k) for k in keys], keys) for kind, keys in parts] + FIRST_FEATURES + [FIRST_RUNTIME]).encode()).hexdigest()[:12]
-        if out.exists() and f"key {key}" in out.read_text()[:120] and all(fresh(p, out) for p in sources):
+        # the key names the bytes of the fonts the script was cut from, since a new checkout of the site can hold another release's
+        key = hashlib.sha256(repr([(sorted(sets[kind]) if kind != "rows" else [rows_text(k) for k in keys], keys) for kind, keys in parts]
+                                  + FIRST_FEATURES + [FIRST_RUNTIME] + [source_digest(p) for p in sources]).encode()).hexdigest()[:12]
+        if out.exists() and f"key {key}" in out.read_text()[:120]:
             continue
         calls = []
         for kind, k in ((kind, k) for kind, keys in parts for k in keys):
@@ -1235,16 +1286,23 @@ def write_package(zpath: Path, folder: str, fonts: list[Path], companions: list[
             z.writestr(info, data)
 
 
+def files_key(paths, *more) -> str:
+    """A zip's comment: the name and the bytes of each file it holds, the license with them, and `more`, what else shapes it."""
+    return hashlib.sha256(repr(([(p.name, source_digest(p)) for p in (*paths, ROOT / "OFL.txt")], *more)).encode()).hexdigest()[:16]
+
+
 def package_key(fonts: list[Path], companions: list[Path], scripts: tuple) -> str:
     import inspect
-    return hashlib.sha256(repr((inspect.getsource(cut), scripts, [p.name for p in (*fonts, *companions)])).encode()).hexdigest()[:16]
+    return files_key((*fonts, *companions), inspect.getsource(cut), scripts)
 
 
-def package_fresh(zpath: Path, fonts: list[Path], companions: list[Path], scripts: tuple) -> bool:
-    if not zpath.exists() or not all(fresh(path, zpath) for path in (*fonts, *companions)):
+def zip_holds(zpath: Path, key: str) -> bool:
+    """True when the zip at `zpath` carries `key` for its comment, so a rerun can keep it."""
+    try:
+        with zipfile.ZipFile(zpath) as z:
+            return z.comment == key.encode()
+    except (OSError, zipfile.BadZipFile):
         return False
-    with zipfile.ZipFile(zpath) as z:
-        return z.comment == package_key(fonts, companions, scripts).encode()
 
 
 def write_packages(fonts: list[Path], cjk_files: list[Path]) -> tuple[list[dict], list[str]]:
@@ -1259,7 +1317,7 @@ def write_packages(fonts: list[Path], cjk_files: list[Path]) -> tuple[list[dict]
     for name, (part, flag, label, scripts, companion) in packages.items():
         zpath = RELEASE / name
         companions = [path for path in cjk_files if companion and path.name.startswith(f"KatagamiCJK{companion}")]
-        if not package_fresh(zpath, fonts, companions, scripts):
+        if not zip_holds(zpath, package_key(fonts, companions, scripts)):
             started = time.time()
             write_package(zpath, f"Katagami-{VERSION}-{part}", fonts, companions, scripts)
             made.append(name)
@@ -1288,9 +1346,11 @@ def write_downloads() -> None:
     fonts = [path for key in keys for path in (FONTS[key], ITALICS[key]) if path.exists()]
     cjk_files = [path for path in CJK_FILES if path.exists()]
     folder = f"Katagami-{VERSION}"
-    made = not all(fresh(path, zpath) for path in (*fonts, *cjk_files))
+    key = files_key((*fonts, *cjk_files))
+    made = not zip_holds(zpath, key)
     if made:
         with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+            z.comment = key.encode()  # the files it holds, so a zip of other fonts is made again
             # fixed timestamps, so the same fonts make the same zip
             for arc, src in [*((f"{folder}/{path.name}", path) for path in fonts),
                              *((f"{folder}/cjk/{path.name}", path) for path in cjk_files),
