@@ -23,7 +23,7 @@ from pathlib import Path
 from fontTools.ttLib import TTFont
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build_site import (CJK, FAMILY, FONTS, ITALICS, MEMBER_PATHS, OPTIONAL, PAGE_META, PUBLIC, REPO, SCRIPT_COUNT, SITE, SITE_URL,  # noqa: E402
+from build_site import (AUTHOR_ID, CJK, FAMILY, FONTS, ITALICS, MEMBER_PATHS, OPTIONAL, PAGE_META, PUBLIC, REPO, SCRIPT_COUNT, SITE, SITE_URL,  # noqa: E402
                         VERSION, ZIP, emit, asset_stamps, page_graph, record_date, site_facts)
 from build_world import SCRIPTS, SERIF_ONLY  # noqa: E402
 from kerf_build.fontops import VERSION as FONT_VERSION  # noqa: E402
@@ -340,7 +340,7 @@ def member_pages(F: dict, C: dict, M: dict) -> None:
                      "license": "https://openfontlicense.org/", "isAccessibleForFree": True, "applicationCategory": "DesignApplication",
                      "operatingSystem": "macOS, Windows, Linux, Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
                      "softwareVersion": VERSION, "fileSize": mb(f["size"]), "downloadUrl": f"{SITE_URL}/download/{ZIP}",
-                     "author": {"@id": f"{SITE_URL}/#kevin"}}],
+                     "author": {"@id": AUTHOR_ID}}],
              group="Members", card=lede)
 
 

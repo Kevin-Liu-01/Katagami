@@ -991,6 +991,8 @@ def site_facts() -> dict:
 
 
 SITE_URL = "https://katagami.kevinliu.studio"
+# the Person node every Kevin Liu site shares, so search engines merge them into one author
+AUTHOR_ID = "https://www.kevinliu.studio/#kevin"
 # each served page: (title, description, Open Graph image, schema.org page type)
 PAGE_META = {
     "index.html": ("Katagami: a free variable type family in five members",
@@ -1031,10 +1033,10 @@ def asset_stamps() -> dict:
 
 def base_graph(facts: dict) -> list:
     """The site, its author and the type family: the nodes every page carries."""
-    person = {"@type": "Person", "@id": f"{SITE_URL}/#kevin", "name": "Kevin Liu", "url": "https://kevinliu.studio",
-              "sameAs": ["https://github.com/Kevin-Liu-01"]}
+    person = {"@type": "Person", "@id": AUTHOR_ID, "name": "Kevin Liu", "url": "https://www.kevinliu.studio",
+              "sameAs": ["https://github.com/Kevin-Liu-01", "https://x.com/kevskgs", "https://www.linkedin.com/in/kevin-liu-princeton"]}
     site = {"@type": "WebSite", "@id": f"{SITE_URL}/#website", "url": f"{SITE_URL}/", "name": "Katagami", "inLanguage": "en",
-            "publisher": {"@id": person["@id"]},
+            "publisher": {"@id": person["@id"]}, "author": {"@id": person["@id"]}, "creator": {"@id": person["@id"]},
             "potentialAction": {"@type": "SearchAction",
                                 "target": {"@type": "EntryPoint", "urlTemplate": f"{SITE_URL}/glyphs?q={{search_term_string}}"},
                                 "query-input": "required name=search_term_string"}}
