@@ -1,6 +1,6 @@
 # Katagami for agents
 
-Read this file before you change anything here. README.md says what Katagami is and how it is built. SPEC.md records every design decision with its numbers. This file holds the rules that neither of them states. RELEASE.md lists the steps of a release in order.
+README.md says what Katagami is and how it is built. SPEC.md records every design decision with its numbers. This file holds the rules that neither of them states. RELEASE.md lists the steps of a release in order.
 
 ## Two repositories
 
