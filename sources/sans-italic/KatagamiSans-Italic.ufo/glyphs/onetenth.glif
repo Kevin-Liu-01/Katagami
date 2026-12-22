@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="onetenth" format="2">
-  <advance width="2294"/>
+  <advance width="2278"/>
   <unicode hex="2152"/>
-  <anchor x="1871.0" y="406" name="center"/>
-  <anchor x="1938.0" y="812" name="top"/>
+  <anchor x="1854.6710142497177" y="406" name="center"/>
+  <anchor x="1921.8838783975257" y="812" name="top"/>
   <outline>
     <component base="one.numr"/>
-    <component base="fraction" xOffset="580.0"/>
-    <component base="one.dnom" xOffset="973.0"/>
-    <component base="zero.dnom" xOffset="1503.0"/>
+    <component base="fraction" xOffset="564.0"/>
+    <component base="one.dnom" xOffset="957.0"/>
+    <component base="zero.dnom" xOffset="1487.0"/>
   </outline>
   <lib>
     <dict>

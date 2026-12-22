@@ -1,11 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ldot.ss07" format="2">
-  <advance width="736"/>
+  <advance width="804"/>
   <unicode hex="E247"/>
-  <anchor x="247" y="0" name="bottom"/>
-  <anchor x="338" y="0" name="bottomr"/>
+  <anchor x="311" y="0" name="bottom"/>
   <anchor x="338" y="745" name="centerr"/>
-  <anchor x="247" y="768" name="cross"/>
+  <anchor x="249" y="769" name="cross"/>
   <anchor x="481" y="1490" name="raccent"/>
   <anchor x="248" y="1490" name="top"/>
   <outline>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Gcommaaccent.ss03" format="2">
-  <advance width="1440"/>
+  <advance width="1462"/>
   <unicode hex="EE76"/>
   <anchor x="728" y="0" name="bottom"/>
   <anchor x="1080" y="392" name="cross"/>

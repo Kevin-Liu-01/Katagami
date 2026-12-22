@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="twothirds" format="2">
-  <advance width="1950"/>
+  <advance width="1956"/>
   <unicode hex="2154"/>
-  <anchor x="520.0" y="1046" name="cross"/>
-  <anchor x="1611.0" y="812" name="top"/>
+  <anchor x="519.6223271920753" y="1046" name="cross"/>
+  <anchor x="1615.8838783975257" y="812" name="top"/>
   <outline>
     <component base="two.numr"/>
     <component base="fraction" xOffset="789.0"/>

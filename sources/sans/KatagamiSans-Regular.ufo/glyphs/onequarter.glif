@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="onequarter" format="2">
-  <advance width="1643"/>
+  <advance width="1626"/>
   <unicode hex="00BC"/>
   <outline>
     <component base="one.numr"/>
-    <component base="fraction" xOffset="589"/>
-    <component base="four.dnom" xOffset="842"/>
+    <component base="fraction" xOffset="572"/>
+    <component base="four.dnom" xOffset="825"/>
   </outline>
   <lib>
     <dict>

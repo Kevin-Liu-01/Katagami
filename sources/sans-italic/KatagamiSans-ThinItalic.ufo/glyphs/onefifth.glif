@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="onefifth" format="2">
-  <advance width="1517"/>
+  <advance width="1510"/>
   <unicode hex="2155"/>
   <outline>
     <component base="one.numr"/>
-    <component base="fraction" xOffset="512.0"/>
-    <component base="five.dnom" xOffset="828.0"/>
+    <component base="fraction" xOffset="505.0"/>
+    <component base="five.dnom" xOffset="821.0"/>
   </outline>
   <lib>
     <dict>

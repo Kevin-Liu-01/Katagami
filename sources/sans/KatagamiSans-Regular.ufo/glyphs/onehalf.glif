@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="onehalf" format="2">
-  <advance width="1735"/>
+  <advance width="1718"/>
   <unicode hex="00BD"/>
-  <anchor x="1400" y="362" name="cross"/>
-  <anchor x="1360" y="812" name="top"/>
+  <anchor x="1383" y="362" name="cross"/>
+  <anchor x="1343" y="812" name="top"/>
   <outline>
     <component base="one.numr"/>
-    <component base="fraction" xOffset="589"/>
-    <component base="two.dnom" xOffset="982"/>
+    <component base="fraction" xOffset="572"/>
+    <component base="two.dnom" xOffset="965"/>
   </outline>
   <lib>
     <dict>

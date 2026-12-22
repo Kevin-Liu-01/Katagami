@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ij.smcp" format="2">
   <advance width="1732"/>
-  <anchor x="253.0166533039052" y="7.48724832214765" name="bottom"/>
-  <anchor x="1118.4104878158641" y="661.899694608351" name="cross"/>
-  <anchor x="323.34378271249045" y="7.48724832214765" name="ogonek"/>
-  <anchor x="335.18835187604157" y="7.48724832214765" name="right"/>
-  <anchor x="182.68952389532" y="1110.5127516778523" name="tonos"/>
-  <anchor x="1118.4104878158641" y="1110.5127516778523" name="top"/>
-  <anchor x="253.0166533039052" y="7.48724832214765" name="cedilla"/>
+  <anchor x="384.0471996756903" y="7.48724832214765" name="bottom"/>
+  <anchor x="1379.7312949867123" y="661.899694608351" name="cross"/>
+  <anchor x="649.8097202828701" y="7.48724832214765" name="ogonek"/>
+  <anchor x="662.3945750191433" y="7.48724832214765" name="right"/>
+  <anchor x="129.38896265933965" y="1110.5127516778523" name="tonos"/>
+  <anchor x="1379.7312949867123" y="1110.5127516778523" name="top"/>
+  <anchor x="384.0471996756903" y="7.48724832214765" name="cedilla"/>
   <outline>
     <component base="i.smcp"/>
     <component base="j.smcp" xOffset="767"/>

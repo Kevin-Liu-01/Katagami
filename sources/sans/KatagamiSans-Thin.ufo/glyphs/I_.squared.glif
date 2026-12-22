@@ -3,14 +3,14 @@
   <advance width="2828"/>
   <unicode hex="1F138"/>
   <anchor x="1414" y="0" name="bottom"/>
-  <anchor x="1414" y="768" name="cross"/>
-  <anchor x="1437" y="0" name="ogonek"/>
-  <anchor x="1445" y="0" name="right"/>
-  <anchor x="1391" y="1490" name="tonos"/>
+  <anchor x="1413" y="768" name="cross"/>
+  <anchor x="1678" y="0" name="ogonek"/>
+  <anchor x="1703" y="0" name="right"/>
+  <anchor x="1190" y="1490" name="tonos"/>
   <anchor x="1414" y="1490" name="top"/>
   <outline>
     <component base="whiteLargeSquare"/>
-    <component base="I" xOffset="1159"/>
+    <component base="I" xOffset="1030"/>
   </outline>
   <lib>
     <dict>

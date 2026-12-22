@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Idotaccent.1.ss07" format="2">
-  <advance width="1038"/>
+  <advance width="596"/>
   <unicode hex="E229"/>
-  <anchor x="426.0" y="0" name="bottom"/>
-  <anchor x="554.0" y="788" name="cross"/>
-  <anchor x="887.0" y="0" name="ogonek"/>
-  <anchor x="913.0" y="0" name="right"/>
-  <anchor x="212.0" y="1490" name="tonos"/>
-  <anchor x="753.0" y="1972" name="top"/>
+  <anchor x="203.0" y="0" name="bottom"/>
+  <anchor x="333.0" y="788" name="cross"/>
+  <anchor x="407.0" y="0" name="ogonek"/>
+  <anchor x="433.0" y="0" name="right"/>
+  <anchor x="250.0" y="1490" name="tonos"/>
+  <anchor x="534.0" y="1972" name="top"/>
   <outline>
-    <component base="I"/>
-    <component base="dotaccentcomb" xOffset="246.0" yOffset="372"/>
+    <component base="I.1"/>
+    <component base="dotaccentcomb" xOffset="27.0" yOffset="372"/>
   </outline>
   <lib>
     <dict>

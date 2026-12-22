@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="threequarters" format="2">
-  <advance width="1777"/>
+  <advance width="1784"/>
   <unicode hex="00BE"/>
-  <anchor x="541.0" y="1490" name="top"/>
+  <anchor x="546.1260505458358" y="1490" name="top"/>
   <outline>
     <component base="three.numr"/>
-    <component base="fraction" xOffset="739.0"/>
-    <component base="four.dnom" xOffset="992.0"/>
+    <component base="fraction" xOffset="746.0"/>
+    <component base="four.dnom" xOffset="999.0"/>
   </outline>
   <lib>
     <dict>

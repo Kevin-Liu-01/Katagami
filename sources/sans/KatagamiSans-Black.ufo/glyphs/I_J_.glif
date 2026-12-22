@@ -2,13 +2,13 @@
 <glyph name="IJ" format="2">
   <advance width="2258"/>
   <unicode hex="0132"/>
-  <anchor x="296" y="0" name="bottom"/>
-  <anchor x="1516" y="884" name="cross"/>
-  <anchor x="500" y="0" name="ogonek"/>
-  <anchor x="526" y="0" name="right"/>
-  <anchor x="96" y="1490" name="tonos"/>
-  <anchor x="1520" y="1490" name="top"/>
-  <anchor x="296" y="0" name="cedilla"/>
+  <anchor x="519" y="0" name="bottom"/>
+  <anchor x="1958" y="884" name="cross"/>
+  <anchor x="980" y="0" name="ogonek"/>
+  <anchor x="1006" y="0" name="right"/>
+  <anchor x="58" y="1490" name="tonos"/>
+  <anchor x="1962" y="1490" name="top"/>
+  <anchor x="519" y="0" name="cedilla"/>
   <outline>
     <component base="I"/>
     <component base="J" xOffset="1038"/>

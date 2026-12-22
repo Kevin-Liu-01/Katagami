@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zerothird" format="2">
-  <advance width="1711"/>
+  <advance width="1715"/>
   <unicode hex="2189"/>
   <anchor x="356" y="1107" name="center"/>
-  <anchor x="1361" y="767" name="top"/>
+  <anchor x="1360" y="767" name="top"/>
   <outline>
     <component base="zero.numr"/>
     <component base="fraction" xOffset="713"/>

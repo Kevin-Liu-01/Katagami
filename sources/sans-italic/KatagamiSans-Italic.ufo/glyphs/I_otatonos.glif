@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Iotatonos" format="2">
-  <advance width="833"/>
+  <advance width="1258"/>
   <unicode hex="038A"/>
-  <anchor x="465.0" y="0" name="bottom"/>
-  <anchor x="592.0" y="769" name="cross"/>
-  <anchor x="560.0" y="0" name="ogonek"/>
-  <anchor x="576.0" y="0" name="right"/>
-  <anchor x="617.0" y="1490" name="tonos"/>
-  <anchor x="712.0" y="1490" name="top"/>
-  <anchor x="465.0" y="0" name="cedilla"/>
+  <anchor x="714.4581501019095" y="0" name="bottom"/>
+  <anchor x="840.7652745592111" y="769" name="cross"/>
+  <anchor x="1073.4581501019095" y="0" name="ogonek"/>
+  <anchor x="1090.4581501019095" y="0" name="right"/>
+  <anchor x="617.1260505458358" y="1490" name="tonos"/>
+  <anchor x="961.1260505458358" y="1490" name="top"/>
+  <anchor x="714.4581501019095" y="0" name="cedilla"/>
   <outline>
-    <component base="I" xOffset="283.0"/>
-    <component base="tonos" xOffset="-74.0" yOffset="-68"/>
+    <component base="I" xOffset="355.0"/>
+    <component base="tonos" xOffset="-74.2573270001255" yOffset="-68"/>
   </outline>
   <lib>
     <dict>

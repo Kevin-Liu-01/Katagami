@@ -2,12 +2,11 @@
 <glyph name="lj" format="2">
   <advance width="920"/>
   <unicode hex="01C9"/>
-  <anchor x="640" y="-442" name="bottom"/>
-  <anchor x="244" y="0" name="bottomr"/>
+  <anchor x="670" y="-442" name="bottom"/>
   <anchor x="244" y="745" name="centerr"/>
-  <anchor x="668" y="628" name="cross"/>
+  <anchor x="698" y="628" name="cross"/>
   <anchor x="382" y="1490" name="raccent"/>
-  <anchor x="669" y="1467" name="top"/>
+  <anchor x="692" y="1467" name="top"/>
   <outline>
     <component base="l"/>
     <component base="j" xOffset="472"/>

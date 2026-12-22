@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="onethird" format="2">
-  <advance width="1510"/>
+  <advance width="1503"/>
   <unicode hex="2153"/>
-  <anchor x="1160" y="767" name="top"/>
+  <anchor x="1152" y="767" name="top"/>
   <outline>
     <component base="one.numr"/>
-    <component base="fraction" xOffset="512"/>
-    <component base="three.dnom" xOffset="798"/>
+    <component base="fraction" xOffset="505"/>
+    <component base="three.dnom" xOffset="791"/>
   </outline>
   <lib>
     <dict>

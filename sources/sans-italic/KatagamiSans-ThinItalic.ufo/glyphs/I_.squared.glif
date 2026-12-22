@@ -2,15 +2,15 @@
 <glyph name="I.squared" format="2">
   <advance width="2828"/>
   <unicode hex="1F138"/>
-  <anchor x="1321.0" y="0" name="bottom"/>
-  <anchor x="1448.0" y="768" name="cross"/>
-  <anchor x="1344.0" y="0" name="ogonek"/>
-  <anchor x="1352.0" y="0" name="right"/>
-  <anchor x="1545.0" y="1490" name="tonos"/>
-  <anchor x="1568.0" y="1490" name="top"/>
+  <anchor x="1315.4581501019095" y="0" name="bottom"/>
+  <anchor x="1441.5997256327387" y="768" name="cross"/>
+  <anchor x="1579.4581501019095" y="0" name="ogonek"/>
+  <anchor x="1604.4581501019095" y="0" name="right"/>
+  <anchor x="1339.1260505458358" y="1490" name="tonos"/>
+  <anchor x="1563.1260505458358" y="1490" name="top"/>
   <outline>
     <component base="whiteLargeSquare"/>
-    <component base="I" xOffset="1159.0"/>
+    <component base="I" xOffset="1024.0"/>
   </outline>
   <lib>
     <dict>

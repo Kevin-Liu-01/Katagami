@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Idotbelow.1.ss07" format="2">
-  <advance width="903"/>
+  <advance width="550"/>
   <unicode hex="E22A"/>
-  <anchor x="359.0" y="0" name="bottom"/>
-  <anchor x="486.0" y="769" name="cross"/>
-  <anchor x="718.0" y="0" name="ogonek"/>
-  <anchor x="735.0" y="0" name="right"/>
-  <anchor x="262.0" y="1490" name="tonos"/>
-  <anchor x="606.0" y="1490" name="top"/>
+  <anchor x="182.0" y="0" name="bottom"/>
+  <anchor x="309.0" y="769" name="cross"/>
+  <anchor x="277.0" y="0" name="ogonek"/>
+  <anchor x="293.0" y="0" name="right"/>
+  <anchor x="334.0" y="1490" name="tonos"/>
+  <anchor x="429.0" y="1490" name="top"/>
   <outline>
-    <component base="I"/>
-    <component base="dotbelow" xOffset="208.0"/>
+    <component base="I.1"/>
+    <component base="dotbelow" xOffset="31.0"/>
   </outline>
   <lib>
     <dict>

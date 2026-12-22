@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="threeeighths" format="2">
-  <advance width="1686"/>
+  <advance width="1690"/>
   <unicode hex="215C"/>
-  <anchor x="362" y="1490" name="top"/>
+  <anchor x="361" y="1490" name="top"/>
   <outline>
     <component base="three.numr"/>
-    <component base="fraction" xOffset="683"/>
-    <component base="eight.dnom" xOffset="959"/>
+    <component base="fraction" xOffset="687"/>
+    <component base="eight.dnom" xOffset="963"/>
   </outline>
   <lib>
     <dict>

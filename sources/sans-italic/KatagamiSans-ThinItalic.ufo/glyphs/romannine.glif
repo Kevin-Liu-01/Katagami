@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="romannine" format="2">
-  <advance width="1780"/>
+  <advance width="2039"/>
   <unicode hex="2168"/>
-  <anchor x="1052.0" y="0" name="bottom"/>
-  <anchor x="1177.0" y="756" name="cross"/>
-  <anchor x="185.0" y="0" name="ogonek"/>
-  <anchor x="193.0" y="0" name="right"/>
-  <anchor x="386.0" y="1490" name="tonos"/>
-  <anchor x="1299.0" y="1490" name="top"/>
-  <anchor x="1595.0" y="0" name="cyrtic"/>
+  <anchor x="1311.4581501019095" y="0" name="bottom"/>
+  <anchor x="1435.6131385150695" y="756" name="cross"/>
+  <anchor x="556.4581501019095" y="0" name="ogonek"/>
+  <anchor x="581.4581501019095" y="0" name="right"/>
+  <anchor x="315.1260505458359" y="1490" name="tonos"/>
+  <anchor x="1558.1260505458358" y="1490" name="top"/>
+  <anchor x="1854.4581501019095" y="0" name="cyrtic"/>
   <outline>
     <component base="I"/>
-    <component base="X" xOffset="510.0"/>
+    <component base="X" xOffset="769.0"/>
   </outline>
 </glyph>

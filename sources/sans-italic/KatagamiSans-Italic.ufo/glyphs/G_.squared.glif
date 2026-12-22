@@ -2,13 +2,13 @@
 <glyph name="G.squared" format="2">
   <advance width="2828"/>
   <unicode hex="1F136"/>
-  <anchor x="1333.4581501019095" y="0" name="bottom"/>
-  <anchor x="1776.3533292791035" y="392" name="cross"/>
-  <anchor x="1584.1260505458358" y="1490" name="top"/>
-  <anchor x="2118.814701883209" y="1023" name="topr"/>
+  <anchor x="1326.4581501019095" y="0" name="bottom"/>
+  <anchor x="1769.3533292791035" y="392" name="cross"/>
+  <anchor x="1577.1260505458358" y="1490" name="top"/>
+  <anchor x="2111.814701883209" y="1023" name="topr"/>
   <outline>
     <component base="whiteLargeSquare" xOffset="-0.20790158178829188"/>
-    <component base="G" xOffset="653.0"/>
+    <component base="G" xOffset="646.0"/>
   </outline>
   <lib>
     <dict>

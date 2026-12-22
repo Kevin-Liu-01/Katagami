@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Idieresisacute.1.ss07" format="2">
-  <advance width="903"/>
+  <advance width="550"/>
   <unicode hex="E228"/>
-  <anchor x="359.0" y="0" name="bottom"/>
-  <anchor x="486.0" y="769" name="cross"/>
-  <anchor x="718.0" y="0" name="ogonek"/>
-  <anchor x="735.0" y="0" name="right"/>
-  <anchor x="262.0" y="1490" name="tonos"/>
-  <anchor x="749.0" y="2263" name="top"/>
+  <anchor x="182.0" y="0" name="bottom"/>
+  <anchor x="309.0" y="769" name="cross"/>
+  <anchor x="277.0" y="0" name="ogonek"/>
+  <anchor x="293.0" y="0" name="right"/>
+  <anchor x="334.0" y="1490" name="tonos"/>
+  <anchor x="572.0" y="2263" name="top"/>
   <outline>
-    <component base="I"/>
-    <component base="dieresisacutecomb.uc" xOffset="-148.0"/>
+    <component base="I.1"/>
+    <component base="dieresisacutecomb.uc" xOffset="-325.0"/>
   </outline>
   <lib>
     <dict>

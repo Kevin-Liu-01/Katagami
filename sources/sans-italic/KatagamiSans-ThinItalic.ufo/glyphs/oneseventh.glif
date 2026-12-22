@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="oneseventh" format="2">
-  <advance width="1557"/>
+  <advance width="1550"/>
   <unicode hex="2150"/>
   <outline>
     <component base="one.numr"/>
-    <component base="fraction" xOffset="512.0"/>
-    <component base="seven.dnom" xOffset="898.0"/>
+    <component base="fraction" xOffset="505.0"/>
+    <component base="seven.dnom" xOffset="891.0"/>
   </outline>
   <lib>
     <dict>

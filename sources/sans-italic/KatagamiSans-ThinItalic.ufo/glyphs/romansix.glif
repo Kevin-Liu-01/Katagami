@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="romansix" format="2">
-  <advance width="1820"/>
+  <advance width="2079"/>
   <unicode hex="2165"/>
-  <anchor x="1472.0" y="0" name="bottom"/>
-  <anchor x="1719.0" y="1490" name="top"/>
-  <anchor x="1599.0" y="768" name="cross"/>
-  <anchor x="1495.0" y="0" name="ogonek"/>
-  <anchor x="1503.0" y="0" name="right"/>
-  <anchor x="1696.0" y="1490" name="tonos"/>
+  <anchor x="1602.4581501019095" y="0" name="bottom"/>
+  <anchor x="1849.1260505458358" y="1490" name="top"/>
+  <anchor x="1727.5997256327387" y="768" name="cross"/>
+  <anchor x="1866.4581501019095" y="0" name="ogonek"/>
+  <anchor x="1891.4581501019095" y="0" name="right"/>
+  <anchor x="1625.1260505458358" y="1490" name="tonos"/>
   <outline>
     <component base="V"/>
     <component base="I" xOffset="1310.0"/>
