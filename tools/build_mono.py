@@ -70,6 +70,9 @@ FEATURES = ROOT / "vendor" / "inter" / "src" / "features"
 # its parts or closes a counter at Bold, or at a weight on the way (Ⅷ, ‰, the breathing of Ἂ, Θ's bar,
 # the letter inside Ⓦ), it takes back this much less, the first share that keeps Regular's shape.
 BOLD_WEIGHT = (0.75, 0.5, 0.25, 0.0)
+# The Roman numerals set from several letters (Ⅱ to Ⅳ, Ⅵ to Ⅸ, Ⅺ and Ⅻ) all take back this share of it at
+# Bold, the share Ⅳ and Ⅵ need, so no numeral is darker than the next.
+NUMERALS, NUMERAL_WEIGHT = {0x2161, 0x2162, 0x2163, 0x2165, 0x2166, 0x2167, 0x2168, 0x216A, 0x216B}, 0.25
 # Katagami Sans's promotions Mono gives back: it keeps Inter's G, without a spur, as it has since
 # 0.1, and cv10 sets the spur (SPEC.md, Katagami Mono)
 SANS_ONLY = ("cv10-g-spur.fea",)
@@ -650,10 +653,11 @@ def fit(italic: bool, work: Path) -> tuple[dict, dict]:
                 kept = fitted.newGlyph(name)
                 for c in g.contours:
                     kept.appendContour(copy.deepcopy(c))
-            if style == "Bold" and name in fitted and not keeps_shape(fitted, f, name):
+            numeral = not NUMERALS.isdisjoint(g.unicodes)
+            if style == "Bold" and name in fitted and (numeral or not keeps_shape(fitted, f, name)):
                 # the stem weight put back fuses its parts or closes a counter at Bold (Ⅷ, ‰, Ἂ, Θ, Ⓦ):
                 # it takes back less of it, the first share of BOLD_WEIGHT that keeps Regular's shape
-                for share in BOLD_WEIGHT:
+                for share in (NUMERAL_WEIGHT,) if numeral else BOLD_WEIGHT:
                     g.clearContours()
                     g.clearAnchors()
                     for c in copy.deepcopy(drawn_as[0]):
