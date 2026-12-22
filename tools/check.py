@@ -21,7 +21,7 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from kerf_build.fontops import VERSION, _side_by_side, assign_categories, cap_stem, even_tabular, follow_base, patch_disambiguation  # noqa: E402
+from kerf_build.fontops import VERSION, _drawing, _side_by_side, assign_categories, cap_stem, even_tabular, follow_base, follow_drawings, patch_disambiguation, promote_alternates  # noqa: E402
 from kerf_build.outline import XMap  # noqa: E402
 from kerf_build.outline import inside_out, polygon_area, sound  # noqa: E402
 from kerf_build.timing import _TOTALS, stage  # noqa: E402
@@ -311,6 +311,73 @@ class Parts(unittest.TestCase):
         iacute.components += [Component("I"), Component("acutecomb", (1, 0, 0, 1, 100, 400))]
         self.assertEqual(_side_by_side(f), ["IJ"])
 
+    def test_glyphs_on_a_letter_drawn_anew_follow_it(self):
+        """The plain I becomes the serif I, 353 units wider: Ι takes its advance, Ί keeps its tonos
+        where it was and sets the I after it at the serif I's tonos anchor, as Inter's own Ί.1 does,
+        an accent moves with the top anchor, Ⅳ sets its V after the new I, and a tabular cell keeps
+        its advance."""
+        import ufoLib2
+        from ufoLib2.objects import Component, Contour, Point
+        f = ufoLib2.Font()
+
+        def drawn(name, width, x0, x1, y0=0, y1=1490, anchors=()):
+            g = f.newGlyph(name)
+            g.width = width
+            g.contours.append(Contour(points=[Point(x, y, "line") for x, y in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))]))
+            for name, x, y in anchors:
+                g.appendAnchor({"name": name, "x": x, "y": y})
+
+        def built(name, width, parts, anchors=()):
+            g = f.newGlyph(name)
+            g.width = width
+            g.components += [Component(base, (1, 0, 0, 1, x, y)) for base, x, y in parts]
+            for name, x, y in anchors:
+                g.appendAnchor({"name": name, "x": x, "y": y})
+
+        drawn("I", 550, 180, 370, anchors=[("top", 275, 1490), ("tonos", 180, 1490)])
+        drawn("V", 1413, 20, 1393)
+        drawn("tonos", 553, 162, 389, 1264, 1558, anchors=[("_tonos", 525, 1558)])
+        drawn("acutecomb", 0, 200, 350, 1600, 1800, anchors=[("_top", 275, 1490)])
+        built("Iota", 550, [("I", 0, 0)])
+        built("Iotatonos", 831, [("I", 281, 0), ("tonos", -64, -68)], anchors=[("top", 556, 1490)])
+        built("Iacute", 550, [("I", 0, 0), ("acutecomb", 0, 0)])
+        built("romanfour", 1963, [("I", 0, 0), ("V", 550, 0)])
+        built("I.tf", 1328, [("I", 300, 0)])
+        before = {g.name: _drawing(f, g) for g in f}
+        serif = f["I"]
+        serif.clearContours()
+        serif.clearAnchors()
+        serif.contours.append(Contour(points=[Point(x, y, "line") for x, y in ((92, 0), (811, 0), (811, 1490), (92, 1490))]))
+        for name, x in (("top", 452), ("tonos", 108)):
+            serif.appendAnchor({"name": name, "x": x, "y": 1490})
+        serif.width = 903
+        names = ("Iota", "Iotatonos", "Iacute", "romanfour", "I.tf")
+        follow_drawings(f, {name: [0] for name in names}, {"romanfour"}, before, set())
+        seated = {name: (f[name].width, [c.transformation[4] for c in f[name].components]) for name in names}
+        self.assertEqual(seated, {"Iota": (903, [0]), "Iotatonos": (1256, [353, -64]), "Iacute": (903, [0, 177]),
+                                  "romanfour": (2316, [0, 903]), "I.tf": (1328, [300])})
+        self.assertEqual([(a.name, a.x) for a in f["Iotatonos"].anchors], [("top", 805)])
+
+    def test_a_variant_swaps_with_its_pair(self):
+        """Inter's cv05 swaps l and ldot and leaves out ldot.ss07, which swaps with them: it takes
+        the tailed l and the advance Inter drew for it, and ldot.ss02.ss07 the plain l."""
+        import tempfile
+        import ufoLib2
+        from ufoLib2.objects import Component
+        f = ufoLib2.Font()
+        for name, width in (("l", 496), ("l.ss02", 564), ("dot", 410), ("dot.ss07", 430)):
+            f.newGlyph(name).width = width
+        for name, width, parts in (("ldot", 736, ("l", "dot")), ("ldot.ss02", 804, ("l.ss02", "dot")),
+                                   ("ldot.ss07", 736, ("l", "dot.ss07")), ("ldot.ss02.ss07", 804, ("l.ss02", "dot.ss07"))):
+            g = f.newGlyph(name)
+            g.width = width
+            g.components += [Component(base, (1, 0, 0, 1, x, 0)) for base, x in zip(parts, (0, 306))]
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "cv05.fea").write_text("sub l by l.ss02;\nsub ldot by ldot.ss02;\n")
+            promote_alternates({"Regular": f}, ["cv05.fea"], Path(tmp))
+        built = {name: (f[name].width, [(c.baseGlyph, c.transformation[4]) for c in f[name].components]) for name in ("ldot.ss07", "ldot.ss02.ss07")}
+        self.assertEqual(built, {"ldot.ss07": (804, [("l", 0), ("dot.ss07", 306)]), "ldot.ss02.ss07": (736, [("l.ss02", 0), ("dot.ss07", 306)])})
+
 
 class MonoG(unittest.TestCase):
     """Katagami Mono keeps the G it had through 1.8, without a spur, and cv10 sets the spur: 1.9
@@ -562,6 +629,89 @@ def small_cap_gaps(path, merged=()) -> list[str]:
         if cat in ("Ll", "Lu") and not any(lo <= u <= hi for lo, hi in merged) and name not in left["smcp" if cat == "Ll" else "c2sc"]:
             gaps.append(f"{chr(u)} U+{u:04X} {name}")
     return gaps
+
+
+def overhangs(path, merged=(), limit=40) -> list[tuple[int, str]]:
+    """The glyphs of a font in which a letter they are set from runs past the glyph's advance by more
+    than `limit` units beyond how far it runs past its own, at the lowest, default and highest weight.
+    The letters are the components that are a letter or a figure themselves (Ι's I, Ⅵ's V and I), set
+    unscaled on the baseline. An accent may hang past the advance, as Inter draws ĩ and ḽ, and does
+    not count. Code points in the `merged` ranges are left out."""
+    import unicodedata
+
+    import uharfbuzz as hb
+    from fontTools.pens.recordingPen import RecordingPen
+    out = []
+    with TTFont(path) as tt:
+        cmap, glyf = tt.getBestCmap(), tt["glyf"]
+        gid = {name: i for i, name in enumerate(tt.getGlyphOrder())}
+        code = {}
+        for u, name in sorted(cmap.items()):
+            code.setdefault(name, u)
+
+        def letter(name: str) -> bool:
+            u = code.get(name)
+            if u is not None and 0xE000 <= u <= 0xF8FF:  # Inter's alternates (I.1) are read as their letter
+                u = code.get(name.split(".")[0])
+            return u is not None and not 0xE000 <= u <= 0xF8FF and unicodedata.category(chr(u))[0] in "LN"
+
+        font = hb.Font(hb.Face(hb.Blob.from_file_path(str(path))))
+        axis = tt["fvar"].axes[0]
+        for w in (axis.minValue, axis.defaultValue, axis.maxValue):
+            glyphs = tt.getGlyphSet(location={"wght": w})
+            font.set_variations({"wght": w})
+            for u, name in sorted(cmap.items()):
+                if not glyf[name].isComposite() or any(lo <= u <= hi for lo, hi in merged):
+                    continue
+                pen = RecordingPen()
+                glyphs[name].draw(pen)
+                advance = font.get_glyph_h_advance(gid[name])
+                for _, (base, t) in pen.value:
+                    e = font.get_glyph_extents(gid[base])
+                    if not letter(base) or tuple(t[:4]) != (1, 0, 0, 1) or t[5] or e is None or not e.width:
+                        continue
+                    right = e.x_bearing + e.width
+                    past, own = t[4] + right - advance, right - font.get_glyph_h_advance(gid[base])
+                    if past > 0 and past - own > limit:
+                        out.append((u, f"{chr(u)} U+{u:04X} {name} at {w:g}: its {base} runs {past:.0f} past the advance, {past - own:.0f} more than its own"))
+    return out
+
+
+# Letters that ran past their glyph's advance before Katagami 1.9 and are left for a later fix: ḟ, ẟ,
+# Ỻ, Ʃ and ⅴ in every proportional member, the letters Katagami Serif sets side by side (Ⅳ, Ы, Ѹ, ℉,
+# ʩ) and a few Italic and Mono forms.
+KNOWN_OVERHANGS = {
+    "sans": {0x01A9, 0x01C1, 0x0374, 0x0426, 0x1E1F, 0x1E9F, 0x1EFA, 0x2174, 0x217E, 0xE23A},
+    "round": {0x01A9, 0x01C1, 0x0374, 0x0426, 0x1E1F, 0x1E9F, 0x1EFA, 0x2174, 0x217E, 0xE23A},
+    "text": {0x01A9, 0x01C1, 0x0374, 0x0426, 0x1E1F, 0x1E9F, 0x1EFA, 0x2174, 0x217E, 0xE23A},
+    "serif": {0x01A9, 0x01C1, 0x02A9, 0x02BA, 0x0374, 0x0376, 0x0426, 0x042B, 0x044B, 0x0478, 0x0479, 0x04F8, 0x04F9,
+              0x1E1F, 0x1E9F, 0x1EFA, 0x1F8C, 0x1F8E, 0x2109, 0x2163, 0x2168, 0x2173, 0x2174, 0x2178, 0x217E,
+              0xE23A, 0xE296, 0xE29F, 0xEE11},
+    "mono": {0x0376, 0xE078, 0xEEB2, 0xEEBC},
+}
+
+
+class Overhangs(unittest.TestCase):
+    """The letters a glyph is set from keep within its advance as they keep within their own, so a glyph
+    built on a letter that Katagami draws anew takes the new letter's advance. Through 1.9.3 and 2.0,
+    Ι, Ӏ, Ί, Ϊ and the Roman numerals kept the plain I's advance around the serif I and ran 261 units
+    into the next letter at Regular (promote_alternates, follow_drawings)."""
+
+    @classmethod
+    def setUpClass(cls):
+        try:
+            from build_world import SCRIPTS
+        except (Exception, SystemExit) as error:
+            raise unittest.SkipTest(f"tools/build_world.py did not import here: {error!r}")
+        cls.merged = [r for ranges in SCRIPTS.values() for r in ranges]
+
+    def test_no_letter_runs_past_its_glyph(self):
+        for key in MEMBERS:
+            for name in (roman(key), italic(key)) + (google_fonts(key) or ()):
+                with self.subTest(font=name):
+                    found = [line for u, line in overhangs(ROOT / "fonts" / name, self.merged) if u not in KNOWN_OVERHANGS[key]]
+                    if found:
+                        self.fail(f"fonts/{name}: {len(found)} glyphs run past their advance: " + "; ".join(found[:8]))
 
 
 class SmallCaps(unittest.TestCase):

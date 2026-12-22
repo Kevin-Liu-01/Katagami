@@ -318,13 +318,19 @@ def promote_alternates(fonts: dict, fea_files, features_dir: Path) -> None:
         for a, b in re.findall(r"^sub\s+(\S+)\s+by\s+(\S+)\s*;", (features_dir / fea).read_text(), re.M):
             if a in ref and b in ref:
                 pairs.append((a, b))
+    # Inter's files leave out some variants of a pair (ldot.ss07 and ldot.ss02.ss07), which swap with it.
+    listed = {name for pair in pairs for name in pair}
+    for a, b in list(pairs):
+        pairs += [(v, b + v[len(a):]) for v in ref.keys() if v.startswith(a + ".") and b + v[len(a):] in ref
+                  and not {v, b + v[len(a):]} & listed]
     # A swapped composite (aacute and aacute.2) points at a swapped base (a and a.2),
     # so its components follow the swap too: the default aacute is built on the new a.
     swap = {a: b for a, b in pairs} | {b: a for a, b in pairs}
     to_default = {b: a for a, b in pairs}
     to_alternate = {a: b for a, b in pairs}
     for f in fonts.values():
-        side_by_side = _side_by_side(f)
+        side_by_side = set(_side_by_side(f))
+        drawn = {g.name: _drawing(f, g) for g in f}
         for a, b in pairs:
             swap_glyph_outlines(f, a, b)
         for name in swap:
@@ -336,36 +342,166 @@ def promote_alternates(fonts: dict, fea_files, features_dir: Path) -> None:
         # (Ɩ from the tailed l, Ɪ from the serif I, Ӡ and ʒ from the flat-top 3) keeps that
         # drawing, which now has the default's name. A letter Inter builds from a default as a
         # part of a different letter (BORROWED_PARTS) keeps that drawing, which now has the
-        # alternate's name.
+        # alternate's name. Every other part on a swapped glyph now has the other drawing, and
+        # follow_drawings seats it again: Ι and Ӏ on the serif I, the unencoded ļ.ss02.ss07 on the plain l.
+        stale: dict[str, list[int]] = {}
         for g in f:
             if g.name in swap:
                 continue
-            for comp in g.components:
+            for i, comp in enumerate(g.components):
                 if g.unicodes and comp.baseGlyph in to_default:
                     comp.baseGlyph = to_default[comp.baseGlyph]
                 elif g.name in BORROWED_PARTS and comp.baseGlyph in to_alternate:
                     comp.baseGlyph = to_alternate[comp.baseGlyph]
-        # a letter set from letters side by side (Ĳ is I then J, ǉ is l then j) sets each after
-        # the advance of the one before, so J follows the serif I as it followed the plain one
-        for name in side_by_side:
-            g = f[name]
-            x = 0
-            for comp in g.components:
-                t = list(comp.transformation)
-                t[4] = x
-                comp.transformation = tuple(t)
-                x += f[comp.baseGlyph].width
-            g.width = x
+                elif comp.baseGlyph in swap:
+                    stale.setdefault(g.name, []).append(i)
+        follow_drawings(f, stale, side_by_side, drawn, set(swap))
+
+
+def _drawing(font, g) -> tuple:
+    """A glyph's advance, ink box (xMin, yMin, xMax, yMax) and anchors."""
+    b = g.getBounds(font)
+    return g.width, None if b is None else (b.xMin, b.yMin, b.xMax, b.yMax), {a.name: (a.x, a.y) for a in g.anchors}
+
+
+def follow_drawings(font, stale: dict[str, list[int]], side_by_side: set[str], drawn: dict, keep: set[str]) -> None:
+    """Seat again the glyphs that place a part for a drawing it no longer has.
+
+    `stale` names each glyph and the components in it whose base was drawn anew; `drawn` holds
+    every glyph's advance, ink and anchors from before. A glyph set from glyphs side by side
+    (Ĳ, Ⅱ, Ⅳ) sets each at the advance of the ones before it. Any other glyph (Ι, Ί, Ϊ, ӏ) is
+    seated as Inter seats its own twins built on the serif I (Ί U+1FDB.1, Ἰ, Ï, Į): a part that
+    attaches to the letter by an anchor moves with that anchor, a part beside the letter that
+    was its outermost ink keeps its place, so the letter moves and keeps its gap to it, and
+    otherwise the glyph takes the letter's new sidebearings. The glyph's anchors move with the
+    part they belong to. A glyph built on one seated again follows it in turn, except the
+    glyphs in `keep`, which Inter drew for the new drawing."""
+    users: dict[str, list[tuple[str, int]]] = {}
+    for g in font:
+        for i, comp in enumerate(g.components):
+            users.setdefault(comp.baseGlyph, []).append((g.name, i))
+    todo = {name: list(parts) for name, parts in stale.items()}
+    while todo:
+        name = next(n for n in todo if not any(c.baseGlyph in todo for c in font[n].components))
+        parts = todo.pop(name)
+        g = font[name]
+        if name in side_by_side:
+            _set_side_by_side(font, g, drawn)
+        else:
+            _follow_letter(font, g, parts[0], drawn)
+        if _drawing(font, g) != drawn[name]:
+            for user, i in users.get(name, ()):
+                if user not in keep:
+                    todo.setdefault(user, []).append(i)
+
+
+def _carry_anchors(font, g, moves: list[tuple], drawn: dict, rest) -> None:
+    """Move each of g's anchors with the part it came from: the last part whose own anchor of the
+    same name sat there, and drop it when that part no longer has the anchor (the tailed l has no
+    bottomr). `moves` holds each part's base and its old and new offsets (x, y, x, y); an anchor
+    no part carries goes to rest(x)."""
+    kept = []
+    for a in g.anchors:
+        for base, ox, oy, nx, ny in reversed(moves):
+            was = drawn[base][2].get(a.name)
+            if was and abs(ox + was[0] - a.x) <= 1 and abs(oy + was[1] - a.y) <= 1:
+                now = next(((b.x, b.y) for b in font[base].anchors if b.name == a.name), None)
+                if now is not None:
+                    a.x, a.y = round(nx + now[0]), round(ny + now[1])
+                    kept.append(a)
+                break
+        else:
+            a.x = round(rest(a.x))
+            kept.append(a)
+    g.clearAnchors()
+    for a in kept:
+        g.appendAnchor(a)
+
+
+def _set_side_by_side(font, g, drawn: dict) -> None:
+    """Set each part of g after the advance of the ones before it."""
+    old, x, moves = g.width, 0, []
+    for comp in g.components:
+        t = list(comp.transformation)
+        moves.append((comp.baseGlyph, t[4], t[5], x, t[5]))
+        t[4] = x
+        comp.transformation = tuple(t)
+        x += font[comp.baseGlyph].width
+    g.width = x
+    _carry_anchors(font, g, moves, drawn, lambda ax: ax * x / old if old else ax)
+
+
+def _follow_letter(font, g, k: int, drawn: dict) -> None:
+    """Seat g's parts around its component k, whose drawing changed (follow_drawings)."""
+    letter = g.components[k]
+    t = letter.transformation
+    w0, ink0, anchors0 = drawn[letter.baseGlyph]
+    w1, ink1, anchors1 = _drawing(font, font[letter.baseGlyph])
+    if not g.width or tuple(t[:4]) != (1, 0, 0, 1) or ink0 is None or ink1 is None:
+        return
+    x, y = t[4], t[5]
+
+    def beside(px: float) -> float:
+        """Where a point goes as the letter's ink changes: beside the ink it keeps its gap to it."""
+        if px < x + ink0[0]:
+            return px + ink1[0] - ink0[0]
+        if px > x + ink0[2]:
+            return px + ink1[2] - ink0[2]
+        return x + ink1[0] + (px - x - ink0[0]) * (ink1[2] - ink1[0]) / (ink0[2] - ink0[0])
+
+    parts = []  # component, its ink before, and its new offset before the glyph's shift
+    for i, c in enumerate(g.components):
+        cx, cy = c.transformation[4], c.transformation[5]
+        if i == k:
+            continue
+        box = c.getBounds(font)
+        move = None
+        for a in font[c.baseGlyph].anchors:
+            n = a.name[1:]
+            if a.name.startswith("_") and n in anchors0 and n in anchors1 \
+                    and abs(cx + a.x - x - anchors0[n][0]) <= 1 and abs(cy + a.y - y - anchors0[n][1]) <= 1:
+                move = (anchors1[n][0] - anchors0[n][0], anchors1[n][1] - anchors0[n][1])
+                break
+        if move is None:
+            mid = cx if box is None else (box.xMin + box.xMax) / 2
+            move = (beside(mid) - mid, 0)
+        parts.append((c, box, cx + move[0], cy + move[1]))
+    # The ink that ends the glyph on each side keeps its sidebearing: a part that overlaps the
+    # letter's height by a quarter of its own (a tonos, a breathing, Ɨ's bar, ŀ's dot) keeps its
+    # place, and the letter takes its own new sidebearing. An accent above or below and an ogonek
+    # do not end the glyph. The ends are read with the letter's new ink.
+    level = [(box.xMin + nx - c.transformation[4], box.xMax + nx - c.transformation[4], c, nx) for c, box, nx, _ in parts
+             if box is not None and min(box.yMax, y + ink0[3]) - max(box.yMin, y + ink0[1]) > (box.yMax - box.yMin) / 4]
+    if not level and (x or g.width != w0):
+        shift, width = 0.0, g.width  # the letter stands in an advance of the glyph's own, a tabular figure's
+    else:
+        left = min(level, key=lambda p: p[0], default=None)
+        if left is not None and left[0] < x + ink1[0]:
+            shift = left[2].transformation[4] - left[3]
+        else:
+            shift = -x  # the letter is the glyph's left end, at its own sidebearing
+        right = max(level, key=lambda p: p[1], default=None)
+        if right is not None and right[1] > x + ink1[2]:
+            width = g.width + right[3] + shift - right[2].transformation[4]
+        else:
+            width = x + shift + w1
+    moves = [(letter.baseGlyph, x, y, x + shift, y)]
+    for c, _, nx, ny in parts:
+        tc = list(c.transformation)
+        moves.append((c.baseGlyph, tc[4], tc[5], nx + shift, ny))
+        tc[4], tc[5] = round(nx + shift), round(ny)
+        c.transformation = tuple(tc)
+    letter.transformation = (1, 0, 0, 1, round(x + shift), y)
+    g.width = round(width)
+    _carry_anchors(font, g, moves, drawn, lambda ax: beside(ax) + shift)
 
 
 def _side_by_side(font) -> list[str]:
-    """Letters set from other letters side by side, each at the advance of the ones before it
-    and none moved up or down: Ĳ (I and J) and ǉ (l and j)."""
-    import unicodedata
-
+    """Glyphs set from other glyphs side by side, each at the advance of the ones before it
+    and none moved up or down: Ĳ (I and J), ǉ (l and j), Ⅱ (I and I) and ⅚ (5, ⁄ and 6)."""
     out = []
     for g in font:
-        if g.contours or len(g.components) < 2 or not g.unicodes or unicodedata.category(chr(g.unicodes[0]))[0] != "L":
+        if g.contours or len(g.components) < 2:
             continue
         x = 0
         for comp in g.components:
