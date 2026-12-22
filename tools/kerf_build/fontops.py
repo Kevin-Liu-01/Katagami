@@ -21,7 +21,7 @@ INTER_UFO = ROOT / "build" / "ufo"
 INTER_ITALIC_UFO = ROOT / "build" / "ufo-italic"
 SOURCES = ROOT / "sources"
 MASTERS = {"Thin": 100, "Regular": 400, "Black": 900}
-VERSION = (2, 0)  # major, minor: "Version 2.000", released as 2.0
+VERSION = (2, 10)  # major, minor: "Version 2.010", released as 2.0.1
 VENDOR = "KATA"  # OS/2 achVendID and the vendor in each unique ID (name 3)
 # The style name of each master in an Italic. The masters keep the roman keys
 # (Thin, Regular, Black) inside the build, so every transform reads them alike.
